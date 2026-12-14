@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](unconfirmed.md)
 
-这些帖子里，作者只写了「Opus Next」「routed Opus」，或者说不准是 5.6 还是 6。它们很可能是同一个模型，但作者没写明 Opus 5.6，所以单独放在这里，**不计入**主列表的 629 件。
+这些帖子里，作者只写了「Opus Next」「routed Opus」，或者说不准是 5.6 还是 6。它们很可能是同一个模型，但作者没写明 Opus 5.6，所以单独放在这里，**不计入**主列表的 667 件。
 
 <table>
 <tr>
@@ -648,25 +648,57 @@
 <sub><a href="https://x.com/MisaDev4/status/2125676168196276731">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125676023178027008/vid/avc1/960x720/2LM2h_mkSiFdARjK.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2126759043545088102"><img src="https://pbs.twimg.com/amplify_video_thumb/2126758211332263936/img/CwgxN-n5YVyaLMqh.jpg" width="260" alt="纯代码日式 3D 恐怖短片"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2126759043545088102">纯代码日式 3D 恐怖短片</a></b><br>
+<sub>🧩 纯代码</sub><br>
+<sub><i>“sonnet 5.5 high (sonnet 5.6 だか opus 5.6 だか言われてるの) が作ってきた 3Dの和風ホラー”</i></sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 770 播放 · 3 赞 · 11 月 28 日</sub><br>
+<sub><a href="https://x.com/gamemangaanime/status/2126759043545088102">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126758211332263936/vid/avc1/1920x1080/pTSpvesMOANE8EFG.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Jiulinghou92/status/2128404588562886812"><img src="https://pbs.twimg.com/amplify_video_thumb/2128404235931045888/img/xiNDoDh8RjMP7ACA.jpg" width="260" alt="参照发布片风格的中国主题短片"></a><br>
 <b><a href="https://x.com/Jiulinghou92/status/2128404588562886812">参照发布片风格的中国主题短片</a></b><br>
 <sub><i>“让Claude参考Opus5.5、Fable5.2的两个发布片”</i></sub><br>
 <sub><a href="https://x.com/Jiulinghou92">@Jiulinghou92</a> · 656 播放 · 3 赞 · 12 月 3 日</sub><br>
 <sub><a href="https://x.com/Jiulinghou92/status/2128404588562886812">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128404235931045888/vid/avc1/1920x1080/9H3seu3_S_yVn9NV.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/CoderRw11326/status/2125334493200577003"><img src="https://pbs.twimg.com/amplify_video_thumb/2125334111204282368/img/2kR3xDM-MgvFXu7A.jpg" width="260" alt="同提示词两段动画：网页版与 Claude Code"></a><br>
-<b><a href="https://x.com/CoderRw11326/status/2125334493200577003">同提示词两段动画：网页版与 Claude Code</a></b><br>
+<a href="https://x.com/CoderRw11326/status/2125334493200577003"><img src="https://pbs.twimg.com/amplify_video_thumb/2125334111204282368/img/2kR3xDM-MgvFXu7A.jpg" width="260" alt="同提示词两段动画：网页与 CC"></a><br>
+<b><a href="https://x.com/CoderRw11326/status/2125334493200577003">同提示词两段动画：网页与 CC</a></b><br>
 <sub>🧩 纯代码 · Claude Code · SVG</sub><br>
 <sub><i>“Some routed to opus 5.6 for testing, so tried if I am lucky too. Got the two animation from the SAM…”</i></sub><br>
 <sub><a href="https://x.com/CoderRw11326">@CoderRw11326</a> · 470 播放 · 3 赞 · 11 月 24 日</sub><br>
 <sub><a href="https://x.com/CoderRw11326/status/2125334493200577003">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125334111204282368/vid/avc1/1206x2074/31kd52ymyunW8xoQ.mp4">▶ MP4</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/mesmerlord/status/2129972214850286037"><img src="https://pbs.twimg.com/amplify_video_thumb/2129971985388089348/img/S11MW4ZdKGfhXx7J.jpg" width="260" alt="发布风格视频，对比 Fable 5.2"></a><br>
+<b><a href="https://x.com/mesmerlord/status/2129972214850286037">发布风格视频，对比 Fable 5.2</a></b><br>
+<sub><i>“Finally got access to Opus next and wanted to compare it with prev. Fable 5.2 result with the same prompt.”</i></sub><br>
+<sub><a href="https://x.com/mesmerlord">@mesmerlord</a> · 1,624 播放 · 2 赞 · 12 月 7 日</sub><br>
+<sub><a href="https://x.com/mesmerlord/status/2129972214850286037">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129971985388089348/vid/avc1/1280x720/7u4L84Lg-2eRqzm8.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LinXule/status/2130393121586630979"><img src="https://pbs.twimg.com/amplify_video_thumb/2130392740110209026/img/aF5GmN0BxjUYi5PN.jpg" width="260" alt="代码舞狮《绣球》"></a><br>
+<b><a href="https://x.com/LinXule/status/2130393121586630979">代码舞狮《绣球》</a></b><br>
+<sub><i>“xiuqiu by opus 5.5 (likely opus next?)”</i></sub><br>
+<sub><a href="https://x.com/LinXule">@LinXule</a> · 363 播放 · 2 赞 · 12 月 8 日</sub><br>
+<sub><a href="https://x.com/LinXule/status/2130393121586630979">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130392740110209026/vid/avc1/3840x2160/DqqJliAznaamHvOo.mp4">▶ MP4</a></sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Cayden970207/status/2130307072961241338"><img src="https://pbs.twimg.com/amplify_video_thumb/2130306963225604096/img/ygVBC-6CLxb7VNR1.jpg" width="260" alt="以 Claude artifact 分享的代码作品"></a><br>
-<b><a href="https://x.com/Cayden970207/status/2130307072961241338">以 Claude artifact 分享的代码作品</a></b><br>
+<a href="https://x.com/deepwhitman/status/2126126533425459534"><img src="https://pbs.twimg.com/amplify_video_thumb/2126125811757686784/img/MR97atBJwlhzPUJM.jpg" width="260" alt="Three.js 感恩节火鸡逃生游戏"></a><br>
+<b><a href="https://x.com/deepwhitman/status/2126126533425459534">Three.js 感恩节火鸡逃生游戏</a></b><br>
+<sub>Three.js</sub><br>
+<sub><i>“OK, not sure if this was Opus 5.6 or not (I just had Opus 5.5 on), but this was pretty much one shot. I asked…”</i></sub><br>
+<sub><a href="https://x.com/deepwhitman">@deepwhitman</a> · 324 播放 · 2 赞 · 11 月 27 日</sub><br>
+<sub><a href="https://x.com/deepwhitman/status/2126126533425459534">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126125811757686784/vid/avc1/3326x1972/75pp6aW5NDS2YIPJ.mp4">▶ MP4</a> · <a href="https://pardonme.shiptiffin.app/">在线体验</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Cayden970207/status/2130307072961241338"><img src="https://pbs.twimg.com/amplify_video_thumb/2130306963225604096/img/ygVBC-6CLxb7VNR1.jpg" width="260" alt="Claude artifact 代码作品"></a><br>
+<b><a href="https://x.com/Cayden970207/status/2130307072961241338">Claude artifact 代码作品</a></b><br>
 <sub><i>“你相信这个可能是 Opus 5.6 用代码做的吗?”</i></sub><br>
 <sub><a href="https://x.com/Cayden970207">@Cayden970207</a> · 472 播放 · 1 赞 · 12 月 8 日</sub><br>
 <sub><a href="https://x.com/Cayden970207/status/2130307072961241338">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130306963225604096/vid/avc1/790x1218/3vj66q4Y7BXZ-VfD.mp4">▶ MP4</a> · <a href="https://claude.ai/artifact/79fh9S1RhGt8suQSuPWtsQ">在线体验</a></sub>
@@ -678,6 +710,8 @@
 <sub><a href="https://x.com/catsoup66">@catsoup66</a> · 272 播放 · 1 赞 · 12 月 5 日</sub><br>
 <sub><a href="https://x.com/catsoup66/status/2129211573931536750">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129211278589571072/vid/avc1/1920x1080/6qFWXOCuq154QdyQ.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/adhirajranjann/status/2125885609508220949"><img src="https://pbs.twimg.com/amplify_video_thumb/2125885567066116096/img/d2wupXBWMkvuY5Jc.jpg" width="260" alt="仿 Anthropic 风格的假模型发布广告"></a><br>
 <b><a href="https://x.com/adhirajranjann/status/2125885609508220949">仿 Anthropic 风格的假模型发布广告</a></b><br>
@@ -685,8 +719,6 @@
 <sub><a href="https://x.com/adhirajranjann">@adhirajranjann</a> · 235 播放 · 1 赞 · 11 月 26 日</sub><br>
 <sub><a href="https://x.com/adhirajranjann/status/2125885609508220949">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125885567066116096/vid/avc1/1280x720/77WeA-qMLYX7r0Rt.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TheDigitalRep/status/2127050076195324051"><img src="https://pbs.twimg.com/amplify_video_thumb/2127049919760375809/img/ChTBRzQzEvcqGfMq.jpg" width="260" alt="单个 WebGL2 HTML 文件的赛车动画"></a><br>
 <b><a href="https://x.com/TheDigitalRep/status/2127050076195324051">单个 WebGL2 HTML 文件的赛车动画</a></b><br>

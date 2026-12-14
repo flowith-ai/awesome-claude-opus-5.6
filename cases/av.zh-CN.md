@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](av.md)
 
-<sub>81 件 · 按点赞排序</sub>
+<sub>85 件 · 按点赞排序</sub>
 
 <table>
 <tr>
@@ -588,6 +588,39 @@
 <sub><a href="https://x.com/ikanchan722/status/2125773285439033647">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125773236227227648/vid/avc1/720x1640/px7gJ0wCbqq8gs0r.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/jannispkz/status/2129799842826465418"><img src="https://pbs.twimg.com/amplify_video_thumb/2129799627171889152/img/-T5Mb-c9U6XrhHLe.jpg" width="260" alt="使用现成吉祥物的 Pikzels 广告"></a><br>
+<b><a href="https://x.com/jannispkz/status/2129799842826465418">使用现成吉祥物的 Pikzels 广告</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“asked opus 5.6 / next for a @⁠Pikzels ad. It did this in one shot (mascots provided)”</i></sub><br>
+<sub><a href="https://x.com/jannispkz">@jannispkz</a> · 302 播放 · 3 赞 · 12 月 7 日</sub><br>
+<sub><a href="https://x.com/jannispkz/status/2129799842826465418">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129799627171889152/vid/avc1/1920x1080/DmJpQb7ANc5pAhmh.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/felix_zhou/status/2125943064674062349"><img src="https://pbs.twimg.com/amplify_video_thumb/2125939207634055169/img/fUtB1G76OT8trjBA.jpg" width="260" alt="鹈鹕骑车接飞鱼，日落到灯塔夜景"></a><br>
+<b><a href="https://x.com/felix_zhou/status/2125943064674062349">鹈鹕骑车接飞鱼，日落到灯塔夜景</a></b><br>
+<sub><i>“灰度到 Opus 5.6 有点强啊🔥鹈鹕骑车达到一个新高度”</i></sub><br>
+<sub><a href="https://x.com/felix_zhou">@felix_zhou</a> · 293 播放 · 3 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/felix_zhou/status/2125943064674062349">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125939207634055169/vid/avc1/1920x1080/WT4ZFRcgz2La4w-b.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ARRifat02/status/2125666726910296415"><img src="https://pbs.twimg.com/amplify_video_thumb/2125665156013445120/img/fZVEfLWsyhj_JUhr.jpg" width="260" alt="无图片音乐素材的纯代码视频"></a><br>
+<b><a href="https://x.com/ARRifat02/status/2125666726910296415">无图片音乐素材的纯代码视频</a></b><br>
+<sub>🧩 纯代码</sub><br>
+<sub><i>“This entire video was created using Opus 5.6 coding. Without any external images, sounds, or music. Just…”</i></sub><br>
+<sub><a href="https://x.com/ARRifat02">@ARRifat02</a> · 317 播放 · 2 赞 · 11 月 25 日</sub><br>
+<sub><a href="https://x.com/ARRifat02/status/2125666726910296415">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125665156013445120/vid/avc1/1280x720/FFcX2asVcZR1yRB0.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ertanlabs/status/2126750723090030970"><img src="https://pbs.twimg.com/amplify_video_thumb/2126750628122656768/img/vo8P8binn2etfnIW.jpg" width="260" alt="纸艺风短片：90 年代孩子的一天"></a><br>
+<b><a href="https://x.com/ertanlabs/status/2126750723090030970">纸艺风短片：90 年代孩子的一天</a></b><br>
+<sub>🧩 纯代码</sub><br>
+<sub><i>“I asked Opus 5.6 to create a short papercraft-style video about a day in the life of a kid growing up in the…”</i></sub><br>
+<sub><a href="https://x.com/ertanlabs">@ertanlabs</a> · 225 播放 · 2 赞 · 11 月 28 日</sub><br>
+<sub><a href="https://x.com/ertanlabs/status/2126750723090030970">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126750628122656768/vid/avc1/1920x1080/sw10TjpLnBf8Unln.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/uberningen/status/2125658677088842098"><img src="https://pbs.twimg.com/amplify_video_thumb/2125658374859575296/img/DHl2GV_k2ArQbRyM.jpg" width="260" alt="SDF 雕刻与合成音效的动漫对决"></a><br>
 <b><a href="https://x.com/uberningen/status/2125658677088842098">SDF 雕刻与合成音效的动漫对决</a></b><br>
 <sub>🧩 纯代码 · Three.js · GLSL · WebGL</sub><br>
@@ -595,6 +628,8 @@
 <sub><a href="https://x.com/uberningen">@uberningen</a> · 332 播放 · 1 赞 · 11 月 25 日</sub><br>
 <sub><a href="https://x.com/uberningen/status/2125658677088842098">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125658374859575296/vid/avc1/1280x720/YrJoOIuWTw8TVY3n.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/24HMarketPulse/status/2126047013032870203"><img src="https://pbs.twimg.com/amplify_video_thumb/2126045962141372416/img/3rSI5_v6F7IudHHY.jpg" width="260" alt="60 秒 4K 纯代码影片，含音乐"></a><br>
 <b><a href="https://x.com/24HMarketPulse/status/2126047013032870203">60 秒 4K 纯代码影片，含音乐</a></b><br>
@@ -603,8 +638,6 @@
 <sub><a href="https://x.com/24HMarketPulse">@24HMarketPulse</a> · 291 播放 · 1 赞 · 11 月 26 日</sub><br>
 <sub><a href="https://x.com/24HMarketPulse/status/2126047013032870203">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126045962141372416/vid/avc1/3840x2160/n5-PLRvyUH_flIlD.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bozhanghaha/status/2125646709330174243"><img src="https://pbs.twimg.com/amplify_video_thumb/2125646100669554688/img/VhNB7lwt3kIvR2ed.jpg" width="260" alt="用 Three.js 做的 HTML 视频"></a><br>
 <b><a href="https://x.com/bozhanghaha/status/2125646709330174243">用 Three.js 做的 HTML 视频</a></b><br>
@@ -621,6 +654,8 @@
 <sub><a href="https://x.com/Justwanttoslee5">@Justwanttoslee5</a> · 224 播放 · 1 赞 · 11 月 26 日</sub><br>
 <sub><a href="https://x.com/Justwanttoslee5/status/2125800410703434017">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125800003813920768/vid/avc1/966x544/CMVZVaksRfx-V9tQ.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TheDigitalRep/status/2127906491436802120"><img src="https://pbs.twimg.com/amplify_video_thumb/2127906320711876608/img/Dn_8wskNHF3FDNUu.jpg" width="260" alt="单 HTML 文件的肯塔基赛马动画"></a><br>
 <b><a href="https://x.com/TheDigitalRep/status/2127906491436802120">单 HTML 文件的肯塔基赛马动画</a></b><br>
@@ -629,8 +664,6 @@
 <sub><a href="https://x.com/TheDigitalRep">@TheDigitalRep</a> · 216 播放 · 1 赞 · 12 月 1 日</sub><br>
 <sub><a href="https://x.com/TheDigitalRep/status/2127906491436802120">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127906320711876608/vid/avc1/1920x1080/gbnEzYI8VvsawJR3.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sciencedegens/status/2125777042369315006"><img src="https://pbs.twimg.com/amplify_video_thumb/2125776759576809472/img/80g1Dr4b5uoqHPDv.jpg" width="260" alt="每一帧都由 Python 绘制的动画"></a><br>
 <b><a href="https://x.com/sciencedegens/status/2125777042369315006">每一帧都由 Python 绘制的动画</a></b><br>
@@ -647,6 +680,8 @@
 <sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 473 播放 · 0 赞 · 11 月 25 日</sub><br>
 <sub><a href="https://x.com/thinkszyg/status/2125425768024948748">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125423175873732609/vid/avc1/1920x1080/4Zdc39FwjJH09OSF.mp4">▶ MP4</a> · <a href="https://dososo.github.io/tiangong/">在线体验</a> · <a href="https://dososo.github.io/tiangong/roam/">在线体验</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ailike586860/status/2126376119310160292"><img src="https://pbs.twimg.com/amplify_video_thumb/2126375973985964032/img/eNlV-PdanU_2NYuj.jpg" width="260" alt="一支音乐视频"></a><br>
 <b><a href="https://x.com/ailike586860/status/2126376119310160292">一支音乐视频</a></b><br>
@@ -654,8 +689,6 @@
 <sub><a href="https://x.com/ailike586860">@ailike586860</a> · 314 播放 · 0 赞 · 11 月 27 日</sub><br>
 <sub><a href="https://x.com/ailike586860/status/2126376119310160292">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126375973985964032/vid/avc1/1280x720/MbN5z4FHUktwKuit.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/verysmallwoods/status/2130065326146789493"><img src="https://pbs.twimg.com/amplify_video_thumb/2130065271192698880/img/kCNDGXc3GPoCjckB.jpg" width="260" alt="含音频剪辑的小视频"></a><br>
 <b><a href="https://x.com/verysmallwoods/status/2130065326146789493">含音频剪辑的小视频</a></b><br>
@@ -671,6 +704,8 @@
 <sub><a href="https://x.com/ji_she46383">@ji_she46383</a> · 239 播放 · 0 赞 · 11 月 30 日</sub><br>
 <sub><a href="https://x.com/ji_she46383/status/2127452707229413752">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127452533220347905/vid/avc1/1920x1080/gvZGkb02JryiaJ5E.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Betaer/status/2125947933644267587"><img src="https://pbs.twimg.com/amplify_video_thumb/2125946581837058048/img/YW9HqIKifxNfjOtC.jpg" width="260" alt="1 分 59 秒纯代码七龙珠动漫"></a><br>
 <b><a href="https://x.com/Betaer/status/2125947933644267587">1 分 59 秒纯代码七龙珠动漫</a></b><br>

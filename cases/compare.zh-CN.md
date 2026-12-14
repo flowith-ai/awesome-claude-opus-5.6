@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](compare.md)
 
-<sub>383 件 · 第 1/2 页 · 按点赞排序</sub>
+<sub>406 件 · 第 1/2 页 · 按点赞排序</sub>
 
 **1** · [2](compare-2.zh-CN.md)
 
@@ -2436,8 +2436,8 @@
 <sub><a href="https://x.com/lumenxbt/status/2130857209626288251">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130856960371130368/vid/avc1/1080x1350/V3-foBzwcpOWu5I9.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/m1lad_az/status/2125516747054694677"><img src="https://pbs.twimg.com/amplify_video_thumb/2125516682995081216/img/i9DKiqnRfvf89sf7.jpg" width="260" alt="Three.js 艾布拉姆斯坦克，对比 Opus 5.5"></a><br>
-<b><a href="https://x.com/m1lad_az/status/2125516747054694677">Three.js 艾布拉姆斯坦克，对比 Opus 5.5</a></b><br>
+<a href="https://x.com/m1lad_az/status/2125516747054694677"><img src="https://pbs.twimg.com/amplify_video_thumb/2125516682995081216/img/i9DKiqnRfvf89sf7.jpg" width="260" alt="Three.js 坦克，对比 Opus 5.5"></a><br>
+<b><a href="https://x.com/m1lad_az/status/2125516747054694677">Three.js 坦克，对比 Opus 5.5</a></b><br>
 <sub>⚖️ 同题对比 · Three.js</sub><br>
 <sub><i>“Opus 5.6 is a cut above Opus 5.5 🤯”</i></sub><br>
 <sub><a href="https://x.com/m1lad_az">@m1lad_az</a> · 711 播放 · 9 赞 · 11 月 25 日</sub><br>
@@ -2470,8 +2470,8 @@
 <sub><a href="https://x.com/athensxbt/status/2132106393951846475">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132106288167333889/vid/avc1/1080x1350/cdGQutQMYhv3CRru.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/_Vasilievich_/status/2131362110689206546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131352347829846016/img/1YGTI5tmRn8Zq6aa.jpg" width="260" alt="法拉利 458 材质灯光，对比 Astra 与 Neon"></a><br>
-<b><a href="https://x.com/_Vasilievich_/status/2131362110689206546">法拉利 458 材质灯光，对比 Astra 与 Neon</a></b><br>
+<a href="https://x.com/_Vasilievich_/status/2131362110689206546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131352347829846016/img/1YGTI5tmRn8Zq6aa.jpg" width="260" alt="法拉利 458 渲染，对比 Astra、Neon"></a><br>
+<b><a href="https://x.com/_Vasilievich_/status/2131362110689206546">法拉利 458 渲染，对比 Astra、Neon</a></b><br>
 <sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
 <sub><i>“6.3 Astra vs Neon 4 vs Opus 5.6”</i></sub><br>
 <sub><a href="https://x.com/_Vasilievich_">@_Vasilievich_</a> · 464 播放 · 9 赞 · 12 月 11 日</sub><br>
@@ -2506,16 +2506,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AI_Video_Arena/status/2128478651884929050"><img src="https://pbs.twimg.com/amplify_video_thumb/2128478299722752000/img/ETh_jSrzQ3aOSgIZ.jpg" width="260" alt="Blender 乐高圣诞老人，对比 GPT-6 Astra"></a><br>
-<b><a href="https://x.com/AI_Video_Arena/status/2128478651884929050">Blender 乐高圣诞老人，对比 GPT-6 Astra</a></b><br>
+<a href="https://x.com/AI_Video_Arena/status/2128478651884929050"><img src="https://pbs.twimg.com/amplify_video_thumb/2128478299722752000/img/ETh_jSrzQ3aOSgIZ.jpg" width="260" alt="Blender 乐高圣诞老人，对比 Astra"></a><br>
+<b><a href="https://x.com/AI_Video_Arena/status/2128478651884929050">Blender 乐高圣诞老人，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“I gave Claude Opus 5.6 and GPT-6 Astra the same LEGO Santa reference and asked each one to build a 3D…”</i></sub><br>
 <sub><a href="https://x.com/AI_Video_Arena">@AI_Video_Arena</a> · 1,109 播放 · 8 赞 · 12 月 3 日</sub><br>
 <sub><a href="https://x.com/AI_Video_Arena/status/2128478651884929050">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128478299722752000/vid/avc1/1080x1920/Mf8-iFh_ye439xuj.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/oopssunnyy/status/2127710813742150110"><img src="https://pbs.twimg.com/amplify_video_thumb/2127710787351535616/img/3CTLf4XGx0qsNv1r.jpg" width="260" alt="防化潜水员 3D 模型，对比 Astra 与 Hy3D"></a><br>
-<b><a href="https://x.com/oopssunnyy/status/2127710813742150110">防化潜水员 3D 模型，对比 Astra 与 Hy3D</a></b><br>
+<a href="https://x.com/oopssunnyy/status/2127710813742150110"><img src="https://pbs.twimg.com/amplify_video_thumb/2127710787351535616/img/3CTLf4XGx0qsNv1r.jpg" width="260" alt="防化潜水员模型，对比 Astra、Hy3D"></a><br>
+<b><a href="https://x.com/oopssunnyy/status/2127710813742150110">防化潜水员模型，对比 Astra、Hy3D</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“Opus 5.6 vs GPT-6.2 Astra vs Tencent Hy3D 3.6 in 3D generation. 👀”</i></sub><br>
 <sub><a href="https://x.com/oopssunnyy">@oopssunnyy</a> · 1,065 播放 · 8 赞 · 12 月 1 日</sub><br>

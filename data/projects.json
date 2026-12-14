@@ -23758,7 +23758,7 @@
       "proof": "Opus 5.6 is a cut above Opus 5.5 🤯",
       "title": {
         "en": "Abrams tank in Three.js vs Opus 5.5",
-        "zh": "Three.js 艾布拉姆斯坦克，对比 Opus 5.5"
+        "zh": "Three.js 坦克，对比 Opus 5.5"
       },
       "tools": [
         "Three.js"
@@ -23932,7 +23932,7 @@
       "proof": "6.3 Astra vs Neon 4 vs Opus 5.6",
       "title": {
         "en": "Ferrari 458 paint and studio lighting vs Astra and Neon",
-        "zh": "法拉利 458 材质灯光，对比 Astra 与 Neon"
+        "zh": "法拉利 458 渲染，对比 Astra、Neon"
       },
       "tools": [],
       "pureCode": false,
@@ -24368,7 +24368,7 @@
       "proof": "Opus 5.6 vs GPT-6.2 Astra vs Tencent Hy3D 3.6 in 3D generation. 👀",
       "title": {
         "en": "Hazmat diver 3D model vs Astra and Hy3D 3.6",
-        "zh": "防化潜水员 3D 模型，对比 Astra 与 Hy3D"
+        "zh": "防化潜水员模型，对比 Astra、Hy3D"
       },
       "tools": [
         "Blender"
@@ -24499,7 +24499,7 @@
       "proof": "GPT-6.2 Astra built its version in 20 minutes. Opus 5.6 took 37.",
       "title": {
         "en": "Three.js snowplow vs GPT-6.2 Astra",
-        "zh": "Three.js 扫雪车，对比 GPT-6.2 Astra"
+        "zh": "Three.js 扫雪车，对比 Astra"
       },
       "tools": [
         "Three.js"
@@ -24632,7 +24632,7 @@
       },
       "proof": "i ran the unreleased opus 5.6 in blender on one 3D reference",
       "title": {
-        "en": "Dancing character from one 3D reference, first vs final prompt",
+        "en": "Dancing character from a 3D reference, first vs final prompt",
         "zh": "同一参考的跳舞角色：首版与终版提示词"
       },
       "tools": [
@@ -24764,7 +24764,7 @@
       "proof": "I gave Claude Opus 5.6 and GPT-6 Astra the same LEGO Santa reference and asked each one to build a 3D…",
       "title": {
         "en": "LEGO Santa animation in Blender vs GPT-6 Astra",
-        "zh": "Blender 乐高圣诞老人，对比 GPT-6 Astra"
+        "zh": "Blender 乐高圣诞老人，对比 Astra"
       },
       "tools": [
         "Blender"
@@ -26295,7 +26295,7 @@
       "proof": "Had to. Gave Sonnet-Next (Sonnet 5.6) the chance to aura farm against Opus 5.6. Who do you guys give the W to? Was gonna be Opus for me until the end",
       "title": {
         "en": "\"Aura farm\" prompt vs Sonnet 5.6",
-        "zh": "“Aura farm”提示词，对比 Sonnet 5.6"
+        "zh": "Aura farm 提示词，对比 Sonnet"
       },
       "tools": [],
       "pureCode": false,
@@ -27215,7 +27215,7 @@
       "proof": "Claude Opus 5.6 DESTROYS ChatGPT Astra 6.2.",
       "title": {
         "en": "SpongeBob in Blender vs ChatGPT Astra 6.2",
-        "zh": "Blender 海绵宝宝，对比 Astra 6.2"
+        "zh": "Blender 海绵宝宝，对比 Astra"
       },
       "tools": [
         "Blender"
@@ -27660,7 +27660,7 @@
       "proof": "Then you give Opus 5.6 and ChatGPT 6.3 the same GT3 RS photo and put them side by side......",
       "title": {
         "en": "Porsche GT3 RS from a photo vs ChatGPT 6.3",
-        "zh": "按照片做 GT3 RS，对比 ChatGPT 6.3"
+        "zh": "照片做 GT3 RS，对比 ChatGPT"
       },
       "tools": [],
       "pureCode": false,
@@ -28140,7 +28140,7 @@
       "proof": "Opus 5.6 VS GPT-6.2 Sol Ultra,动画效果如下!💀",
       "title": {
         "en": "Animation from the same prompt vs GPT-6.2 Sol Ultra",
-        "zh": "同提示词动画，对比 GPT-6.2 Sol Ultra"
+        "zh": "同提示词动画，对比 GPT Sol Ultra"
       },
       "tools": [],
       "pureCode": false,
@@ -28531,7 +28531,7 @@
       "proof": "Opus 5.6 → Blender: 41 min",
       "title": {
         "en": "Hazmat diver 3D model vs Astra 6.2 and Hy3D 3.6",
-        "zh": "防化潜水员 3D 模型，对比 Astra 与 Hy3D"
+        "zh": "防化潜水员模型，对比 Astra、Hy3D"
       },
       "tools": [
         "Blender"
@@ -29145,7 +29145,7 @@
       "proof": "Opus 5.6 spent 14 extra minutes on this helmet. Can you tell?",
       "title": {
         "en": "Helmet recreated in Blender vs ChatGPT-6.2 Astra",
-        "zh": "Blender 头盔复刻，对比 Astra 6.2"
+        "zh": "Blender 头盔复刻，对比 Astra"
       },
       "tools": [
         "Blender"
@@ -29319,7 +29319,7 @@
       "proof": "Claude OPUS 5.6 and GPT ASTRA 6.3 got the same 3D diorama. Results look almost identical",
       "title": {
         "en": "3D diorama remixed in Blender vs GPT Astra 6.3",
-        "zh": "Blender 微缩景观，对比 Astra 6.3"
+        "zh": "Blender 微缩景观，对比 Astra"
       },
       "tools": [
         "Blender"
@@ -29364,7 +29364,7 @@
       "proof": "astra 6.2 vs opus 5.6. same soldier, same blender",
       "title": {
         "en": "Running soldier rebuilt in Blender vs Astra 6.2",
-        "zh": "Blender 奔跑士兵，对比 Astra 6.2"
+        "zh": "Blender 奔跑士兵，对比 Astra"
       },
       "tools": [
         "Blender",
@@ -29496,12 +29496,1845 @@
       "proof": "Some routed to opus 5.6 for testing, so tried if I am lucky too. Got the two animation from the SAM…",
       "title": {
         "en": "Two animations from one prompt, chat vs Claude Code",
-        "zh": "同提示词两段动画：网页版与 Claude Code"
+        "zh": "同提示词两段动画：网页与 CC"
       },
       "tools": [
         "Claude Code",
         "SVG"
       ],
+      "pureCode": true,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "fxmqs-216462",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/fxmqs/status/2125966622515216462",
+        "handle": "@fxmqs",
+        "name": "风雪漫千山",
+        "posted": "2026-11-26T14:55:16Z"
+      },
+      "stats": {
+        "views": 352,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 2,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:24Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 21,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2125965935081304064/img/yK_8ocIdyfV_i8Qe.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2125965935081304064/vid/avc1/1920x1080/NURHjiBgKqD-Wj9Q.mp4"
+      },
+      "proof": "虽然没灰到Opus 5.6,",
+      "title": {
+        "en": "Four-model split screen vs Fable 5.2, Astra and Neon",
+        "zh": "四分屏对比：Fable、Astra 与 Neon"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "0xlillyy-634600",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/0xlillyy/status/2127907676822634600",
+        "handle": "@0xlillyy",
+        "name": "Lilly",
+        "posted": "2026-12-01T23:28:19Z"
+      },
+      "stats": {
+        "views": 348,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 2,
+        "bookmarks": 4,
+        "at": "2026-12-14T06:56:24Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 26,
+        "width": 1080,
+        "height": 1156
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2127907641603092480/img/2onHbFC8OlcjkBxr.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2127907641603092480/vid/avc1/1080x1156/_bZvfZKHKnhyNNc5.mp4"
+      },
+      "proof": "i got early access to opus 5.6 and put it against astra 6.2",
+      "title": {
+        "en": "Baymax in Blender vs Astra 6.2",
+        "zh": "Blender 大白，对比 Astra 6.2"
+      },
+      "tools": [
+        "Blender"
+      ],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "ai-scop-982950",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/ai_scop/status/2127301339570982950",
+        "handle": "@ai_scop",
+        "name": "AI Scope",
+        "posted": "2026-11-30T07:18:57Z"
+      },
+      "stats": {
+        "views": 343,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 2,
+        "bookmarks": 2,
+        "at": "2026-12-14T06:56:24Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 22.8,
+        "width": 720,
+        "height": 898
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2127301306716938240/img/lpYD7yOfYCGZSwb3.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2127301306716938240/vid/avc1/720x898/MZZk-e9a8aiW5p4-.mp4"
+      },
+      "proof": "Opus 5.6 vs GPT-6.2 Astra. Who did it better?",
+      "title": {
+        "en": "3D creation test vs GPT-6.2 Astra",
+        "zh": "3D 创作，对比 GPT-6.2 Astra"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "neuro4dk-701359",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/neuro4dk/status/2127857139540701359",
+        "handle": "@neuro4dk",
+        "name": "Neuro",
+        "posted": "2026-12-01T20:07:30Z"
+      },
+      "stats": {
+        "views": 278,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 2,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:25Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 19.1,
+        "width": 576,
+        "height": 718
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2127857020120322048/img/NlbGElsspwVdNqdq.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2127857020120322048/vid/avc1/576x718/bz4TstpnePqb_z6u.mp4"
+      },
+      "proof": "everyone's saying opus 5.6 is better but slower",
+      "title": {
+        "en": "Helicopter in a storm vs Opus 5.5",
+        "zh": "风暴中的直升机，对比 Opus 5.5"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "velmonta-665096",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/velmonta/status/2130349163816665096",
+        "handle": "@velmonta",
+        "name": "Velmonta",
+        "posted": "2026-12-08T17:09:55Z"
+      },
+      "stats": {
+        "views": 200,
+        "likes": 3,
+        "reposts": 1,
+        "replies": 0,
+        "bookmarks": 2,
+        "at": "2026-12-14T06:56:25Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 13.5,
+        "width": 1080,
+        "height": 1350
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2130348368387809280/img/MwS3vt7uaUnlBZEV.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2130348368387809280/vid/avc1/1080x1350/qGXS9edtoQ0vR_UV.mp4"
+      },
+      "proof": "Claude Opus 5.6 just f*cking humbled GPT-6.3 Astra",
+      "title": {
+        "en": "Gingerbread house vs GPT-6.3 Astra",
+        "zh": "姜饼屋，对比 GPT-6.3 Astra"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "bebuu-ai-395496",
+      "category": "3d",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/bebuu_ai/status/2127348277792395496",
+        "handle": "@bebuu_ai",
+        "name": "bebu",
+        "posted": "2026-11-30T10:25:28Z"
+      },
+      "stats": {
+        "views": 621,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:25Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 13.1,
+        "width": 958,
+        "height": 904
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2127347638416912384/img/o8d0RqUNAd_ZIfgx.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2127347638416912384/vid/avc1/958x904/uCKTrQfujTLKL5MN.mp4"
+      },
+      "proof": "opus 5.6 (Next) coded this entire 3d kratos model from scratch in one shot:",
+      "title": {
+        "en": "Kratos 3D model in procedural code",
+        "zh": "程序化代码生成的奎托斯 3D 模型"
+      },
+      "tools": [],
+      "pureCode": true,
+      "oneShot": true,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "lateowl-694292",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/lateowl_/status/2130641397174694292",
+        "handle": "@lateowl_",
+        "name": "lateowl",
+        "posted": "2026-12-09T12:31:09Z"
+      },
+      "stats": {
+        "views": 360,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:26Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 24.9,
+        "width": 672,
+        "height": 848
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2130641293889937408/img/Up0VX79EgXoI3P2e.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2130641293889937408/vid/avc1/672x848/RRG7d9E45X-iID3P.mp4"
+      },
+      "proof": "opus 5.6's whole plan for a 340 bc theatre was \"stairs.add()\" and it f*cking shows",
+      "title": {
+        "en": "Ancient Greek theatre of 340 BC vs Astra",
+        "zh": "公元前 340 年希腊剧场，对比 Astra"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "shohank9n1-431954",
+      "category": "more",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/Shohank9n1/status/2125473538614431954",
+        "handle": "@Shohank9n1",
+        "name": "Shohan",
+        "posted": "2026-11-25T06:15:55Z"
+      },
+      "stats": {
+        "views": 360,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:26Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 21.7,
+        "width": 1280,
+        "height": 720
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2125473503994687488/img/3C2Tj-08PRGrHKTC.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2125473503994687488/vid/avc1/1280x720/PfJ8XHsJOspFtvp0.mp4"
+      },
+      "proof": "An incredible Tesla Roadster created using Opus 5.6 with just a single prompt! 🤯",
+      "title": {
+        "en": "Tesla Roadster from a single prompt",
+        "zh": "一条提示词生成的特斯拉 Roadster"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": true,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "hooky310-393390",
+      "category": "3d",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/Hooky310/status/2129216763527393390",
+        "handle": "@Hooky310",
+        "name": "Emy",
+        "posted": "2026-12-05T14:10:10Z"
+      },
+      "stats": {
+        "views": 355,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 2,
+        "at": "2026-12-14T06:56:26Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 21.3,
+        "width": 1280,
+        "height": 536
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2129216468411949056/img/_w5sCua4Wnhp9vNx.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2129216468411949056/vid/avc1/1280x536/Az6MIZPaUDHFFOk4.mp4"
+      },
+      "proof": "Claude Opus 5.6 + Blender 🔥",
+      "title": {
+        "en": "A scene made in Blender",
+        "zh": "用 Blender 制作的场景"
+      },
+      "tools": [
+        "Blender"
+      ],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "low-perplexity-284299",
+      "category": "3d",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/low_perplexity/status/2131476613523284299",
+        "handle": "@low_perplexity",
+        "name": "Arthur",
+        "posted": "2026-12-11T19:50:00Z"
+      },
+      "stats": {
+        "views": 333,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:26Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 19.2,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131448913940930560/img/mTmjeAtWblytG5Z4.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131448913940930560/vid/avc1/1920x1080/8UpgvcGKj0nrv_z0.mp4"
+      },
+      "proof": "→ opus 5.6 + blender: the fells rise out of the map, the lakes freeze, the sun drops under the horizon",
+      "title": {
+        "en": "Lapland terrain with northern lights from a paint sketch",
+        "zh": "由颜料草图生成的拉普兰极光地形"
+      },
+      "tools": [
+        "Blender",
+        "Nano Banana 3"
+      ],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "felix-zhou-062349",
+      "category": "av",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/felix_zhou/status/2125943064674062349",
+        "handle": "@felix_zhou",
+        "name": "Felix Zhou",
+        "posted": "2026-11-26T13:21:39Z"
+      },
+      "stats": {
+        "views": 293,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:26Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 30,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2125939207634055169/img/fUtB1G76OT8trjBA.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2125939207634055169/vid/avc1/1920x1080/WT4ZFRcgz2La4w-b.mp4"
+      },
+      "proof": "灰度到 Opus 5.6 有点强啊🔥鹈鹕骑车达到一个新高度",
+      "title": {
+        "en": "Pelican on a bike catching fish, sunset to lighthouse night",
+        "zh": "鹈鹕骑车接飞鱼，日落到灯塔夜景"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "gamemangaanime-088102",
+      "category": "av",
+      "named": "unconfirmed",
+      "verdict": "ambiguous",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/gamemangaanime/status/2126759043545088102",
+        "handle": "@gamemangaanime",
+        "name": "ち～ぽん✨🤔",
+        "posted": "2026-11-28T19:24:03Z"
+      },
+      "stats": {
+        "views": 770,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:26Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 121,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2126758211332263936/img/CwgxN-n5YVyaLMqh.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2126758211332263936/vid/avc1/1920x1080/pTSpvesMOANE8EFG.mp4"
+      },
+      "proof": "sonnet 5.5 high (sonnet 5.6 だか opus 5.6 だか言われてるの) が作ってきた 3Dの和風ホラー",
+      "title": {
+        "en": "Japanese-style 3D horror with music, all in code",
+        "zh": "纯代码日式 3D 恐怖短片"
+      },
+      "tools": [],
+      "pureCode": true,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "ai-avenger-222560",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/AI__Avenger/status/2131784009747222560",
+        "handle": "@AI__Avenger",
+        "name": "Jim Parker",
+        "posted": "2026-12-12T16:11:29Z"
+      },
+      "stats": {
+        "views": 527,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:27Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 20,
+        "width": 1600,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131783919175450625/img/t7Fwz4BVf_MNeecn.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131783919175450625/vid/avc1/1600x1080/ZmZcsBnEb9dVERcT.mp4"
+      },
+      "proof": "GPT Astra 6.3 vs Opus 5.6 : who built the most insane fucking planet-killer blade?",
+      "title": {
+        "en": "Planet-killer blade vs GPT Astra 6.3",
+        "zh": "星球毁灭者之剑，对比 Astra 6.3"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "ai-avenger-811080",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/AI__Avenger/status/2130682000356811080",
+        "handle": "@AI__Avenger",
+        "name": "Jim Parker",
+        "posted": "2026-12-09T15:12:29Z"
+      },
+      "stats": {
+        "views": 437,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:27Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 17,
+        "width": 1080,
+        "height": 1350
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2130681714846384128/img/IS_U9wvETlEww64Y.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2130681714846384128/vid/avc1/1080x1350/1F-nKT8hqOI81bpi.mp4"
+      },
+      "proof": "…it knitted a whole fucking Pikachu hoodie out of yarn while Opus 5.6 handed me a banana in a wig",
+      "title": {
+        "en": "Knitted Pikachu hoodie figure vs Astra 6.3",
+        "zh": "毛线皮卡丘卫衣人偶，对比 Astra 6.3"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "0xkair0s-552333",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/0xkair0s/status/2131357236517552333",
+        "handle": "@0xkair0s",
+        "name": "kairos",
+        "posted": "2026-12-11T11:55:38Z"
+      },
+      "stats": {
+        "views": 404,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 2,
+        "at": "2026-12-14T06:56:28Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 21,
+        "width": 1080,
+        "height": 1350
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131357204737404929/img/T8FMqU_yiNlcm_ZP.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131357204737404929/vid/avc1/1080x1350/8V5e6XcBVU2nmxaP.mp4"
+      },
+      "proof": "gpt-6.3 astra built a nice carousel. opus 5.6 built the one you'd actually ride",
+      "title": {
+        "en": "Christmas carousel with galloping horses vs GPT-6.3 Astra",
+        "zh": "圣诞旋转木马，对比 GPT-6.3 Astra"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "0xromx-422112",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/0xRomX_/status/2130815267349422112",
+        "handle": "@0xRomX_",
+        "name": "0xRom",
+        "posted": "2026-12-10T00:02:03Z"
+      },
+      "stats": {
+        "views": 378,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:28Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 30.0,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2130815187527557120/img/FC-0WQKO2B7Alzlf.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2130815187527557120/vid/avc1/1920x1080/XglOkCUkqrVOsPGX.mp4"
+      },
+      "proof": "ChatGPT 6.3 Astra vs Claude Opus 5.6",
+      "title": {
+        "en": "Same-reference test vs ChatGPT 6.3 Astra",
+        "zh": "同参考图测试，对比 Astra 6.3"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "0xkair0s-834983",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/0xkair0s/status/2131001789356834983",
+        "handle": "@0xkair0s",
+        "name": "kairos",
+        "posted": "2026-12-10T12:23:13Z"
+      },
+      "stats": {
+        "views": 317,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 2,
+        "at": "2026-12-14T06:56:28Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 19,
+        "width": 1080,
+        "height": 1920
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131001764992184322/img/32m9LWnickjH_dHJ.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131001764992184322/vid/avc1/1080x1920/P5Bf5SU1m2sezFCT.mp4"
+      },
+      "proof": "top: opus 5.6. laid 122 bricks in running bond, pointed the mortar, hung a pine garland with…",
+      "title": {
+        "en": "Brick fireplace with stockings vs Qwen 4",
+        "zh": "砖砌壁炉与圣诞袜，对比 Qwen 4"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "jannispkz-465418",
+      "category": "av",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/jannispkz/status/2129799842826465418",
+        "handle": "@jannispkz",
+        "name": "Jannis",
+        "posted": "2026-12-07T04:47:06Z"
+      },
+      "stats": {
+        "views": 302,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:28Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 32,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2129799627171889152/img/-T5Mb-c9U6XrhHLe.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2129799627171889152/vid/avc1/1920x1080/DmJpQb7ANc5pAhmh.mp4"
+      },
+      "proof": "asked opus 5.6 / next for a @Pikzels ad. It did this in one shot (mascots provided)",
+      "title": {
+        "en": "Ad for Pikzels with provided mascots",
+        "zh": "使用现成吉祥物的 Pikzels 广告"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": true,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "0xkair0s-301357",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/0xkair0s/status/2131715821785301357",
+        "handle": "@0xkair0s",
+        "name": "kairos",
+        "posted": "2026-12-12T11:40:31Z"
+      },
+      "stats": {
+        "views": 246,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 2,
+        "at": "2026-12-14T06:56:28Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 20,
+        "width": 1080,
+        "height": 1920
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131714563590524928/img/bvJjhmVvYP8va-XC.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131714563590524928/vid/avc1/1080x1920/Jj-tOlxeqB51WzZ0.mp4"
+      },
+      "proof": "top: opus 5.6. lidar scan of the canyon, two concrete piers, 12 deck segments, warren truss w…",
+      "title": {
+        "en": "Canyon bridge truck load test vs Gemini 4",
+        "zh": "峡谷桥梁卡车承重，对比 Gemini 4"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "zeroxais-466362",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/zeroxais/status/2131857809289466362",
+        "handle": "@zeroxais",
+        "name": "zeroxai | AI explained",
+        "posted": "2026-12-12T21:04:44Z"
+      },
+      "stats": {
+        "views": 216,
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:28Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 20.2,
+        "width": 720,
+        "height": 1280
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131857789693644800/img/D-mY-y6ZGrz_JGwZ.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131857789693644800/vid/avc1/720x1280/o7pGmaNOybFqJaXo.mp4"
+      },
+      "proof": "i gave chatgpt 6.3 astra and claude opus 5.6 the exact same prompt:",
+      "title": {
+        "en": "Red sports car on Christmas night vs ChatGPT 6.3 Astra",
+        "zh": "圣诞夜红色跑车进城，对比 Astra"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "yedabinbinah-810980",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/yedabinbinah/status/2125216509647810980",
+        "handle": "@yedabinbinah",
+        "name": "DaBin.Binah",
+        "posted": "2026-11-24T13:14:35Z"
+      },
+      "stats": {
+        "views": 2902,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:29Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 45.7,
+        "width": 1096,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2125215979517181953/img/iydcug8HeXxsAP16.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2125215979517181953/vid/avc1/1096x1080/rzAN_AMYLUXOpKRk.mp4"
+      },
+      "proof": "灰度Claude Opus 5.6 VS Claude Fable 5.2 鹈鹕骑自行车",
+      "title": {
+        "en": "Pelican riding a bike vs Fable 5.2",
+        "zh": "鹈鹕骑自行车，对比 Fable 5.2"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "0xtekki-512715",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/0xTekki/status/2131526693567512715",
+        "handle": "@0xTekki",
+        "name": "Tekki",
+        "posted": "2026-12-11T23:09:00Z"
+      },
+      "stats": {
+        "views": 3262,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 2,
+        "at": "2026-12-14T06:56:29Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 19.2,
+        "width": 720,
+        "height": 900
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131406023755780096/img/Z-qn6qlEHQvLCa2S.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131406023755780096/vid/avc1/720x900/0f4ZM-25s6qy4Eck.mp4"
+      },
+      "proof": "Nano Banana 3 vs Opus 5.6 on the exact same prompt",
+      "title": {
+        "en": "Same-prompt test vs Nano Banana 3",
+        "zh": "同提示词测试，对比 Nano Banana 3"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "liliynz1-540077",
+      "category": "visuals",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/liliynz1/status/2125859878992540077",
+        "handle": "@liliynz1",
+        "name": "sssa",
+        "posted": "2026-11-26T07:51:06Z"
+      },
+      "stats": {
+        "views": 269,
+        "likes": 2,
+        "reposts": 1,
+        "replies": 3,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:29Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 58.5,
+        "width": 1152,
+        "height": 648
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2125859352330534912/img/C3kuOxolydsRlvE7.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2125859352330534912/vid/avc1/1152x648/tD9v5Jg4BexmrBsf.mp4"
+      },
+      "proof": "opus5.6实测出来的效果",
+      "title": {
+        "en": "Retro CRT oscilloscope in the browser",
+        "zh": "复古 CRT 示波器网页"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [
+        {
+          "label": "Demo",
+          "zh": "在线体验",
+          "url": "https://foxiliuzi.github.io/crt-oscilloscope/"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "thinkszyg-362401",
+      "category": "education",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/thinkszyg/status/2126603053558362401",
+        "handle": "@thinkszyg",
+        "name": "爆裂队长NEXT",
+        "posted": "2026-11-28T09:04:12Z"
+      },
+      "stats": {
+        "views": 218,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 3,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:30Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 198,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2126601244366245888/img/-k8cgvRFc90FV3ug.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2126601244366245888/vid/avc1/1920x1080/ZCgXaua-lnrIssIi.mp4"
+      },
+      "proof": "Claude Opus 5.6 制作",
+      "title": {
+        "en": "How Huawei uses magnets to flatten the foldable crease",
+        "zh": "华为折叠屏用磁铁压平折痕的原理"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "mesmerlord-286037",
+      "category": "compare",
+      "named": "unconfirmed",
+      "verdict": "ambiguous",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/mesmerlord/status/2129972214850286037",
+        "handle": "@mesmerlord",
+        "name": "mesmer",
+        "posted": "2026-12-07T16:12:03Z"
+      },
+      "stats": {
+        "views": 1624,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:30Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 62.0,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2129971985388089348/img/S11MW4ZdKGfhXx7J.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2129971985388089348/vid/avc1/1280x720/7u4L84Lg-2eRqzm8.mp4"
+      },
+      "proof": "Finally got access to Opus next and wanted to compare it with prev. Fable 5.2 result with the same prompt.",
+      "title": {
+        "en": "Anthropic-style release video vs Fable 5.2",
+        "zh": "发布风格视频，对比 Fable 5.2"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "ikanchan722-410911",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/ikanchan722/status/2125989408994410911",
+        "handle": "@ikanchan722",
+        "name": "kanchan | AI & Tech Hacks",
+        "posted": "2026-11-26T16:25:48Z"
+      },
+      "stats": {
+        "views": 445,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 2,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:31Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 14.6,
+        "width": 720,
+        "height": 1640
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2125989375448367106/img/hAqRmk0X8XlRCmjF.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2125989375448367106/vid/avc1/720x1640/odX3ySfO7MmsSPr-.mp4"
+      },
+      "proof": "Claude Opus 5.6 vs Claude Opus 5.5",
+      "title": {
+        "en": "Same test vs Opus 5.5",
+        "zh": "同题测试，对比 Opus 5.5"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "san2003k01-949919",
+      "category": "3d",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/San2003k01/status/2126036398792949919",
+        "handle": "@San2003k01",
+        "name": "şan",
+        "posted": "2026-11-26T19:32:31Z"
+      },
+      "stats": {
+        "views": 371,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 2,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:31Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 17.0,
+        "width": 1080,
+        "height": 1920
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2126036363523088384/img/CeJwMYYGUddoX2je.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2126036363523088384/vid/avc1/1080x1920/K3ouMXKY1c-h9U6G.mp4"
+      },
+      "proof": "Opus 5.6 turned a simple drawing into a plush shark in just 23 minutes.",
+      "title": {
+        "en": "Plush shark from a simple drawing",
+        "zh": "由简笔画变成的毛绒鲨鱼"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "low-perplexity-089723",
+      "category": "3d",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/low_perplexity/status/2131375208200089723",
+        "handle": "@low_perplexity",
+        "name": "Arthur",
+        "posted": "2026-12-11T13:07:03Z"
+      },
+      "stats": {
+        "views": 350,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 2,
+        "bookmarks": 2,
+        "at": "2026-12-14T06:56:31Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 19.6,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131375091472646145/img/_Emgl8tOGB_nekOQ.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131375091472646145/vid/avc1/1920x1080/yj721wpf4RD6pGbu.mp4"
+      },
+      "proof": "→ opus 5.6 + blender: 4M-vertex terrain, snow by height, rock by slope, sun down to golden hour",
+      "title": {
+        "en": "Fly-through mountain terrain from a color-blob sketch",
+        "zh": "由色块草图生成的可飞越山脉"
+      },
+      "tools": [
+        "Blender",
+        "Nano Banana 3"
+      ],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "deepwhitman-459534",
+      "category": "games",
+      "named": "unconfirmed",
+      "verdict": "ambiguous",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/deepwhitman/status/2126126533425459534",
+        "handle": "@deepwhitman",
+        "name": "Bilal",
+        "posted": "2026-11-27T01:30:41Z"
+      },
+      "stats": {
+        "views": 324,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 2,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:31Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 27.3,
+        "width": 3326,
+        "height": 1972
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2126125811757686784/img/MR97atBJwlhzPUJM.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2126125811757686784/vid/avc1/3326x1972/75pp6aW5NDS2YIPJ.mp4"
+      },
+      "proof": "OK, not sure if this was Opus 5.6 or not (I just had Opus 5.5 on), but this was pretty much one shot. I asked…",
+      "title": {
+        "en": "Thanksgiving turkey escape game in Three.js",
+        "zh": "Three.js 感恩节火鸡逃生游戏"
+      },
+      "tools": [
+        "Three.js"
+      ],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [
+        {
+          "label": "Demo",
+          "zh": "在线体验",
+          "url": "https://pardonme.shiptiffin.app/"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "ai-avenger-988670",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/AI__Avenger/status/2131446804222988670",
+        "handle": "@AI__Avenger",
+        "name": "Jim Parker",
+        "posted": "2026-12-11T17:51:33Z"
+      },
+      "stats": {
+        "views": 577,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:33Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 20,
+        "width": 1600,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131446661201170432/img/i3Tdco7RGpC4GkUR.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131446661201170432/vid/avc1/1600x1080/dkz1qXxdT-ziUC-w.mp4"
+      },
+      "proof": "Opus 5.6 vs Astra 6.3: who forged the sickest fucking galaxy sword?",
+      "title": {
+        "en": "Galaxy sword vs Astra 6.3",
+        "zh": "银河之剑，对比 Astra 6.3"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "thinkszyg-748656",
+      "category": "education",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/thinkszyg/status/2126225531259748656",
+        "handle": "@thinkszyg",
+        "name": "爆裂队长NEXT",
+        "posted": "2026-11-27T08:04:04Z"
+      },
+      "stats": {
+        "views": 459,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:33Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 217.6,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2126224817670295552/img/AMKWrjuvZJyFiwjq.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2126224817670295552/vid/avc1/1920x1080/P_UtTfFU0b7aoHB8.mp4"
+      },
+      "proof": "by Opus 5.6 制作",
+      "title": {
+        "en": "Huawei's in-house HBM chip design explained",
+        "zh": "华为自研 HBM 芯片解读"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "arrifat02-296415",
+      "category": "av",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/ARRifat02/status/2125666726910296415",
+        "handle": "@ARRifat02",
+        "name": "Afzalur Rahman",
+        "posted": "2026-11-25T19:03:35Z"
+      },
+      "stats": {
+        "views": 317,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:34Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 114.1,
+        "width": 1280,
+        "height": 720
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2125665156013445120/img/fZVEfLWsyhj_JUhr.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2125665156013445120/vid/avc1/1280x720/FFcX2asVcZR1yRB0.mp4"
+      },
+      "proof": "This entire video was created using Opus 5.6 coding. Without any external images, sounds, or music. Just Insane! Claude will…",
+      "title": {
+        "en": "Video made in code, no images, sounds or music",
+        "zh": "无图片音乐素材的纯代码视频"
+      },
+      "tools": [],
+      "pureCode": true,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "dannyspvnk-130703",
+      "category": "more",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/Dannyspvnk/status/2125520230202130703",
+        "handle": "@Dannyspvnk",
+        "name": "Danny",
+        "posted": "2026-11-25T09:21:27Z"
+      },
+      "stats": {
+        "views": 278,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:34Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 27.1,
+        "width": 1280,
+        "height": 574
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2125520199193673728/img/kwPF87tA1cuHb6Qc.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2125520199193673728/vid/avc1/1280x574/BVfC-uKo9umXlcC5.mp4"
+      },
+      "proof": "opus5.6灰度😘,纯代码生成,不引入外部资源,13分钟完成,消耗pro五小时额度14%,感觉还可以🤔",
+      "title": {
+        "en": "Pure code piece, no external assets, in 13 minutes",
+        "zh": "13 分钟完成的纯代码作品"
+      },
+      "tools": [],
+      "pureCode": true,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "low-perplexity-426996",
+      "category": "more",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/low_perplexity/status/2132201476877426996",
+        "handle": "@low_perplexity",
+        "name": "Arthur",
+        "posted": "2026-12-13T19:50:21Z"
+      },
+      "stats": {
+        "views": 203,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:35Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 28,
+        "width": 1080,
+        "height": 1350
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2132201439522942976/img/gvwiAaWx6W_Mxvbz.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2132201439522942976/vid/avc1/1080x1350/LWPXpGSanFmo0KVR.mp4"
+      },
+      "proof": "retopo was the one part of 3d you couldn't skip. opus 5.6 just f*cking skipped it",
+      "title": {
+        "en": "Self-written retopology tool for an anime face in Blender",
+        "zh": "Blender 自写动漫脸重拓扑工具"
+      },
+      "tools": [
+        "Blender",
+        "Python"
+      ],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "dredd0x-232595",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/Dredd0x/status/2129576429776232595",
+        "handle": "@Dredd0x",
+        "name": "Dredd",
+        "posted": "2026-12-06T13:59:21Z"
+      },
+      "stats": {
+        "views": 531,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:36Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 25,
+        "width": 1080,
+        "height": 1350
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2129576172120100865/img/bCeefDO_OjHI3ETf.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2129576172120100865/vid/avc1/1080x1350/aKPrjYRpBLNRo09_.mp4"
+      },
+      "proof": "New GPT-6.3 Astra just got cooked by new Opus 5.6 💀",
+      "title": {
+        "en": "Carved reindeer team charging through snow vs GPT-6.3 Astra",
+        "zh": "雪中奔跑的木雕驯鹿，对比 Astra"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "ai-avenger-212015",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/AI__Avenger/status/2128906276390212015",
+        "handle": "@AI__Avenger",
+        "name": "Jim Parker",
+        "posted": "2026-12-04T17:36:24Z"
+      },
+      "stats": {
+        "views": 469,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:36Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 18,
+        "width": 1080,
+        "height": 1350
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2128906119867195392/img/X615L1G4a0uNqdiS.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2128906119867195392/vid/avc1/1080x1350/fkxUQNg0WSq5US5L.mp4"
+      },
+      "proof": "Opus 5.6 f*cked up so hard against MiniMax 4D that it built a cardboard box on 4 sticks and called it a deer.",
+      "title": {
+        "en": "Cartoon fawn with Christmas-light antlers vs MiniMax 4D",
+        "zh": "鹿角挂彩灯的小鹿，对比 MiniMax 4D"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": true,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "lateowl-506181",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/lateowl_/status/2129902895797506181",
+        "handle": "@lateowl_",
+        "name": "lateowl",
+        "posted": "2026-12-07T11:36:36Z"
+      },
+      "stats": {
+        "views": 416,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:36Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 20,
+        "width": 1080,
+        "height": 1350
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2129902614078767104/img/kEkU3F2yPtUXr-zP.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2129902614078767104/vid/avc1/1080x1350/kZdg28KQRUhx-Pdz.mp4"
+      },
+      "proof": "chatgpt-6.3 astra just made claude opus 5.6 look like a f*cking intern",
+      "title": {
+        "en": "Snowman built step by step vs ChatGPT-6.3 Astra",
+        "zh": "一步步堆雪人，对比 Astra 6.3"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "lateowl-874272",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/lateowl_/status/2130287308200874272",
+        "handle": "@lateowl_",
+        "name": "lateowl",
+        "posted": "2026-12-08T13:04:07Z"
+      },
+      "stats": {
+        "views": 412,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:36Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 21,
+        "width": 720,
+        "height": 900
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2130287272511631360/img/22d6I84xtDpNtgO1.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2130287272511631360/vid/avc1/720x900/_4muA2YYRE00uApm.mp4"
+      },
+      "proof": "I told opus 5.6 to build one of the Seven Wonders of the Ancient World and it delivered a f*cking PS2 asset",
+      "title": {
+        "en": "Temple of Artemis vs ChatGPT-6.3 Astra",
+        "zh": "阿尔忒弥斯神庙，对比 Astra 6.3"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "dzoni-exe-262650",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/Dzoni_exe/status/2131485252451262650",
+        "handle": "@Dzoni_exe",
+        "name": "Dzoni",
+        "posted": "2026-12-11T20:24:19Z"
+      },
+      "stats": {
+        "views": 388,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:36Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 26.5,
+        "width": 1920,
+        "height": 1200
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2131485002525282304/img/-dbIvJ_SJRYrFoRg.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2131485002525282304/vid/avc1/1920x1200/D5zsqjE3S-H09H1l.mp4"
+      },
+      "proof": "This is crazy. Astra threw a beach party inside an orange. GPT-6.3 Astra vs Opus 5.6: whose water park wins?",
+      "title": {
+        "en": "Miniature water park inside an orange vs GPT-6.3 Astra",
+        "zh": "橙子里的迷你水上乐园，对比 Astra"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "linxule-630979",
+      "category": "av",
+      "named": "unconfirmed",
+      "verdict": "ambiguous",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/LinXule/status/2130393121586630979",
+        "handle": "@LinXule",
+        "name": "徐樂 xule",
+        "posted": "2026-12-08T20:04:35Z"
+      },
+      "stats": {
+        "views": 363,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:36Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 127.2,
+        "width": 3840,
+        "height": 2160
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2130392740110209026/img/aF5GmN0BxjUYi5PN.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2130392740110209026/vid/avc1/3840x2160/DqqJliAznaamHvOo.mp4"
+      },
+      "proof": "xiuqiu by opus 5.5 (likely opus next?)",
+      "title": {
+        "en": "Lion dance with an embroidered ball, in code",
+        "zh": "代码舞狮《绣球》"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "xtraai-847826",
+      "category": "compare",
+      "named": "opus-5.6",
+      "verdict": "compare",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/XtraAi/status/2128066647709847826",
+        "handle": "@XtraAi",
+        "name": "XtraAI",
+        "posted": "2026-12-02T10:00:01Z"
+      },
+      "stats": {
+        "views": 268,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "at": "2026-12-14T06:56:36Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 58.1,
+        "width": 720,
+        "height": 724
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2127778606466080768/img/MCKNTQ5VypboN1wP.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2127778606466080768/vid/avc1/720x724/F8qlhg2FSnyGdmf1.mp4"
+      },
+      "proof": "Opus 5.6 vs 5.5 Comparison",
+      "title": {
+        "en": "Side-by-side comparison vs Opus 5.5",
+        "zh": "并排对比 Opus 5.5"
+      },
+      "tools": [],
+      "pureCode": false,
+      "oneShot": false,
+      "links": [],
+      "flags": []
+    },
+    {
+      "id": "ertanlabs-030970",
+      "category": "av",
+      "named": "opus-5.6",
+      "verdict": "made",
+      "namedIn": "post",
+      "added": "2026-12-13",
+      "source": "dk-1213",
+      "x": {
+        "url": "https://x.com/ertanlabs/status/2126750723090030970",
+        "handle": "@ertanlabs",
+        "name": "Ertan Dönmez | Ai Master",
+        "posted": "2026-11-28T18:51:00Z"
+      },
+      "stats": {
+        "views": 225,
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "at": "2026-12-14T06:56:37Z",
+        "from": "x"
+      },
+      "video": {
+        "seconds": 47,
+        "width": 1920,
+        "height": 1080
+      },
+      "media": {
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2126750628122656768/img/vo8P8binn2etfnIW.jpg",
+        "mp4": "https://video.twimg.com/amplify_video/2126750628122656768/vid/avc1/1920x1080/sw10TjpLnBf8Unln.mp4"
+      },
+      "proof": "I asked Opus 5.6 to create a short papercraft-style video about a day in the life of a kid growing up in the ’90s. The whole thing was made with code.",
+      "title": {
+        "en": "Papercraft-style short on a '90s kid's day",
+        "zh": "纸艺风短片：90 年代孩子的一天"
+      },
+      "tools": [],
       "pureCode": true,
       "oneShot": false,
       "links": [],
@@ -29630,7 +31463,7 @@
       "proof": "Opus 5.6 and GPT-6.2 Astra build the same hazmat diver in Blender, next to Tencent's Hy3D 3.6",
       "title": {
         "en": "Hazmat diver in Blender, vs Astra and Hy3D 3.6",
-        "zh": "Blender 防化潜水员，对比 Astra 与 Hy3D"
+        "zh": "防化潜水员建模，对比 Astra 与 Hy3D"
       },
       "tools": [
         "Blender"
@@ -29674,8 +31507,8 @@
       },
       "proof": "Did Anthropic already drop Opus 5.6?",
       "title": {
-        "en": "Same task run by Opus 5.5 and 5.6",
-        "zh": "同任务 Opus 5.5 与 5.6 对比"
+        "en": "Same task, vs Opus 5.5",
+        "zh": "同任务对比 Opus 5.5"
       },
       "tools": [],
       "pureCode": false,
@@ -29718,7 +31551,7 @@
       "proof": "Claude Opus 5.6: 38 min, $14.80",
       "title": {
         "en": "Night fair scene, vs Muse, Gemini and Astra",
-        "zh": "夜间游乐场场景，对比 Muse、Gemini、Astra"
+        "zh": "夜间游乐场，对比另外三个模型"
       },
       "tools": [],
       "pureCode": false,
@@ -29850,7 +31683,7 @@
       "proof": "opus 5.6 vs astra 6.2, both hooked up to blender. i gave them the same reference and the same task",
       "title": {
         "en": "Sculpted figure from a reference in Blender, vs Astra",
-        "zh": "Blender 按参考图雕刻人物，对比 Astra"
+        "zh": "Blender 雕刻人物，对比 Astra"
       },
       "tools": [
         "Blender"
@@ -29895,7 +31728,7 @@
       "proof": "asked opus 5.6 / next for a nostalgic Minecraft map to play with friends. It made this in one shot.",
       "title": {
         "en": "Snowy floating village Minecraft map with boss fights",
-        "zh": "雪中浮空村庄 Minecraft 地图，含 Boss 战"
+        "zh": "雪中浮空村庄 Minecraft 地图"
       },
       "tools": [
         "Minecraft"
@@ -29946,7 +31779,7 @@
       "proof": "Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4",
       "title": {
         "en": "'Make my favorite bird', vs Astra and Neon 4",
-        "zh": "“做我最喜欢的鸟”，对比 Astra 与 Neon 4"
+        "zh": "“做我最喜欢的鸟”三模型对比"
       },
       "tools": [],
       "pureCode": false,
@@ -29989,7 +31822,7 @@
       "proof": "上面是我用 Fable 5.2 实测的效果,下面是大佬用 Opus 5.6 跑出来的作品。",
       "title": {
         "en": "AI-future presentation from one prompt, vs Fable 5.2",
-        "zh": "同提示词 AI 未来演示文稿，对比 Fable 5.2"
+        "zh": "AI 未来演示文稿，对比 Fable 5.2"
       },
       "tools": [],
       "pureCode": false,
@@ -30165,8 +31998,8 @@
       },
       "proof": "Opus 5.5 and Opus 5.6 look a decade apart 👀",
       "title": {
-        "en": "Side-by-side of Opus 5.5 and 5.6 outputs",
-        "zh": "Opus 5.5 与 5.6 并排对比"
+        "en": "Side-by-side vs Opus 5.5",
+        "zh": "与 Opus 5.5 并排对比"
       },
       "tools": [],
       "pureCode": false,
@@ -30252,7 +32085,7 @@
       "proof": "Opus 5.6 对 ChatGPT 6.3 Astra 对 Neon 4",
       "title": {
         "en": "'Make my favorite cat', vs Astra and Neon 4",
-        "zh": "“做我最喜欢的猫”，对比 Astra 与 Neon 4"
+        "zh": "“做我最喜欢的猫”三模型对比"
       },
       "tools": [],
       "pureCode": false,
@@ -30295,7 +32128,7 @@
       "proof": "你相信这个可能是 Opus 5.6 用代码做的吗?",
       "title": {
         "en": "A code-made piece shared as a Claude artifact",
-        "zh": "以 Claude artifact 分享的代码作品"
+        "zh": "Claude artifact 代码作品"
       },
       "tools": [],
       "pureCode": false,
@@ -30432,7 +32265,7 @@
       "proof": "I got access to test Opus 5.6 early.",
       "title": {
         "en": "Krampus from a 1900 postcard in 3D, vs Astra 6.2",
-        "zh": "1900 年明信片 Krampus 3D 化，对比 Astra 6.2"
+        "zh": "明信片 Krampus 立体化，对比 Astra"
       },
       "tools": [],
       "pureCode": false,
@@ -30565,7 +32398,7 @@
       "proof": "GPT-6.3 Astra vs Opus 5.6 vs Neon 4",
       "title": {
         "en": "'Make my favorite dog', vs Astra and Neon 4",
-        "zh": "“做我最喜欢的狗”，对比 Astra 与 Neon 4"
+        "zh": "“做我最喜欢的狗”三模型对比"
       },
       "tools": [],
       "pureCode": false,
@@ -31321,7 +33154,7 @@
       "proof": "- Opus 5.6 went full PS2 retro aesthetic.",
       "title": {
         "en": "Christmas scene from one prompt, vs GPT-6.3 Astra",
-        "zh": "同提示词圣诞场景，对比 GPT-6.3 Astra"
+        "zh": "圣诞场景，对比 GPT-6.3 Astra"
       },
       "tools": [],
       "pureCode": false,
@@ -31540,7 +33373,7 @@
       "proof": "Opus 5.6 turned Hatsune into fucking IKEA furniture. MiniMax M4 made a concert-version of her",
       "title": {
         "en": "Hatsune Miku figure in Blender, vs MiniMax M4",
-        "zh": "Blender 初音未来人偶，对比 MiniMax M4"
+        "zh": "初音未来人偶，对比 MiniMax M4"
       },
       "tools": [
         "Blender"
@@ -31585,7 +33418,7 @@
       "proof": "ChatGPT-6.3 Astra vs. Claude Opus 5.6: Wooden toy soldier challenge 🪵💂",
       "title": {
         "en": "Wooden toy soldier from a reference, vs GPT-6.3 Astra",
-        "zh": "按参考图做木制玩具兵，对比 GPT-6.3 Astra"
+        "zh": "木制玩具兵，对比 GPT-6.3 Astra"
       },
       "tools": [],
       "pureCode": false,
@@ -31594,5 +33427,11 @@
       "flags": []
     }
   ],
-  "changelog": []
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "en": "First version, from DK's list of 1,441 posts. Every post was read again on X and its words checked one by one. Listed: 667 works whose author says Opus 5.6 made them (261 works and 406 side-by-side tests). Kept apart, not counted: 90 posts that say only “Opus Next” or “5.6 or 6” ([Unconfirmed](cases/unconfirmed.md)). Left out: 454 posts that name Opus 5.6 but show someone else's work or another model's (reposts, “someone made this”, rumours, other models), 54 where the words don't say whose work it is, 175 under 200 views and 10 likes, and 1 deleted post.",
+      "zh": "第一版，来自 DK 收集的 1,441 条帖子。每一条都回 X 重新读过，逐条核对作者原话。收录：作者明说是 Opus 5.6 做的 667 件（作品 261 件，同题对比 406 组）。单独放、不计数：只写「Opus Next」或「5.6 还是 6」的 90 条（[未确认](cases/unconfirmed.zh-CN.md)）。没收：提到 Opus 5.6 但展示的是别人的作品或别的模型做的 454 条（转发、「有人做了这个」、传闻、其他模型），看不出是谁做的 54 条，不到 200 播放且不到 10 赞的 175 条，已删除的 1 条。"
+    }
+  ]
 }

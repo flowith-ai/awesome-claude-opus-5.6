@@ -3,7 +3,7 @@
 
 [← All categories](../README.md#categories) · [简体中文](compare-2.zh-CN.md)
 
-<sub>383 works · page 2 of 2 · most liked first</sub>
+<sub>406 works · page 2 of 2 · most liked first</sub>
 
 [1](compare.md) · **2**
 
@@ -512,12 +512,90 @@
 <sub><a href="https://x.com/NoirConseil/status/2131860168463765719">Post</a> · <a href="https://video.twimg.com/amplify_video/2131859988096139265/vid/avc1/1080x1920/QmiLF48cLaKfMZuD.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/AI__Avenger/status/2131784009747222560"><img src="https://pbs.twimg.com/amplify_video_thumb/2131783919175450625/img/t7Fwz4BVf_MNeecn.jpg" width="260" alt="Planet-killer blade vs GPT Astra 6.3"></a><br>
+<b><a href="https://x.com/AI__Avenger/status/2131784009747222560">Planet-killer blade vs GPT Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT Astra 6.3 vs Opus 5.6 : who built the most insane fucking planet-killer blade?”</i></sub><br>
+<sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 527 views · 3 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AI__Avenger/status/2131784009747222560">Post</a> · <a href="https://video.twimg.com/amplify_video/2131783919175450625/vid/avc1/1600x1080/ZmZcsBnEb9dVERcT.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI__Avenger/status/2130682000356811080"><img src="https://pbs.twimg.com/amplify_video_thumb/2130681714846384128/img/IS_U9wvETlEww64Y.jpg" width="260" alt="Knitted Pikachu hoodie figure vs Astra 6.3"></a><br>
+<b><a href="https://x.com/AI__Avenger/status/2130682000356811080">Knitted Pikachu hoodie figure vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“…it knitted a whole fucking Pikachu hoodie out of yarn while Opus 5.6 handed me a banana in a wig”</i></sub><br>
+<sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 437 views · 3 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/AI__Avenger/status/2130682000356811080">Post</a> · <a href="https://video.twimg.com/amplify_video/2130681714846384128/vid/avc1/1080x1350/1F-nKT8hqOI81bpi.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkair0s/status/2131357236517552333"><img src="https://pbs.twimg.com/amplify_video_thumb/2131357204737404929/img/T8FMqU_yiNlcm_ZP.jpg" width="260" alt="Christmas carousel with galloping horses vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xkair0s/status/2131357236517552333">Christmas carousel with galloping horses vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“gpt-6.3 astra built a nice carousel. opus 5.6 built the one you'd actually ride”</i></sub><br>
+<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 404 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xkair0s/status/2131357236517552333">Post</a> · <a href="https://video.twimg.com/amplify_video/2131357204737404929/vid/avc1/1080x1350/8V5e6XcBVU2nmxaP.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/karanC_12/status/2129584145705975860"><img src="https://pbs.twimg.com/amplify_video_thumb/2129541271534366721/img/GQy_2CIVam3m-s83.jpg" width="260" alt="Side-by-side test vs GPT-6.2 Astra"></a><br>
 <b><a href="https://x.com/karanC_12/status/2129584145705975860">Side-by-side test vs GPT-6.2 Astra</a></b><br>
 <sub>⚖️ Side by side</sub><br>
 <sub><i>“GPT-6.2 Astra vs Opus 5.6”</i></sub><br>
 <sub><a href="https://x.com/karanC_12">@karanC_12</a> · 394 views · 3 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/karanC_12/status/2129584145705975860">Post</a> · <a href="https://video.twimg.com/amplify_video/2129541271534366721/vid/avc1/1080x1350/QKgDvkpKg1_NDEIX.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRomX_/status/2130815267349422112"><img src="https://pbs.twimg.com/amplify_video_thumb/2130815187527557120/img/FC-0WQKO2B7Alzlf.jpg" width="260" alt="Same-reference test vs ChatGPT 6.3 Astra"></a><br>
+<b><a href="https://x.com/0xRomX_/status/2130815267349422112">Same-reference test vs ChatGPT 6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT 6.3 Astra vs Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/0xRomX_">@0xRomX_</a> · 378 views · 3 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xRomX_/status/2130815267349422112">Post</a> · <a href="https://video.twimg.com/amplify_video/2130815187527557120/vid/avc1/1920x1080/XglOkCUkqrVOsPGX.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lateowl_/status/2130641397174694292"><img src="https://pbs.twimg.com/amplify_video_thumb/2130641293889937408/img/Up0VX79EgXoI3P2e.jpg" width="260" alt="Ancient Greek theatre of 340 BC vs Astra"></a><br>
+<b><a href="https://x.com/lateowl_/status/2130641397174694292">Ancient Greek theatre of 340 BC vs Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6's whole plan for a 340 bc theatre was &quot;stairs.add()&quot; and it f*cking shows”</i></sub><br>
+<sub><a href="https://x.com/lateowl_">@lateowl_</a> · 360 views · 3 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/lateowl_/status/2130641397174694292">Post</a> · <a href="https://video.twimg.com/amplify_video/2130641293889937408/vid/avc1/672x848/RRG7d9E45X-iID3P.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fxmqs/status/2125966622515216462"><img src="https://pbs.twimg.com/amplify_video_thumb/2125965935081304064/img/yK_8ocIdyfV_i8Qe.jpg" width="260" alt="Four-model split screen vs Fable 5.2, Astra and Neon"></a><br>
+<b><a href="https://x.com/fxmqs/status/2125966622515216462">Four-model split screen vs Fable 5.2, Astra and Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“虽然没灰到Opus 5.6,”</i></sub><br>
+<sub><a href="https://x.com/fxmqs">@fxmqs</a> · 352 views · 3 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/fxmqs/status/2125966622515216462">Post</a> · <a href="https://video.twimg.com/amplify_video/2125965935081304064/vid/avc1/1920x1080/NURHjiBgKqD-Wj9Q.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xlillyy/status/2127907676822634600"><img src="https://pbs.twimg.com/amplify_video_thumb/2127907641603092480/img/2onHbFC8OlcjkBxr.jpg" width="260" alt="Baymax in Blender vs Astra 6.2"></a><br>
+<b><a href="https://x.com/0xlillyy/status/2127907676822634600">Baymax in Blender vs Astra 6.2</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“i got early access to opus 5.6 and put it against astra 6.2”</i></sub><br>
+<sub><a href="https://x.com/0xlillyy">@0xlillyy</a> · 348 views · 3 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/0xlillyy/status/2127907676822634600">Post</a> · <a href="https://video.twimg.com/amplify_video/2127907641603092480/vid/avc1/1080x1156/_bZvfZKHKnhyNNc5.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ai_scop/status/2127301339570982950"><img src="https://pbs.twimg.com/amplify_video_thumb/2127301306716938240/img/lpYD7yOfYCGZSwb3.jpg" width="260" alt="3D creation test vs GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/ai_scop/status/2127301339570982950">3D creation test vs GPT-6.2 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs GPT-6.2 Astra. Who did it better?”</i></sub><br>
+<sub><a href="https://x.com/ai_scop">@ai_scop</a> · 343 views · 3 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/ai_scop/status/2127301339570982950">Post</a> · <a href="https://video.twimg.com/amplify_video/2127301306716938240/vid/avc1/720x898/MZZk-e9a8aiW5p4-.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkair0s/status/2131001789356834983"><img src="https://pbs.twimg.com/amplify_video_thumb/2131001764992184322/img/32m9LWnickjH_dHJ.jpg" width="260" alt="Brick fireplace with stockings vs Qwen 4"></a><br>
+<b><a href="https://x.com/0xkair0s/status/2131001789356834983">Brick fireplace with stockings vs Qwen 4</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“top: opus 5.6. laid 122 bricks in running bond, pointed the mortar, hung a pine garland with…”</i></sub><br>
+<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 317 views · 3 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xkair0s/status/2131001789356834983">Post</a> · <a href="https://video.twimg.com/amplify_video/2131001764992184322/vid/avc1/1080x1920/P5Bf5SU1m2sezFCT.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Synthexfr/status/2130772006098325540"><img src="https://pbs.twimg.com/amplify_video_thumb/2130771813944721408/img/sp0iBx7fXNOG-l7U.jpg" width="260" alt="Running soldier rebuilt in Blender vs Astra 6.2"></a><br>
@@ -530,6 +608,126 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/neuro4dk/status/2127857139540701359"><img src="https://pbs.twimg.com/amplify_video_thumb/2127857020120322048/img/NlbGElsspwVdNqdq.jpg" width="260" alt="Helicopter in a storm vs Opus 5.5"></a><br>
+<b><a href="https://x.com/neuro4dk/status/2127857139540701359">Helicopter in a storm vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“everyone's saying opus 5.6 is better but slower”</i></sub><br>
+<sub><a href="https://x.com/neuro4dk">@neuro4dk</a> · 278 views · 3 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/neuro4dk/status/2127857139540701359">Post</a> · <a href="https://video.twimg.com/amplify_video/2127857020120322048/vid/avc1/576x718/bz4TstpnePqb_z6u.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkair0s/status/2131715821785301357"><img src="https://pbs.twimg.com/amplify_video_thumb/2131714563590524928/img/bvJjhmVvYP8va-XC.jpg" width="260" alt="Canyon bridge truck load test vs Gemini 4"></a><br>
+<b><a href="https://x.com/0xkair0s/status/2131715821785301357">Canyon bridge truck load test vs Gemini 4</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“top: opus 5.6. lidar scan of the canyon, two concrete piers, 12 deck segments, warren truss w…”</i></sub><br>
+<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 246 views · 3 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0xkair0s/status/2131715821785301357">Post</a> · <a href="https://video.twimg.com/amplify_video/2131714563590524928/vid/avc1/1080x1920/Jj-tOlxeqB51WzZ0.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/zeroxais/status/2131857809289466362"><img src="https://pbs.twimg.com/amplify_video_thumb/2131857789693644800/img/D-mY-y6ZGrz_JGwZ.jpg" width="260" alt="Red sports car on Christmas night vs ChatGPT 6.3 Astra"></a><br>
+<b><a href="https://x.com/zeroxais/status/2131857809289466362">Red sports car on Christmas night vs ChatGPT 6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“i gave chatgpt 6.3 astra and claude opus 5.6 the exact same prompt:”</i></sub><br>
+<sub><a href="https://x.com/zeroxais">@zeroxais</a> · 216 views · 3 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/zeroxais/status/2131857809289466362">Post</a> · <a href="https://video.twimg.com/amplify_video/2131857789693644800/vid/avc1/720x1280/o7pGmaNOybFqJaXo.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/velmonta/status/2130349163816665096"><img src="https://pbs.twimg.com/amplify_video_thumb/2130348368387809280/img/MwS3vt7uaUnlBZEV.jpg" width="260" alt="Gingerbread house vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/velmonta/status/2130349163816665096">Gingerbread house vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 just f*cking humbled GPT-6.3 Astra”</i></sub><br>
+<sub><a href="https://x.com/velmonta">@velmonta</a> · 200 views · 3 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/velmonta/status/2130349163816665096">Post</a> · <a href="https://video.twimg.com/amplify_video/2130348368387809280/vid/avc1/1080x1350/qGXS9edtoQ0vR_UV.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xTekki/status/2131526693567512715"><img src="https://pbs.twimg.com/amplify_video_thumb/2131406023755780096/img/Z-qn6qlEHQvLCa2S.jpg" width="260" alt="Same-prompt test vs Nano Banana 3"></a><br>
+<b><a href="https://x.com/0xTekki/status/2131526693567512715">Same-prompt test vs Nano Banana 3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Nano Banana 3 vs Opus 5.6 on the exact same prompt”</i></sub><br>
+<sub><a href="https://x.com/0xTekki">@0xTekki</a> · 3.3K views · 2 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xTekki/status/2131526693567512715">Post</a> · <a href="https://video.twimg.com/amplify_video/2131406023755780096/vid/avc1/720x900/0f4ZM-25s6qy4Eck.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/yedabinbinah/status/2125216509647810980"><img src="https://pbs.twimg.com/amplify_video_thumb/2125215979517181953/img/iydcug8HeXxsAP16.jpg" width="260" alt="Pelican riding a bike vs Fable 5.2"></a><br>
+<b><a href="https://x.com/yedabinbinah/status/2125216509647810980">Pelican riding a bike vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“灰度Claude Opus 5.6 VS Claude Fable 5.2 鹈鹕骑自行车”</i></sub><br>
+<sub><a href="https://x.com/yedabinbinah">@yedabinbinah</a> · 2.9K views · 2 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/yedabinbinah/status/2125216509647810980">Post</a> · <a href="https://video.twimg.com/amplify_video/2125215979517181953/vid/avc1/1096x1080/rzAN_AMYLUXOpKRk.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AI__Avenger/status/2131446804222988670"><img src="https://pbs.twimg.com/amplify_video_thumb/2131446661201170432/img/i3Tdco7RGpC4GkUR.jpg" width="260" alt="Galaxy sword vs Astra 6.3"></a><br>
+<b><a href="https://x.com/AI__Avenger/status/2131446804222988670">Galaxy sword vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.3: who forged the sickest fucking galaxy sword?”</i></sub><br>
+<sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 577 views · 2 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AI__Avenger/status/2131446804222988670">Post</a> · <a href="https://video.twimg.com/amplify_video/2131446661201170432/vid/avc1/1600x1080/dkz1qXxdT-ziUC-w.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dredd0x/status/2129576429776232595"><img src="https://pbs.twimg.com/amplify_video_thumb/2129576172120100865/img/bCeefDO_OjHI3ETf.jpg" width="260" alt="Carved reindeer team charging through snow vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/Dredd0x/status/2129576429776232595">Carved reindeer team charging through snow vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“New GPT-6.3 Astra just got cooked by new Opus 5.6 💀”</i></sub><br>
+<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 531 views · 2 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/Dredd0x/status/2129576429776232595">Post</a> · <a href="https://video.twimg.com/amplify_video/2129576172120100865/vid/avc1/1080x1350/aKPrjYRpBLNRo09_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI__Avenger/status/2128906276390212015"><img src="https://pbs.twimg.com/amplify_video_thumb/2128906119867195392/img/X615L1G4a0uNqdiS.jpg" width="260" alt="Cartoon fawn with Christmas-light antlers vs MiniMax 4D"></a><br>
+<b><a href="https://x.com/AI__Avenger/status/2128906276390212015">Cartoon fawn with Christmas-light antlers vs MiniMax 4D</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“Opus 5.6 f*cked up so hard against MiniMax 4D that it built a cardboard box on 4 sticks and called it a deer.”</i></sub><br>
+<sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 469 views · 2 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/AI__Avenger/status/2128906276390212015">Post</a> · <a href="https://video.twimg.com/amplify_video/2128906119867195392/vid/avc1/1080x1350/fkxUQNg0WSq5US5L.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ikanchan722/status/2125989408994410911"><img src="https://pbs.twimg.com/amplify_video_thumb/2125989375448367106/img/hAqRmk0X8XlRCmjF.jpg" width="260" alt="Same test vs Opus 5.5"></a><br>
+<b><a href="https://x.com/ikanchan722/status/2125989408994410911">Same test vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 vs Claude Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/ikanchan722">@ikanchan722</a> · 445 views · 2 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/ikanchan722/status/2125989408994410911">Post</a> · <a href="https://video.twimg.com/amplify_video/2125989375448367106/vid/avc1/720x1640/odX3ySfO7MmsSPr-.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lateowl_/status/2129902895797506181"><img src="https://pbs.twimg.com/amplify_video_thumb/2129902614078767104/img/kEkU3F2yPtUXr-zP.jpg" width="260" alt="Snowman built step by step vs ChatGPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/lateowl_/status/2129902895797506181">Snowman built step by step vs ChatGPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“chatgpt-6.3 astra just made claude opus 5.6 look like a f*cking intern”</i></sub><br>
+<sub><a href="https://x.com/lateowl_">@lateowl_</a> · 416 views · 2 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/lateowl_/status/2129902895797506181">Post</a> · <a href="https://video.twimg.com/amplify_video/2129902614078767104/vid/avc1/1080x1350/kZdg28KQRUhx-Pdz.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lateowl_/status/2130287308200874272"><img src="https://pbs.twimg.com/amplify_video_thumb/2130287272511631360/img/22d6I84xtDpNtgO1.jpg" width="260" alt="Temple of Artemis vs ChatGPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/lateowl_/status/2130287308200874272">Temple of Artemis vs ChatGPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“I told opus 5.6 to build one of the Seven Wonders of the Ancient World and it delivered a f*cking PS2 asset”</i></sub><br>
+<sub><a href="https://x.com/lateowl_">@lateowl_</a> · 412 views · 2 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/lateowl_/status/2130287308200874272">Post</a> · <a href="https://video.twimg.com/amplify_video/2130287272511631360/vid/avc1/720x900/_4muA2YYRE00uApm.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Dzoni_exe/status/2131485252451262650"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485002525282304/img/-dbIvJ_SJRYrFoRg.jpg" width="260" alt="Miniature water park inside an orange vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/Dzoni_exe/status/2131485252451262650">Miniature water park inside an orange vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“This is crazy. Astra threw a beach party inside an orange. GPT-6.3 Astra vs Opus 5.6: whose water park wins?”</i></sub><br>
+<sub><a href="https://x.com/Dzoni_exe">@Dzoni_exe</a> · 388 views · 2 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Dzoni_exe/status/2131485252451262650">Post</a> · <a href="https://video.twimg.com/amplify_video/2131485002525282304/vid/avc1/1920x1200/D5zsqjE3S-H09H1l.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/XtraAi/status/2128066647709847826"><img src="https://pbs.twimg.com/amplify_video_thumb/2127778606466080768/img/MCKNTQ5VypboN1wP.jpg" width="260" alt="Side-by-side comparison vs Opus 5.5"></a><br>
+<b><a href="https://x.com/XtraAi/status/2128066647709847826">Side-by-side comparison vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs 5.5 Comparison”</i></sub><br>
+<sub><a href="https://x.com/XtraAi">@XtraAi</a> · 268 views · 2 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/XtraAi/status/2128066647709847826">Post</a> · <a href="https://video.twimg.com/amplify_video/2127778606466080768/vid/avc1/720x724/F8qlhg2FSnyGdmf1.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/MechM4N/status/2131045454083154264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131045410974109697/img/P5HaMf8B22QrS3gd.jpg" width="260" alt="Red supercar driving home on Christmas night, vs Astra"></a><br>
 <b><a href="https://x.com/MechM4N/status/2131045454083154264">Red supercar driving home on Christmas night, vs Astra</a></b><br>
 <sub>⚖️ Side by side · Three.js</sub><br>
@@ -537,9 +735,11 @@
 <sub><a href="https://x.com/MechM4N">@MechM4N</a> · 763 views · 1 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/MechM4N/status/2131045454083154264">Post</a> · <a href="https://video.twimg.com/amplify_video/2131045410974109697/vid/avc1/1280x720/I47-A4JHlIKzPuQ_.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/buildwithelena/status/2126958429348712715"><img src="https://pbs.twimg.com/amplify_video_thumb/2126958390845034496/img/Oz0xO7bLRarc9CsS.jpg" width="260" alt="Side-by-side of Opus 5.5 and 5.6 outputs"></a><br>
-<b><a href="https://x.com/buildwithelena/status/2126958429348712715">Side-by-side of Opus 5.5 and 5.6 outputs</a></b><br>
+<a href="https://x.com/buildwithelena/status/2126958429348712715"><img src="https://pbs.twimg.com/amplify_video_thumb/2126958390845034496/img/Oz0xO7bLRarc9CsS.jpg" width="260" alt="Side-by-side vs Opus 5.5"></a><br>
+<b><a href="https://x.com/buildwithelena/status/2126958429348712715">Side-by-side vs Opus 5.5</a></b><br>
 <sub>⚖️ Side by side</sub><br>
 <sub><i>“Opus 5.5 and Opus 5.6 look a decade apart 👀”</i></sub><br>
 <sub><a href="https://x.com/buildwithelena">@buildwithelena</a> · 723 views · 1 likes · Nov 29</sub><br>
@@ -553,8 +753,6 @@
 <sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 420 views · 1 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/AI__Avenger/status/2131115697891574186">Post</a> · <a href="https://video.twimg.com/amplify_video/2131114860758925313/vid/avc1/1600x900/cmAB6JADctq2UNzP.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dredd0x/status/2129702290135347506"><img src="https://pbs.twimg.com/amplify_video_thumb/2129702135982075904/img/BicImRkJwBN7tHqK.jpg" width="260" alt="Krampus from a 1900 postcard in 3D, vs Astra 6.2"></a><br>
 <b><a href="https://x.com/Dredd0x/status/2129702290135347506">Krampus from a 1900 postcard in 3D, vs Astra 6.2</a></b><br>
@@ -563,6 +761,8 @@
 <sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 380 views · 1 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/Dredd0x/status/2129702290135347506">Post</a> · <a href="https://video.twimg.com/amplify_video/2129702135982075904/vid/avc1/1080x1350/WvD_St2FTcmSqAGm.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/meent0/status/2130679320771166482"><img src="https://pbs.twimg.com/amplify_video_thumb/2130679210402312193/img/PyusXY4sMTIs-FZw.jpg" width="260" alt="Sculpted figure from a reference in Blender, vs Astra"></a><br>
 <b><a href="https://x.com/meent0/status/2130679320771166482">Sculpted figure from a reference in Blender, vs Astra</a></b><br>
@@ -579,8 +779,6 @@
 <sub><a href="https://x.com/low_perplexity">@low_perplexity</a> · 336 views · 1 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/low_perplexity/status/2131546762489790799">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546719821193216/vid/avc1/1080x1350/cG_8MNo0zuB0-Rgm.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dzoni_exe/status/2131122161003667629"><img src="https://pbs.twimg.com/amplify_video_thumb/2131122128086810624/img/gHPWiRPYEY6CGM6c.jpg" width="260" alt="'Make my favorite dog', vs Astra and Neon 4"></a><br>
 <b><a href="https://x.com/Dzoni_exe/status/2131122161003667629">'Make my favorite dog', vs Astra and Neon 4</a></b><br>
@@ -589,6 +787,8 @@
 <sub><a href="https://x.com/Dzoni_exe">@Dzoni_exe</a> · 318 views · 1 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/Dzoni_exe/status/2131122161003667629">Post</a> · <a href="https://video.twimg.com/amplify_video/2131122128086810624/vid/avc1/720x1280/GZV3Z-DWRVPsQcvP.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/NoirConseil/status/2131143969828401346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131143198143545344/img/9Wfhq4RVrL4AAVaP.jpg" width="260" alt="'Make my favorite bird', vs Astra and Neon 4"></a><br>
 <b><a href="https://x.com/NoirConseil/status/2131143969828401346">'Make my favorite bird', vs Astra and Neon 4</a></b><br>
@@ -605,16 +805,16 @@
 <sub><a href="https://x.com/hiwise_aigc">@hiwise_aigc</a> · 308 views · 1 likes · Nov 27</sub><br>
 <sub><a href="https://x.com/hiwise_aigc/status/2126205139560362098">Post</a> · <a href="https://video.twimg.com/amplify_video/2126204648638038016/vid/avc1/1920x1080/44OBWrzo0R4p_1rd.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/DailyAIObserver/status/2128003641487548830"><img src="https://pbs.twimg.com/amplify_video_thumb/2128003498935738368/img/A3Iudu7Nnl3BuhcV.jpg" width="260" alt="Same task run by Opus 5.5 and 5.6"></a><br>
-<b><a href="https://x.com/DailyAIObserver/status/2128003641487548830">Same task run by Opus 5.5 and 5.6</a></b><br>
+<a href="https://x.com/DailyAIObserver/status/2128003641487548830"><img src="https://pbs.twimg.com/amplify_video_thumb/2128003498935738368/img/A3Iudu7Nnl3BuhcV.jpg" width="260" alt="Same task, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/DailyAIObserver/status/2128003641487548830">Same task, vs Opus 5.5</a></b><br>
 <sub>⚖️ Side by side</sub><br>
 <sub><i>“Did Anthropic already drop Opus 5.6?”</i></sub><br>
 <sub><a href="https://x.com/DailyAIObserver">@DailyAIObserver</a> · 303 views · 1 likes · Dec 2</sub><br>
 <sub><a href="https://x.com/DailyAIObserver/status/2128003641487548830">Post</a> · <a href="https://video.twimg.com/amplify_video/2128003498935738368/vid/avc1/1440x1796/Xr1fVv-cuxmPn9Pd.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lomdaso/status/2129706873024926032"><img src="https://pbs.twimg.com/amplify_video_thumb/2129706808340086784/img/9k2Dwp-4pPmXGZ7w.jpg" width="260" alt="Same task run against GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/lomdaso/status/2129706873024926032">Same task run against GPT-6.3 Astra</a></b><br>
@@ -631,8 +831,6 @@
 <sub><a href="https://x.com/Dzoni_exe">@Dzoni_exe</a> · 300 views · 1 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Dzoni_exe/status/2131862108329463887">Post</a> · <a href="https://video.twimg.com/amplify_video/2131862081544601600/vid/avc1/1024x1280/FDiZKM-ulTvEIWqc.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/velmonta/status/2131072199155155063"><img src="https://pbs.twimg.com/amplify_video_thumb/2130989729143209984/img/K3gvZ9RKw_B6NmCi.jpg" width="260" alt="Night fair scene, vs Muse, Gemini and Astra"></a><br>
 <b><a href="https://x.com/velmonta/status/2131072199155155063">Night fair scene, vs Muse, Gemini and Astra</a></b><br>
@@ -641,6 +839,8 @@
 <sub><a href="https://x.com/velmonta">@velmonta</a> · 299 views · 1 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/velmonta/status/2131072199155155063">Post</a> · <a href="https://video.twimg.com/amplify_video/2130989729143209984/vid/avc1/1080x1350/QtSPU2_MEjhb89LI.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ethanm876/status/2129581938260516963"><img src="https://pbs.twimg.com/amplify_video_thumb/2129581842588413952/img/juyDemBP3yxZLsNf.jpg" width="260" alt="Candy cane making process, vs GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/Ethanm876/status/2129581938260516963">Candy cane making process, vs GPT-6.3 Astra</a></b><br>
@@ -657,8 +857,6 @@
 <sub><a href="https://x.com/Phavorable">@Phavorable</a> · 242 views · 1 likes · Dec 2</sub><br>
 <sub><a href="https://x.com/Phavorable/status/2127996100821078125">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2127996042562121729/pu/vid/avc1/720x1354/Duq1Ig7vXCvYtGyw.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TJwithAI/status/2125411754343792774"><img src="https://pbs.twimg.com/amplify_video_thumb/2125411707283705856/img/9myKK-AkzJ27sjb-.jpg" width="260" alt="Gas station at sunset, vs Opus 5.5"></a><br>
 <b><a href="https://x.com/TJwithAI/status/2125411754343792774">Gas station at sunset, vs Opus 5.5</a></b><br>
@@ -667,6 +865,8 @@
 <sub><a href="https://x.com/TJwithAI">@TJwithAI</a> · 226 views · 1 likes · Nov 25</sub><br>
 <sub><a href="https://x.com/TJwithAI/status/2125411754343792774">Post</a> · <a href="https://video.twimg.com/amplify_video/2125411707283705856/vid/avc1/1516x1410/ndaZwvOC4e98ebc2.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Phavorable/status/2127333690976211032"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2127333625964445696/pu/img/nu9v8ki_pX1ktyPa.jpg" width="260" alt="Snowplow truck on a dark snowy highway, vs Opus 5.5"></a><br>
 <b><a href="https://x.com/Phavorable/status/2127333690976211032">Snowplow truck on a dark snowy highway, vs Opus 5.5</a></b><br>
@@ -683,8 +883,6 @@
 <sub><a href="https://x.com/masamunecode">@masamunecode</a> · 220 views · 1 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/masamunecode/status/2131543752640463216">Post</a> · <a href="https://video.twimg.com/amplify_video/2131543643366281216/vid/avc1/1080x1350/4BCDuCXcoUENSIP-.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ryanstarxin/status/2130991971330318605"><img src="https://pbs.twimg.com/amplify_video_thumb/2130991885485543424/img/JtVtwhElLH7fIF0c.jpg" width="260" alt="'Make my favorite cat', vs Astra and Neon 4"></a><br>
 <b><a href="https://x.com/Ryanstarxin/status/2130991971330318605">'Make my favorite cat', vs Astra and Neon 4</a></b><br>
@@ -693,6 +891,8 @@
 <sub><a href="https://x.com/Ryanstarxin">@Ryanstarxin</a> · 201 views · 1 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/Ryanstarxin/status/2130991971330318605">Post</a> · <a href="https://video.twimg.com/amplify_video/2130991885485543424/vid/avc1/1080x1920/euD2lM32HRJsvWV2.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sjparthi93/status/2130983806022873317"><img src="https://pbs.twimg.com/amplify_video_thumb/2130983776373334016/img/p-jA3hXH3lpblIwd.jpg" width="260" alt="Christmas scene from one prompt, vs GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/sjparthi93/status/2130983806022873317">Christmas scene from one prompt, vs GPT-6.3 Astra</a></b><br>
@@ -709,8 +909,6 @@
 <sub><a href="https://x.com/Betaer">@Betaer</a> · 427 views · 0 likes · Nov 26</sub><br>
 <sub><a href="https://x.com/Betaer/status/2125848277178610045">Post</a> · <a href="https://video.twimg.com/amplify_video/2125843099670970368/vid/avc1/480x598/nH5cBFyyDGUvwafc.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/oravault/status/2131150478792638536"><img src="https://pbs.twimg.com/amplify_video_thumb/2131150405165883392/img/GXlZJTGWoguC0-Ce.jpg" width="260" alt="Hatsune Miku figure in Blender, vs MiniMax M4"></a><br>
 <b><a href="https://x.com/oravault/status/2131150478792638536">Hatsune Miku figure in Blender, vs MiniMax M4</a></b><br>
@@ -719,6 +917,8 @@
 <sub><a href="https://x.com/oravault">@oravault</a> · 246 views · 0 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/oravault/status/2131150478792638536">Post</a> · <a href="https://video.twimg.com/amplify_video/2131150405165883392/vid/avc1/1080x1350/CwgeS7TWW3JLe-1y.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/theaisignal12/status/2132122594094780653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132122493339222016/img/1RGc-KATQTmf7dVL.jpg" width="260" alt="Wooden toy soldier from a reference, vs GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/theaisignal12/status/2132122594094780653">Wooden toy soldier from a reference, vs GPT-6.3 Astra</a></b><br>

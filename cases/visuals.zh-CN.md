@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](visuals.md)
 
-<sub>10 件 · 按点赞排序</sub>
+<sub>11 件 · 按点赞排序</sub>
 
 <table>
 <tr>
@@ -88,6 +88,13 @@
 <sub><i>“Opus 5.6 is painting the Mona Lisa one brushstroke at a time, and it's f*cking insane”</i></sub><br>
 <sub><a href="https://x.com/athensxbt">@athensxbt</a> · 274 播放 · 4 赞 · 12 月 9 日</sub><br>
 <sub><a href="https://x.com/athensxbt/status/2130469225626013871">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130351711319412736/vid/avc1/1080x1350/5NZ37KRs2nnu_8cu.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/liliynz1/status/2125859878992540077"><img src="https://pbs.twimg.com/amplify_video_thumb/2125859352330534912/img/C3kuOxolydsRlvE7.jpg" width="260" alt="复古 CRT 示波器网页"></a><br>
+<b><a href="https://x.com/liliynz1/status/2125859878992540077">复古 CRT 示波器网页</a></b><br>
+<sub><i>“opus5.6实测出来的效果”</i></sub><br>
+<sub><a href="https://x.com/liliynz1">@liliynz1</a> · 269 播放 · 2 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/liliynz1/status/2125859878992540077">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125859352330534912/vid/avc1/1152x648/tD9v5Jg4BexmrBsf.mp4">▶ MP4</a> · <a href="https://foxiliuzi.github.io/crt-oscilloscope/">在线体验</a></sub>
 </td>
 </tr>
 </table>

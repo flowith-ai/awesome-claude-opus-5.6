@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](education.md)
 
-<sub>10 件 · 按点赞排序</sub>
+<sub>12 件 · 按点赞排序</sub>
 
 <table>
 <tr>
@@ -79,6 +79,20 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/thinkszyg/status/2126225531259748656"><img src="https://pbs.twimg.com/amplify_video_thumb/2126224817670295552/img/AMKWrjuvZJyFiwjq.jpg" width="260" alt="华为自研 HBM 芯片解读"></a><br>
+<b><a href="https://x.com/thinkszyg/status/2126225531259748656">华为自研 HBM 芯片解读</a></b><br>
+<sub><i>“by Opus 5.6 制作”</i></sub><br>
+<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 459 播放 · 2 赞 · 11 月 27 日</sub><br>
+<sub><a href="https://x.com/thinkszyg/status/2126225531259748656">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126224817670295552/vid/avc1/1920x1080/P_UtTfFU0b7aoHB8.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/thinkszyg/status/2126603053558362401"><img src="https://pbs.twimg.com/amplify_video_thumb/2126601244366245888/img/-k8cgvRFc90FV3ug.jpg" width="260" alt="华为折叠屏用磁铁压平折痕的原理"></a><br>
+<b><a href="https://x.com/thinkszyg/status/2126603053558362401">华为折叠屏用磁铁压平折痕的原理</a></b><br>
+<sub><i>“Claude Opus 5.6 制作”</i></sub><br>
+<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 218 播放 · 2 赞 · 11 月 28 日</sub><br>
+<sub><a href="https://x.com/thinkszyg/status/2126603053558362401">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126601244366245888/vid/avc1/1920x1080/ZCgXaua-lnrIssIi.mp4">▶ MP4</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/thinkszyg/status/2126977647221875024"><img src="https://pbs.twimg.com/amplify_video_thumb/2126977393504169984/img/wUrUuazc3xR6A3Fm.jpg" width="260" alt="讲解双层芯片线延迟与国产 EDA"></a><br>
 <b><a href="https://x.com/thinkszyg/status/2126977647221875024">讲解双层芯片线延迟与国产 EDA</a></b><br>

@@ -3,7 +3,7 @@
 
 [← All categories](../README.md#categories) · [简体中文](more.zh-CN.md)
 
-<sub>40 works · most liked first</sub>
+<sub>43 works · most liked first</sub>
 
 <table>
 <tr>
@@ -313,6 +313,32 @@
 <sub><i>“one shot prompt #opus56”</i></sub><br>
 <sub><a href="https://x.com/aliarifsoydas">@aliarifsoydas</a> · 209 views · 5 likes · Nov 26</sub><br>
 <sub><a href="https://x.com/aliarifsoydas/status/2125861030878204104">Post</a> · <a href="https://video.twimg.com/amplify_video/2125858699092598784/vid/avc1/720x1280/lYECJSme7HXCXHHj.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Shohank9n1/status/2125473538614431954"><img src="https://pbs.twimg.com/amplify_video_thumb/2125473503994687488/img/3C2Tj-08PRGrHKTC.jpg" width="260" alt="Tesla Roadster from a single prompt"></a><br>
+<b><a href="https://x.com/Shohank9n1/status/2125473538614431954">Tesla Roadster from a single prompt</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“An incredible Tesla Roadster created using Opus 5.6 with just a single prompt! 🤯”</i></sub><br>
+<sub><a href="https://x.com/Shohank9n1">@Shohank9n1</a> · 360 views · 3 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/Shohank9n1/status/2125473538614431954">Post</a> · <a href="https://video.twimg.com/amplify_video/2125473503994687488/vid/avc1/1280x720/PfJ8XHsJOspFtvp0.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dannyspvnk/status/2125520230202130703"><img src="https://pbs.twimg.com/amplify_video_thumb/2125520199193673728/img/kwPF87tA1cuHb6Qc.jpg" width="260" alt="Pure code piece, no external assets, in 13 minutes"></a><br>
+<b><a href="https://x.com/Dannyspvnk/status/2125520230202130703">Pure code piece, no external assets, in 13 minutes</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“opus5.6灰度😘,纯代码生成,不引入外部资源,13分钟完成,消耗pro五小时额度14%,感觉还可以🤔”</i></sub><br>
+<sub><a href="https://x.com/Dannyspvnk">@Dannyspvnk</a> · 278 views · 2 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/Dannyspvnk/status/2125520230202130703">Post</a> · <a href="https://video.twimg.com/amplify_video/2125520199193673728/vid/avc1/1280x574/BVfC-uKo9umXlcC5.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/low_perplexity/status/2132201476877426996"><img src="https://pbs.twimg.com/amplify_video_thumb/2132201439522942976/img/gvwiAaWx6W_Mxvbz.jpg" width="260" alt="Self-written retopology tool for an anime face in Blender"></a><br>
+<b><a href="https://x.com/low_perplexity/status/2132201476877426996">Self-written retopology tool for an anime face in Blender</a></b><br>
+<sub>Blender · Python</sub><br>
+<sub><i>“retopo was the one part of 3d you couldn't skip. opus 5.6 just f*cking skipped it”</i></sub><br>
+<sub><a href="https://x.com/low_perplexity">@low_perplexity</a> · 203 views · 2 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/low_perplexity/status/2132201476877426996">Post</a> · <a href="https://video.twimg.com/amplify_video/2132201439522942976/vid/avc1/1080x1350/LWPXpGSanFmo0KVR.mp4">▶ MP4</a></sub>
 </td>
 </tr>
 <tr>

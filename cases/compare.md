@@ -3,7 +3,7 @@
 
 [← All categories](../README.md#categories) · [简体中文](compare.zh-CN.md)
 
-<sub>383 works · page 1 of 2 · most liked first</sub>
+<sub>406 works · page 1 of 2 · most liked first</sub>
 
 **1** · [2](compare-2.md)
 

@@ -3,7 +3,7 @@
 
 [← All categories](../README.md#categories) · [简体中文](visuals.zh-CN.md)
 
-<sub>10 works · most liked first</sub>
+<sub>11 works · most liked first</sub>
 
 <table>
 <tr>
@@ -88,6 +88,13 @@
 <sub><i>“Opus 5.6 is painting the Mona Lisa one brushstroke at a time, and it's f*cking insane”</i></sub><br>
 <sub><a href="https://x.com/athensxbt">@athensxbt</a> · 274 views · 4 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/athensxbt/status/2130469225626013871">Post</a> · <a href="https://video.twimg.com/amplify_video/2130351711319412736/vid/avc1/1080x1350/5NZ37KRs2nnu_8cu.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/liliynz1/status/2125859878992540077"><img src="https://pbs.twimg.com/amplify_video_thumb/2125859352330534912/img/C3kuOxolydsRlvE7.jpg" width="260" alt="Retro CRT oscilloscope in the browser"></a><br>
+<b><a href="https://x.com/liliynz1/status/2125859878992540077">Retro CRT oscilloscope in the browser</a></b><br>
+<sub><i>“opus5.6实测出来的效果”</i></sub><br>
+<sub><a href="https://x.com/liliynz1">@liliynz1</a> · 269 views · 2 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/liliynz1/status/2125859878992540077">Post</a> · <a href="https://video.twimg.com/amplify_video/2125859352330534912/vid/avc1/1152x648/tD9v5Jg4BexmrBsf.mp4">▶ MP4</a> · <a href="https://foxiliuzi.github.io/crt-oscilloscope/">Demo</a></sub>
 </td>
 </tr>
 </table>

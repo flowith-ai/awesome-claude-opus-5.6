@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](more.md)
 
-<sub>40 件 · 按点赞排序</sub>
+<sub>43 件 · 按点赞排序</sub>
 
 <table>
 <tr>
@@ -313,6 +313,32 @@
 <sub><i>“one shot prompt #opus56”</i></sub><br>
 <sub><a href="https://x.com/aliarifsoydas">@aliarifsoydas</a> · 209 播放 · 5 赞 · 11 月 26 日</sub><br>
 <sub><a href="https://x.com/aliarifsoydas/status/2125861030878204104">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125858699092598784/vid/avc1/720x1280/lYECJSme7HXCXHHj.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Shohank9n1/status/2125473538614431954"><img src="https://pbs.twimg.com/amplify_video_thumb/2125473503994687488/img/3C2Tj-08PRGrHKTC.jpg" width="260" alt="一条提示词生成的特斯拉 Roadster"></a><br>
+<b><a href="https://x.com/Shohank9n1/status/2125473538614431954">一条提示词生成的特斯拉 Roadster</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“An incredible Tesla Roadster created using Opus 5.6 with just a single prompt! 🤯”</i></sub><br>
+<sub><a href="https://x.com/Shohank9n1">@Shohank9n1</a> · 360 播放 · 3 赞 · 11 月 25 日</sub><br>
+<sub><a href="https://x.com/Shohank9n1/status/2125473538614431954">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125473503994687488/vid/avc1/1280x720/PfJ8XHsJOspFtvp0.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dannyspvnk/status/2125520230202130703"><img src="https://pbs.twimg.com/amplify_video_thumb/2125520199193673728/img/kwPF87tA1cuHb6Qc.jpg" width="260" alt="13 分钟完成的纯代码作品"></a><br>
+<b><a href="https://x.com/Dannyspvnk/status/2125520230202130703">13 分钟完成的纯代码作品</a></b><br>
+<sub>🧩 纯代码</sub><br>
+<sub><i>“opus5.6灰度😘,纯代码生成,不引入外部资源,13分钟完成,消耗pro五小时额度14%,感觉还可以🤔”</i></sub><br>
+<sub><a href="https://x.com/Dannyspvnk">@Dannyspvnk</a> · 278 播放 · 2 赞 · 11 月 25 日</sub><br>
+<sub><a href="https://x.com/Dannyspvnk/status/2125520230202130703">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125520199193673728/vid/avc1/1280x574/BVfC-uKo9umXlcC5.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/low_perplexity/status/2132201476877426996"><img src="https://pbs.twimg.com/amplify_video_thumb/2132201439522942976/img/gvwiAaWx6W_Mxvbz.jpg" width="260" alt="Blender 自写动漫脸重拓扑工具"></a><br>
+<b><a href="https://x.com/low_perplexity/status/2132201476877426996">Blender 自写动漫脸重拓扑工具</a></b><br>
+<sub>Blender · Python</sub><br>
+<sub><i>“retopo was the one part of 3d you couldn't skip. opus 5.6 just f*cking skipped it”</i></sub><br>
+<sub><a href="https://x.com/low_perplexity">@low_perplexity</a> · 203 播放 · 2 赞 · 12 月 13 日</sub><br>
+<sub><a href="https://x.com/low_perplexity/status/2132201476877426996">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132201439522942976/vid/avc1/1080x1350/LWPXpGSanFmo0KVR.mp4">▶ MP4</a></sub>
 </td>
 </tr>
 <tr>

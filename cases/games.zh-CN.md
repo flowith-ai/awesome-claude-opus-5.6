@@ -165,8 +165,8 @@
 <sub><a href="https://x.com/MeOH_GAME/status/2125842697907003512">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125841607522197504/vid/avc1/720x900/R8lzLJpTSDabNZX6.mp4">▶ MP4</a> · <a href="https://glass-touch.vercel.app/?ref=x">在线体验</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/jannispkz/status/2130439708777837029"><img src="https://pbs.twimg.com/amplify_video_thumb/2130439086464794624/img/KjLn2nF71zW7y20t.jpg" width="260" alt="雪中浮空村庄 Minecraft 地图，含 Boss 战"></a><br>
-<b><a href="https://x.com/jannispkz/status/2130439708777837029">雪中浮空村庄 Minecraft 地图，含 Boss 战</a></b><br>
+<a href="https://x.com/jannispkz/status/2130439708777837029"><img src="https://pbs.twimg.com/amplify_video_thumb/2130439086464794624/img/KjLn2nF71zW7y20t.jpg" width="260" alt="雪中浮空村庄 Minecraft 地图"></a><br>
+<b><a href="https://x.com/jannispkz/status/2130439708777837029">雪中浮空村庄 Minecraft 地图</a></b><br>
 <sub>⚡ 一句提示 · Minecraft</sub><br>
 <sub><i>“asked opus 5.6 / next for a nostalgic Minecraft map to play with friends. It made this in one shot.”</i></sub><br>
 <sub><a href="https://x.com/jannispkz">@jannispkz</a> · 340 播放 · 1 赞 · 12 月 8 日</sub><br>

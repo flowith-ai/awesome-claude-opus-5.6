@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](compare-2.md)
 
-<sub>383 件 · 第 2/2 页 · 按点赞排序</sub>
+<sub>406 件 · 第 2/2 页 · 按点赞排序</sub>
 
 [1](compare.zh-CN.md) · **2**
 
@@ -18,8 +18,8 @@
 <sub><a href="https://x.com/athensxbt/status/2130351538723782745">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130351493169455104/vid/avc1/1080x1350/2z-PUBpIMlRwqb4H.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/learnwithcheer/status/2126874634725236755"><img src="https://pbs.twimg.com/amplify_video_thumb/2126874406550917120/img/wJDW7Iib3Y0MzyZH.jpg" width="260" alt="Three.js 扫雪车，对比 GPT-6.2 Astra"></a><br>
-<b><a href="https://x.com/learnwithcheer/status/2126874634725236755">Three.js 扫雪车，对比 GPT-6.2 Astra</a></b><br>
+<a href="https://x.com/learnwithcheer/status/2126874634725236755"><img src="https://pbs.twimg.com/amplify_video_thumb/2126874406550917120/img/wJDW7Iib3Y0MzyZH.jpg" width="260" alt="Three.js 扫雪车，对比 Astra"></a><br>
+<b><a href="https://x.com/learnwithcheer/status/2126874634725236755">Three.js 扫雪车，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比 · Three.js</sub><br>
 <sub><i>“GPT-6.2 Astra built its version in 20 minutes. Opus 5.6 took 37.”</i></sub><br>
 <sub><a href="https://x.com/learnwithcheer">@learnwithcheer</a> · 309 播放 · 8 赞 · 11 月 29 日</sub><br>
@@ -148,8 +148,8 @@
 <sub><a href="https://x.com/ArchimedesLore/status/2130841033105707391">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130840616531570688/vid/avc1/1080x1390/KP8JXhNgft7emRlD.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2129337479111004170"><img src="https://pbs.twimg.com/amplify_video_thumb/2129335440746463233/img/ieDSjf-6Mqe4zP_Z.jpg" width="260" alt="“Aura farm”提示词，对比 Sonnet 5.6"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2129337479111004170">“Aura farm”提示词，对比 Sonnet 5.6</a></b><br>
+<a href="https://x.com/AndrewOnXYZ/status/2129337479111004170"><img src="https://pbs.twimg.com/amplify_video_thumb/2129335440746463233/img/ieDSjf-6Mqe4zP_Z.jpg" width="260" alt="Aura farm 提示词，对比 Sonnet"></a><br>
+<b><a href="https://x.com/AndrewOnXYZ/status/2129337479111004170">Aura farm 提示词，对比 Sonnet</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“Had to. Gave Sonnet-Next (Sonnet 5.6) the chance to aura farm against Opus 5.6. Who do you guys give the W…”</i></sub><br>
 <sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 698 播放 · 6 赞 · 12 月 5 日</sub><br>
@@ -270,8 +270,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/jambenok/status/2130760594181521701"><img src="https://pbs.twimg.com/amplify_video_thumb/2130760570571735040/img/IMBHW2LhbYGmpOoL.jpg" width="260" alt="Blender 海绵宝宝，对比 Astra 6.2"></a><br>
-<b><a href="https://x.com/jambenok/status/2130760594181521701">Blender 海绵宝宝，对比 Astra 6.2</a></b><br>
+<a href="https://x.com/jambenok/status/2130760594181521701"><img src="https://pbs.twimg.com/amplify_video_thumb/2130760570571735040/img/IMBHW2LhbYGmpOoL.jpg" width="260" alt="Blender 海绵宝宝，对比 Astra"></a><br>
+<b><a href="https://x.com/jambenok/status/2130760594181521701">Blender 海绵宝宝，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“Claude Opus 5.6 DESTROYS ChatGPT Astra 6.2.”</i></sub><br>
 <sub><a href="https://x.com/jambenok">@jambenok</a> · 880 播放 · 5 赞 · 12 月 9 日</sub><br>
@@ -338,8 +338,8 @@
 <sub><a href="https://x.com/0xkair0s/status/2130278755117437239">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130278728101957632/vid/avc1/1080x1920/V5tvhrVKIwCmHY5Q.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Synthexfr/status/2131150877347958898"><img src="https://pbs.twimg.com/amplify_video_thumb/2131150801040998400/img/g3k7nBYfnk__O7h9.jpg" width="260" alt="按照片做 GT3 RS，对比 ChatGPT 6.3"></a><br>
-<b><a href="https://x.com/Synthexfr/status/2131150877347958898">按照片做 GT3 RS，对比 ChatGPT 6.3</a></b><br>
+<a href="https://x.com/Synthexfr/status/2131150877347958898"><img src="https://pbs.twimg.com/amplify_video_thumb/2131150801040998400/img/g3k7nBYfnk__O7h9.jpg" width="260" alt="照片做 GT3 RS，对比 ChatGPT"></a><br>
+<b><a href="https://x.com/Synthexfr/status/2131150877347958898">照片做 GT3 RS，对比 ChatGPT</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“Then you give Opus 5.6 and ChatGPT 6.3 the same GT3 RS photo and put them side by side......”</i></sub><br>
 <sub><a href="https://x.com/Synthexfr">@Synthexfr</a> · 287 播放 · 5 赞 · 12 月 10 日</sub><br>
@@ -382,8 +382,8 @@
 <sub><a href="https://x.com/lateowl_/status/2131398047535866147">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131397892833263616/vid/avc1/1080x1350/DBTtQ1QBj1bETky7.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Lovislexus/status/2125401585119568015"><img src="https://pbs.twimg.com/amplify_video_thumb/2125281202240475136/img/WoQEVQBcrDdyq71b.jpg" width="260" alt="同提示词动画，对比 GPT-6.2 Sol Ultra"></a><br>
-<b><a href="https://x.com/Lovislexus/status/2125401585119568015">同提示词动画，对比 GPT-6.2 Sol Ultra</a></b><br>
+<a href="https://x.com/Lovislexus/status/2125401585119568015"><img src="https://pbs.twimg.com/amplify_video_thumb/2125281202240475136/img/WoQEVQBcrDdyq71b.jpg" width="260" alt="同提示词动画，对比 GPT Sol Ultra"></a><br>
+<b><a href="https://x.com/Lovislexus/status/2125401585119568015">同提示词动画，对比 GPT Sol Ultra</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“Opus 5.6 VS GPT-6.2 Sol Ultra,动画效果如下!💀”</i></sub><br>
 <sub><a href="https://x.com/Lovislexus">@Lovislexus</a> · 1,402 播放 · 4 赞 · 11 月 25 日</sub><br>
@@ -442,8 +442,8 @@
 <sub><a href="https://x.com/0xkair0s/status/2129687063549067620">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129687039561904129/vid/avc1/1080x1920/KGqk4ErUio6wocbU.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/LiamEtherson/status/2128061623097020737"><img src="https://pbs.twimg.com/amplify_video_thumb/2128061445451481089/img/UCOD5xCWqJ1zHjBZ.jpg" width="260" alt="防化潜水员 3D 模型，对比 Astra 与 Hy3D"></a><br>
-<b><a href="https://x.com/LiamEtherson/status/2128061623097020737">防化潜水员 3D 模型，对比 Astra 与 Hy3D</a></b><br>
+<a href="https://x.com/LiamEtherson/status/2128061623097020737"><img src="https://pbs.twimg.com/amplify_video_thumb/2128061445451481089/img/UCOD5xCWqJ1zHjBZ.jpg" width="260" alt="防化潜水员模型，对比 Astra、Hy3D"></a><br>
+<b><a href="https://x.com/LiamEtherson/status/2128061623097020737">防化潜水员模型，对比 Astra、Hy3D</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“Opus 5.6 → Blender: 41 min”</i></sub><br>
 <sub><a href="https://x.com/LiamEtherson">@LiamEtherson</a> · 466 播放 · 4 赞 · 12 月 2 日</sub><br>
@@ -460,8 +460,8 @@
 <sub><a href="https://x.com/low_perplexity/status/2131745030817587491">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131744999012257793/vid/avc1/1080x1350/Bc7x7yJfGOHIu5nu.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/oopssunnyy/status/2127404963177615693"><img src="https://pbs.twimg.com/amplify_video_thumb/2127404770193498112/img/5GPlg0qNFwra9Tsu.jpg" width="260" alt="Blender 头盔复刻，对比 Astra 6.2"></a><br>
-<b><a href="https://x.com/oopssunnyy/status/2127404963177615693">Blender 头盔复刻，对比 Astra 6.2</a></b><br>
+<a href="https://x.com/oopssunnyy/status/2127404963177615693"><img src="https://pbs.twimg.com/amplify_video_thumb/2127404770193498112/img/5GPlg0qNFwra9Tsu.jpg" width="260" alt="Blender 头盔复刻，对比 Astra"></a><br>
+<b><a href="https://x.com/oopssunnyy/status/2127404963177615693">Blender 头盔复刻，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“Opus 5.6 spent 14 extra minutes on this helmet. Can you tell?”</i></sub><br>
 <sub><a href="https://x.com/oopssunnyy">@oopssunnyy</a> · 380 播放 · 4 赞 · 11 月 30 日</sub><br>
@@ -504,12 +504,38 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/NoirConseil/status/2131860168463765719"><img src="https://pbs.twimg.com/amplify_video_thumb/2131859988096139265/img/L1iQb9YVTc148bl0.jpg" width="260" alt="Blender 微缩景观，对比 Astra 6.3"></a><br>
-<b><a href="https://x.com/NoirConseil/status/2131860168463765719">Blender 微缩景观，对比 Astra 6.3</a></b><br>
+<a href="https://x.com/NoirConseil/status/2131860168463765719"><img src="https://pbs.twimg.com/amplify_video_thumb/2131859988096139265/img/L1iQb9YVTc148bl0.jpg" width="260" alt="Blender 微缩景观，对比 Astra"></a><br>
+<b><a href="https://x.com/NoirConseil/status/2131860168463765719">Blender 微缩景观，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“Claude OPUS 5.6 and GPT ASTRA 6.3 got the same 3D diorama. Results look almost identical”</i></sub><br>
 <sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 610 播放 · 3 赞 · 12 月 12 日</sub><br>
 <sub><a href="https://x.com/NoirConseil/status/2131860168463765719">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131859988096139265/vid/avc1/1080x1920/QmiLF48cLaKfMZuD.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI__Avenger/status/2131784009747222560"><img src="https://pbs.twimg.com/amplify_video_thumb/2131783919175450625/img/t7Fwz4BVf_MNeecn.jpg" width="260" alt="星球毁灭者之剑，对比 Astra 6.3"></a><br>
+<b><a href="https://x.com/AI__Avenger/status/2131784009747222560">星球毁灭者之剑，对比 Astra 6.3</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“GPT Astra 6.3 vs Opus 5.6 : who built the most insane fucking planet-killer blade?”</i></sub><br>
+<sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 527 播放 · 3 赞 · 12 月 12 日</sub><br>
+<sub><a href="https://x.com/AI__Avenger/status/2131784009747222560">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131783919175450625/vid/avc1/1600x1080/ZmZcsBnEb9dVERcT.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI__Avenger/status/2130682000356811080"><img src="https://pbs.twimg.com/amplify_video_thumb/2130681714846384128/img/IS_U9wvETlEww64Y.jpg" width="260" alt="毛线皮卡丘卫衣人偶，对比 Astra 6.3"></a><br>
+<b><a href="https://x.com/AI__Avenger/status/2130682000356811080">毛线皮卡丘卫衣人偶，对比 Astra 6.3</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“…it knitted a whole fucking Pikachu hoodie out of yarn while Opus 5.6 handed me a banana in a wig”</i></sub><br>
+<sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 437 播放 · 3 赞 · 12 月 9 日</sub><br>
+<sub><a href="https://x.com/AI__Avenger/status/2130682000356811080">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130681714846384128/vid/avc1/1080x1350/1F-nKT8hqOI81bpi.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkair0s/status/2131357236517552333"><img src="https://pbs.twimg.com/amplify_video_thumb/2131357204737404929/img/T8FMqU_yiNlcm_ZP.jpg" width="260" alt="圣诞旋转木马，对比 GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xkair0s/status/2131357236517552333">圣诞旋转木马，对比 GPT-6.3 Astra</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“gpt-6.3 astra built a nice carousel. opus 5.6 built the one you'd actually ride”</i></sub><br>
+<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 404 播放 · 3 赞 · 12 月 11 日</sub><br>
+<sub><a href="https://x.com/0xkair0s/status/2131357236517552333">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131357204737404929/vid/avc1/1080x1350/8V5e6XcBVU2nmxaP.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/karanC_12/status/2129584145705975860"><img src="https://pbs.twimg.com/amplify_video_thumb/2129541271534366721/img/GQy_2CIVam3m-s83.jpg" width="260" alt="并排测试，对比 GPT-6.2 Astra"></a><br>
@@ -520,8 +546,60 @@
 <sub><a href="https://x.com/karanC_12/status/2129584145705975860">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129541271534366721/vid/avc1/1080x1350/QKgDvkpKg1_NDEIX.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Synthexfr/status/2130772006098325540"><img src="https://pbs.twimg.com/amplify_video_thumb/2130771813944721408/img/sp0iBx7fXNOG-l7U.jpg" width="260" alt="Blender 奔跑士兵，对比 Astra 6.2"></a><br>
-<b><a href="https://x.com/Synthexfr/status/2130772006098325540">Blender 奔跑士兵，对比 Astra 6.2</a></b><br>
+<a href="https://x.com/0xRomX_/status/2130815267349422112"><img src="https://pbs.twimg.com/amplify_video_thumb/2130815187527557120/img/FC-0WQKO2B7Alzlf.jpg" width="260" alt="同参考图测试，对比 Astra 6.3"></a><br>
+<b><a href="https://x.com/0xRomX_/status/2130815267349422112">同参考图测试，对比 Astra 6.3</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“ChatGPT 6.3 Astra vs Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/0xRomX_">@0xRomX_</a> · 378 播放 · 3 赞 · 12 月 10 日</sub><br>
+<sub><a href="https://x.com/0xRomX_/status/2130815267349422112">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130815187527557120/vid/avc1/1920x1080/XglOkCUkqrVOsPGX.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lateowl_/status/2130641397174694292"><img src="https://pbs.twimg.com/amplify_video_thumb/2130641293889937408/img/Up0VX79EgXoI3P2e.jpg" width="260" alt="公元前 340 年希腊剧场，对比 Astra"></a><br>
+<b><a href="https://x.com/lateowl_/status/2130641397174694292">公元前 340 年希腊剧场，对比 Astra</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“opus 5.6's whole plan for a 340 bc theatre was &quot;stairs.add()&quot; and it f*cking shows”</i></sub><br>
+<sub><a href="https://x.com/lateowl_">@lateowl_</a> · 360 播放 · 3 赞 · 12 月 9 日</sub><br>
+<sub><a href="https://x.com/lateowl_/status/2130641397174694292">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130641293889937408/vid/avc1/672x848/RRG7d9E45X-iID3P.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fxmqs/status/2125966622515216462"><img src="https://pbs.twimg.com/amplify_video_thumb/2125965935081304064/img/yK_8ocIdyfV_i8Qe.jpg" width="260" alt="四分屏对比：Fable、Astra 与 Neon"></a><br>
+<b><a href="https://x.com/fxmqs/status/2125966622515216462">四分屏对比：Fable、Astra 与 Neon</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“虽然没灰到Opus 5.6,”</i></sub><br>
+<sub><a href="https://x.com/fxmqs">@fxmqs</a> · 352 播放 · 3 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/fxmqs/status/2125966622515216462">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125965935081304064/vid/avc1/1920x1080/NURHjiBgKqD-Wj9Q.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xlillyy/status/2127907676822634600"><img src="https://pbs.twimg.com/amplify_video_thumb/2127907641603092480/img/2onHbFC8OlcjkBxr.jpg" width="260" alt="Blender 大白，对比 Astra 6.2"></a><br>
+<b><a href="https://x.com/0xlillyy/status/2127907676822634600">Blender 大白，对比 Astra 6.2</a></b><br>
+<sub>⚖️ 同题对比 · Blender</sub><br>
+<sub><i>“i got early access to opus 5.6 and put it against astra 6.2”</i></sub><br>
+<sub><a href="https://x.com/0xlillyy">@0xlillyy</a> · 348 播放 · 3 赞 · 12 月 1 日</sub><br>
+<sub><a href="https://x.com/0xlillyy/status/2127907676822634600">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127907641603092480/vid/avc1/1080x1156/_bZvfZKHKnhyNNc5.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ai_scop/status/2127301339570982950"><img src="https://pbs.twimg.com/amplify_video_thumb/2127301306716938240/img/lpYD7yOfYCGZSwb3.jpg" width="260" alt="3D 创作，对比 GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/ai_scop/status/2127301339570982950">3D 创作，对比 GPT-6.2 Astra</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“Opus 5.6 vs GPT-6.2 Astra. Who did it better?”</i></sub><br>
+<sub><a href="https://x.com/ai_scop">@ai_scop</a> · 343 播放 · 3 赞 · 11 月 30 日</sub><br>
+<sub><a href="https://x.com/ai_scop/status/2127301339570982950">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127301306716938240/vid/avc1/720x898/MZZk-e9a8aiW5p4-.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkair0s/status/2131001789356834983"><img src="https://pbs.twimg.com/amplify_video_thumb/2131001764992184322/img/32m9LWnickjH_dHJ.jpg" width="260" alt="砖砌壁炉与圣诞袜，对比 Qwen 4"></a><br>
+<b><a href="https://x.com/0xkair0s/status/2131001789356834983">砖砌壁炉与圣诞袜，对比 Qwen 4</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“top: opus 5.6. laid 122 bricks in running bond, pointed the mortar, hung a pine garland with…”</i></sub><br>
+<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 317 播放 · 3 赞 · 12 月 10 日</sub><br>
+<sub><a href="https://x.com/0xkair0s/status/2131001789356834983">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131001764992184322/vid/avc1/1080x1920/P5Bf5SU1m2sezFCT.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Synthexfr/status/2130772006098325540"><img src="https://pbs.twimg.com/amplify_video_thumb/2130771813944721408/img/sp0iBx7fXNOG-l7U.jpg" width="260" alt="Blender 奔跑士兵，对比 Astra"></a><br>
+<b><a href="https://x.com/Synthexfr/status/2130772006098325540">Blender 奔跑士兵，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比 · Blender · Python</sub><br>
 <sub><i>“astra 6.2 vs opus 5.6. same soldier, same blender”</i></sub><br>
 <sub><a href="https://x.com/Synthexfr">@Synthexfr</a> · 291 播放 · 3 赞 · 12 月 9 日</sub><br>
@@ -530,6 +608,126 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/neuro4dk/status/2127857139540701359"><img src="https://pbs.twimg.com/amplify_video_thumb/2127857020120322048/img/NlbGElsspwVdNqdq.jpg" width="260" alt="风暴中的直升机，对比 Opus 5.5"></a><br>
+<b><a href="https://x.com/neuro4dk/status/2127857139540701359">风暴中的直升机，对比 Opus 5.5</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“everyone's saying opus 5.6 is better but slower”</i></sub><br>
+<sub><a href="https://x.com/neuro4dk">@neuro4dk</a> · 278 播放 · 3 赞 · 12 月 1 日</sub><br>
+<sub><a href="https://x.com/neuro4dk/status/2127857139540701359">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127857020120322048/vid/avc1/576x718/bz4TstpnePqb_z6u.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkair0s/status/2131715821785301357"><img src="https://pbs.twimg.com/amplify_video_thumb/2131714563590524928/img/bvJjhmVvYP8va-XC.jpg" width="260" alt="峡谷桥梁卡车承重，对比 Gemini 4"></a><br>
+<b><a href="https://x.com/0xkair0s/status/2131715821785301357">峡谷桥梁卡车承重，对比 Gemini 4</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“top: opus 5.6. lidar scan of the canyon, two concrete piers, 12 deck segments, warren truss w…”</i></sub><br>
+<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 246 播放 · 3 赞 · 12 月 12 日</sub><br>
+<sub><a href="https://x.com/0xkair0s/status/2131715821785301357">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131714563590524928/vid/avc1/1080x1920/Jj-tOlxeqB51WzZ0.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/zeroxais/status/2131857809289466362"><img src="https://pbs.twimg.com/amplify_video_thumb/2131857789693644800/img/D-mY-y6ZGrz_JGwZ.jpg" width="260" alt="圣诞夜红色跑车进城，对比 Astra"></a><br>
+<b><a href="https://x.com/zeroxais/status/2131857809289466362">圣诞夜红色跑车进城，对比 Astra</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“i gave chatgpt 6.3 astra and claude opus 5.6 the exact same prompt:”</i></sub><br>
+<sub><a href="https://x.com/zeroxais">@zeroxais</a> · 216 播放 · 3 赞 · 12 月 12 日</sub><br>
+<sub><a href="https://x.com/zeroxais/status/2131857809289466362">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131857789693644800/vid/avc1/720x1280/o7pGmaNOybFqJaXo.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/velmonta/status/2130349163816665096"><img src="https://pbs.twimg.com/amplify_video_thumb/2130348368387809280/img/MwS3vt7uaUnlBZEV.jpg" width="260" alt="姜饼屋，对比 GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/velmonta/status/2130349163816665096">姜饼屋，对比 GPT-6.3 Astra</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“Claude Opus 5.6 just f*cking humbled GPT-6.3 Astra”</i></sub><br>
+<sub><a href="https://x.com/velmonta">@velmonta</a> · 200 播放 · 3 赞 · 12 月 8 日</sub><br>
+<sub><a href="https://x.com/velmonta/status/2130349163816665096">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130348368387809280/vid/avc1/1080x1350/qGXS9edtoQ0vR_UV.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xTekki/status/2131526693567512715"><img src="https://pbs.twimg.com/amplify_video_thumb/2131406023755780096/img/Z-qn6qlEHQvLCa2S.jpg" width="260" alt="同提示词测试，对比 Nano Banana 3"></a><br>
+<b><a href="https://x.com/0xTekki/status/2131526693567512715">同提示词测试，对比 Nano Banana 3</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“Nano Banana 3 vs Opus 5.6 on the exact same prompt”</i></sub><br>
+<sub><a href="https://x.com/0xTekki">@0xTekki</a> · 3,262 播放 · 2 赞 · 12 月 11 日</sub><br>
+<sub><a href="https://x.com/0xTekki/status/2131526693567512715">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131406023755780096/vid/avc1/720x900/0f4ZM-25s6qy4Eck.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/yedabinbinah/status/2125216509647810980"><img src="https://pbs.twimg.com/amplify_video_thumb/2125215979517181953/img/iydcug8HeXxsAP16.jpg" width="260" alt="鹈鹕骑自行车，对比 Fable 5.2"></a><br>
+<b><a href="https://x.com/yedabinbinah/status/2125216509647810980">鹈鹕骑自行车，对比 Fable 5.2</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“灰度Claude Opus 5.6 VS Claude Fable 5.2 鹈鹕骑自行车”</i></sub><br>
+<sub><a href="https://x.com/yedabinbinah">@yedabinbinah</a> · 2,902 播放 · 2 赞 · 11 月 24 日</sub><br>
+<sub><a href="https://x.com/yedabinbinah/status/2125216509647810980">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125215979517181953/vid/avc1/1096x1080/rzAN_AMYLUXOpKRk.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AI__Avenger/status/2131446804222988670"><img src="https://pbs.twimg.com/amplify_video_thumb/2131446661201170432/img/i3Tdco7RGpC4GkUR.jpg" width="260" alt="银河之剑，对比 Astra 6.3"></a><br>
+<b><a href="https://x.com/AI__Avenger/status/2131446804222988670">银河之剑，对比 Astra 6.3</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.3: who forged the sickest fucking galaxy sword?”</i></sub><br>
+<sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 577 播放 · 2 赞 · 12 月 11 日</sub><br>
+<sub><a href="https://x.com/AI__Avenger/status/2131446804222988670">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131446661201170432/vid/avc1/1600x1080/dkz1qXxdT-ziUC-w.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dredd0x/status/2129576429776232595"><img src="https://pbs.twimg.com/amplify_video_thumb/2129576172120100865/img/bCeefDO_OjHI3ETf.jpg" width="260" alt="雪中奔跑的木雕驯鹿，对比 Astra"></a><br>
+<b><a href="https://x.com/Dredd0x/status/2129576429776232595">雪中奔跑的木雕驯鹿，对比 Astra</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“New GPT-6.3 Astra just got cooked by new Opus 5.6 💀”</i></sub><br>
+<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 531 播放 · 2 赞 · 12 月 6 日</sub><br>
+<sub><a href="https://x.com/Dredd0x/status/2129576429776232595">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129576172120100865/vid/avc1/1080x1350/aKPrjYRpBLNRo09_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI__Avenger/status/2128906276390212015"><img src="https://pbs.twimg.com/amplify_video_thumb/2128906119867195392/img/X615L1G4a0uNqdiS.jpg" width="260" alt="鹿角挂彩灯的小鹿，对比 MiniMax 4D"></a><br>
+<b><a href="https://x.com/AI__Avenger/status/2128906276390212015">鹿角挂彩灯的小鹿，对比 MiniMax 4D</a></b><br>
+<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
+<sub><i>“Opus 5.6 f*cked up so hard against MiniMax 4D that it built a cardboard box on 4 sticks and called it a deer.”</i></sub><br>
+<sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 469 播放 · 2 赞 · 12 月 4 日</sub><br>
+<sub><a href="https://x.com/AI__Avenger/status/2128906276390212015">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128906119867195392/vid/avc1/1080x1350/fkxUQNg0WSq5US5L.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ikanchan722/status/2125989408994410911"><img src="https://pbs.twimg.com/amplify_video_thumb/2125989375448367106/img/hAqRmk0X8XlRCmjF.jpg" width="260" alt="同题测试，对比 Opus 5.5"></a><br>
+<b><a href="https://x.com/ikanchan722/status/2125989408994410911">同题测试，对比 Opus 5.5</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“Claude Opus 5.6 vs Claude Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/ikanchan722">@ikanchan722</a> · 445 播放 · 2 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/ikanchan722/status/2125989408994410911">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125989375448367106/vid/avc1/720x1640/odX3ySfO7MmsSPr-.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lateowl_/status/2129902895797506181"><img src="https://pbs.twimg.com/amplify_video_thumb/2129902614078767104/img/kEkU3F2yPtUXr-zP.jpg" width="260" alt="一步步堆雪人，对比 Astra 6.3"></a><br>
+<b><a href="https://x.com/lateowl_/status/2129902895797506181">一步步堆雪人，对比 Astra 6.3</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“chatgpt-6.3 astra just made claude opus 5.6 look like a f*cking intern”</i></sub><br>
+<sub><a href="https://x.com/lateowl_">@lateowl_</a> · 416 播放 · 2 赞 · 12 月 7 日</sub><br>
+<sub><a href="https://x.com/lateowl_/status/2129902895797506181">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129902614078767104/vid/avc1/1080x1350/kZdg28KQRUhx-Pdz.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lateowl_/status/2130287308200874272"><img src="https://pbs.twimg.com/amplify_video_thumb/2130287272511631360/img/22d6I84xtDpNtgO1.jpg" width="260" alt="阿尔忒弥斯神庙，对比 Astra 6.3"></a><br>
+<b><a href="https://x.com/lateowl_/status/2130287308200874272">阿尔忒弥斯神庙，对比 Astra 6.3</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“I told opus 5.6 to build one of the Seven Wonders of the Ancient World and it delivered a f*cking PS2 asset”</i></sub><br>
+<sub><a href="https://x.com/lateowl_">@lateowl_</a> · 412 播放 · 2 赞 · 12 月 8 日</sub><br>
+<sub><a href="https://x.com/lateowl_/status/2130287308200874272">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130287272511631360/vid/avc1/720x900/_4muA2YYRE00uApm.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Dzoni_exe/status/2131485252451262650"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485002525282304/img/-dbIvJ_SJRYrFoRg.jpg" width="260" alt="橙子里的迷你水上乐园，对比 Astra"></a><br>
+<b><a href="https://x.com/Dzoni_exe/status/2131485252451262650">橙子里的迷你水上乐园，对比 Astra</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“This is crazy. Astra threw a beach party inside an orange. GPT-6.3 Astra vs Opus 5.6: whose water park wins?”</i></sub><br>
+<sub><a href="https://x.com/Dzoni_exe">@Dzoni_exe</a> · 388 播放 · 2 赞 · 12 月 11 日</sub><br>
+<sub><a href="https://x.com/Dzoni_exe/status/2131485252451262650">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131485002525282304/vid/avc1/1920x1200/D5zsqjE3S-H09H1l.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/XtraAi/status/2128066647709847826"><img src="https://pbs.twimg.com/amplify_video_thumb/2127778606466080768/img/MCKNTQ5VypboN1wP.jpg" width="260" alt="并排对比 Opus 5.5"></a><br>
+<b><a href="https://x.com/XtraAi/status/2128066647709847826">并排对比 Opus 5.5</a></b><br>
+<sub>⚖️ 同题对比</sub><br>
+<sub><i>“Opus 5.6 vs 5.5 Comparison”</i></sub><br>
+<sub><a href="https://x.com/XtraAi">@XtraAi</a> · 268 播放 · 2 赞 · 12 月 2 日</sub><br>
+<sub><a href="https://x.com/XtraAi/status/2128066647709847826">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127778606466080768/vid/avc1/720x724/F8qlhg2FSnyGdmf1.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/MechM4N/status/2131045454083154264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131045410974109697/img/P5HaMf8B22QrS3gd.jpg" width="260" alt="圣诞夜开回家的红色超跑，对比 Astra"></a><br>
 <b><a href="https://x.com/MechM4N/status/2131045454083154264">圣诞夜开回家的红色超跑，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比 · Three.js</sub><br>
@@ -537,9 +735,11 @@
 <sub><a href="https://x.com/MechM4N">@MechM4N</a> · 763 播放 · 1 赞 · 12 月 10 日</sub><br>
 <sub><a href="https://x.com/MechM4N/status/2131045454083154264">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131045410974109697/vid/avc1/1280x720/I47-A4JHlIKzPuQ_.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/buildwithelena/status/2126958429348712715"><img src="https://pbs.twimg.com/amplify_video_thumb/2126958390845034496/img/Oz0xO7bLRarc9CsS.jpg" width="260" alt="Opus 5.5 与 5.6 并排对比"></a><br>
-<b><a href="https://x.com/buildwithelena/status/2126958429348712715">Opus 5.5 与 5.6 并排对比</a></b><br>
+<a href="https://x.com/buildwithelena/status/2126958429348712715"><img src="https://pbs.twimg.com/amplify_video_thumb/2126958390845034496/img/Oz0xO7bLRarc9CsS.jpg" width="260" alt="与 Opus 5.5 并排对比"></a><br>
+<b><a href="https://x.com/buildwithelena/status/2126958429348712715">与 Opus 5.5 并排对比</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“Opus 5.5 and Opus 5.6 look a decade apart 👀”</i></sub><br>
 <sub><a href="https://x.com/buildwithelena">@buildwithelena</a> · 723 播放 · 1 赞 · 11 月 29 日</sub><br>
@@ -553,19 +753,19 @@
 <sub><a href="https://x.com/AI__Avenger">@AI__Avenger</a> · 420 播放 · 1 赞 · 12 月 10 日</sub><br>
 <sub><a href="https://x.com/AI__Avenger/status/2131115697891574186">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131114860758925313/vid/avc1/1600x900/cmAB6JADctq2UNzP.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Dredd0x/status/2129702290135347506"><img src="https://pbs.twimg.com/amplify_video_thumb/2129702135982075904/img/BicImRkJwBN7tHqK.jpg" width="260" alt="1900 年明信片 Krampus 3D 化，对比 Astra 6.2"></a><br>
-<b><a href="https://x.com/Dredd0x/status/2129702290135347506">1900 年明信片 Krampus 3D 化，对比 Astra 6.2</a></b><br>
+<a href="https://x.com/Dredd0x/status/2129702290135347506"><img src="https://pbs.twimg.com/amplify_video_thumb/2129702135982075904/img/BicImRkJwBN7tHqK.jpg" width="260" alt="明信片 Krampus 立体化，对比 Astra"></a><br>
+<b><a href="https://x.com/Dredd0x/status/2129702290135347506">明信片 Krampus 立体化，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“I got access to test Opus 5.6 early.”</i></sub><br>
 <sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 380 播放 · 1 赞 · 12 月 6 日</sub><br>
 <sub><a href="https://x.com/Dredd0x/status/2129702290135347506">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129702135982075904/vid/avc1/1080x1350/WvD_St2FTcmSqAGm.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/meent0/status/2130679320771166482"><img src="https://pbs.twimg.com/amplify_video_thumb/2130679210402312193/img/PyusXY4sMTIs-FZw.jpg" width="260" alt="Blender 按参考图雕刻人物，对比 Astra"></a><br>
-<b><a href="https://x.com/meent0/status/2130679320771166482">Blender 按参考图雕刻人物，对比 Astra</a></b><br>
+<a href="https://x.com/meent0/status/2130679320771166482"><img src="https://pbs.twimg.com/amplify_video_thumb/2130679210402312193/img/PyusXY4sMTIs-FZw.jpg" width="260" alt="Blender 雕刻人物，对比 Astra"></a><br>
+<b><a href="https://x.com/meent0/status/2130679320771166482">Blender 雕刻人物，对比 Astra</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“opus 5.6 vs astra 6.2, both hooked up to blender. i gave them the same reference and the same task”</i></sub><br>
 <sub><a href="https://x.com/meent0">@meent0</a> · 338 播放 · 1 赞 · 12 月 9 日</sub><br>
@@ -579,42 +779,42 @@
 <sub><a href="https://x.com/low_perplexity">@low_perplexity</a> · 336 播放 · 1 赞 · 12 月 12 日</sub><br>
 <sub><a href="https://x.com/low_perplexity/status/2131546762489790799">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131546719821193216/vid/avc1/1080x1350/cG_8MNo0zuB0-Rgm.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Dzoni_exe/status/2131122161003667629"><img src="https://pbs.twimg.com/amplify_video_thumb/2131122128086810624/img/gHPWiRPYEY6CGM6c.jpg" width="260" alt="“做我最喜欢的狗”，对比 Astra 与 Neon 4"></a><br>
-<b><a href="https://x.com/Dzoni_exe/status/2131122161003667629">“做我最喜欢的狗”，对比 Astra 与 Neon 4</a></b><br>
+<a href="https://x.com/Dzoni_exe/status/2131122161003667629"><img src="https://pbs.twimg.com/amplify_video_thumb/2131122128086810624/img/gHPWiRPYEY6CGM6c.jpg" width="260" alt="“做我最喜欢的狗”三模型对比"></a><br>
+<b><a href="https://x.com/Dzoni_exe/status/2131122161003667629">“做我最喜欢的狗”三模型对比</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“GPT-6.3 Astra vs Opus 5.6 vs Neon 4”</i></sub><br>
 <sub><a href="https://x.com/Dzoni_exe">@Dzoni_exe</a> · 318 播放 · 1 赞 · 12 月 10 日</sub><br>
 <sub><a href="https://x.com/Dzoni_exe/status/2131122161003667629">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131122128086810624/vid/avc1/720x1280/GZV3Z-DWRVPsQcvP.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/NoirConseil/status/2131143969828401346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131143198143545344/img/9Wfhq4RVrL4AAVaP.jpg" width="260" alt="“做我最喜欢的鸟”，对比 Astra 与 Neon 4"></a><br>
-<b><a href="https://x.com/NoirConseil/status/2131143969828401346">“做我最喜欢的鸟”，对比 Astra 与 Neon 4</a></b><br>
+<a href="https://x.com/NoirConseil/status/2131143969828401346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131143198143545344/img/9Wfhq4RVrL4AAVaP.jpg" width="260" alt="“做我最喜欢的鸟”三模型对比"></a><br>
+<b><a href="https://x.com/NoirConseil/status/2131143969828401346">“做我最喜欢的鸟”三模型对比</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4”</i></sub><br>
 <sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 314 播放 · 1 赞 · 12 月 10 日</sub><br>
 <sub><a href="https://x.com/NoirConseil/status/2131143969828401346">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131143198143545344/vid/avc1/1080x1920/uIJmAfdtt37m0LNc.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/hiwise_aigc/status/2126205139560362098"><img src="https://pbs.twimg.com/amplify_video_thumb/2126204648638038016/img/d65LZ_Ocs6hStoeI.jpg" width="260" alt="同提示词 AI 未来演示文稿，对比 Fable 5.2"></a><br>
-<b><a href="https://x.com/hiwise_aigc/status/2126205139560362098">同提示词 AI 未来演示文稿，对比 Fable 5.2</a></b><br>
+<a href="https://x.com/hiwise_aigc/status/2126205139560362098"><img src="https://pbs.twimg.com/amplify_video_thumb/2126204648638038016/img/d65LZ_Ocs6hStoeI.jpg" width="260" alt="AI 未来演示文稿，对比 Fable 5.2"></a><br>
+<b><a href="https://x.com/hiwise_aigc/status/2126205139560362098">AI 未来演示文稿，对比 Fable 5.2</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“上面是我用 Fable 5.2 实测的效果,下面是大佬用 Opus 5.6 跑出来的作品。”</i></sub><br>
 <sub><a href="https://x.com/hiwise_aigc">@hiwise_aigc</a> · 308 播放 · 1 赞 · 11 月 27 日</sub><br>
 <sub><a href="https://x.com/hiwise_aigc/status/2126205139560362098">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126204648638038016/vid/avc1/1920x1080/44OBWrzo0R4p_1rd.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/DailyAIObserver/status/2128003641487548830"><img src="https://pbs.twimg.com/amplify_video_thumb/2128003498935738368/img/A3Iudu7Nnl3BuhcV.jpg" width="260" alt="同任务 Opus 5.5 与 5.6 对比"></a><br>
-<b><a href="https://x.com/DailyAIObserver/status/2128003641487548830">同任务 Opus 5.5 与 5.6 对比</a></b><br>
+<a href="https://x.com/DailyAIObserver/status/2128003641487548830"><img src="https://pbs.twimg.com/amplify_video_thumb/2128003498935738368/img/A3Iudu7Nnl3BuhcV.jpg" width="260" alt="同任务对比 Opus 5.5"></a><br>
+<b><a href="https://x.com/DailyAIObserver/status/2128003641487548830">同任务对比 Opus 5.5</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“Did Anthropic already drop Opus 5.6?”</i></sub><br>
 <sub><a href="https://x.com/DailyAIObserver">@DailyAIObserver</a> · 303 播放 · 1 赞 · 12 月 2 日</sub><br>
 <sub><a href="https://x.com/DailyAIObserver/status/2128003641487548830">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128003498935738368/vid/avc1/1440x1796/Xr1fVv-cuxmPn9Pd.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lomdaso/status/2129706873024926032"><img src="https://pbs.twimg.com/amplify_video_thumb/2129706808340086784/img/9k2Dwp-4pPmXGZ7w.jpg" width="260" alt="同任务对比 GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/lomdaso/status/2129706873024926032">同任务对比 GPT-6.3 Astra</a></b><br>
@@ -631,16 +831,16 @@
 <sub><a href="https://x.com/Dzoni_exe">@Dzoni_exe</a> · 300 播放 · 1 赞 · 12 月 12 日</sub><br>
 <sub><a href="https://x.com/Dzoni_exe/status/2131862108329463887">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131862081544601600/vid/avc1/1024x1280/FDiZKM-ulTvEIWqc.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/velmonta/status/2131072199155155063"><img src="https://pbs.twimg.com/amplify_video_thumb/2130989729143209984/img/K3gvZ9RKw_B6NmCi.jpg" width="260" alt="夜间游乐场场景，对比 Muse、Gemini、Astra"></a><br>
-<b><a href="https://x.com/velmonta/status/2131072199155155063">夜间游乐场场景，对比 Muse、Gemini、Astra</a></b><br>
+<a href="https://x.com/velmonta/status/2131072199155155063"><img src="https://pbs.twimg.com/amplify_video_thumb/2130989729143209984/img/K3gvZ9RKw_B6NmCi.jpg" width="260" alt="夜间游乐场，对比另外三个模型"></a><br>
+<b><a href="https://x.com/velmonta/status/2131072199155155063">夜间游乐场，对比另外三个模型</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“Claude Opus 5.6: 38 min, $14.80”</i></sub><br>
 <sub><a href="https://x.com/velmonta">@velmonta</a> · 299 播放 · 1 赞 · 12 月 10 日</sub><br>
 <sub><a href="https://x.com/velmonta/status/2131072199155155063">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130989729143209984/vid/avc1/1080x1350/QtSPU2_MEjhb89LI.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ethanm876/status/2129581938260516963"><img src="https://pbs.twimg.com/amplify_video_thumb/2129581842588413952/img/juyDemBP3yxZLsNf.jpg" width="260" alt="拐杖糖制作过程，对比 GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/Ethanm876/status/2129581938260516963">拐杖糖制作过程，对比 GPT-6.3 Astra</a></b><br>
@@ -650,15 +850,13 @@
 <sub><a href="https://x.com/Ethanm876/status/2129581938260516963">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129581842588413952/vid/avc1/1080x1350/XCJun1nWsnn8lf_u.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Phavorable/status/2127996100821078125"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2127996042562121729/pu/img/qMjWLbJvdRFk29BL.jpg" width="260" alt="Blender 防化潜水员，对比 Astra 与 Hy3D"></a><br>
-<b><a href="https://x.com/Phavorable/status/2127996100821078125">Blender 防化潜水员，对比 Astra 与 Hy3D</a></b><br>
+<a href="https://x.com/Phavorable/status/2127996100821078125"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2127996042562121729/pu/img/qMjWLbJvdRFk29BL.jpg" width="260" alt="防化潜水员建模，对比 Astra 与 Hy3D"></a><br>
+<b><a href="https://x.com/Phavorable/status/2127996100821078125">防化潜水员建模，对比 Astra 与 Hy3D</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“Opus 5.6 and GPT-6.2 Astra build the same hazmat diver in Blender, next to Tencent's Hy3D 3.6”</i></sub><br>
 <sub><a href="https://x.com/Phavorable">@Phavorable</a> · 242 播放 · 1 赞 · 12 月 2 日</sub><br>
 <sub><a href="https://x.com/Phavorable/status/2127996100821078125">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2127996042562121729/pu/vid/avc1/720x1354/Duq1Ig7vXCvYtGyw.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TJwithAI/status/2125411754343792774"><img src="https://pbs.twimg.com/amplify_video_thumb/2125411707283705856/img/9myKK-AkzJ27sjb-.jpg" width="260" alt="日落加油站，对比 Opus 5.5"></a><br>
 <b><a href="https://x.com/TJwithAI/status/2125411754343792774">日落加油站，对比 Opus 5.5</a></b><br>
@@ -667,6 +865,8 @@
 <sub><a href="https://x.com/TJwithAI">@TJwithAI</a> · 226 播放 · 1 赞 · 11 月 25 日</sub><br>
 <sub><a href="https://x.com/TJwithAI/status/2125411754343792774">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125411707283705856/vid/avc1/1516x1410/ndaZwvOC4e98ebc2.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Phavorable/status/2127333690976211032"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2127333625964445696/pu/img/nu9v8ki_pX1ktyPa.jpg" width="260" alt="雪夜公路扫雪车，对比 Opus 5.5"></a><br>
 <b><a href="https://x.com/Phavorable/status/2127333690976211032">雪夜公路扫雪车，对比 Opus 5.5</a></b><br>
@@ -683,19 +883,19 @@
 <sub><a href="https://x.com/masamunecode">@masamunecode</a> · 220 播放 · 1 赞 · 12 月 12 日</sub><br>
 <sub><a href="https://x.com/masamunecode/status/2131543752640463216">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131543643366281216/vid/avc1/1080x1350/4BCDuCXcoUENSIP-.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Ryanstarxin/status/2130991971330318605"><img src="https://pbs.twimg.com/amplify_video_thumb/2130991885485543424/img/JtVtwhElLH7fIF0c.jpg" width="260" alt="“做我最喜欢的猫”，对比 Astra 与 Neon 4"></a><br>
-<b><a href="https://x.com/Ryanstarxin/status/2130991971330318605">“做我最喜欢的猫”，对比 Astra 与 Neon 4</a></b><br>
+<a href="https://x.com/Ryanstarxin/status/2130991971330318605"><img src="https://pbs.twimg.com/amplify_video_thumb/2130991885485543424/img/JtVtwhElLH7fIF0c.jpg" width="260" alt="“做我最喜欢的猫”三模型对比"></a><br>
+<b><a href="https://x.com/Ryanstarxin/status/2130991971330318605">“做我最喜欢的猫”三模型对比</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“Opus 5.6 对 ChatGPT 6.3 Astra 对 Neon 4”</i></sub><br>
 <sub><a href="https://x.com/Ryanstarxin">@Ryanstarxin</a> · 201 播放 · 1 赞 · 12 月 10 日</sub><br>
 <sub><a href="https://x.com/Ryanstarxin/status/2130991971330318605">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130991885485543424/vid/avc1/1080x1920/euD2lM32HRJsvWV2.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/sjparthi93/status/2130983806022873317"><img src="https://pbs.twimg.com/amplify_video_thumb/2130983776373334016/img/p-jA3hXH3lpblIwd.jpg" width="260" alt="同提示词圣诞场景，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/sjparthi93/status/2130983806022873317">同提示词圣诞场景，对比 GPT-6.3 Astra</a></b><br>
+<a href="https://x.com/sjparthi93/status/2130983806022873317"><img src="https://pbs.twimg.com/amplify_video_thumb/2130983776373334016/img/p-jA3hXH3lpblIwd.jpg" width="260" alt="圣诞场景，对比 GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/sjparthi93/status/2130983806022873317">圣诞场景，对比 GPT-6.3 Astra</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“- Opus 5.6 went full PS2 retro aesthetic.”</i></sub><br>
 <sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 694 播放 · 0 赞 · 12 月 10 日</sub><br>
@@ -709,19 +909,19 @@
 <sub><a href="https://x.com/Betaer">@Betaer</a> · 427 播放 · 0 赞 · 11 月 26 日</sub><br>
 <sub><a href="https://x.com/Betaer/status/2125848277178610045">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125843099670970368/vid/avc1/480x598/nH5cBFyyDGUvwafc.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/oravault/status/2131150478792638536"><img src="https://pbs.twimg.com/amplify_video_thumb/2131150405165883392/img/GXlZJTGWoguC0-Ce.jpg" width="260" alt="Blender 初音未来人偶，对比 MiniMax M4"></a><br>
-<b><a href="https://x.com/oravault/status/2131150478792638536">Blender 初音未来人偶，对比 MiniMax M4</a></b><br>
+<a href="https://x.com/oravault/status/2131150478792638536"><img src="https://pbs.twimg.com/amplify_video_thumb/2131150405165883392/img/GXlZJTGWoguC0-Ce.jpg" width="260" alt="初音未来人偶，对比 MiniMax M4"></a><br>
+<b><a href="https://x.com/oravault/status/2131150478792638536">初音未来人偶，对比 MiniMax M4</a></b><br>
 <sub>⚖️ 同题对比 · Blender</sub><br>
 <sub><i>“Opus 5.6 turned Hatsune into fucking IKEA furniture. MiniMax M4 made a concert-version of her”</i></sub><br>
 <sub><a href="https://x.com/oravault">@oravault</a> · 246 播放 · 0 赞 · 12 月 10 日</sub><br>
 <sub><a href="https://x.com/oravault/status/2131150478792638536">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131150405165883392/vid/avc1/1080x1350/CwgeS7TWW3JLe-1y.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/theaisignal12/status/2132122594094780653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132122493339222016/img/1RGc-KATQTmf7dVL.jpg" width="260" alt="按参考图做木制玩具兵，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/theaisignal12/status/2132122594094780653">按参考图做木制玩具兵，对比 GPT-6.3 Astra</a></b><br>
+<a href="https://x.com/theaisignal12/status/2132122594094780653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132122493339222016/img/1RGc-KATQTmf7dVL.jpg" width="260" alt="木制玩具兵，对比 GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/theaisignal12/status/2132122594094780653">木制玩具兵，对比 GPT-6.3 Astra</a></b><br>
 <sub>⚖️ 同题对比</sub><br>
 <sub><i>“ChatGPT-6.3 Astra vs. Claude Opus 5.6: Wooden toy soldier challenge 🪵💂”</i></sub><br>
 <sub><a href="https://x.com/theaisignal12">@theaisignal12</a> · 220 播放 · 0 赞 · 12 月 13 日</sub><br>

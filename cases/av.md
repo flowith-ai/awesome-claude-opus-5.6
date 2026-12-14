@@ -3,7 +3,7 @@
 
 [← All categories](../README.md#categories) · [简体中文](av.zh-CN.md)
 
-<sub>81 works · most liked first</sub>
+<sub>85 works · most liked first</sub>
 
 <table>
 <tr>
@@ -588,6 +588,39 @@
 <sub><a href="https://x.com/ikanchan722/status/2125773285439033647">Post</a> · <a href="https://video.twimg.com/amplify_video/2125773236227227648/vid/avc1/720x1640/px7gJ0wCbqq8gs0r.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/jannispkz/status/2129799842826465418"><img src="https://pbs.twimg.com/amplify_video_thumb/2129799627171889152/img/-T5Mb-c9U6XrhHLe.jpg" width="260" alt="Ad for Pikzels with provided mascots"></a><br>
+<b><a href="https://x.com/jannispkz/status/2129799842826465418">Ad for Pikzels with provided mascots</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“asked opus 5.6 / next for a @⁠Pikzels ad. It did this in one shot (mascots provided)”</i></sub><br>
+<sub><a href="https://x.com/jannispkz">@jannispkz</a> · 302 views · 3 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/jannispkz/status/2129799842826465418">Post</a> · <a href="https://video.twimg.com/amplify_video/2129799627171889152/vid/avc1/1920x1080/DmJpQb7ANc5pAhmh.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/felix_zhou/status/2125943064674062349"><img src="https://pbs.twimg.com/amplify_video_thumb/2125939207634055169/img/fUtB1G76OT8trjBA.jpg" width="260" alt="Pelican on a bike catching fish, sunset to lighthouse night"></a><br>
+<b><a href="https://x.com/felix_zhou/status/2125943064674062349">Pelican on a bike catching fish, sunset to lighthouse night</a></b><br>
+<sub><i>“灰度到 Opus 5.6 有点强啊🔥鹈鹕骑车达到一个新高度”</i></sub><br>
+<sub><a href="https://x.com/felix_zhou">@felix_zhou</a> · 293 views · 3 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/felix_zhou/status/2125943064674062349">Post</a> · <a href="https://video.twimg.com/amplify_video/2125939207634055169/vid/avc1/1920x1080/WT4ZFRcgz2La4w-b.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ARRifat02/status/2125666726910296415"><img src="https://pbs.twimg.com/amplify_video_thumb/2125665156013445120/img/fZVEfLWsyhj_JUhr.jpg" width="260" alt="Video made in code, no images, sounds or music"></a><br>
+<b><a href="https://x.com/ARRifat02/status/2125666726910296415">Video made in code, no images, sounds or music</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“This entire video was created using Opus 5.6 coding. Without any external images, sounds, or music. Just…”</i></sub><br>
+<sub><a href="https://x.com/ARRifat02">@ARRifat02</a> · 317 views · 2 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/ARRifat02/status/2125666726910296415">Post</a> · <a href="https://video.twimg.com/amplify_video/2125665156013445120/vid/avc1/1280x720/FFcX2asVcZR1yRB0.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ertanlabs/status/2126750723090030970"><img src="https://pbs.twimg.com/amplify_video_thumb/2126750628122656768/img/vo8P8binn2etfnIW.jpg" width="260" alt="Papercraft-style short on a '90s kid's day"></a><br>
+<b><a href="https://x.com/ertanlabs/status/2126750723090030970">Papercraft-style short on a '90s kid's day</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“I asked Opus 5.6 to create a short papercraft-style video about a day in the life of a kid growing up in the…”</i></sub><br>
+<sub><a href="https://x.com/ertanlabs">@ertanlabs</a> · 225 views · 2 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/ertanlabs/status/2126750723090030970">Post</a> · <a href="https://video.twimg.com/amplify_video/2126750628122656768/vid/avc1/1920x1080/sw10TjpLnBf8Unln.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/uberningen/status/2125658677088842098"><img src="https://pbs.twimg.com/amplify_video_thumb/2125658374859575296/img/DHl2GV_k2ArQbRyM.jpg" width="260" alt="Anime duel with SDF sculpting and synthesized sound"></a><br>
 <b><a href="https://x.com/uberningen/status/2125658677088842098">Anime duel with SDF sculpting and synthesized sound</a></b><br>
 <sub>🧩 Pure code · Three.js · GLSL · WebGL</sub><br>
@@ -595,6 +628,8 @@
 <sub><a href="https://x.com/uberningen">@uberningen</a> · 332 views · 1 likes · Nov 25</sub><br>
 <sub><a href="https://x.com/uberningen/status/2125658677088842098">Post</a> · <a href="https://video.twimg.com/amplify_video/2125658374859575296/vid/avc1/1280x720/YrJoOIuWTw8TVY3n.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/24HMarketPulse/status/2126047013032870203"><img src="https://pbs.twimg.com/amplify_video_thumb/2126045962141372416/img/3rSI5_v6F7IudHHY.jpg" width="260" alt="60-second 4K film with music, all in code"></a><br>
 <b><a href="https://x.com/24HMarketPulse/status/2126047013032870203">60-second 4K film with music, all in code</a></b><br>
@@ -603,8 +638,6 @@
 <sub><a href="https://x.com/24HMarketPulse">@24HMarketPulse</a> · 291 views · 1 likes · Nov 26</sub><br>
 <sub><a href="https://x.com/24HMarketPulse/status/2126047013032870203">Post</a> · <a href="https://video.twimg.com/amplify_video/2126045962141372416/vid/avc1/3840x2160/n5-PLRvyUH_flIlD.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bozhanghaha/status/2125646709330174243"><img src="https://pbs.twimg.com/amplify_video_thumb/2125646100669554688/img/VhNB7lwt3kIvR2ed.jpg" width="260" alt="HTML video made with Three.js"></a><br>
 <b><a href="https://x.com/bozhanghaha/status/2125646709330174243">HTML video made with Three.js</a></b><br>
@@ -621,6 +654,8 @@
 <sub><a href="https://x.com/Justwanttoslee5">@Justwanttoslee5</a> · 224 views · 1 likes · Nov 26</sub><br>
 <sub><a href="https://x.com/Justwanttoslee5/status/2125800410703434017">Post</a> · <a href="https://video.twimg.com/amplify_video/2125800003813920768/vid/avc1/966x544/CMVZVaksRfx-V9tQ.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TheDigitalRep/status/2127906491436802120"><img src="https://pbs.twimg.com/amplify_video_thumb/2127906320711876608/img/Dn_8wskNHF3FDNUu.jpg" width="260" alt="Kentucky Derby animation in a single HTML file"></a><br>
 <b><a href="https://x.com/TheDigitalRep/status/2127906491436802120">Kentucky Derby animation in a single HTML file</a></b><br>
@@ -629,8 +664,6 @@
 <sub><a href="https://x.com/TheDigitalRep">@TheDigitalRep</a> · 216 views · 1 likes · Dec 1</sub><br>
 <sub><a href="https://x.com/TheDigitalRep/status/2127906491436802120">Post</a> · <a href="https://video.twimg.com/amplify_video/2127906320711876608/vid/avc1/1920x1080/gbnEzYI8VvsawJR3.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sciencedegens/status/2125777042369315006"><img src="https://pbs.twimg.com/amplify_video_thumb/2125776759576809472/img/80g1Dr4b5uoqHPDv.jpg" width="260" alt="Animation with every frame drawn in Python"></a><br>
 <b><a href="https://x.com/sciencedegens/status/2125777042369315006">Animation with every frame drawn in Python</a></b><br>
@@ -647,6 +680,8 @@
 <sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 473 views · 0 likes · Nov 25</sub><br>
 <sub><a href="https://x.com/thinkszyg/status/2125425768024948748">Post</a> · <a href="https://video.twimg.com/amplify_video/2125423175873732609/vid/avc1/1920x1080/4Zdc39FwjJH09OSF.mp4">▶ MP4</a> · <a href="https://dososo.github.io/tiangong/">Demo</a> · <a href="https://dososo.github.io/tiangong/roam/">Demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ailike586860/status/2126376119310160292"><img src="https://pbs.twimg.com/amplify_video_thumb/2126375973985964032/img/eNlV-PdanU_2NYuj.jpg" width="260" alt="A music video"></a><br>
 <b><a href="https://x.com/ailike586860/status/2126376119310160292">A music video</a></b><br>
@@ -654,8 +689,6 @@
 <sub><a href="https://x.com/ailike586860">@ailike586860</a> · 314 views · 0 likes · Nov 27</sub><br>
 <sub><a href="https://x.com/ailike586860/status/2126376119310160292">Post</a> · <a href="https://video.twimg.com/amplify_video/2126375973985964032/vid/avc1/1280x720/MbN5z4FHUktwKuit.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/verysmallwoods/status/2130065326146789493"><img src="https://pbs.twimg.com/amplify_video_thumb/2130065271192698880/img/kCNDGXc3GPoCjckB.jpg" width="260" alt="Short video with audio editing"></a><br>
 <b><a href="https://x.com/verysmallwoods/status/2130065326146789493">Short video with audio editing</a></b><br>
@@ -671,6 +704,8 @@
 <sub><a href="https://x.com/ji_she46383">@ji_she46383</a> · 239 views · 0 likes · Nov 30</sub><br>
 <sub><a href="https://x.com/ji_she46383/status/2127452707229413752">Post</a> · <a href="https://video.twimg.com/amplify_video/2127452533220347905/vid/avc1/1920x1080/gvZGkb02JryiaJ5E.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Betaer/status/2125947933644267587"><img src="https://pbs.twimg.com/amplify_video_thumb/2125946581837058048/img/YW9HqIKifxNfjOtC.jpg" width="260" alt="Dragon Ball anime, 1:59, all in code"></a><br>
 <b><a href="https://x.com/Betaer/status/2125947933644267587">Dragon Ball anime, 1:59, all in code</a></b><br>
