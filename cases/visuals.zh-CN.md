@@ -3,98 +3,98 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](visuals.md)
 
-<sub>11 件 · 按点赞排序</sub>
+<sub>15 件 · 按点赞排序</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Leviwoyun/status/2130858856880443535"><img src="https://pbs.twimg.com/amplify_video_thumb/2130858062697357312/img/ba33WuFpgAAaXiH2.jpg" width="260" alt="用代码做出的国画效果"></a><br>
-<b><a href="https://x.com/Leviwoyun/status/2130858856880443535">用代码做出的国画效果</a></b><br>
-<sub><i>“🤯Opus 5.6 你是国画大师吗,这种效果都能用代码做出来”</i></sub><br>
-<sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · 1.1 万 播放 · 102 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/Leviwoyun/status/2130858856880443535">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130858062697357312/vid/avc1/1920x1080/5BSVzsUxhM3Hxg6o.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/leviwoyun-443535.md"><img src="../assets/covers/leviwoyun-443535.webp" width="400" alt="国画水墨：每一笔都是代码"></a><br>
+<b><a href="../works/leviwoyun-443535.md">国画水墨：每一笔都是代码</a></b><br>
+<sub>@⁠Leviwoyun · ▶ 1.1万 · ♥ 102</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/j4kcdq/status/2125461482678944166"><img src="https://pbs.twimg.com/amplify_video_thumb/2125439116620001280/img/79_eNcWckKWWeTsq.jpg" width="260" alt="单 HTML 的 WebGL 2 着色器作品"></a><br>
-<b><a href="https://x.com/j4kcdq/status/2125461482678944166">单 HTML 的 WebGL 2 着色器作品</a></b><br>
-<sub>🧩 纯代码 · WebGL · GLSL · HTML</sub><br>
-<sub><i>“Opus 5.6制作”</i></sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 3,725 播放 · 50 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/j4kcdq/status/2125461482678944166">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125439116620001280/vid/avc1/3840x2160/JgqSOPLRmm2KiW_k.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Motion_Viz/status/2125493187133555158"><img src="https://pbs.twimg.com/amplify_video_thumb/2125402287443202048/img/RpTUbN12TuneIaFF.jpg" width="260" alt="把视频变成平板扫描仪质感短片"></a><br>
-<b><a href="https://x.com/Motion_Viz/status/2125493187133555158">把视频变成平板扫描仪质感短片</a></b><br>
-<sub>Python · Apple Vision</sub><br>
-<sub><i>“Opus 5.6 turned a raw AI video into a 1200 DPI flatbed scanner film”</i></sub><br>
-<sub><a href="https://x.com/Motion_Viz">@Motion_Viz</a> · 2,786 播放 · 46 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/Motion_Viz/status/2125493187133555158">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125402287443202048/vid/avc1/1920x1080/HhRNDuA8eoJTZKML.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/j4kcdq-944166.md"><img src="../assets/covers/j4kcdq-944166.webp" width="400" alt="火焰般翻涌的黑洞，仅一个 HTML"></a><br>
+<b><a href="../works/j4kcdq-944166.md">火焰般翻涌的黑洞，仅一个 HTML</a></b><br>
+<sub>@⁠j4kcdq · ▶ 3,725 · ♥ 50</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/aura_uniiiii/status/2125183206580514894"><img src="https://pbs.twimg.com/amplify_video_thumb/2125182641280589824/img/DSL7VCbWwqXOfjIM.jpg" width="260" alt="鹈鹕测试动画"></a><br>
-<b><a href="https://x.com/aura_uniiiii/status/2125183206580514894">鹈鹕测试动画</a></b><br>
-<sub><i>“Opus 5.6 已经向部分 Claude 用户开始灰测,我已经灰测到Opus 5.6 并跑了个鹈鹕测试。。。”</i></sub><br>
-<sub><a href="https://x.com/aura_uniiiii">@aura_uniiiii</a> · 1.3 万 播放 · 45 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/aura_uniiiii/status/2125183206580514894">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125182641280589824/vid/avc1/1920x1080/qCTUZlPCJgyshGjI.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/motion-viz-555158.md"><img src="../assets/covers/motion-viz-555158.webp" width="400" alt="毛绒玩偶裙女孩，扫描仪胶片质感"></a><br>
+<b><a href="../works/motion-viz-555158.md">毛绒玩偶裙女孩，扫描仪胶片质感</a></b><br>
+<sub>@⁠Motion_Viz · ▶ 2,786 · ♥ 46</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/RJasonHA/status/2125386093797478565"><img src="https://pbs.twimg.com/amplify_video_thumb/2125385738829340672/img/2Tmh7s1GYLPTrJFi.jpg" width="260" alt="星际穿越风格的黑洞"></a><br>
-<b><a href="https://x.com/RJasonHA/status/2125386093797478565">星际穿越风格的黑洞</a></b><br>
-<sub><i>“Opus 5.6 黑洞实测!!😁😁”</i></sub><br>
-<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 1,247 播放 · 23 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/RJasonHA/status/2125386093797478565">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125385738829340672/vid/avc1/2556x1264/eDXYDx8uJgD761es.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/maindrovex/status/2127385432237199528"><img src="https://pbs.twimg.com/amplify_video_thumb/2127385392416489472/img/NxGRF3xtIeZF53EI.jpg" width="260" alt="像素风动画"></a><br>
-<b><a href="https://x.com/maindrovex/status/2127385432237199528">像素风动画</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“Claude Opus 5.6 insanely good!!”</i></sub><br>
-<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 1,950 播放 · 15 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/maindrovex/status/2127385432237199528">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127385392416489472/vid/avc1/1080x1078/3Gqv6e0yQB9EKXv4.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/aura-uniiiii-514894.md"><img src="../assets/covers/aura-uniiiii-514894.webp" width="400" alt="鹈鹕快送：暴雨夜也准时"></a><br>
+<b><a href="../works/aura-uniiiii-514894.md">鹈鹕快送：暴雨夜也准时</a></b><br>
+<sub>@⁠aura_uniiiii · ▶ 1.3万 · ♥ 45</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/GKev1n/status/2125159991808061883"><img src="https://pbs.twimg.com/amplify_video_thumb/2125141229705052160/img/No1-jUsTibX5oIQi.jpg" width="260" alt="带故事线的奶牛奔跑动画"></a><br>
-<b><a href="https://x.com/GKev1n/status/2125159991808061883">带故事线的奶牛奔跑动画</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“一句提示词,Opus 5.6 能给我们带来多少惊喜呢?”</i></sub><br>
-<sub><a href="https://x.com/GKev1n">@GKev1n</a> · 1.3 万 播放 · 14 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/GKev1n/status/2125159991808061883">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125141229705052160/vid/avc1/1920x1080/2PRzZ_tKWs7lbadb.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rjasonha-478565.md"><img src="../assets/covers/rjasonha-478565.webp" width="400" alt="星际穿越质感的黑洞，看久会晕"></a><br>
+<b><a href="../works/rjasonha-478565.md">星际穿越质感的黑洞，看久会晕</a></b><br>
+<sub>@⁠RJasonHA · ▶ 1,247 · ♥ 23</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/RJasonHA/status/2125418361261846689"><img src="https://pbs.twimg.com/amplify_video_thumb/2125417860512325632/img/kHAPUKGI_NiSIx-q.jpg" width="260" alt="鹈鹕骑单车测试"></a><br>
-<b><a href="https://x.com/RJasonHA/status/2125418361261846689">鹈鹕骑单车测试</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“Opus 5.6 鹈鹕骑单车测试一次直出!!💥💥”</i></sub><br>
-<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 899 播放 · 10 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/RJasonHA/status/2125418361261846689">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125417860512325632/vid/avc1/2560x1440/hrw0J6yOXhXFX_L5.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ertanlabs/status/2127358817176273389"><img src="https://pbs.twimg.com/amplify_video_thumb/2127358665602531328/img/lpye3u2jAQVlvuVD.jpg" width="260" alt="单个 HTML 里打鼓的 ASCII 3D 章鱼"></a><br>
-<b><a href="https://x.com/ertanlabs/status/2127358817176273389">单个 HTML 里打鼓的 ASCII 3D 章鱼</a></b><br>
-<sub>🧩 纯代码 · Claude Code · HTML</sub><br>
-<sub><i>“- Model: Claude Opus 5.6 (inside Claude Code)”</i></sub><br>
-<sub><a href="https://x.com/ertanlabs">@ertanlabs</a> · 491 播放 · 5 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/ertanlabs/status/2127358817176273389">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127358665602531328/vid/avc1/1920x1080/UoAswPjkTVFqj1nT.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/maindrovex-199528.md"><img src="../assets/covers/maindrovex-199528.webp" width="400" alt="斗笠剑客大战绿色像素巨龙"></a><br>
+<b><a href="../works/maindrovex-199528.md">斗笠剑客大战绿色像素巨龙</a></b><br>
+<sub>@⁠maindrovex · ▶ 1,950 · ♥ 15</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/athensxbt/status/2130469225626013871"><img src="https://pbs.twimg.com/amplify_video_thumb/2130351711319412736/img/j846mgsbNRfgTbUb.jpg" width="260" alt="对照原作逐笔绘制蒙娜丽莎"></a><br>
-<b><a href="https://x.com/athensxbt/status/2130469225626013871">对照原作逐笔绘制蒙娜丽莎</a></b><br>
-<sub><i>“Opus 5.6 is painting the Mona Lisa one brushstroke at a time, and it's f*cking insane”</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 274 播放 · 4 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/athensxbt/status/2130469225626013871">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130351711319412736/vid/avc1/1080x1350/5NZ37KRs2nnu_8cu.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/gkev1n-061883.md"><img src="../assets/covers/gkev1n-061883.webp" width="400" alt="气鼓鼓的奶牛和火车赛跑"></a><br>
+<b><a href="../works/gkev1n-061883.md">气鼓鼓的奶牛和火车赛跑</a></b><br>
+<sub>@⁠GKev1n · ▶ 1.3万 · ♥ 14</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/liliynz1/status/2125859878992540077"><img src="https://pbs.twimg.com/amplify_video_thumb/2125859352330534912/img/C3kuOxolydsRlvE7.jpg" width="260" alt="复古 CRT 示波器网页"></a><br>
-<b><a href="https://x.com/liliynz1/status/2125859878992540077">复古 CRT 示波器网页</a></b><br>
-<sub><i>“opus5.6实测出来的效果”</i></sub><br>
-<sub><a href="https://x.com/liliynz1">@liliynz1</a> · 269 播放 · 2 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/liliynz1/status/2125859878992540077">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125859352330534912/vid/avc1/1152x648/tD9v5Jg4BexmrBsf.mp4">▶ MP4</a> · <a href="https://foxiliuzi.github.io/crt-oscilloscope/">在线体验</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rjasonha-846689.md"><img src="../assets/covers/rjasonha-846689.webp" width="400" alt="一次直出：鹈鹕沿海边栏杆骑车"></a><br>
+<b><a href="../works/rjasonha-846689.md">一次直出：鹈鹕沿海边栏杆骑车</a></b><br>
+<sub>@⁠RJasonHA · ▶ 899 · ♥ 10</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/ertanlabs-273389.md"><img src="../assets/covers/ertanlabs-273389.webp" width="400" alt="字符拼成的 3D 章鱼鼓手"></a><br>
+<b><a href="../works/ertanlabs-273389.md">字符拼成的 3D 章鱼鼓手</a></b><br>
+<sub>@⁠ertanlabs · ▶ 491 · ♥ 5</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/athensxbt-013871.md"><img src="../assets/covers/athensxbt-013871.webp" width="400" alt="一万多笔重画蒙娜丽莎，17 分钟"></a><br>
+<b><a href="../works/athensxbt-013871.md">一万多笔重画蒙娜丽莎，17 分钟</a></b><br>
+<sub>@⁠athensxbt · ▶ 274 · ♥ 4</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/liliynz1-540077.md"><img src="../assets/covers/liliynz1-540077.webp" width="400" alt="可在线拧旋钮的复古 CRT 示波器"></a><br>
+<b><a href="../works/liliynz1-540077.md">可在线拧旋钮的复古 CRT 示波器</a></b><br>
+<sub>@⁠liliynz1 · ▶ 269 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/laht90-915426.md"><img src="../assets/covers/laht90-915426.webp" width="400" alt="回燃瞬间：火球冲出木门"></a><br>
+<b><a href="../works/laht90-915426.md">回燃瞬间：火球冲出木门</a></b><br>
+<sub>@⁠laht90 · ▶ 93 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/smartfoxdev-793000.md"><img src="../assets/covers/smartfoxdev-793000.webp" width="400" alt="Swift 着色器画的水滴吉祥物"></a><br>
+<b><a href="../works/smartfoxdev-793000.md">Swift 着色器画的水滴吉祥物</a></b><br>
+<sub>@⁠SmartFoxDev · ▶ 147 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/hadijafriai-642362.md"><img src="../assets/covers/hadijafriai-642362.webp" width="400" alt="蚁巢工作流：橙蚁干活，白蚁审核"></a><br>
+<b><a href="../works/hadijafriai-642362.md">蚁巢工作流：橙蚁干活，白蚁审核</a></b><br>
+<sub>@⁠HadijafriAI · ▶ 65 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/giantboiis-830451.md"><img src="../assets/covers/giantboiis-830451.webp" width="400" alt="戴红帽的鹈鹕骑车穿过海边栈桥"></a><br>
+<b><a href="../works/giantboiis-830451.md">戴红帽的鹈鹕骑车穿过海边栈桥</a></b><br>
+<sub>@⁠giantboiis · ▶ 44 · ♥ 0</sub>
 </td>
 </tr>
 </table>

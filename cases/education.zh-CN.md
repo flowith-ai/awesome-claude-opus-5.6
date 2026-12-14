@@ -3,102 +3,86 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](education.md)
 
-<sub>12 件 · 按点赞排序</sub>
+<sub>13 件 · 按点赞排序</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/dummerspast39/status/2128978801996824662"><img src="https://pbs.twimg.com/amplify_video_thumb/2128978645540614144/img/tNbv9Q62tgRq4Ci1.jpg" width="260" alt="60 秒讲解：若证明 P = BQP 会怎样"></a><br>
-<b><a href="https://x.com/dummerspast39/status/2128978801996824662">60 秒讲解：若证明 P = BQP 会怎样</a></b><br>
-<sub><i>“Explained in 60 seconds. Made entirely by Opus 5.6.”</i></sub><br>
-<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · 36.6 万 播放 · 2,583 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/dummerspast39/status/2128978801996824662">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128978645540614144/vid/avc1/1080x1920/yB5RDQATkTxWkcVD.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/dummerspast39-824662.md"><img src="../assets/covers/dummerspast39-824662.webp" width="400" alt="60秒讲解：若P=BQP加密会怎样"></a><br>
+<b><a href="../works/dummerspast39-824662.md">60秒讲解：若P=BQP加密会怎样</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 36.6万 · ♥ 2,583</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xMovez/status/2129628888464851003"><img src="https://pbs.twimg.com/amplify_video_thumb/2129628055593209857/img/HesFH0bmuwhSEKu8.jpg" width="260" alt="交互式 3D 机器人电路实验网站"></a><br>
-<b><a href="https://x.com/0xMovez/status/2129628888464851003">交互式 3D 机器人电路实验网站</a></b><br>
-<sub><i>“f*ck, i just solved &quot;Robotics Engineering&quot; education with Opus 5.6 forever..”</i></sub><br>
-<sub><a href="https://x.com/0xMovez">@0xMovez</a> · 11.8 万 播放 · 2,088 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/0xMovez/status/2129628888464851003">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129628055593209857/vid/avc1/1864x1080/G0kQFff2nGyiPVSl.mp4">▶ MP4</a> · <a href="http://robotics-lab-app.vercel.app">在线体验</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lemomo_ai/status/2125560147820921199"><img src="https://pbs.twimg.com/amplify_video_thumb/2125543313596092416/img/_sCxj1jpsz3hG4qA.jpg" width="260" alt="科普短片《天上来信》：雪花下落"></a><br>
-<b><a href="https://x.com/lemomo_ai/status/2125560147820921199">科普短片《天上来信》：雪花下落</a></b><br>
-<sub><i>“Claude Opus 5.6 灰度测试 - 科普类视频”</i></sub><br>
-<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 8,014 播放 · 91 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/lemomo_ai/status/2125560147820921199">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125543313596092416/vid/avc1/1920x1080/4YMvyJQiYd6e8KAp.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/0xmovez-851003.md"><img src="../assets/covers/0xmovez-851003.webp" width="400" alt="浏览器里焊接接线的 3D 树莓派"></a><br>
+<b><a href="../works/0xmovez-851003.md">浏览器里焊接接线的 3D 树莓派</a></b><br>
+<sub>@⁠0xMovez · ▶ 11.8万 · ♥ 2,088</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/dummerspast39/status/2130326032196444434"><img src="https://pbs.twimg.com/amplify_video_thumb/2130144987857715200/img/UewP7KJL3_hXFDHP.jpg" width="260" alt="abc 猜想讲解"></a><br>
-<b><a href="https://x.com/dummerspast39/status/2130326032196444434">abc 猜想讲解</a></b><br>
-<sub><i>“Asked Opus 5.6 to explains it”</i></sub><br>
-<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · 1 万 播放 · 77 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/dummerspast39/status/2130326032196444434">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130144987857715200/vid/avc1/1080x1920/QEYy0HXU2Am5qBn3.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/lemomo-ai-921199.md"><img src="../assets/covers/lemomo-ai-921199.webp" width="400" alt="天上来信：一片雪花落下五千米"></a><br>
+<b><a href="../works/lemomo-ai-921199.md">天上来信：一片雪花落下五千米</a></b><br>
+<sub>@⁠lemomo_ai · ▶ 8,014 · ♥ 91</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pbs.twimg.com/amplify_video_thumb/2128151355692834816/img/b3oFmZITMt_S3Ndh.jpg" width="260" alt="二战 B-25 轰炸机引擎 3D 讲解"></a><br>
-<b><a href="https://x.com/exploraX_/status/2128152511726891075">二战 B-25 轰炸机引擎 3D 讲解</a></b><br>
-<sub>🧩 纯代码 · Three.js</sub><br>
-<sub><i>“Opus 5.6 (routing) built this 3D explainer video of the WWII B-25 bomber engine.”</i></sub><br>
-<sub><a href="https://x.com/exploraX_">@exploraX_</a> · 3,959 播放 · 61 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/exploraX_/status/2128152511726891075">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128151355692834816/vid/avc1/1920x1080/2ej79GqqdPVATeYb.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shashin_bhaskar/status/2125829222874898917"><img src="https://pbs.twimg.com/amplify_video_thumb/2125828886554664960/img/O4lJA5bWvMaUfEcO.jpg" width="260" alt="黎曼猜想讲解视频"></a><br>
-<b><a href="https://x.com/shashin_bhaskar/status/2125829222874898917">黎曼猜想讲解视频</a></b><br>
-<sub><i>“Claude Opus 5.6 makes a video on Riemann hypothesis:”</i></sub><br>
-<sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · 3,675 播放 · 25 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/shashin_bhaskar/status/2125829222874898917">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125828886554664960/vid/avc1/1280x720/U7X2DKjIs-Rk7KcM.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/dummerspast39-444434.md"><img src="../assets/covers/dummerspast39-444434.webp" width="400" alt="abc 猜想：500 页证明之争"></a><br>
+<b><a href="../works/dummerspast39-444434.md">abc 猜想：500 页证明之争</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 1万 · ♥ 77</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/anstapnever/status/2125697347749589023"><img src="https://pbs.twimg.com/amplify_video_thumb/2125692854924410880/img/vutxLyPfPsrBkq7G.jpg" width="260" alt="Vox 风地图动画：用曼哈顿换肉豆蔻"></a><br>
-<b><a href="https://x.com/anstapnever/status/2125697347749589023">Vox 风地图动画：用曼哈顿换肉豆蔻</a></b><br>
-<sub>⚡ 一句提示 · Python · numpy · OpenCV · Pillow</sub><br>
-<sub><i>“vox style map animations are stupidly easy to make with opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · 1,696 播放 · 22 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/anstapnever/status/2125697347749589023">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125692854924410880/vid/avc1/1080x1920/TfnjoIHEwHin6h11.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/explorax-891075.md"><img src="../assets/covers/explorax-891075.webp" width="400" alt="B-25 轰炸机引擎 3D 拆解讲解"></a><br>
+<b><a href="../works/explorax-891075.md">B-25 轰炸机引擎 3D 拆解讲解</a></b><br>
+<sub>@⁠exploraX_ · ▶ 3,959 · ♥ 61</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/FinanceYF5/status/2126118682870894674"><img src="https://pbs.twimg.com/amplify_video_thumb/2126118204237869056/img/mHtcV3ryfqoyeCY2.jpg" width="260" alt="关于递归自我改进的视频"></a><br>
-<b><a href="https://x.com/FinanceYF5/status/2126118682870894674">关于递归自我改进的视频</a></b><br>
-<sub><i>“Claude Opus 5.6 制作了一段关于递归自我改进(RSI)的视频:”</i></sub><br>
-<sub><a href="https://x.com/FinanceYF5">@FinanceYF5</a> · 6,876 播放 · 11 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/FinanceYF5/status/2126118682870894674">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126118204237869056/vid/avc1/1920x1080/HZPVov7s5X1xzM18.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dorianxxbt/status/2130658981920010386"><img src="https://pbs.twimg.com/amplify_video_thumb/2130658873669304320/img/7za3Zzel7UtqW9cL.jpg" width="260" alt="透视内部结构的手枪击发模拟"></a><br>
-<b><a href="https://x.com/Dorianxxbt/status/2130658981920010386">透视内部结构的手枪击发模拟</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“Claude Opus 5.6 just built a fully working pistol firing simulator with X-ray internals from one prompt. 1…”</i></sub><br>
-<sub><a href="https://x.com/Dorianxxbt">@Dorianxxbt</a> · 1,086 播放 · 9 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/Dorianxxbt/status/2130658981920010386">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130658873669304320/vid/avc1/1920x1080/mzpxDwzdwQw9DoRD.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/shashin-bhaskar-898917.md"><img src="../assets/covers/shashin-bhaskar-898917.webp" width="400" alt="扁平插画讲黎曼猜想"></a><br>
+<b><a href="../works/shashin-bhaskar-898917.md">扁平插画讲黎曼猜想</a></b><br>
+<sub>@⁠shashin_bhaskar · ▶ 3,675 · ♥ 25</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/thinkszyg/status/2126225531259748656"><img src="https://pbs.twimg.com/amplify_video_thumb/2126224817670295552/img/AMKWrjuvZJyFiwjq.jpg" width="260" alt="华为自研 HBM 芯片解读"></a><br>
-<b><a href="https://x.com/thinkszyg/status/2126225531259748656">华为自研 HBM 芯片解读</a></b><br>
-<sub><i>“by Opus 5.6 制作”</i></sub><br>
-<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 459 播放 · 2 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/thinkszyg/status/2126225531259748656">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126224817670295552/vid/avc1/1920x1080/P_UtTfFU0b7aoHB8.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/anstapnever-589023.md"><img src="../assets/covers/anstapnever-589023.webp" width="400" alt="地图动画：荷兰人用曼哈顿换肉豆蔻"></a><br>
+<b><a href="../works/anstapnever-589023.md">地图动画：荷兰人用曼哈顿换肉豆蔻</a></b><br>
+<sub>@⁠anstapnever · ▶ 1,696 · ♥ 22</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/thinkszyg/status/2126603053558362401"><img src="https://pbs.twimg.com/amplify_video_thumb/2126601244366245888/img/-k8cgvRFc90FV3ug.jpg" width="260" alt="华为折叠屏用磁铁压平折痕的原理"></a><br>
-<b><a href="https://x.com/thinkszyg/status/2126603053558362401">华为折叠屏用磁铁压平折痕的原理</a></b><br>
-<sub><i>“Claude Opus 5.6 制作”</i></sub><br>
-<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 218 播放 · 2 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/thinkszyg/status/2126603053558362401">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126601244366245888/vid/avc1/1920x1080/ZCgXaua-lnrIssIi.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/dorianxxbt-010386.md"><img src="../assets/covers/dorianxxbt-010386.webp" width="400" alt="透视手枪击发模拟，零件一目了然"></a><br>
+<b><a href="../works/dorianxxbt-010386.md">透视手枪击发模拟，零件一目了然</a></b><br>
+<sub>@⁠Dorianxxbt · ▶ 1,086 · ♥ 9</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/thinkszyg/status/2126977647221875024"><img src="https://pbs.twimg.com/amplify_video_thumb/2126977393504169984/img/wUrUuazc3xR6A3Fm.jpg" width="260" alt="讲解双层芯片线延迟与国产 EDA"></a><br>
-<b><a href="https://x.com/thinkszyg/status/2126977647221875024">讲解双层芯片线延迟与国产 EDA</a></b><br>
-<sub><i>“by Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 215 播放 · 1 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/thinkszyg/status/2126977647221875024">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126977393504169984/vid/avc1/1920x1080/5Tv9yGUnbQ--kuKD.mp4">▶ MP4</a></sub>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/thinkszyg-748656.md"><img src="../assets/covers/thinkszyg-748656.webp" width="400" alt="被禁运的 HBM，华为自己设计一颗"></a><br>
+<b><a href="../works/thinkszyg-748656.md">被禁运的 HBM，华为自己设计一颗</a></b><br>
+<sub>@⁠thinkszyg · ▶ 459 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/thinkszyg-362401.md"><img src="../assets/covers/thinkszyg-362401.webp" width="400" alt="华为折叠屏藏了两块磁铁压平折痕"></a><br>
+<b><a href="../works/thinkszyg-362401.md">华为折叠屏藏了两块磁铁压平折痕</a></b><br>
+<sub>@⁠thinkszyg · ▶ 218 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/sadkay0k1-526367.md"><img src="../assets/covers/sadkay0k1-526367.webp" width="400" alt="P 与 NP 网站：暮色里的黄色船身"></a><br>
+<b><a href="../works/sadkay0k1-526367.md">P 与 NP 网站：暮色里的黄色船身</a></b><br>
+<sub>@⁠sadkay0k1 · ▶ 88 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/thinkszyg-875024.md"><img src="../assets/covers/thinkszyg-875024.webp" width="400" alt="两根线哪根更慢？折叠芯片讲解"></a><br>
+<b><a href="../works/thinkszyg-875024.md">两根线哪根更慢？折叠芯片讲解</a></b><br>
+<sub>@⁠thinkszyg · ▶ 215 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/guowseu-133452.md"><img src="../assets/covers/guowseu-133452.webp" width="400" alt="58 秒看懂四渡赤水"></a><br>
+<b><a href="../works/guowseu-133452.md">58 秒看懂四渡赤水</a></b><br>
+<sub>@⁠guowseu · ▶ 148 · ♥ 0</sub>
 </td>
 </tr>
 </table>

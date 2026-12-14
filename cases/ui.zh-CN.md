@@ -3,73 +3,62 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](ui.md)
 
-<sub>8 件 · 按点赞排序</sub>
+<sub>9 件 · 按点赞排序</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2125639376956703166"><img src="https://pbs.twimg.com/amplify_video_thumb/2125638418709483521/img/J8pCwW2YHbrOwEl7.jpg" width="260" alt="关于 AI 未来与智能爆炸的演示"></a><br>
-<b><a href="https://x.com/notjazii/status/2125639376956703166">关于 AI 未来与智能爆炸的演示</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“asked routed opus model (5.6) to make a presentation on the future of AI and intelligence explosion”</i></sub><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · 6.4 万 播放 · 654 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/notjazii/status/2125639376956703166">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125638418709483521/vid/avc1/3840x2160/Ztpjj0BwXxYP4Gre.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/notjazii-703166.md"><img src="../assets/covers/notjazii-703166.webp" width="400" alt="明黄色幻灯片讲智能爆炸"></a><br>
+<b><a href="../works/notjazii-703166.md">明黄色幻灯片讲智能爆炸</a></b><br>
+<sub>@⁠notjazii · ▶ 6.4万 · ♥ 654</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/viktoroddy/status/2126119622051324283"><img src="https://pbs.twimg.com/amplify_video_thumb/2126119538756550656/img/P0lf0p3YZhwdIS40.jpg" width="260" alt="滚动时配料落入茶中的品牌网站"></a><br>
-<b><a href="https://x.com/viktoroddy/status/2126119622051324283">滚动时配料落入茶中的品牌网站</a></b><br>
-<sub><i>“6made with Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · 8,587 播放 · 175 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/viktoroddy/status/2126119622051324283">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126119538756550656/vid/avc1/1440x810/2eg4KVaT8NOqQ3Kd.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/starmexxx/status/2125675394892206086"><img src="https://pbs.twimg.com/amplify_video_thumb/2125673687135240192/img/MIgC-7bG7svCI-60.jpg" width="260" alt="替代 Grammarly 的语法检查插件"></a><br>
-<b><a href="https://x.com/starmexxx/status/2125675394892206086">替代 Grammarly 的语法检查插件</a></b><br>
-<sub>Chrome extension · JavaScript</sub><br>
-<sub><i>“Opus 5.6 just built an entire Grammarly replacement as a Chrome extension in 57 minutes.…”</i></sub><br>
-<sub><a href="https://x.com/starmexxx">@starmexxx</a> · 5,648 播放 · 37 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/starmexxx/status/2125675394892206086">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125673687135240192/vid/avc1/3744x2160/uzBmuouTF_5GtuEa.mp4">▶ MP4</a> · <a href="https://github.com/STARMEXXX/inkling">代码</a></sub>
+<td width="50%" valign="top">
+<a href="../works/viktoroddy-324283.md"><img src="../assets/covers/viktoroddy-324283.webp" width="400" alt="秋日茶饮网站：滚动时配料落入茶中"></a><br>
+<b><a href="../works/viktoroddy-324283.md">秋日茶饮网站：滚动时配料落入茶中</a></b><br>
+<sub>@⁠viktoroddy · ▶ 8,587 · ♥ 175</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/leopardracer/status/2125965224637325629"><img src="https://pbs.twimg.com/amplify_video_thumb/2125964386380525568/img/iEogKDwfUHGzPIxQ.jpg" width="260" alt="展示浏览器指纹追踪的网站"></a><br>
-<b><a href="https://x.com/leopardracer/status/2125965224637325629">展示浏览器指纹追踪的网站</a></b><br>
-<sub><i>“Opus 5.6 just built a website that knows exactly who you are. you never logged in and ne…”</i></sub><br>
-<sub><a href="https://x.com/leopardracer">@leopardracer</a> · 4,269 播放 · 35 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/leopardracer/status/2125965224637325629">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125964386380525568/vid/avc1/3840x2100/APU82eM2EDRnxLtW.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/starmexxx-206086.md"><img src="../assets/covers/starmexxx-206086.webp" width="400" alt="紫色水滴纠错插件 Inkling"></a><br>
+<b><a href="../works/starmexxx-206086.md">紫色水滴纠错插件 Inkling</a></b><br>
+<sub>@⁠starmexxx · ▶ 5,648 · ♥ 37</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/X1Kafadzhy/status/2126017269792698380"><img src="https://pbs.twimg.com/amplify_video_thumb/2126017193997471745/img/hiGQw_wvxYi-cUaN.jpg" width="260" alt="无需设计师的动态演示视频"></a><br>
-<b><a href="https://x.com/X1Kafadzhy/status/2126017269792698380">无需设计师的动态演示视频</a></b><br>
-<sub>pptx skill · frontend-slides · PPTAgent · theme-factory</sub><br>
-<sub><i>“HOLY SH*T. OPUS 5.6 MADE ALL THIS VIDEO NO DESIGNER. NO POWER-POINT”</i></sub><br>
-<sub><a href="https://x.com/X1Kafadzhy">@X1Kafadzhy</a> · 1,517 播放 · 25 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/X1Kafadzhy/status/2126017269792698380">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126017193997471745/vid/avc1/1080x1350/Hj6gjOQR2U6A3b-f.mp4">▶ MP4</a> · <a href="https://github.com/anthropics/skills/tree/main/skills/pptx">在线体验</a> · <a href="http://github.com/anthropics/skills/tree/main/skills/theme-factory">在线体验</a> · <a href="http://github.com/anthropics/skills/tree/main/skills/frontend-design">在线体验</a> · <a href="http://github.com/remotion-dev/skills">在线体验</a> · <a href="http://github.com/zarazhangrui/frontend-slides">在线体验</a> · <a href="http://github.com/icip-cas/PPTAgent">在线体验</a> · <a href="http://github.com/presenton/presenton">在线体验</a> · <a href="http://github.com/motion-canvas/motion-canvas">在线体验</a> · <a href="http://github.com/greensock/GSAP">在线体验</a> · <a href="http://github.com/mermaid-js/mermaid">在线体验</a> · <a href="http://github.com/excalidraw/excalidraw">在线体验</a> · <a href="http://github.com/ManimCommunity/manim">在线体验</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/efferdco/status/2126511406552125936"><img src="https://pbs.twimg.com/amplify_video_thumb/2126454346863017984/img/teNEDKiovUpQWvkP.jpg" width="260" alt="基于 shadcn/ui 的网站分析面板"></a><br>
-<b><a href="https://x.com/efferdco/status/2126511406552125936">基于 shadcn/ui 的网站分析面板</a></b><br>
-<sub>⚡ 一句提示 · shadcn/ui</sub><br>
-<sub><i>“One prompt with Opus 5.6 A full web analytics dashboard on shadcn/ui 🔥”</i></sub><br>
-<sub><a href="https://x.com/efferdco">@efferdco</a> · 1,409 播放 · 24 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/efferdco/status/2126511406552125936">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126454346863017984/vid/avc1/1922x1080/YzhDMK8ojhkLDBxX.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/leopardracer-325629.md"><img src="../assets/covers/leopardracer-325629.webp" width="400" alt="不用 cookie 也认得你的网页"></a><br>
+<b><a href="../works/leopardracer-325629.md">不用 cookie 也认得你的网页</a></b><br>
+<sub>@⁠leopardracer · ▶ 4,269 · ♥ 35</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/exploraX_/status/2128415306511216814"><img src="https://pbs.twimg.com/amplify_video_thumb/2128414242013401088/img/seGxOgMuvAf24WS7.jpg" width="260" alt="机器人变形为汽车的玩具店网站"></a><br>
-<b><a href="https://x.com/exploraX_/status/2128415306511216814">机器人变形为汽车的玩具店网站</a></b><br>
-<sub><i>“Opus 5.6 (routing): Build me a website for Transformer Toy-store.”</i></sub><br>
-<sub><a href="https://x.com/exploraX_">@exploraX_</a> · 2,521 播放 · 22 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/exploraX_/status/2128415306511216814">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128414242013401088/vid/avc1/1920x1080/dIwQmGl8XE5ZBRwS.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/x1kafadzhy-698380.md"><img src="../assets/covers/x1kafadzhy-698380.webp" width="400" alt="无设计师：12 个技能做出的动态演示"></a><br>
+<b><a href="../works/x1kafadzhy-698380.md">无设计师：12 个技能做出的动态演示</a></b><br>
+<sub>@⁠X1Kafadzhy · ▶ 1,517 · ♥ 25</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/thegenioo/status/2125242395964907979"><img src="https://pbs.twimg.com/amplify_video_thumb/2125242230512447488/img/sTKPZHYKLZwNg8AO.jpg" width="260" alt="模型为自己做的网站"></a><br>
-<b><a href="https://x.com/thegenioo/status/2125242395964907979">模型为自己做的网站</a></b><br>
-<sub><i>“I asked Opus 5.6 to make a website about itself”</i></sub><br>
-<sub><a href="https://x.com/thegenioo">@thegenioo</a> · 1,135 播放 · 10 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/thegenioo/status/2125242395964907979">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125242230512447488/vid/avc1/3024x1898/WQ4B53L4D8S_fRbB.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/efferdco-125936.md"><img src="../assets/covers/efferdco-125936.webp" width="400" alt="一句提示做出的暗色数据分析面板"></a><br>
+<b><a href="../works/efferdco-125936.md">一句提示做出的暗色数据分析面板</a></b><br>
+<sub>@⁠efferdco · ▶ 1,409 · ♥ 24</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/explorax-216814.md"><img src="../assets/covers/explorax-216814.webp" width="400" alt="变形金刚玩具店网站：滚动就变形"></a><br>
+<b><a href="../works/explorax-216814.md">变形金刚玩具店网站：滚动就变形</a></b><br>
+<sub>@⁠exploraX_ · ▶ 2,521 · ♥ 22</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/thegenioo-907979.md"><img src="../assets/covers/thegenioo-907979.webp" width="400" alt="Claude 给自己写的个人主页"></a><br>
+<b><a href="../works/thegenioo-907979.md">Claude 给自己写的个人主页</a></b><br>
+<sub>@⁠thegenioo · ▶ 1,135 · ♥ 10</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/smartfoxdev-122304.md"><img src="../assets/covers/smartfoxdev-122304.webp" width="400" alt="水滴吉祥物 Metal 光照修复前后"></a><br>
+<b><a href="../works/smartfoxdev-122304.md">水滴吉祥物 Metal 光照修复前后</a></b><br>
+<sub>@⁠SmartFoxDev · ▶ 97 · ♥ 0</sub>
 </td>
 </tr>
 </table>

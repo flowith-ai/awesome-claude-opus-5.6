@@ -3,737 +3,619 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](unconfirmed.md)
 
-这些帖子里，作者只写了「Opus Next」「routed Opus」，或者说不准是 5.6 还是 6。它们很可能是同一个模型，但作者没写明 Opus 5.6，所以单独放在这里，**不计入**主列表的 667 件。
+这些帖子里，作者只写了「Opus Next」「routed Opus」，或者说不准是 5.6 还是 6。它们很可能是同一个模型，但作者没写明 Opus 5.6，所以单独放在这里，**不计入**主列表的 679 件。
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shneural/status/2125658847323017291"><img src="https://pbs.twimg.com/amplify_video_thumb/2125658434422865920/img/GAWHuJskxN-5encH.jpg" width="260" alt="仿 Anthropic 风格的假模型发布视频"></a><br>
-<b><a href="https://x.com/shneural/status/2125658847323017291">仿 Anthropic 风格的假模型发布视频</a></b><br>
-<sub>SVG</sub><br>
-<sub><i>“asked Opus Next (5.6/6) to make an Anthropic-style launch video for &quot;Claude Pelican 1&quot;, a fake model that…”</i></sub><br>
-<sub><a href="https://x.com/shneural">@shneural</a> · 71 万 播放 · 8,010 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/shneural/status/2125658847323017291">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125658434422865920/vid/avc1/1280x720/h3EH6p1RxGhTqMzM.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/shneural-017291.md"><img src="../assets/covers/shneural-017291.webp" width="400" alt="彩绘玻璃鹈鹕：假模型发布片"></a><br>
+<b><a href="../works/shneural-017291.md">彩绘玻璃鹈鹕：假模型发布片</a></b><br>
+<sub>@⁠shneural · ▶ 71万 · ♥ 8,010</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/synthwavedd/status/2132192899106251240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132192501595344896/img/tj3WCoDUyWissfcR.jpg" width="260" alt="历时一天制作的 8 分钟短片"></a><br>
-<b><a href="https://x.com/synthwavedd/status/2132192899106251240">历时一天制作的 8 分钟短片</a></b><br>
-<sub>ElevenLabs · Blender</sub><br>
-<sub><i>“If 6.3 Astra is 3D AGI, I don’t know what to call Opus-Next”</i></sub><br>
-<sub><a href="https://x.com/synthwavedd">@synthwavedd</a> · 10.6 万 播放 · 2,106 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/synthwavedd/status/2132192899106251240">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132192501595344896/vid/avc1/960x720/5TDIDZzLqdSWcHmV.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/sjparthi93/status/2129932613246996714"><img src="https://pbs.twimg.com/amplify_video_thumb/2129932562391035905/img/vFfmvCuTnACoBzF8.jpg" width="260" alt="3D 赛车场景同题对比"></a><br>
-<b><a href="https://x.com/sjparthi93/status/2129932613246996714">3D 赛车场景同题对比</a></b><br>
-<sub><i>“I asked chatgpt astra 6.2 and claude Opus 5.5 to create a 3d racing scene”</i></sub><br>
-<sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 13.9 万 播放 · 890 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/sjparthi93/status/2129932613246996714">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129932562391035905/vid/avc1/1440x1796/rfyZEXrgVdrFRAo2.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/synthwavedd-251240.md"><img src="../assets/covers/synthwavedd-251240.webp" width="400" alt="地下车库：一天做出的8分钟短片"></a><br>
+<b><a href="../works/synthwavedd-251240.md">地下车库：一天做出的8分钟短片</a></b><br>
+<sub>@⁠synthwavedd · ▶ 10.6万 · ♥ 2,106</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/jrpj2010/status/2126095508787884140"><img src="https://pbs.twimg.com/amplify_video_thumb/2126095288502988800/img/vf5DRozCmzuzRAZh.jpg" width="260" alt="AI 未来演示文稿的日文版"></a><br>
-<b><a href="https://x.com/jrpj2010/status/2126095508787884140">AI 未来演示文稿的日文版</a></b><br>
-<sub><i>“嘘だろ? Opus5.6(と噂されてる5.5-max)”</i></sub><br>
-<sub><a href="https://x.com/jrpj2010">@jrpj2010</a> · 40 万 播放 · 767 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/jrpj2010/status/2126095508787884140">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126095288502988800/vid/avc1/1920x1080/W2lK4U1dWOOYPIiK.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/jrpj2010-884140.md"><img src="../assets/covers/jrpj2010-884140.webp" width="400" alt="日文演示稿：下一版造出下一版"></a><br>
+<b><a href="../works/jrpj2010-884140.md">日文演示稿：下一版造出下一版</a></b><br>
+<sub>@⁠jrpj2010 · ▶ 40万 · ♥ 767</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/chetaslua/status/2125533613907382396"><img src="https://pbs.twimg.com/media/HX9pWa5bAAAA_aS.jpg" width="260" alt="纯代码龙珠动画，含歌曲"></a><br>
-<b><a href="https://x.com/chetaslua/status/2125533613907382396">纯代码龙珠动画，含歌曲</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“Dragon Ball by what I'm calling Opus Next”</i></sub><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · 11.9 万 播放 · 692 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/chetaslua/status/2125533613907382396">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125533382704762880/vid/avc1/1920x1080/43u6M-JkztVyqXBj.mp4">▶ MP4</a> · <a href="https://github.com/ChetasLua/go-satori">代码</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/devteamdrew/status/2125295449896550813"><img src="https://pbs.twimg.com/media/HX6QvDjakAEJB6W.jpg" width="260" alt="当天制作的一部影片"></a><br>
-<b><a href="https://x.com/devteamdrew/status/2125295449896550813">当天制作的一部影片</a></b><br>
-<sub><i>“Claude Opus 5.6 is going to be a video generation model”</i></sub><br>
-<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · 2.4 万 播放 · 582 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/devteamdrew/status/2125295449896550813">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125294742434959360/vid/avc1/1080x1080/XnqQmQxZs_ReyNl1.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/chetaslua-382396.md"><img src="../assets/covers/chetaslua-382396.webp" width="400" alt="龙珠少年捧光，歌曲画面全是代码"></a><br>
+<b><a href="../works/chetaslua-382396.md">龙珠少年捧光，歌曲画面全是代码</a></b><br>
+<sub>@⁠chetaslua · ▶ 11.9万 · ♥ 692</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/teortaxesTex/status/2129981384408076372"><img src="https://pbs.twimg.com/amplify_video_thumb/2129981213825744896/img/2jBS__nTUqk9YqP1.jpg" width="260" alt="黄金时代科幻风游戏概念片段"></a><br>
-<b><a href="https://x.com/teortaxesTex/status/2129981384408076372">黄金时代科幻风游戏概念片段</a></b><br>
-<sub><i>“Opus-Next is boasting of its little toy slice of my game concept inspired by golden age sci-fi. This is…”</i></sub><br>
-<sub><a href="https://x.com/teortaxesTex">@teortaxesTex</a> · 2.4 万 播放 · 521 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/teortaxesTex/status/2129981384408076372">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129981213825744896/vid/avc1/1920x1080/AT06dGBiAas0DPOM.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/devteamdrew-550813.md"><img src="../assets/covers/devteamdrew-550813.webp" width="400" alt="瞳孔里藏着一颗星球的巨眼"></a><br>
+<b><a href="../works/devteamdrew-550813.md">瞳孔里藏着一颗星球的巨眼</a></b><br>
+<sub>@⁠devteamdrew · ▶ 2.4万 · ♥ 582</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/DiegoGarey_jpg/status/2128417414308122937"><img src="https://pbs.twimg.com/amplify_video_thumb/2128417359450742785/img/oOUjhMeCaNi1sF_x.jpg" width="260" alt="更多 3D 测试"></a><br>
-<b><a href="https://x.com/DiegoGarey_jpg/status/2128417414308122937">更多 3D 测试</a></b><br>
-<sub><i>“More 3D testing on Opus Next”</i></sub><br>
-<sub><a href="https://x.com/DiegoGarey_jpg">@DiegoGarey_jpg</a> · 3.5 万 播放 · 452 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/DiegoGarey_jpg/status/2128417414308122937">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128417359450742785/vid/avc1/1440x1080/PdgtwHFA2xZMSpI3.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/gosrum/status/2125982268414136472"><img src="https://pbs.twimg.com/amplify_video_thumb/2125980938706505729/img/Nn-csazO9tIylgQT.jpg" width="260" alt="一款可在线玩的高难度游戏"></a><br>
-<b><a href="https://x.com/gosrum/status/2125982268414136472">一款可在线玩的高难度游戏</a></b><br>
-<sub><i>“Opus 5.6 と思しきモデルが作ったゲーム”</i></sub><br>
-<sub><a href="https://x.com/gosrum">@gosrum</a> · 15 万 播放 · 451 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/gosrum/status/2125982268414136472">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125980938706505729/vid/avc1/3740x1760/4cxZSVsHo38jBxQD.mp4">▶ MP4</a> · <a href="https://periapsis.robustonian.com/">在线体验</a></sub>
+<td width="50%" valign="top">
+<a href="../works/teortaxestex-076372.md"><img src="../assets/covers/teortaxestex-076372.webp" width="400" alt="铜色天空下钻探发光矿脉"></a><br>
+<b><a href="../works/teortaxestex-076372.md">铜色天空下钻探发光矿脉</a></b><br>
+<sub>@⁠teortaxesTex · ▶ 2.4万 · ♥ 521</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shneural/status/2125609960952242194"><img src="https://pbs.twimg.com/amplify_video_thumb/2125609542104858624/img/-0DxPvlk5yJVDngL.jpg" width="260" alt="简短提示生成的风格化展示片"></a><br>
-<b><a href="https://x.com/shneural/status/2125609960952242194">简短提示生成的风格化展示片</a></b><br>
-<sub><i>“oh my god. look what Anthropic's Opus Next (5.6/6) just made, this is insane”</i></sub><br>
-<sub><a href="https://x.com/shneural">@shneural</a> · 2.3 万 播放 · 436 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/shneural/status/2125609960952242194">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125609542104858624/vid/avc1/1280x720/N_Yl7IOH2E4WkNGf.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/diegogarey-jpg-122937.md"><img src="../assets/covers/diegogarey-jpg-122937.webp" width="400" alt="雪花屏开场的3D测试"></a><br>
+<b><a href="../works/diegogarey-jpg-122937.md">雪花屏开场的3D测试</a></b><br>
+<sub>@⁠DiegoGarey_jpg · ▶ 3.5万 · ♥ 452</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/legit_api/status/2128821872603111881"><img src="https://pbs.twimg.com/amplify_video_thumb/2128821577672171520/img/envkKPPSTvWAnVQb.jpg" width="260" alt="巨型天空海龟背上的体素宝塔"></a><br>
-<b><a href="https://x.com/legit_api/status/2128821872603111881">巨型天空海龟背上的体素宝塔</a></b><br>
-<sub><i>“Opus Next (dec 02) has great creative direction”</i></sub><br>
-<sub><a href="https://x.com/legit_api">@legit_api</a> · 4.8 万 播放 · 428 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/legit_api/status/2128821872603111881">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128821577672171520/vid/avc1/1920x1080/5QNNMo3V8nRHIoRe.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ailker/status/2128287911657247095"><img src="https://pbs.twimg.com/amplify_video_thumb/2128284596752007168/img/7j-4S7qVM3wk1tCU.jpg" width="260" alt="用 Blender 与 fal 制作的短片"></a><br>
-<b><a href="https://x.com/ailker/status/2128287911657247095">用 Blender 与 fal 制作的短片</a></b><br>
-<sub>Blender · MCP · fal</sub><br>
-<sub><i>“a film made with blender MCP + opus 5.5 (maybe opus next) + fal MCP”</i></sub><br>
-<sub><a href="https://x.com/ailker">@ailker</a> · 2,069 播放 · 401 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/ailker/status/2128287911657247095">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128284596752007168/vid/avc1/1280x720/dPfKaPUagLjT6wYO.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/gosrum-136472.md"><img src="../assets/covers/gosrum-136472.webp" width="400" alt="Periapsis：引力弹弓闯关"></a><br>
+<b><a href="../works/gosrum-136472.md">Periapsis：引力弹弓闯关</a></b><br>
+<sub>@⁠gosrum · ▶ 15万 · ♥ 451</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/maxt3chno/status/2130057795966038367"><img src="https://pbs.twimg.com/amplify_video_thumb/2130056187773100032/img/SiVoNdLvyIhavVym.jpg" width="260" alt="两张照片复刻的可玩绝命毒师场景"></a><br>
-<b><a href="https://x.com/maxt3chno/status/2130057795966038367">两张照片复刻的可玩绝命毒师场景</a></b><br>
-<sub>🧩 纯代码 · Three.js</sub><br>
-<sub><i>“I was skeptical about the Opus 5.6 routing rumors, BUT...”</i></sub><br>
-<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · 1.6 万 播放 · 347 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/maxt3chno/status/2130057795966038367">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130056187773100032/vid/avc1/1920x1080/t7Iq-ruXnFmNBBOA.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/shneural-242194.md"><img src="../assets/covers/shneural-242194.webp" width="400" alt="粉黄撞色的Claude展示片"></a><br>
+<b><a href="../works/shneural-242194.md">粉黄撞色的Claude展示片</a></b><br>
+<sub>@⁠shneural · ▶ 2.3万 · ♥ 436</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/SPAC89/status/2129984429963751838"><img src="https://pbs.twimg.com/amplify_video_thumb/2129983562212372480/img/nO8r01sALZRG12XS.jpg" width="260" alt="开发中游戏的写实画面"></a><br>
-<b><a href="https://x.com/SPAC89/status/2129984429963751838">开发中游戏的写实画面</a></b><br>
-<sub>Blender · Claude Code</sub><br>
-<sub><i>“🚨Sonnet 5.6 and Opus 5.6 (Next) in Ultracode mode really do feel unlimited! I've been using them all…”</i></sub><br>
-<sub><a href="https://x.com/SPAC89">@SPAC89</a> · 1.3 万 播放 · 292 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/SPAC89/status/2129984429963751838">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129983562212372480/vid/avc1/1920x1080/-DQRReAm6HXvVDeA.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/legit_api/status/2125596756737929535"><img src="https://pbs.twimg.com/media/HX-i-6OXkAABQ-p.jpg" width="260" alt="30 秒火柴人打斗动画"></a><br>
-<b><a href="https://x.com/legit_api/status/2125596756737929535">30 秒火柴人打斗动画</a></b><br>
-<sub><i>“Made by Opus-next”</i></sub><br>
-<sub><a href="https://x.com/legit_api">@legit_api</a> · 2.3 万 播放 · 264 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/legit_api/status/2125596756737929535">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125596601888473088/vid/avc1/1920x1080/ocsb-Gd6kBSME8DK.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/legit-api-111881.md"><img src="../assets/covers/legit-api-111881.webp" width="400" alt="巨龟背上的体素宝塔花园"></a><br>
+<b><a href="../works/legit-api-111881.md">巨龟背上的体素宝塔花园</a></b><br>
+<sub>@⁠legit_api · ▶ 4.8万 · ♥ 428</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ChrisGPT/status/2126074296279699733"><img src="https://pbs.twimg.com/amplify_video_thumb/2126073516554334208/img/SRQxtkbRlYaMHRN4.jpg" width="260" alt="Blender 输出测试"></a><br>
-<b><a href="https://x.com/ChrisGPT/status/2126074296279699733">Blender 输出测试</a></b><br>
-<sub>Blender</sub><br>
-<sub><i>“Opus 5.6 (next) / Sonnet (next) blender output test. The reason I think this could b…”</i></sub><br>
-<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · 2.2 万 播放 · 246 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/ChrisGPT/status/2126074296279699733">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126073516554334208/vid/avc1/1920x1080/OeZY7MzJCUTlaiSA.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/ailker-247095.md"><img src="../assets/covers/ailker-247095.webp" width="400" alt="“有人必须坠落”：河边少年"></a><br>
+<b><a href="../works/ailker-247095.md">“有人必须坠落”：河边少年</a></b><br>
+<sub>@⁠ailker · ▶ 2,069 · ♥ 401</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/gamemangaanime/status/2126053444452757556"><img src="https://pbs.twimg.com/amplify_video_thumb/2126052332521811968/img/iPL1E-rJdlq_9C1i.jpg" width="260" alt="带配乐音效的像素风游戏演示"></a><br>
-<b><a href="https://x.com/gamemangaanime/status/2126053444452757556">带配乐音效的像素风游戏演示</a></b><br>
-<sub>Claude Code · gpt-image-2.6</sub><br>
-<sub><i>“opus 5.6 で作ったゲームのデモ”</i></sub><br>
-<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 1.2 万 播放 · 185 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/gamemangaanime/status/2126053444452757556">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126052332521811968/vid/avc1/1280x1120/9sxoYbb1fcJzvnZg.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/maxt3chno/status/2125206569671397703"><img src="https://pbs.twimg.com/amplify_video_thumb/2125206011254296576/img/Z9ofyuLrRbUvDLoU.jpg" width="260" alt="Blender 3D 锤子相隔三天重跑"></a><br>
-<b><a href="https://x.com/maxt3chno/status/2125206569671397703">Blender 3D 锤子相隔三天重跑</a></b><br>
-<sub>Blender · MCP</sub><br>
-<sub><i>“If this is Opus 5.6, I want my Opus 5.5 back”</i></sub><br>
-<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · 4.4 万 播放 · 160 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/maxt3chno/status/2125206569671397703">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125206011254296576/vid/avc1/1568x1080/qRf-5tZ4usUe5-jx.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/maxt3chno-038367.md"><img src="../assets/covers/maxt3chno-038367.webp" width="400" alt="两张照片做出可玩的绝命毒师房车"></a><br>
+<b><a href="../works/maxt3chno-038367.md">两张照片做出可玩的绝命毒师房车</a></b><br>
+<sub>@⁠maxt3chno · ▶ 1.6万 · ♥ 347</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/legit_api/status/2125613576396104034"><img src="https://pbs.twimg.com/media/HX-yRYxXoAAfxS5.jpg" width="260" alt="2D 火柴人武术动画"></a><br>
-<b><a href="https://x.com/legit_api/status/2125613576396104034">2D 火柴人武术动画</a></b><br>
-<sub><i>“Made by Opus-next”</i></sub><br>
-<sub><a href="https://x.com/legit_api">@legit_api</a> · 3.2 万 播放 · 143 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/legit_api/status/2125613576396104034">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125613314390523904/vid/avc1/1920x1080/hnrIijOif3Pe7Zo_.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/spac89-751838.md"><img src="../assets/covers/spac89-751838.webp" width="400" alt="日落海上，快艇上开枪打无人机"></a><br>
+<b><a href="../works/spac89-751838.md">日落海上，快艇上开枪打无人机</a></b><br>
+<sub>@⁠SPAC89 · ▶ 1.3万 · ♥ 292</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2125766986344862095"><img src="https://pbs.twimg.com/amplify_video_thumb/2125766882103799808/img/Z32OPFNEpefRHVQB.jpg" width="260" alt="日本安宅船场景新旧版对比"></a><br>
-<b><a href="https://x.com/vib3coded/status/2125766986344862095">日本安宅船场景新旧版对比</a></b><br>
-<sub><i>“What if you’re already using Opus 5.6 and haven’t even noticed?”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 1.1 万 播放 · 128 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2125766986344862095">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125766882103799808/vid/avc1/1280x1572/Jg4_8aDQvy3BQsXU.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lemomo_ai/status/2125250592243155013"><img src="https://pbs.twimg.com/amplify_video_thumb/2125247132798242816/img/XovoCdPDFXuocPoT.jpg" width="260" alt="书法机器视频"></a><br>
-<b><a href="https://x.com/lemomo_ai/status/2125250592243155013">书法机器视频</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“Claude Opus 5.6 one-shot 灰度测试”</i></sub><br>
-<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 1.7 万 播放 · 126 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/lemomo_ai/status/2125250592243155013">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125247132798242816/vid/avc1/1280x720/a3RMLuOkzi8ZaCE2.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/legit-api-929535.md"><img src="../assets/covers/legit-api-929535.webp" width="400" alt="霓虹火柴人30秒对打"></a><br>
+<b><a href="../works/legit-api-929535.md">霓虹火柴人30秒对打</a></b><br>
+<sub>@⁠legit_api · ▶ 2.3万 · ♥ 264</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Mr_Salio/status/2125323512185536658"><img src="https://pbs.twimg.com/amplify_video_thumb/2125323455830589440/img/McOX5OOk804nIT7u.jpg" width="260" alt="纯代码制作的场景，含音效"></a><br>
-<b><a href="https://x.com/Mr_Salio/status/2125323512185536658">纯代码制作的场景，含音效</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“🚨 Opus-next model”</i></sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 4,030 播放 · 113 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/Mr_Salio/status/2125323512185536658">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125323455830589440/vid/avc1/1280x720/ccbQeQRQxCa3eSC5.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/chrisgpt-699733.md"><img src="../assets/covers/chrisgpt-699733.webp" width="400" alt="雾气湖面上的一轮满月"></a><br>
+<b><a href="../works/chrisgpt-699733.md">雾气湖面上的一轮满月</a></b><br>
+<sub>@⁠ChrisGPT · ▶ 2.2万 · ♥ 246</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/legit_api/status/2125582535971192895"><img src="https://pbs.twimg.com/amplify_video_thumb/2125582438499844096/img/WWwdCp85qXd4wjyI.jpg" width="260" alt="一分钟 SVG 版 GTA 6 恶搞动画"></a><br>
-<b><a href="https://x.com/legit_api/status/2125582535971192895">一分钟 SVG 版 GTA 6 恶搞动画</a></b><br>
-<sub>SVG</sub><br>
-<sub><i>“Made by opus-next”</i></sub><br>
-<sub><a href="https://x.com/legit_api">@legit_api</a> · 5,080 播放 · 111 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/legit_api/status/2125582535971192895">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125582438499844096/vid/avc1/1920x1080/MXz6_4y4FOU6H29w.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/teortaxesTex/status/2130097217319174288"><img src="https://pbs.twimg.com/amplify_video_thumb/2130096960237436929/img/4Y7rr05hcHI3q8N1.jpg" width="260" alt="受《最后流亡》启发的《两个世界》"></a><br>
-<b><a href="https://x.com/teortaxesTex/status/2130097217319174288">受《最后流亡》启发的《两个世界》</a></b><br>
-<sub><i>“Two Worlds. Another part of my soul, casually inferred by Opus-Next as an ablation study.”</i></sub><br>
-<sub><a href="https://x.com/teortaxesTex">@teortaxesTex</a> · 1.6 万 播放 · 108 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/teortaxesTex/status/2130097217319174288">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130096960237436929/vid/avc1/1920x1080/OsEfH1KG3hmQYJEZ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/gamemangaanime-757556.md"><img src="../assets/covers/gamemangaanime-757556.webp" width="400" alt="像素RPG：贤者和修女走林间小路"></a><br>
+<b><a href="../works/gamemangaanime-757556.md">像素RPG：贤者和修女走林间小路</a></b><br>
+<sub>@⁠gamemangaanime · ▶ 1.2万 · ♥ 185</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Haleeeemahh/status/2129920506887573634"><img src="https://pbs.twimg.com/amplify_video_thumb/2129918122568114176/img/ghI7y4MJrwyk3NdX.jpg" width="260" alt="新一轮路由测试的作品"></a><br>
-<b><a href="https://x.com/Haleeeemahh/status/2129920506887573634">新一轮路由测试的作品</a></b><br>
-<sub><i>“Opus 5.6 and Sonnet 5.6 are routing again (3rd time)”</i></sub><br>
-<sub><a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · 4,135 播放 · 107 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/Haleeeemahh/status/2129920506887573634">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129918122568114176/vid/avc1/3840x2160/0Cl-B4V8Mtt9Qdpf.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/maxt3chno-397703.md"><img src="../assets/covers/maxt3chno-397703.webp" width="400" alt="Blender尖刺战锤，相隔三天重做"></a><br>
+<b><a href="../works/maxt3chno-397703.md">Blender尖刺战锤，相隔三天重做</a></b><br>
+<sub>@⁠maxt3chno · ▶ 4.4万 · ♥ 160</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/DiegoGarey_jpg/status/2128316560083485119"><img src="https://pbs.twimg.com/amplify_video_thumb/2128316453631754241/img/wonWcLfWUFOxcANI.jpg" width="260" alt="动画项目的片头"></a><br>
-<b><a href="https://x.com/DiegoGarey_jpg/status/2128316560083485119">动画项目的片头</a></b><br>
-<sub><i>“Opus Next is a beast of a model. Sota in 2D and 3D animation. It did this intro for an animated project I’m…”</i></sub><br>
-<sub><a href="https://x.com/DiegoGarey_jpg">@DiegoGarey_jpg</a> · 6,087 播放 · 105 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/DiegoGarey_jpg/status/2128316560083485119">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128316453631754241/vid/avc1/960x540/HT1CdEbQmJsZKW8j.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/scottstts/status/2125996773999292544"><img src="https://pbs.twimg.com/amplify_video_thumb/2125995476797231104/img/VM1TXAzsxxBLv-21.jpg" width="260" alt="带烘焙光照的 Three.js 渲染"></a><br>
-<b><a href="https://x.com/scottstts/status/2125996773999292544">带烘焙光照的 Three.js 渲染</a></b><br>
-<sub>Three.js</sub><br>
-<sub><i>“I'm working on another @⁠threejs render and this turned out to be pretty awesome, entirely made with opus…”</i></sub><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · 2,939 播放 · 87 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/scottstts/status/2125996773999292544">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125995476797231104/vid/avc1/3442x2160/OjUhg0_DBraQwZW9.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/legit-api-104034.md"><img src="../assets/covers/legit-api-104034.webp" width="400" alt="道场里的火柴人功夫对决"></a><br>
+<b><a href="../works/legit-api-104034.md">道场里的火柴人功夫对决</a></b><br>
+<sub>@⁠legit_api · ▶ 3.2万 · ♥ 143</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Mr_Salio/status/2125960431483150377"><img src="https://pbs.twimg.com/amplify_video_thumb/2125960250347933696/img/Gt5wZFL38uRDE5TK.jpg" width="260" alt="纯代码同题新旧版对比"></a><br>
-<b><a href="https://x.com/Mr_Salio/status/2125960431483150377">纯代码同题新旧版对比</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“Opus-next Vs Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 6,710 播放 · 84 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/Mr_Salio/status/2125960431483150377">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125960250347933696/vid/avc1/1280x1088/qB-4kxHOj-hyBvJv.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-862095.md"><img src="../assets/covers/vib3coded-862095.webp" width="400" alt="海上浮城安宅船，水中映出鸟居"></a><br>
+<b><a href="../works/vib3coded-862095.md">海上浮城安宅船，水中映出鸟居</a></b><br>
+<sub>@⁠vib3coded · ▶ 1.1万 · ♥ 128</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/zahT3zuo/status/2127988198144127098"><img src="https://pbs.twimg.com/media/HYgh8tsaYAAR1VR.jpg" width="260" alt="以中国为主题的宣传片"></a><br>
-<b><a href="https://x.com/zahT3zuo/status/2127988198144127098">以中国为主题的宣传片</a></b><br>
-<sub><i>“😳太震撼了,让灰测到的Claude5.6参考之前Opus5.5和Fable5.2的发布片,为我做一支以中国为主题的片子,成片实在是出乎我的意料,A/的审美太对我的胃口了!”</i></sub><br>
-<sub><a href="https://x.com/zahT3zuo">@zahT3zuo</a> · 1.7 万 播放 · 79 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/zahT3zuo/status/2127988198144127098">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127988150899441664/vid/avc1/1920x1080/1NNLVzEIUUuCP9Gf.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xArvan/status/2126407893914398880"><img src="https://pbs.twimg.com/amplify_video_thumb/2126406084671754240/img/7ZOKda1HVB_stFFm.jpg" width="260" alt="疑似新模型的一次生成作品"></a><br>
-<b><a href="https://x.com/0xArvan/status/2126407893914398880">疑似新模型的一次生成作品</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“OPUS 5.6 IS LEAKING 👀”</i></sub><br>
-<sub><a href="https://x.com/0xArvan">@0xArvan</a> · 4,064 播放 · 70 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/0xArvan/status/2126407893914398880">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126406084671754240/vid/avc1/2560x1440/aLdc4DM81A1vItHu.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/lemomo-ai-155013.md"><img src="../assets/covers/lemomo-ai-155013.webp" width="400" alt="Claude自选题：黄铜书法机器"></a><br>
+<b><a href="../works/lemomo-ai-155013.md">Claude自选题：黄铜书法机器</a></b><br>
+<sub>@⁠lemomo_ai · ▶ 1.7万 · ♥ 126</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/omni1896837/status/2128558133530509611"><img src="https://pbs.twimg.com/amplify_video_thumb/2128558023379415040/img/Hwbite3ATT2yMfUO.jpg" width="260" alt="三行提示一次生成的作品"></a><br>
-<b><a href="https://x.com/omni1896837/status/2128558133530509611">三行提示一次生成的作品</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“Another one shot by opus next.”</i></sub><br>
-<sub><a href="https://x.com/omni1896837">@omni1896837</a> · 2,992 播放 · 59 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/omni1896837/status/2128558133530509611">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128558023379415040/vid/avc1/1920x1080/W3g3efl7QfI1JdDN.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/mr-salio-536658.md"><img src="../assets/covers/mr-salio-536658.webp" width="400" alt="白龙掠过雨中山峰，纯代码"></a><br>
+<b><a href="../works/mr-salio-536658.md">白龙掠过雨中山峰，纯代码</a></b><br>
+<sub>@⁠Mr_Salio · ▶ 4,030 · ♥ 113</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/maxt3chno/status/2129918807745654863"><img src="https://pbs.twimg.com/amplify_video_thumb/2129918192734601216/img/aWwKnz7jmXVx_30d.jpg" width="260" alt="Blender MCP 同一 3D 提示测试"></a><br>
-<b><a href="https://x.com/maxt3chno/status/2129918807745654863">Blender MCP 同一 3D 提示测试</a></b><br>
-<sub>Blender · MCP</sub><br>
-<sub><i>“Was I finally routed to Opus 5.6 too??”</i></sub><br>
-<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · 5,947 播放 · 53 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/maxt3chno/status/2129918807745654863">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129918192734601216/vid/avc1/1564x1080/n5mBtnZBbyheDxx6.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/gavinpurcell/status/2126007427355263324"><img src="https://pbs.twimg.com/amplify_video_thumb/2126006696619438080/img/Am8H79DvASNlmoQY.jpg" width="260" alt="穿越各代电子游戏的视频"></a><br>
-<b><a href="https://x.com/gavinpurcell/status/2126007427355263324">穿越各代电子游戏的视频</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“wanted to see if i was getting routed to opus 5.6 so i gave a big task to fig...”</i></sub><br>
-<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · 3,544 播放 · 49 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/gavinpurcell/status/2126007427355263324">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126006696619438080/vid/avc1/1920x1080/zIL0fPGb2Q6Bg2y9.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/legit-api-192895.md"><img src="../assets/covers/legit-api-192895.webp" width="400" alt="GTA 6恶搞：火烈鸟与粉色海湾"></a><br>
+<b><a href="../works/legit-api-192895.md">GTA 6恶搞：火烈鸟与粉色海湾</a></b><br>
+<sub>@⁠legit_api · ▶ 5,080 · ♥ 111</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/wholyv/status/2125631306168226045"><img src="https://pbs.twimg.com/amplify_video_thumb/2125630516569493504/img/B0VxeHDrJGmFBldu.jpg" width="260" alt="人类演化"></a><br>
-<b><a href="https://x.com/wholyv/status/2125631306168226045">人类演化</a></b><br>
-<sub><i>“evolution of humans built using Opus 5.6 (maybe).”</i></sub><br>
-<sub><a href="https://x.com/wholyv">@wholyv</a> · 4,033 播放 · 48 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/wholyv/status/2125631306168226045">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125630516569493504/vid/avc1/1920x1080/Sjg3b_0f6_58aGX9.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/teortaxestex-174288.md"><img src="../assets/covers/teortaxestex-174288.webp" width="400" alt="《两个世界》：青光水面上的黑色巨球"></a><br>
+<b><a href="../works/teortaxestex-174288.md">《两个世界》：青光水面上的黑色巨球</a></b><br>
+<sub>@⁠teortaxesTex · ▶ 1.6万 · ♥ 108</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/maxt3chno/status/2130398591084839152"><img src="https://pbs.twimg.com/amplify_video_thumb/2130398469470724096/img/0zOrK6NLV8uxkm-9.jpg" width="260" alt="两张照片复刻可玩疯狂麦克斯场景"></a><br>
-<b><a href="https://x.com/maxt3chno/status/2130398591084839152">两张照片复刻可玩疯狂麦克斯场景</a></b><br>
-<sub>Three.js</sub><br>
-<sub><i>“I don't know if this is routed Opus 5.6 or not, BUT”</i></sub><br>
-<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · 2,746 播放 · 48 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/maxt3chno/status/2130398591084839152">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130398469470724096/vid/avc1/1920x1080/sCcwEtEicVsXIULi.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ItsmeAjayKV/status/2129794595303428281"><img src="https://pbs.twimg.com/amplify_video_thumb/2129753684892348416/img/hYTG2bO6h4o7BrU2.jpg" width="260" alt="他人制作的一段生成视频"></a><br>
-<b><a href="https://x.com/ItsmeAjayKV/status/2129794595303428281">他人制作的一段生成视频</a></b><br>
-<sub><i>“This is generated by either Sonnet 5.6 or Opus 5.6 !”</i></sub><br>
-<sub><a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a> · 2,213 播放 · 44 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/ItsmeAjayKV/status/2129794595303428281">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129753684892348416/vid/avc1/1920x1080/cUTGzq8yw2Or8iXr.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/haleeeemahh-573634.md"><img src="../assets/covers/haleeeemahh-573634.webp" width="400" alt="红岩峡谷河道上的悬浮赛车"></a><br>
+<b><a href="../works/haleeeemahh-573634.md">红岩峡谷河道上的悬浮赛车</a></b><br>
+<sub>@⁠Haleeeemahh · ▶ 4,135 · ♥ 107</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/andreysuperior/status/2127878014646231128"><img src="https://pbs.twimg.com/amplify_video_thumb/2127877851307290624/img/8H_wEqftFiRa991T.jpg" width="260" alt="同图生成 3D 角色，四模型对比"></a><br>
-<b><a href="https://x.com/andreysuperior/status/2127878014646231128">同图生成 3D 角色，四模型对比</a></b><br>
-<sub><i>“opus 5.5 just destroyed grok/gpt/gemini at 3d character generation.”</i></sub><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 3,719 播放 · 43 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/andreysuperior/status/2127878014646231128">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127877851307290624/vid/avc1/1920x1080/N8XfnhcWbfSHHqos.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/diegogarey-jpg-485119.md"><img src="../assets/covers/diegogarey-jpg-485119.webp" width="400" alt="京都地图上的红线侦探墙"></a><br>
+<b><a href="../works/diegogarey-jpg-485119.md">京都地图上的红线侦探墙</a></b><br>
+<sub>@⁠DiegoGarey_jpg · ▶ 6,087 · ♥ 105</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/nemumusitocha/status/2125364684241191341"><img src="https://pbs.twimg.com/amplify_video_thumb/2125363877835943936/img/m62FUP0y74BjkoeM.jpg" width="260" alt="自我介绍、城堡测试与落地页测试"></a><br>
-<b><a href="https://x.com/nemumusitocha/status/2125364684241191341">自我介绍、城堡测试与落地页测试</a></b><br>
-<sub><i>“Opus5.6なのかなんなのかしとちゃには判別つかなかったなんだけど、一応自己紹介とお城ベンチと同プロンプトLPテストためしてみたん~”</i></sub><br>
-<sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · 2,775 播放 · 40 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/nemumusitocha/status/2125364684241191341">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125363877835943936/vid/avc1/1920x1080/1qw_dRZeqkiWA24L.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/SadAlbert10/status/2128504548952351056"><img src="https://pbs.twimg.com/amplify_video_thumb/2128496238408638464/img/A6ubh0L9WsORcJ_r.jpg" width="260" alt="Blender 从零建模的飞船与汽车"></a><br>
-<b><a href="https://x.com/SadAlbert10/status/2128504548952351056">Blender 从零建模的飞船与汽车</a></b><br>
-<sub>Blender</sub><br>
-<sub><i>“Made by Opus next(new), used Blender for the space craft and the car. Modeled from Scratch WITHOUT image or…”</i></sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1,681 播放 · 40 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/SadAlbert10/status/2128504548952351056">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128496238408638464/vid/avc1/1080x1920/kdkbKlRlpe2JC_M9.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/scottstts-292544.md"><img src="../assets/covers/scottstts-292544.webp" width="400" alt="长着蕨类的旧科幻走廊"></a><br>
+<b><a href="../works/scottstts-292544.md">长着蕨类的旧科幻走廊</a></b><br>
+<sub>@⁠scottstts · ▶ 2,939 · ♥ 87</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/hakmgpt/status/2127852896288923917"><img src="https://pbs.twimg.com/amplify_video_thumb/2127852692382851072/img/fFqtVVRchzM1Jaab.jpg" width="260" alt="体素宝塔"></a><br>
-<b><a href="https://x.com/hakmgpt/status/2127852896288923917">体素宝塔</a></b><br>
-<sub><i>“voxel pagoda built using Claude opus-next”</i></sub><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 1,491 播放 · 36 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/hakmgpt/status/2127852896288923917">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127852692382851072/vid/avc1/1940x2036/VW7IQnTQOdAMvUum.mp4">▶ MP4</a> · <a href="https://claude.ai/artifact/Kgup3UTsgoAREDFAqGt7R9#island-golden">在线体验</a></sub>
+<td width="50%" valign="top">
+<a href="../works/mr-salio-150377.md"><img src="../assets/covers/mr-salio-150377.webp" width="400" alt="新版对5.5：金环上的小白龙"></a><br>
+<b><a href="../works/mr-salio-150377.md">新版对5.5：金环上的小白龙</a></b><br>
+<sub>@⁠Mr_Salio · ▶ 6,710 · ♥ 84</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/RileyRalmuto/status/2127586819520999555"><img src="https://pbs.twimg.com/amplify_video_thumb/2127586347711922177/img/quz4wc6oP_GPZVS2.jpg" width="260" alt="灯塔短片《The Loom》预告，全代码"></a><br>
-<b><a href="https://x.com/RileyRalmuto/status/2127586819520999555">灯塔短片《The Loom》预告，全代码</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“this is magic. Opus 5.6(?) is writing and directing a second film called The Loom.”</i></sub><br>
-<sub><a href="https://x.com/RileyRalmuto">@RileyRalmuto</a> · 1,466 播放 · 34 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/RileyRalmuto/status/2127586819520999555">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127586347711922177/vid/avc1/960x402/lsRitNDh4fl7tgzd.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xmurasame/status/2128996705718743089"><img src="https://pbs.twimg.com/amplify_video_thumb/2128885819427495936/img/B_RqbjoH6OeWb0sK.jpg" width="260" alt="雷暴中的火箭发射，对比 Astra"></a><br>
-<b><a href="https://x.com/0xmurasame/status/2128996705718743089">雷暴中的火箭发射，对比 Astra</a></b><br>
-<sub><i>“This is f*cking insane. Opus-Next vs GPT-6.2 Astra:”</i></sub><br>
-<sub><a href="https://x.com/0xmurasame">@0xmurasame</a> · 2,392 播放 · 33 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/0xmurasame/status/2128996705718743089">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128885819427495936/vid/avc1/1080x1080/Y9wFvS4VB1v03WuH.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/zaht3zuo-127098.md"><img src="../assets/covers/zaht3zuo-127098.webp" width="400" alt="镜面梯田上的独行人：中国"></a><br>
+<b><a href="../works/zaht3zuo-127098.md">镜面梯田上的独行人：中国</a></b><br>
+<sub>@⁠zahT3zuo · ▶ 1.7万 · ♥ 79</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Ainthropos/status/2127159028333854824"><img src="https://pbs.twimg.com/amplify_video_thumb/2127158795612651520/img/NRqhf7hIHz-MSd25.jpg" width="260" alt="游戏《Nacre》第一章，单个 HTML 文件"></a><br>
-<b><a href="https://x.com/Ainthropos/status/2127159028333854824">游戏《Nacre》第一章，单个 HTML 文件</a></b><br>
-<sub>WebGL2 · HTML · Magnific MCP</sub><br>
-<sub><i>“Opus 5.5 (apparently 5.6 checkpoint) built its own WebGl2 engine.”</i></sub><br>
-<sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · 1.4 万 播放 · 31 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/Ainthropos/status/2127159028333854824">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127158795612651520/vid/avc1/1920x1080/JiGvbWgNAdkw7NvO.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/0xarvan-398880.md"><img src="../assets/covers/0xarvan-398880.webp" width="400" alt="云海之上的橙色滑翔伞"></a><br>
+<b><a href="../works/0xarvan-398880.md">云海之上的橙色滑翔伞</a></b><br>
+<sub>@⁠0xArvan · ▶ 4,064 · ♥ 70</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/DiegoGarey_jpg/status/2128630909326790774"><img src="https://pbs.twimg.com/amplify_video_thumb/2128630802191691776/img/hu_vssLiIxphDymz.jpg" width="260" alt="由模型剪辑的一段视频"></a><br>
-<b><a href="https://x.com/DiegoGarey_jpg/status/2128630909326790774">由模型剪辑的一段视频</a></b><br>
-<sub><i>“Here it is! Edited by Opus Next. Hope you enjoy it!”</i></sub><br>
-<sub><a href="https://x.com/DiegoGarey_jpg">@DiegoGarey_jpg</a> · 1,818 播放 · 30 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/DiegoGarey_jpg/status/2128630909326790774">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128630802191691776/vid/avc1/1080x1920/lNBrd0RVvTbSvg6n.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2130425115158655402"><img src="https://pbs.twimg.com/amplify_video_thumb/2130424488390950912/img/Pz-iwyLCiP5xxI70.jpg" width="260" alt="五章剧情赛车网页游戏，对比 Astra"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2130425115158655402">五章剧情赛车网页游戏，对比 Astra</a></b><br>
-<sub>HTML</sub><br>
-<sub><i>“Is GPT-6.3 Astra really worth $4 more than Claude 5.6?”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,515 播放 · 29 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2130425115158655402">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130424488390950912/vid/avc1/1920x2160/ltUDhZm6kbc1BBSF.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/omni1896837-509611.md"><img src="../assets/covers/omni1896837-509611.webp" width="400" alt="三行提示：深夜修理匠的工作台"></a><br>
+<b><a href="../works/omni1896837-509611.md">三行提示：深夜修理匠的工作台</a></b><br>
+<sub>@⁠omni1896837 · ▶ 2,992 · ♥ 59</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2125895306352955562"><img src="https://pbs.twimg.com/amplify_video_thumb/2125895088505077760/img/BojEFrx-Lrz9v_J6.jpg" width="260" alt="Three.js 风暴中的西班牙大帆船"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2125895306352955562">Three.js 风暴中的西班牙大帆船</a></b><br>
-<sub>Qoder · Three.js</sub><br>
-<sub><i>“All built in Three.js. Seriously, who’s behind this model? Maybe it’s Opus 5.6 haha 👀”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,283 播放 · 29 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2125895306352955562">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125895088505077760/vid/avc1/1920x1150/5zc2QJ6Lk_0Ib6Fd.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/maxt3chno-654863.md"><img src="../assets/covers/maxt3chno-654863.webp" width="400" alt="Opus对Gemini：荆棘水晶心"></a><br>
+<b><a href="../works/maxt3chno-654863.md">Opus对Gemini：荆棘水晶心</a></b><br>
+<sub>@⁠maxt3chno · ▶ 5,947 · ♥ 53</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/LynnAlice75401/status/2128056539261096262"><img src="https://pbs.twimg.com/media/HYhgEtSbkAAXmqn.jpg" width="260" alt="参考 Fable 宣传片生成的宣传片"></a><br>
-<b><a href="https://x.com/LynnAlice75401/status/2128056539261096262">参考 Fable 宣传片生成的宣传片</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“疑似被灰度到了opus5.6,我让他参考fable5.2的宣传片,一口气生成了一个宣传片,效果还不错”</i></sub><br>
-<sub><a href="https://x.com/LynnAlice75401">@LynnAlice75401</a> · 1.2 万 播放 · 28 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/LynnAlice75401/status/2128056539261096262">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128056352904036352/vid/avc1/1280x720/dKLG2pGv9jkB9XCS.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xClodex/status/2128569235160908117"><img src="https://pbs.twimg.com/amplify_video_thumb/2128565839154548736/img/Ay1ttHgxOfECmojj.jpg" width="260" alt="Three.js 雨夜街道，对比 Sonnet"></a><br>
-<b><a href="https://x.com/0xClodex/status/2128569235160908117">Three.js 雨夜街道，对比 Sonnet</a></b><br>
-<sub>🧩 纯代码 · ⚡ 一句提示 · Three.js</sub><br>
-<sub><i>“holy sh*t... i think i got routed to Opus-Next(5.6)”</i></sub><br>
-<sub><a href="https://x.com/0xClodex">@0xClodex</a> · 2,820 播放 · 26 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/0xClodex/status/2128569235160908117">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128565839154548736/vid/avc1/1080x1350/kc-YuTY8Q9uQF_AG.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/gavinpurcell-263324.md"><img src="../assets/covers/gavinpurcell-263324.webp" width="400" alt="方块小人穿越历代电子游戏"></a><br>
+<b><a href="../works/gavinpurcell-263324.md">方块小人穿越历代电子游戏</a></b><br>
+<sub>@⁠gavinpurcell · ▶ 3,544 · ♥ 49</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/gamemangaanime/status/2126047670154482091"><img src="https://pbs.twimg.com/amplify_video_thumb/2126047020108718080/img/C-WGsG3O6WH1fqC4.jpg" width="260" alt="自带作曲与音效的游戏演示"></a><br>
-<b><a href="https://x.com/gamemangaanime/status/2126047670154482091">自带作曲与音效的游戏演示</a></b><br>
-<sub>Claude Code</sub><br>
-<sub><i>“opus 5.6 (多分)が13分で作ったゲーム”</i></sub><br>
-<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 1.4 万 播放 · 23 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/gamemangaanime/status/2126047670154482091">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126047020108718080/vid/avc1/1280x1120/abtGy-BSROUJ1FQM.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/wholyv-226045.md"><img src="../assets/covers/wholyv-226045.webp" width="400" alt="人类演化：从丛林里的猿开始"></a><br>
+<b><a href="../works/wholyv-226045.md">人类演化：从丛林里的猿开始</a></b><br>
+<sub>@⁠wholyv · ▶ 4,033 · ♥ 48</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/GaoYipeng/status/2126160816378626533"><img src="https://pbs.twimg.com/amplify_video_thumb/2126159143228854272/img/_na0wuq02T2024Kz.jpg" width="260" alt="模型不明的代码作品"></a><br>
-<b><a href="https://x.com/GaoYipeng/status/2126160816378626533">模型不明的代码作品</a></b><br>
-<sub><i>“Is it made by Opus 5.6 or Gemini 4 Neon via code? 🤔”</i></sub><br>
-<sub><a href="https://x.com/GaoYipeng">@GaoYipeng</a> · 6,384 播放 · 21 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/GaoYipeng/status/2126160816378626533">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126159143228854272/vid/avc1/1920x1080/lrM5ttmWANAWDItD.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/sai0xgen/status/2126602409598398887"><img src="https://pbs.twimg.com/amplify_video_thumb/2126600223674011648/img/PdiFbE7nXdQnAZlY.jpg" width="260" alt="疑似灰测的输出"></a><br>
-<b><a href="https://x.com/sai0xgen/status/2126602409598398887">疑似灰测的输出</a></b><br>
-<sub><i>“did i get routed to Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/sai0xgen">@sai0xgen</a> · 1,549 播放 · 20 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/sai0xgen/status/2126602409598398887">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126600223674011648/vid/avc1/1920x1080/i6h6jdNqAz44xGJ8.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/maxt3chno-839152.md"><img src="../assets/covers/maxt3chno-839152.webp" width="400" alt="能开的锈蚀疯狂麦克斯战车"></a><br>
+<b><a href="../works/maxt3chno-839152.md">能开的锈蚀疯狂麦克斯战车</a></b><br>
+<sub>@⁠maxt3chno · ▶ 2,746 · ♥ 48</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2125328845502832860"><img src="https://pbs.twimg.com/amplify_video_thumb/2125326752213856256/img/1E5sC_5XAMlUCa-H.jpg" width="260" alt="日落加油站，对比 5.5"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2125328845502832860">日落加油站，对比 5.5</a></b><br>
-<sub><i>“If this is Opus 5.6, Anthropic is about to f*cking end everyone.”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 8,310 播放 · 19 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2125328845502832860">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125326752213856256/vid/avc1/1080x1920/vdvLnJCbjhhSyB2h.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/itsmeajaykv-428281.md"><img src="../assets/covers/itsmeajaykv-428281.webp" width="400" alt="掌心玻璃球里的旋涡星系"></a><br>
+<b><a href="../works/itsmeajaykv-428281.md">掌心玻璃球里的旋涡星系</a></b><br>
+<sub>@⁠ItsmeAjayKV · ▶ 2,213 · ♥ 44</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/RileyRalmuto/status/2126372464515056108"><img src="https://pbs.twimg.com/amplify_video_thumb/2126371873780867072/img/WE5ONr3zNzxdqpJ2.jpg" width="260" alt="全代码电影的片段合集"></a><br>
-<b><a href="https://x.com/RileyRalmuto/status/2126372464515056108">全代码电影的片段合集</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“holy sh*t well at least Opus 5.5 (or perhaps Opus 5.6?) made an *unbelievable* amount of progress over night…”</i></sub><br>
-<sub><a href="https://x.com/RileyRalmuto">@RileyRalmuto</a> · 1,591 播放 · 19 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/RileyRalmuto/status/2126372464515056108">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126371873780867072/vid/avc1/1478x884/kWXVXSj1l6mUIHsb.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/DanielZambrini/status/2125596086299513007"><img src="https://pbs.twimg.com/amplify_video_thumb/2125594149512507392/img/AWNUpK7jEqsYBJq6.jpg" width="260" alt="火柴人旋转纵深测试，新旧对比"></a><br>
-<b><a href="https://x.com/DanielZambrini/status/2125596086299513007">火柴人旋转纵深测试，新旧对比</a></b><br>
-<sub><i>“Opus 5.6 Vs Opus 5.5?”</i></sub><br>
-<sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · 3,175 播放 · 17 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/DanielZambrini/status/2125596086299513007">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125594149512507392/vid/avc1/1152x1296/ID2tT-1DJjpdUDlC.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-231128.md"><img src="../assets/covers/andreysuperior-231128.webp" width="400" alt="四个模型同题做 3D 角色"></a><br>
+<b><a href="../works/andreysuperior-231128.md">四个模型同题做 3D 角色</a></b><br>
+<sub>@⁠andreysuperior · ▶ 3,719 · ♥ 43</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/aapakari/status/2125492384637051045"><img src="https://pbs.twimg.com/amplify_video_thumb/2125492217489862656/img/dj1zN-I75Ji-SObj.jpg" width="260" alt="A/B 测试中的 SVG 鹈鹕"></a><br>
-<b><a href="https://x.com/aapakari/status/2125492384637051045">A/B 测试中的 SVG 鹈鹕</a></b><br>
-<sub>SVG · Claude Code</sub><br>
-<sub><i>“Testers say Anthropic is A/B testing an unannounced model, likely Claude Opus 5.6, inside Claude Code and…”</i></sub><br>
-<sub><a href="https://x.com/aapakari">@aapakari</a> · 788 播放 · 16 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/aapakari/status/2125492384637051045">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125492217489862656/vid/avc1/1280x720/sgfOm_8SyRqcbG2Y.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/nemumusitocha-191341.md"><img src="../assets/covers/nemumusitocha-191341.webp" width="400" alt="樱花环绕的白色日式城堡"></a><br>
+<b><a href="../works/nemumusitocha-191341.md">樱花环绕的白色日式城堡</a></b><br>
+<sub>@⁠nemumusitocha · ▶ 2,775 · ♥ 40</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/sohmehta/status/2126030413806366797"><img src="https://pbs.twimg.com/amplify_video_thumb/2126030275721482240/img/EJYlCbE_FbzZWFp5.jpg" width="260" alt="虚构模型 Claude Pelican 发布片"></a><br>
-<b><a href="https://x.com/sohmehta/status/2126030413806366797">虚构模型 Claude Pelican 发布片</a></b><br>
-<sub><i>“i gave Claude Opus Next a few of Anthropic's actual launch videos as references and asked it to create a…”</i></sub><br>
-<sub><a href="https://x.com/sohmehta">@sohmehta</a> · 1,319 播放 · 14 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/sohmehta/status/2126030413806366797">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126030275721482240/vid/avc1/1138x640/d4OXnmZeZWfJCm-w.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/wholyv/status/2126024240046760322"><img src="https://pbs.twimg.com/amplify_video_thumb/2126016022725763072/img/-gZ8_jqdXo_d2RPU.jpg" width="260" alt="用编舞重现经典表情包"></a><br>
-<b><a href="https://x.com/wholyv/status/2126024240046760322">用编舞重现经典表情包</a></b><br>
-<sub><i>“recreated all the famous memes using Opus 5.6 (possibly).”</i></sub><br>
-<sub><a href="https://x.com/wholyv">@wholyv</a> · 1,296 播放 · 14 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/wholyv/status/2126024240046760322">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126016022725763072/vid/avc1/1920x1080/0l3idaFVJv6mnvA5.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/sadalbert10-351056.md"><img src="../assets/covers/sadalbert10-351056.webp" width="400" alt="雨夜霓虹街，Blender从零建模"></a><br>
+<b><a href="../works/sadalbert10-351056.md">雨夜霓虹街，Blender从零建模</a></b><br>
+<sub>@⁠SadAlbert10 · ▶ 1,681 · ♥ 40</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/alexandrebobeda/status/2130709260304613645"><img src="https://pbs.twimg.com/amplify_video_thumb/2130709040657313792/img/JSuIRa4ce2sew6dW.jpg" width="260" alt="《Dark Deco》装饰艺术城市夜驾"></a><br>
-<b><a href="https://x.com/alexandrebobeda/status/2130709260304613645">《Dark Deco》装饰艺术城市夜驾</a></b><br>
-<sub>Three.js · WebGL</sub><br>
-<sub><i>“Built with Three.js, custom WebGL shaders and Claude Opus 5.5 (5.6?). Driving sim. Pre-alpha cinematic…”</i></sub><br>
-<sub><a href="https://x.com/alexandrebobeda">@alexandrebobeda</a> · 640 播放 · 13 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/alexandrebobeda/status/2130709260304613645">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130709040657313792/vid/avc1/1280x720/owx9vkVvzC2UPMeD.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/hakmgpt-923917.md"><img src="../assets/covers/hakmgpt-923917.webp" width="400" alt="鸟居红桥的体素宝塔浮岛"></a><br>
+<b><a href="../works/hakmgpt-923917.md">鸟居红桥的体素宝塔浮岛</a></b><br>
+<sub>@⁠hakmgpt · ▶ 1,491 · ♥ 36</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/afguWKXi8oxKR7h/status/2125826832155246609"><img src="https://pbs.twimg.com/amplify_video_thumb/2125825524278935552/img/aP_nIiPyIOcTJXBp.jpg" width="260" alt="卡点精准的视频"></a><br>
-<b><a href="https://x.com/afguWKXi8oxKR7h/status/2125826832155246609">卡点精准的视频</a></b><br>
-<sub><i>“おそらくopus5.6と思しきモデルに『本気の動画を出せ!』で出てきたのがこれ。”</i></sub><br>
-<sub><a href="https://x.com/afguWKXi8oxKR7h">@afguWKXi8oxKR7h</a> · 1,104 播放 · 12 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/afguWKXi8oxKR7h/status/2125826832155246609">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125825524278935552/vid/avc1/1080x1920/ajg6WxBXgg3tI30B.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/qingzhoucloud/status/2125531218611675568"><img src="https://pbs.twimg.com/amplify_video_thumb/2125530000422277120/img/yQ8G2gxSi16WWPOB.jpg" width="260" alt="黑洞渲染与 30 秒自动运镜"></a><br>
-<b><a href="https://x.com/qingzhoucloud/status/2125531218611675568">黑洞渲染与 30 秒自动运镜</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“Opus 5.6(?) 黑洞实测!”</i></sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 618 播放 · 12 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/qingzhoucloud/status/2125531218611675568">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125530000422277120/vid/avc1/2016x1438/ytZDq9bKU44cur_S.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rileyralmuto-999555.md"><img src="../assets/covers/rileyralmuto-999555.webp" width="400" alt="蓝雾里的灯塔：The Loom"></a><br>
+<b><a href="../works/rileyralmuto-999555.md">蓝雾里的灯塔：The Loom</a></b><br>
+<sub>@⁠RileyRalmuto · ▶ 1,466 · ♥ 34</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/SadAlbert10/status/2128527180128800911"><img src="https://pbs.twimg.com/amplify_video_thumb/2128516447458697216/img/IZcGcCTjaQ-sJxES.jpg" width="260" alt="两个检查点的延时对比"></a><br>
-<b><a href="https://x.com/SadAlbert10/status/2128527180128800911">两个检查点的延时对比</a></b><br>
-<sub><i>“Opus next newest checkpoint on the left VS OPUS next older checkpoint on the right”</i></sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1,434 播放 · 11 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/SadAlbert10/status/2128527180128800911">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128516447458697216/vid/avc1/1920x1080/6Yz2q3cV0Y74O53G.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/0xmurasame-743089.md"><img src="../assets/covers/0xmurasame-743089.webp" width="400" alt="Opus对Astra：雷雨夜火箭发射"></a><br>
+<b><a href="../works/0xmurasame-743089.md">Opus对Astra：雷雨夜火箭发射</a></b><br>
+<sub>@⁠0xmurasame · ▶ 2,392 · ♥ 33</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/maindrovex/status/2128092595905863701"><img src="https://pbs.twimg.com/amplify_video_thumb/2128092565459136512/img/y71W903q0cjk0mEW.jpg" width="260" alt="24 秒中国主题无缝转场短片"></a><br>
-<b><a href="https://x.com/maindrovex/status/2128092595905863701">24 秒中国主题无缝转场短片</a></b><br>
-<sub><i>“I asked Claude 5.6 for a 24-second Chinese-themed short film.”</i></sub><br>
-<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 1,340 播放 · 11 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/maindrovex/status/2128092595905863701">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128092565459136512/vid/avc1/1920x1080/35eY9s21jCT723V3.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/OmedVibeCodes/status/2126062114217296312"><img src="https://pbs.twimg.com/amplify_video_thumb/2126061872944209920/img/LZVefi3IJI02IP7m.jpg" width="260" alt="灰测模型的一个作品"></a><br>
-<b><a href="https://x.com/OmedVibeCodes/status/2126062114217296312">灰测模型的一个作品</a></b><br>
-<sub><i>“Opus 5.6 or Sonnet 5.6 is actually AGI”</i></sub><br>
-<sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · 810 播放 · 11 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/OmedVibeCodes/status/2126062114217296312">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126061872944209920/vid/avc1/1920x1080/9KngFDm3iRunmyfW.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/ainthropos-854824.md"><img src="../assets/covers/ainthropos-854824.webp" width="400" alt="《Nacre》：单文件游戏的彩窗殿堂"></a><br>
+<b><a href="../works/ainthropos-854824.md">《Nacre》：单文件游戏的彩窗殿堂</a></b><br>
+<sub>@⁠Ainthropos · ▶ 1.4万 · ♥ 31</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/gamemangaanime/status/2126041144706617559"><img src="https://pbs.twimg.com/amplify_video_thumb/2126040955220635648/img/lRsmFilYblpD-SEF.jpg" width="260" alt="8 分钟做出的游戏演示"></a><br>
-<b><a href="https://x.com/gamemangaanime/status/2126041144706617559">8 分钟做出的游戏演示</a></b><br>
-<sub><i>“opus 5.6 と思しきモデルが8分で作って来たゲーム(操作不能のデモ)”</i></sub><br>
-<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 5,708 播放 · 10 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/gamemangaanime/status/2126041144706617559">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126040955220635648/vid/avc1/1056x972/n9-qigLcZ3u8Ujj8.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/diegogarey-jpg-790774.md"><img src="../assets/covers/diegogarey-jpg-790774.webp" width="400" alt="提线木偶投下怪兽的影子"></a><br>
+<b><a href="../works/diegogarey-jpg-790774.md">提线木偶投下怪兽的影子</a></b><br>
+<sub>@⁠DiegoGarey_jpg · ▶ 1,818 · ♥ 30</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2125590817356288372"><img src="https://pbs.twimg.com/amplify_video_thumb/2125590299489742848/img/tVWvfpQcHr62fHr7.jpg" width="260" alt="第一人称温馨草地世界，对比 5.5"></a><br>
-<b><a href="https://x.com/notjazii/status/2125590817356288372">第一人称温馨草地世界，对比 5.5</a></b><br>
-<sub><i>“here's opus 5.5 comparison with same prompt and same reasoning”</i></sub><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · 1,625 播放 · 10 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/notjazii/status/2125590817356288372">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125590299489742848/vid/avc1/3840x2160/JuEWqG6Y0aCNfh9V.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Motion_Viz/status/2125372025149731101"><img src="https://pbs.twimg.com/amplify_video_thumb/2125371532046450689/img/ijXEJ0AUbz4QytyU.jpg" width="260" alt="1200 DPI 扫描仪效果视频"></a><br>
-<b><a href="https://x.com/Motion_Viz/status/2125372025149731101">1200 DPI 扫描仪效果视频</a></b><br>
-<sub>Python</sub><br>
-<sub><i>“Opus 5.6 is actually good”</i></sub><br>
-<sub><a href="https://x.com/Motion_Viz">@Motion_Viz</a> · 1,162 播放 · 10 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/Motion_Viz/status/2125372025149731101">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125371532046450689/vid/avc1/1920x1080/9RRAB78jGffPrTJW.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-655402.md"><img src="../assets/covers/shmopixbzn-655402.webp" width="400" alt="Astra对Claude：黄昏老赛车"></a><br>
+<b><a href="../works/shmopixbzn-655402.md">Astra对Claude：黄昏老赛车</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 5,515 · ♥ 29</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/SadAlbert10/status/2126922120441799107"><img src="https://pbs.twimg.com/amplify_video_thumb/2126916312450691072/img/vIcJ9GstJiwyUzhb.jpg" width="260" alt="纯代码构建的汽车模型与蓝图"></a><br>
-<b><a href="https://x.com/SadAlbert10/status/2126922120441799107">纯代码构建的汽车模型与蓝图</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“I GOT routed to Sonnet/Opus 5.6 (next) AGAIN🚨 and it made a CAR MODEL I PROMPTED IT TO NOT use Blender and…”</i></sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1,136 播放 · 8 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/SadAlbert10/status/2126922120441799107">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126916312450691072/vid/avc1/1542x886/yM6jmCH1yvIp7f3M.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-955562.md"><img src="../assets/covers/n1njacodex-955562.webp" width="400" alt="风暴海面上颠簸的西班牙大帆船"></a><br>
+<b><a href="../works/n1njacodex-955562.md">风暴海面上颠簸的西班牙大帆船</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2,283 · ♥ 29</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/DiegoGarey_jpg/status/2128410421875126395"><img src="https://pbs.twimg.com/amplify_video_thumb/2128410360499580928/img/xErkDRkMpbSUS4Tq.jpg" width="260" alt="一段动画"></a><br>
-<b><a href="https://x.com/DiegoGarey_jpg/status/2128410421875126395">一段动画</a></b><br>
-<sub><i>“Other Opus Next animation”</i></sub><br>
-<sub><a href="https://x.com/DiegoGarey_jpg">@DiegoGarey_jpg</a> · 501 播放 · 8 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/DiegoGarey_jpg/status/2128410421875126395">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128410360499580928/vid/avc1/3840x2160/EX53VL20NlKv_anc.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/qingzhoucloud/status/2125488639601967233"><img src="https://pbs.twimg.com/amplify_video_thumb/2125486929542344705/img/ghADcRYIma7s81nQ.jpg" width="260" alt="孔雀骑车动画"></a><br>
-<b><a href="https://x.com/qingzhoucloud/status/2125488639601967233">孔雀骑车动画</a></b><br>
-<sub><i>“opus5.6的第一个测试,生成一个孔雀骑车动画。”</i></sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 335 播放 · 7 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/qingzhoucloud/status/2125488639601967233">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125486929542344705/vid/avc1/1210x924/OvKHV72C5U9tq2HM.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/lynnalice75401-096262.md"><img src="../assets/covers/lynnalice75401-096262.webp" width="400" alt="非官方概念片：金色山坡上的旅人"></a><br>
+<b><a href="../works/lynnalice75401-096262.md">非官方概念片：金色山坡上的旅人</a></b><br>
+<sub>@⁠LynnAlice75401 · ▶ 1.2万 · ♥ 28</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ToneSkit/status/2128350205649011030"><img src="https://pbs.twimg.com/amplify_video_thumb/2128349857895038976/img/qiTZAgYp2y3F1ea7.jpg" width="260" alt="火柴人对决：西斯大战绝地"></a><br>
-<b><a href="https://x.com/ToneSkit/status/2128350205649011030">火柴人对决：西斯大战绝地</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“This animation was fully generated by Opus-Next.”</i></sub><br>
-<sub><a href="https://x.com/ToneSkit">@ToneSkit</a> · 303 播放 · 7 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/ToneSkit/status/2128350205649011030">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128349857895038976/vid/avc1/1920x1080/JOncadEWYJYDWDlO.mp4">▶ MP4</a> · <a href="https://claude.ai/code/cshk_01PDb2rAuvt9Lbxci7qRJCRBPu3MFq7CLt9YhsKCVRRaS3">在线体验</a></sub>
+<td width="50%" valign="top">
+<a href="../works/0xclodex-908117.md"><img src="../assets/covers/0xclodex-908117.webp" width="400" alt="Sonnet对Opus：雨夜高架车灯"></a><br>
+<b><a href="../works/0xclodex-908117.md">Sonnet对Opus：雨夜高架车灯</a></b><br>
+<sub>@⁠0xClodex · ▶ 2,820 · ♥ 26</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Godpapa_tech/status/2127061869869564361"><img src="https://pbs.twimg.com/amplify_video_thumb/2127060318115479552/img/KXWUJ7q7iAH1AJcF.jpg" width="260" alt="根据图片生成的 3D 模型"></a><br>
-<b><a href="https://x.com/Godpapa_tech/status/2127061869869564361">根据图片生成的 3D 模型</a></b><br>
-<sub><i>“Opus5.6()きたっぽい”</i></sub><br>
-<sub><a href="https://x.com/Godpapa_tech">@Godpapa_tech</a> · 337 播放 · 6 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/Godpapa_tech/status/2127061869869564361">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127060318115479552/vid/avc1/1280x720/wu6LhOUmcJ8MVuWD.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/qingzhoucloud/status/2125546638815236244"><img src="https://pbs.twimg.com/amplify_video_thumb/2125545642395320321/img/oPgE3CnkB3cEh7Fu.jpg" width="260" alt="长颈鹿骑车"></a><br>
-<b><a href="https://x.com/qingzhoucloud/status/2125546638815236244">长颈鹿骑车</a></b><br>
-<sub><i>“Opus 5.6(?)生成的长颈鹿骑车...”</i></sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 598 播放 · 5 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/qingzhoucloud/status/2125546638815236244">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125545642395320321/vid/avc1/1694x1012/QFt7FtpoYwwm0n0Z.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/gamemangaanime-482091.md"><img src="../assets/covers/gamemangaanime-482091.webp" width="400" alt="像素RPG：勇者和僧侣闯熔岩洞"></a><br>
+<b><a href="../works/gamemangaanime-482091.md">像素RPG：勇者和僧侣闯熔岩洞</a></b><br>
+<sub>@⁠gamemangaanime · ▶ 1.4万 · ♥ 23</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/zhouuohzz/status/2128414080985628869"><img src="https://pbs.twimg.com/amplify_video_thumb/2128403540037238784/img/VJ_9xFSWoRfRdFXz.jpg" width="260" alt="一镜连贯的 24 秒中国主题短片"></a><br>
-<b><a href="https://x.com/zhouuohzz/status/2128414080985628869">一镜连贯的 24 秒中国主题短片</a></b><br>
-<sub><i>“Claude 5.6 灰测版做了支 24 秒的中国主题短片,参考的是 Anthropic 自家的发布片。”</i></sub><br>
-<sub><a href="https://x.com/zhouuohzz">@zhouuohzz</a> · 459 播放 · 5 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/zhouuohzz/status/2128414080985628869">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128403540037238784/vid/avc1/1920x1080/q0b1robo-dTsQUmq.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/gaoyipeng-626533.md"><img src="../assets/covers/gaoyipeng-626533.webp" width="400" alt="两只机械臂合力还原魔方"></a><br>
+<b><a href="../works/gaoyipeng-626533.md">两只机械臂合力还原魔方</a></b><br>
+<sub>@⁠GaoYipeng · ▶ 6,384 · ♥ 21</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/LeoEverFlow/status/2125750633479229636"><img src="https://pbs.twimg.com/amplify_video_thumb/2125661471023775744/img/HfVy7YZULAhW156L.jpg" width="260" alt="一段动画"></a><br>
-<b><a href="https://x.com/LeoEverFlow/status/2125750633479229636">一段动画</a></b><br>
-<sub><i>“疑似 Opus 5.6 灰度版做的动画”</i></sub><br>
-<sub><a href="https://x.com/LeoEverFlow">@LeoEverFlow</a> · 385 播放 · 5 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/LeoEverFlow/status/2125750633479229636">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125661471023775744/vid/avc1/1280x720/84Z-ynCPVVxxXa4u.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/mikeluan123/status/2125494569295069507"><img src="https://pbs.twimg.com/amplify_video_thumb/2125493814404284416/img/Rhs3ou4WTNT3K4UN.jpg" width="260" alt="LLM 驱动的无限地牢游戏"></a><br>
-<b><a href="https://x.com/mikeluan123/status/2125494569295069507">LLM 驱动的无限地牢游戏</a></b><br>
-<sub><i>“A magical mix 🧪 ...... Strongest (opus5.6?) + Fastest (DS-Flash) = ..”</i></sub><br>
-<sub><a href="https://x.com/mikeluan123">@mikeluan123</a> · 378 播放 · 5 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/mikeluan123/status/2125494569295069507">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125493814404284416/vid/avc1/2656x1558/XDlgvv65DNqhrOXN.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/sai0xgen-398887.md"><img src="../assets/covers/sai0xgen-398887.webp" width="400" alt="舷窗前望向地球的白毛小家伙"></a><br>
+<b><a href="../works/sai0xgen-398887.md">舷窗前望向地球的白毛小家伙</a></b><br>
+<sub>@⁠sai0xgen · ▶ 1,549 · ♥ 20</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/SadAlbert10/status/2125968002143449150"><img src="https://pbs.twimg.com/amplify_video_thumb/2125967848468275201/img/W7Soex-eZg78IhaN.jpg" width="260" alt="Dario 回应 ASI 发布的恶搞剪辑"></a><br>
-<b><a href="https://x.com/SadAlbert10/status/2125968002143449150">Dario 回应 ASI 发布的恶搞剪辑</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“(video edited by opus next in one prompt)”</i></sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 766 播放 · 4 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/SadAlbert10/status/2125968002143449150">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125967848468275201/vid/avc1/1080x1920/nKMEYDHvbPzO9SAZ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-832860.md"><img src="../assets/covers/0xorionvega-832860.webp" width="400" alt="5.5对5.6：雨后黄昏的加油站"></a><br>
+<b><a href="../works/0xorionvega-832860.md">5.5对5.6：雨后黄昏的加油站</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 8,310 · ♥ 19</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/qingzhoucloud/status/2125573583351267759"><img src="https://pbs.twimg.com/amplify_video_thumb/2125571957374713856/img/1B4Lves_xZdSYNY5.jpg" width="260" alt="海上 3D 海盗船"></a><br>
-<b><a href="https://x.com/qingzhoucloud/status/2125573583351267759">海上 3D 海盗船</a></b><br>
-<sub><i>“Opus 5.6(?)生成的3D海盗船...”</i></sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 665 播放 · 4 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/qingzhoucloud/status/2125573583351267759">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125571957374713856/vid/avc1/1890x1314/kSKnE7nSUx6HQjzw.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/catsoup66/status/2129179584289714630"><img src="https://pbs.twimg.com/amplify_video_thumb/2129178830325653504/img/rzR_Tuw85x9hCys8.jpg" width="260" alt="纸偶定格动画《秘密花园》"></a><br>
-<b><a href="https://x.com/catsoup66/status/2129179584289714630">纸偶定格动画《秘密花园》</a></b><br>
-<sub><i>“我和 Opus (疑似5.6)做了一部纸偶定格动画《秘密花园》”</i></sub><br>
-<sub><a href="https://x.com/catsoup66">@catsoup66</a> · 319 播放 · 4 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/catsoup66/status/2129179584289714630">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129178830325653504/vid/avc1/1920x1080/GL7ZrIKiPfOI08e1.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rileyralmuto-056108.md"><img src="../assets/covers/rileyralmuto-056108.webp" width="400" alt="全代码电影剪辑台：暮色雪山"></a><br>
+<b><a href="../works/rileyralmuto-056108.md">全代码电影剪辑台：暮色雪山</a></b><br>
+<sub>@⁠RileyRalmuto · ▶ 1,591 · ♥ 19</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/MisaDev4/status/2125676168196276731"><img src="https://pbs.twimg.com/amplify_video_thumb/2125676023178027008/img/NUU5mqEd2UHzeOa1.jpg" width="260" alt="一段动画"></a><br>
-<b><a href="https://x.com/MisaDev4/status/2125676168196276731">一段动画</a></b><br>
-<sub><i>“animation made by supposedly opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/MisaDev4">@MisaDev4</a> · 213 播放 · 4 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/MisaDev4/status/2125676168196276731">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125676023178027008/vid/avc1/960x720/2LM2h_mkSiFdARjK.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/danielzambrini-513007.md"><img src="../assets/covers/danielzambrini-513007.webp" width="400" alt="两版 Opus：光剑火柴人对决"></a><br>
+<b><a href="../works/danielzambrini-513007.md">两版 Opus：光剑火柴人对决</a></b><br>
+<sub>@⁠DanielZambrini · ▶ 3,175 · ♥ 17</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/gamemangaanime/status/2126759043545088102"><img src="https://pbs.twimg.com/amplify_video_thumb/2126758211332263936/img/CwgxN-n5YVyaLMqh.jpg" width="260" alt="纯代码日式 3D 恐怖短片"></a><br>
-<b><a href="https://x.com/gamemangaanime/status/2126759043545088102">纯代码日式 3D 恐怖短片</a></b><br>
-<sub>🧩 纯代码</sub><br>
-<sub><i>“sonnet 5.5 high (sonnet 5.6 だか opus 5.6 だか言われてるの) が作ってきた 3Dの和風ホラー”</i></sub><br>
-<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 770 播放 · 3 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/gamemangaanime/status/2126759043545088102">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126758211332263936/vid/avc1/1920x1080/pTSpvesMOANE8EFG.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Jiulinghou92/status/2128404588562886812"><img src="https://pbs.twimg.com/amplify_video_thumb/2128404235931045888/img/xiNDoDh8RjMP7ACA.jpg" width="260" alt="参照发布片风格的中国主题短片"></a><br>
-<b><a href="https://x.com/Jiulinghou92/status/2128404588562886812">参照发布片风格的中国主题短片</a></b><br>
-<sub><i>“让Claude参考Opus5.5、Fable5.2的两个发布片”</i></sub><br>
-<sub><a href="https://x.com/Jiulinghou92">@Jiulinghou92</a> · 656 播放 · 3 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/Jiulinghou92/status/2128404588562886812">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128404235931045888/vid/avc1/1920x1080/9H3seu3_S_yVn9NV.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/aapakari-051045.md"><img src="../assets/covers/aapakari-051045.webp" width="400" alt="神秘A/B测试里的SVG鹈鹕"></a><br>
+<b><a href="../works/aapakari-051045.md">神秘A/B测试里的SVG鹈鹕</a></b><br>
+<sub>@⁠aapakari · ▶ 788 · ♥ 16</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/CoderRw11326/status/2125334493200577003"><img src="https://pbs.twimg.com/amplify_video_thumb/2125334111204282368/img/2kR3xDM-MgvFXu7A.jpg" width="260" alt="同提示词两段动画：网页与 CC"></a><br>
-<b><a href="https://x.com/CoderRw11326/status/2125334493200577003">同提示词两段动画：网页与 CC</a></b><br>
-<sub>🧩 纯代码 · Claude Code · SVG</sub><br>
-<sub><i>“Some routed to opus 5.6 for testing, so tried if I am lucky too. Got the two animation from the SAM…”</i></sub><br>
-<sub><a href="https://x.com/CoderRw11326">@CoderRw11326</a> · 470 播放 · 3 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/CoderRw11326/status/2125334493200577003">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125334111204282368/vid/avc1/1206x2074/31kd52ymyunW8xoQ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/wholyv-760322.md"><img src="../assets/covers/wholyv-760322.webp" width="400" alt="卡通街头重演经典表情包"></a><br>
+<b><a href="../works/wholyv-760322.md">卡通街头重演经典表情包</a></b><br>
+<sub>@⁠wholyv · ▶ 1,296 · ♥ 14</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/mesmerlord/status/2129972214850286037"><img src="https://pbs.twimg.com/amplify_video_thumb/2129971985388089348/img/S11MW4ZdKGfhXx7J.jpg" width="260" alt="发布风格视频，对比 Fable 5.2"></a><br>
-<b><a href="https://x.com/mesmerlord/status/2129972214850286037">发布风格视频，对比 Fable 5.2</a></b><br>
-<sub><i>“Finally got access to Opus next and wanted to compare it with prev. Fable 5.2 result with the same prompt.”</i></sub><br>
-<sub><a href="https://x.com/mesmerlord">@mesmerlord</a> · 1,624 播放 · 2 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/mesmerlord/status/2129972214850286037">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129971985388089348/vid/avc1/1280x720/7u4L84Lg-2eRqzm8.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/LinXule/status/2130393121586630979"><img src="https://pbs.twimg.com/amplify_video_thumb/2130392740110209026/img/aF5GmN0BxjUYi5PN.jpg" width="260" alt="代码舞狮《绣球》"></a><br>
-<b><a href="https://x.com/LinXule/status/2130393121586630979">代码舞狮《绣球》</a></b><br>
-<sub><i>“xiuqiu by opus 5.5 (likely opus next?)”</i></sub><br>
-<sub><a href="https://x.com/LinXule">@LinXule</a> · 363 播放 · 2 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/LinXule/status/2130393121586630979">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130392740110209026/vid/avc1/3840x2160/DqqJliAznaamHvOo.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/alexandrebobeda-613645.md"><img src="../assets/covers/alexandrebobeda-613645.webp" width="400" alt="Dark Deco：装饰风夜城红车"></a><br>
+<b><a href="../works/alexandrebobeda-613645.md">Dark Deco：装饰风夜城红车</a></b><br>
+<sub>@⁠alexandrebobeda · ▶ 640 · ♥ 13</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/deepwhitman/status/2126126533425459534"><img src="https://pbs.twimg.com/amplify_video_thumb/2126125811757686784/img/MR97atBJwlhzPUJM.jpg" width="260" alt="Three.js 感恩节火鸡逃生游戏"></a><br>
-<b><a href="https://x.com/deepwhitman/status/2126126533425459534">Three.js 感恩节火鸡逃生游戏</a></b><br>
-<sub>Three.js</sub><br>
-<sub><i>“OK, not sure if this was Opus 5.6 or not (I just had Opus 5.5 on), but this was pretty much one shot. I asked…”</i></sub><br>
-<sub><a href="https://x.com/deepwhitman">@deepwhitman</a> · 324 播放 · 2 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/deepwhitman/status/2126126533425459534">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126125811757686784/vid/avc1/3326x1972/75pp6aW5NDS2YIPJ.mp4">▶ MP4</a> · <a href="https://pardonme.shiptiffin.app/">在线体验</a></sub>
+<td width="50%" valign="top">
+<a href="../works/afguwkxi8oxkr7h-246609.md"><img src="../assets/covers/afguwkxi8oxkr7h-246609.webp" width="400" alt="随音乐卡点的分形星之涡"></a><br>
+<b><a href="../works/afguwkxi8oxkr7h-246609.md">随音乐卡点的分形星之涡</a></b><br>
+<sub>@⁠afguWKXi8oxKR7h · ▶ 1,104 · ♥ 12</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Cayden970207/status/2130307072961241338"><img src="https://pbs.twimg.com/amplify_video_thumb/2130306963225604096/img/ygVBC-6CLxb7VNR1.jpg" width="260" alt="Claude artifact 代码作品"></a><br>
-<b><a href="https://x.com/Cayden970207/status/2130307072961241338">Claude artifact 代码作品</a></b><br>
-<sub><i>“你相信这个可能是 Opus 5.6 用代码做的吗?”</i></sub><br>
-<sub><a href="https://x.com/Cayden970207">@Cayden970207</a> · 472 播放 · 1 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/Cayden970207/status/2130307072961241338">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130306963225604096/vid/avc1/790x1218/3vj66q4Y7BXZ-VfD.mp4">▶ MP4</a> · <a href="https://claude.ai/artifact/79fh9S1RhGt8suQSuPWtsQ">在线体验</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/catsoup66/status/2129211573931536750"><img src="https://pbs.twimg.com/amplify_video_thumb/2129211278589571072/img/5rl7rzvKfHJ2Ab2V.jpg" width="260" alt="用代码生成的海"></a><br>
-<b><a href="https://x.com/catsoup66/status/2129211573931536750">用代码生成的海</a></b><br>
-<sub><i>“这是我*疑似* 灰测到的......Opus5.6 用代码生成的海。”</i></sub><br>
-<sub><a href="https://x.com/catsoup66">@catsoup66</a> · 272 播放 · 1 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/catsoup66/status/2129211573931536750">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129211278589571072/vid/avc1/1920x1080/6qFWXOCuq154QdyQ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/qingzhoucloud-675568.md"><img src="../assets/covers/qingzhoucloud-675568.webp" width="400" alt="纯代码黑洞，30秒自动运镜"></a><br>
+<b><a href="../works/qingzhoucloud-675568.md">纯代码黑洞，30秒自动运镜</a></b><br>
+<sub>@⁠qingzhoucloud · ▶ 618 · ♥ 12</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/adhirajranjann/status/2125885609508220949"><img src="https://pbs.twimg.com/amplify_video_thumb/2125885567066116096/img/d2wupXBWMkvuY5Jc.jpg" width="260" alt="仿 Anthropic 风格的假模型发布广告"></a><br>
-<b><a href="https://x.com/adhirajranjann/status/2125885609508220949">仿 Anthropic 风格的假模型发布广告</a></b><br>
-<sub><i>“I fed Opus Next (5.6/6) real Anthropic launch videos and told it to make an official ad for &quot;Cl…”</i></sub><br>
-<sub><a href="https://x.com/adhirajranjann">@adhirajranjann</a> · 235 播放 · 1 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/adhirajranjann/status/2125885609508220949">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125885567066116096/vid/avc1/1280x720/77WeA-qMLYX7r0Rt.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/sadalbert10-800911.md"><img src="../assets/covers/sadalbert10-800911.webp" width="400" alt="49万笔代码画出的樱花少女"></a><br>
+<b><a href="../works/sadalbert10-800911.md">49万笔代码画出的樱花少女</a></b><br>
+<sub>@⁠SadAlbert10 · ▶ 1,434 · ♥ 11</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/TheDigitalRep/status/2127050076195324051"><img src="https://pbs.twimg.com/amplify_video_thumb/2127049919760375809/img/ChTBRzQzEvcqGfMq.jpg" width="260" alt="单个 WebGL2 HTML 文件的赛车动画"></a><br>
-<b><a href="https://x.com/TheDigitalRep/status/2127050076195324051">单个 WebGL2 HTML 文件的赛车动画</a></b><br>
-<sub>WebGL · HTML</sub><br>
-<sub><i>“NASCAR Race animation | Single HTML Web GL2 file all code generated | Is this Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/TheDigitalRep">@TheDigitalRep</a> · 218 播放 · 1 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/TheDigitalRep/status/2127050076195324051">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127049919760375809/vid/avc1/1920x1080/dqreg7c3uCDPJgLw.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/omedvibecodes-296312.md"><img src="../assets/covers/omedvibecodes-296312.webp" width="400" alt="黑洞科普网页：十七步坠入"></a><br>
+<b><a href="../works/omedvibecodes-296312.md">黑洞科普网页：十七步坠入</a></b><br>
+<sub>@⁠OmedVibeCodes · ▶ 810 · ♥ 11</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/xulijian1994/status/2125256208701612207"><img src="https://pbs.twimg.com/amplify_video_thumb/2125249464550191105/img/zxw_QvTZmvio6wCa.jpg" width="260" alt="Three.js 3D 小岛上骑车的鹈鹕"></a><br>
-<b><a href="https://x.com/xulijian1994/status/2125256208701612207">Three.js 3D 小岛上骑车的鹈鹕</a></b><br>
-<sub>🧩 纯代码 · Three.js</sub><br>
-<sub><i>“疑似正在灰度测试的 Claude Opus 5.6,这次的鹈鹕骑自行车是真的牛逼”</i></sub><br>
-<sub><a href="https://x.com/xulijian1994">@xulijian1994</a> · 649 播放 · 0 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/xulijian1994/status/2125256208701612207">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125249464550191105/vid/avc1/2552x1274/6t0bK_xK2XLi5Wwj.mp4">▶ MP4</a></sub>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/gamemangaanime-617559.md"><img src="../assets/covers/gamemangaanime-617559.webp" width="400" alt="8分钟做出的像素RPG演示"></a><br>
+<b><a href="../works/gamemangaanime-617559.md">8分钟做出的像素RPG演示</a></b><br>
+<sub>@⁠gamemangaanime · ▶ 5,708 · ♥ 10</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/notjazii-288372.md"><img src="../assets/covers/notjazii-288372.webp" width="400" alt="通往风车的温馨草地小路"></a><br>
+<b><a href="../works/notjazii-288372.md">通往风车的温馨草地小路</a></b><br>
+<sub>@⁠notjazii · ▶ 1,625 · ♥ 10</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/sadalbert10-799107.md"><img src="../assets/covers/sadalbert10-799107.webp" width="400" alt="纯代码做的保时捷911，带蓝图"></a><br>
+<b><a href="../works/sadalbert10-799107.md">纯代码做的保时捷911，带蓝图</a></b><br>
+<sub>@⁠SadAlbert10 · ▶ 1,136 · ♥ 8</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/diegogarey-jpg-126395.md"><img src="../assets/covers/diegogarey-jpg-126395.webp" width="400" alt="暖光圣诞动画片头：Bookmas"></a><br>
+<b><a href="../works/diegogarey-jpg-126395.md">暖光圣诞动画片头：Bookmas</a></b><br>
+<sub>@⁠DiegoGarey_jpg · ▶ 501 · ♥ 8</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/qingzhoucloud-967233.md"><img src="../assets/covers/qingzhoucloud-967233.webp" width="400" alt="开屏孔雀骑单车"></a><br>
+<b><a href="../works/qingzhoucloud-967233.md">开屏孔雀骑单车</a></b><br>
+<sub>@⁠qingzhoucloud · ▶ 335 · ♥ 7</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/toneskit-011030.md"><img src="../assets/covers/toneskit-011030.webp" width="400" alt="日食下的火柴人光剑对决"></a><br>
+<b><a href="../works/toneskit-011030.md">日食下的火柴人光剑对决</a></b><br>
+<sub>@⁠ToneSkit · ▶ 303 · ♥ 7</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/godpapa-tech-564361.md"><img src="../assets/covers/godpapa-tech-564361.webp" width="400" alt="绿色玻璃罩里装着骷髅的机甲"></a><br>
+<b><a href="../works/godpapa-tech-564361.md">绿色玻璃罩里装着骷髅的机甲</a></b><br>
+<sub>@⁠Godpapa_tech · ▶ 337 · ♥ 6</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/qingzhoucloud-236244.md"><img src="../assets/covers/qingzhoucloud-236244.webp" width="400" alt="草原夕阳下骑车的长颈鹿"></a><br>
+<b><a href="../works/qingzhoucloud-236244.md">草原夕阳下骑车的长颈鹿</a></b><br>
+<sub>@⁠qingzhoucloud · ▶ 598 · ♥ 5</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/mikeluan123-069507.md"><img src="../assets/covers/mikeluan123-069507.webp" width="400" alt="地图实时由大模型生成的无限地牢"></a><br>
+<b><a href="../works/mikeluan123-069507.md">地图实时由大模型生成的无限地牢</a></b><br>
+<sub>@⁠mikeluan123 · ▶ 378 · ♥ 5</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/zrzpnu8mrfkb91d-941213.md"><img src="../assets/covers/zrzpnu8mrfkb91d-941213.webp" width="400" alt="旋向金色核心的粒子星系"></a><br>
+<b><a href="../works/zrzpnu8mrfkb91d-941213.md">旋向金色核心的粒子星系</a></b><br>
+<sub>@⁠ZRZPNu8MrFkB91D · ▶ 197 · ♥ 5</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/sadalbert10-449150.md"><img src="../assets/covers/sadalbert10-449150.webp" width="400" alt="Dario回应ASI：一句话剪的梗片"></a><br>
+<b><a href="../works/sadalbert10-449150.md">Dario回应ASI：一句话剪的梗片</a></b><br>
+<sub>@⁠SadAlbert10 · ▶ 766 · ♥ 4</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/qingzhoucloud-267759.md"><img src="../assets/covers/qingzhoucloud-267759.webp" width="400" alt="开阔海面上的三桅海盗船"></a><br>
+<b><a href="../works/qingzhoucloud-267759.md">开阔海面上的三桅海盗船</a></b><br>
+<sub>@⁠qingzhoucloud · ▶ 665 · ♥ 4</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/catsoup66-714630.md"><img src="../assets/covers/catsoup66-714630.webp" width="400" alt="纸偶定格动画《秘密花园》"></a><br>
+<b><a href="../works/catsoup66-714630.md">纸偶定格动画《秘密花园》</a></b><br>
+<sub>@⁠catsoup66 · ▶ 319 · ♥ 4</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/misadev4-276731.md"><img src="../assets/covers/misadev4-276731.webp" width="400" alt="老电影倒计时片头：3"></a><br>
+<b><a href="../works/misadev4-276731.md">老电影倒计时片头：3</a></b><br>
+<sub>@⁠MisaDev4 · ▶ 213 · ♥ 4</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/simancrypto-795135.md"><img src="../assets/covers/simancrypto-795135.webp" width="400" alt="黄绿渐变上的BREAKING警报"></a><br>
+<b><a href="../works/simancrypto-795135.md">黄绿渐变上的BREAKING警报</a></b><br>
+<sub>@⁠SimanCrypto · ▶ 189 · ♥ 4</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/gamemangaanime-088102.md"><img src="../assets/covers/gamemangaanime-088102.webp" width="400" alt="《宵闇参り》：纯代码和风恐怖"></a><br>
+<b><a href="../works/gamemangaanime-088102.md">《宵闇参り》：纯代码和风恐怖</a></b><br>
+<sub>@⁠gamemangaanime · ▶ 770 · ♥ 3</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/coderrw11326-577003.md"><img src="../assets/covers/coderrw11326-577003.webp" width="400" alt="月窗前围红围巾的狐狸，SVG"></a><br>
+<b><a href="../works/coderrw11326-577003.md">月窗前围红围巾的狐狸，SVG</a></b><br>
+<sub>@⁠CoderRw11326 · ▶ 470 · ♥ 3</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/mesmerlord-286037.md"><img src="../assets/covers/mesmerlord-286037.webp" width="400" alt="新版对Fable：“看见屏幕”宣传片"></a><br>
+<b><a href="../works/mesmerlord-286037.md">新版对Fable：“看见屏幕”宣传片</a></b><br>
+<sub>@⁠mesmerlord · ▶ 1,624 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/linxule-630979.md"><img src="../assets/covers/linxule-630979.webp" width="400" alt="水墨竹林开场的代码舞狮《绣球》"></a><br>
+<b><a href="../works/linxule-630979.md">水墨竹林开场的代码舞狮《绣球》</a></b><br>
+<sub>@⁠LinXule · ▶ 363 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/deepwhitman-459534.md"><img src="../assets/covers/deepwhitman-459534.webp" width="400" alt="火鸡逃命游戏：撑到日落"></a><br>
+<b><a href="../works/deepwhitman-459534.md">火鸡逃命游戏：撑到日落</a></b><br>
+<sub>@⁠deepwhitman · ▶ 324 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/luvio8888-077812.md"><img src="../assets/covers/luvio8888-077812.webp" width="400" alt="像素风Claude防封工具宣传片"></a><br>
+<b><a href="../works/luvio8888-077812.md">像素风Claude防封工具宣传片</a></b><br>
+<sub>@⁠Luvio8888 · ▶ 179 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/lvimalaraj58120-003264.md"><img src="../assets/covers/lvimalaraj58120-003264.webp" width="400" alt="林间赛道上的红色超跑"></a><br>
+<b><a href="../works/lvimalaraj58120-003264.md">林间赛道上的红色超跑</a></b><br>
+<sub>@⁠LVimalaraj58120 · ▶ 149 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/jannispkz-503699.md"><img src="../assets/covers/jannispkz-503699.webp" width="400" alt="Pikzels广告：满屏夸张缩略图"></a><br>
+<b><a href="../works/jannispkz-503699.md">Pikzels广告：满屏夸张缩略图</a></b><br>
+<sub>@⁠jannispkz · ▶ 136 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jannispkz-781885.md"><img src="../assets/covers/jannispkz-781885.webp" width="400" alt="AI垃圾视频戏仿：她打开了冰箱……"></a><br>
+<b><a href="../works/jannispkz-781885.md">AI垃圾视频戏仿：她打开了冰箱……</a></b><br>
+<sub>@⁠jannispkz · ▶ 105 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/dishakothari16-887374.md"><img src="../assets/covers/dishakothari16-887374.webp" width="400" alt="鬼灭之刃：雪山中背箱前行，纯代码"></a><br>
+<b><a href="../works/dishakothari16-887374.md">鬼灭之刃：雪山中背箱前行，纯代码</a></b><br>
+<sub>@⁠DishaKothari16 · ▶ 89 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/budzbos-222699.md"><img src="../assets/covers/budzbos-222699.webp" width="400" alt="《少年派》：发光海里的鲸与小船"></a><br>
+<b><a href="../works/budzbos-222699.md">《少年派》：发光海里的鲸与小船</a></b><br>
+<sub>@⁠budzbos · ▶ 77 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/cayden970207-241338.md"><img src="../assets/covers/cayden970207-241338.webp" width="400" alt="点彩风格的山峰、楼阁与月亮"></a><br>
+<b><a href="../works/cayden970207-241338.md">点彩风格的山峰、楼阁与月亮</a></b><br>
+<sub>@⁠Cayden970207 · ▶ 472 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/catsoup66-536750.md"><img src="../assets/covers/catsoup66-536750.webp" width="400" alt="阳光下波光粼粼的代码大海"></a><br>
+<b><a href="../works/catsoup66-536750.md">阳光下波光粼粼的代码大海</a></b><br>
+<sub>@⁠catsoup66 · ▶ 272 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/thedigitalrep-324051.md"><img src="../assets/covers/thedigitalrep-324051.webp" width="400" alt="停满汽车的NASCAR椭圆赛道"></a><br>
+<b><a href="../works/thedigitalrep-324051.md">停满汽车的NASCAR椭圆赛道</a></b><br>
+<sub>@⁠TheDigitalRep · ▶ 218 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/majr46703487779-815750.md"><img src="../assets/covers/majr46703487779-815750.webp" width="400" alt="凌晨一点空无一人的山手线：异常恐怖"></a><br>
+<b><a href="../works/majr46703487779-815750.md">凌晨一点空无一人的山手线：异常恐怖</a></b><br>
+<sub>@⁠Majr46703487779 · ▶ 157 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/antonodelski-451290.md"><img src="../assets/covers/antonodelski-451290.webp" width="400" alt="Opus对Astra：沙漠蜥蜴追逐"></a><br>
+<b><a href="../works/antonodelski-451290.md">Opus对Astra：沙漠蜥蜴追逐</a></b><br>
+<sub>@⁠AntonOdelski · ▶ 112 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/hktom19991108-875678.md"><img src="../assets/covers/hktom19991108-875678.webp" width="400" alt="初音站在星光小径上的MV练习"></a><br>
+<b><a href="../works/hktom19991108-875678.md">初音站在星光小径上的MV练习</a></b><br>
+<sub>@⁠hktom19991108 · ▶ 90 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/xulijian1994-612207.md"><img src="../assets/covers/xulijian1994-612207.webp" width="400" alt="为骑车鹈鹕造了整座3D小岛"></a><br>
+<b><a href="../works/xulijian1994-612207.md">为骑车鹈鹕造了整座3D小岛</a></b><br>
+<sub>@⁠xulijian1994 · ▶ 649 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/mesmerlord-267427.md"><img src="../assets/covers/mesmerlord-267427.webp" width="400" alt="新版对Fable：迷幻漩涡CODE"></a><br>
+<b><a href="../works/mesmerlord-267427.md">新版对Fable：迷幻漩涡CODE</a></b><br>
+<sub>@⁠mesmerlord · ▶ 183 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/oryuuuuuuai-784729.md"><img src="../assets/covers/oryuuuuuuai-784729.webp" width="400" alt="人满为患的沙地竞技场：鸣人对佐助"></a><br>
+<b><a href="../works/oryuuuuuuai-784729.md">人满为患的沙地竞技场：鸣人对佐助</a></b><br>
+<sub>@⁠oryuuuuuuAI · ▶ 107 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/thedigitalrep-194629.md"><img src="../assets/covers/thedigitalrep-194629.webp" width="400" alt="单个HTML里的阿波罗11号发射"></a><br>
+<b><a href="../works/thedigitalrep-194629.md">单个HTML里的阿波罗11号发射</a></b><br>
+<sub>@⁠TheDigitalRep · ▶ 101 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/lemomo-ai-672777.md"><img src="../assets/covers/lemomo-ai-672777.webp" width="400" alt="“爱是什么？”一片柔焦光斑作答"></a><br>
+<b><a href="../works/lemomo-ai-672777.md">“爱是什么？”一片柔焦光斑作答</a></b><br>
+<sub>@⁠lemomo_ai · ▶ 82 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/bigweb-662716.md"><img src="../assets/covers/bigweb-662716.webp" width="400" alt="Claude对Astra：蒸汽朋克城"></a><br>
+<b><a href="../works/bigweb-662716.md">Claude对Astra：蒸汽朋克城</a></b><br>
+<sub>@⁠bigweb__ · ▶ 67 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/xfroty-854061.md"><img src="../assets/covers/xfroty-854061.webp" width="400" alt="写实风SVG鹈鹕骑绿色单车"></a><br>
+<b><a href="../works/xfroty-854061.md">写实风SVG鹈鹕骑绿色单车</a></b><br>
+<sub>@⁠XFroty · ▶ 62 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/decker502-386599.md"><img src="../assets/covers/decker502-386599.webp" width="400" alt="悬在锈蚀油井管口上的篮球"></a><br>
+<b><a href="../works/decker502-386599.md">悬在锈蚀油井管口上的篮球</a></b><br>
+<sub>@⁠decker502 · ▶ 32 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/doggi75050-948702.md"><img src="../assets/covers/doggi75050-948702.webp" width="400" alt="阳光街头：电车、果蔬摊与彩旗"></a><br>
+<b><a href="../works/doggi75050-948702.md">阳光街头：电车、果蔬摊与彩旗</a></b><br>
+<sub>@⁠doggi75050 · ▶ 7 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/thebreakdownsi-887189.md"><img src="../assets/covers/thebreakdownsi-887189.webp" width="400" alt="骑着巨型白鸟穿过集市"></a><br>
+<b><a href="../works/thebreakdownsi-887189.md">骑着巨型白鸟穿过集市</a></b><br>
+<sub>@⁠thebreakdownsi · ▶ 1 · ♥ 0</sub>
 </td>
 </tr>
 </table>

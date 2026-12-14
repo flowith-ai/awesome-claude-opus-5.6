@@ -3,191 +3,182 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](games.md)
 
-<sub>22 件 · 按点赞排序</sub>
+<sub>29 件 · 按点赞排序</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/intheworldofai/status/2125385407806284196"><img src="https://pbs.twimg.com/amplify_video_thumb/2125385254915457024/img/3e7xp74sz2aOdfMM.jpg" width="260" alt="单个 HTML 文件的光追版我的世界"></a><br>
-<b><a href="https://x.com/intheworldofai/status/2125385407806284196">单个 HTML 文件的光追版我的世界</a></b><br>
-<sub>🧩 纯代码 · HTML</sub><br>
-<sub><i>“Opus 5.6 Built This Minecraft Clone With Hytale Textures in a single HTML file.”</i></sub><br>
-<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 2.6 万 播放 · 502 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/intheworldofai/status/2125385407806284196">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125385254915457024/vid/avc1/1920x1080/h9IOL9MlDyPghu1s.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/intheworldofai-284196.md"><img src="../assets/covers/intheworldofai-284196.webp" width="400" alt="单文件光追我的世界：繁花草地"></a><br>
+<b><a href="../works/intheworldofai-284196.md">单文件光追我的世界：繁花草地</a></b><br>
+<sub>@⁠intheworldofai · ▶ 2.6万 · ♥ 502</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="https://pbs.twimg.com/amplify_video_thumb/2125367649676713984/img/yhj7FLTQjONLAOS3.jpg" width="260" alt="三小时用 Three.js 做的 FPS"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125368341002924390">三小时用 Three.js 做的 FPS</a></b><br>
-<sub>🧩 纯代码 · Three.js</sub><br>
-<sub><i>“Opus 5.6 (next)”</i></sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 3.6 万 播放 · 424 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/RezAIT00/status/2125368341002924390">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125367649676713984/vid/avc1/1920x1080/KFHN9eR6VB-L_u26.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Octoberry/status/2129954704050295031"><img src="https://pbs.twimg.com/amplify_video_thumb/2129953779940237312/img/FP-OP4J8v00H1Ami.jpg" width="260" alt="一小时单提示完成的游戏"></a><br>
-<b><a href="https://x.com/Octoberry/status/2129954704050295031">一小时单提示完成的游戏</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“Opus 5.6 ONE-SHOT this entire game with a single prompt in just an hour.”</i></sub><br>
-<sub><a href="https://x.com/Octoberry">@Octoberry</a> · 2.1 万 播放 · 415 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/Octoberry/status/2129954704050295031">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129953779940237312/vid/avc1/1920x1080/AD_WOK7IMMbM74Zy.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rezait00-924390.md"><img src="../assets/covers/rezait00-924390.webp" width="400" alt="雨夜机甲枪战，三小时写成的FPS"></a><br>
+<b><a href="../works/rezait00-924390.md">雨夜机甲枪战，三小时写成的FPS</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 3.6万 · ♥ 424</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Rinaorc/status/2125833759488430130"><img src="https://pbs.twimg.com/amplify_video_thumb/2125833558602194944/img/CsdZCJPC5Kg8XHEB.jpg" width="260" alt="Minecraft 游戏 ZombieZ"></a><br>
-<b><a href="https://x.com/Rinaorc/status/2125833759488430130">Minecraft 游戏 ZombieZ</a></b><br>
-<sub><i>“Opus 5.6 is terrifying.”</i></sub><br>
-<sub><a href="https://x.com/Rinaorc">@Rinaorc</a> · 2.7 万 播放 · 346 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/Rinaorc/status/2125833759488430130">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125833558602194944/vid/avc1/1920x1200/qhn5GrBZPPS9Q41u.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/octoberry-295031.md"><img src="../assets/covers/octoberry-295031.webp" width="400" alt="行星上空的战舰对决，一句提示的游戏"></a><br>
+<b><a href="../works/octoberry-295031.md">行星上空的战舰对决，一句提示的游戏</a></b><br>
+<sub>@⁠Octoberry · ▶ 2.1万 · ♥ 415</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/aGim_asf/status/2126268679893491955"><img src="https://pbs.twimg.com/amplify_video_thumb/2126268162588966912/img/BtJ6GIYvfRepJ552.jpg" width="260" alt="单个提示六小时做出的游戏"></a><br>
-<b><a href="https://x.com/aGim_asf/status/2126268679893491955">单个提示六小时做出的游戏</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“Opus 5.6 (routing) made this game in 6 hours from a single prompt🤯”</i></sub><br>
-<sub><a href="https://x.com/aGim_asf">@aGim_asf</a> · 7,348 播放 · 178 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/aGim_asf/status/2126268679893491955">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126268162588966912/vid/avc1/1280x720/VGixrK33rJnYgt0e.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Haleeeemahh/status/2125517329446683126"><img src="https://pbs.twimg.com/amplify_video_thumb/2125517085442801664/img/AuFDgi2EmetjeZlR.jpg" width="260" alt="我的世界复刻版"></a><br>
-<b><a href="https://x.com/Haleeeemahh/status/2125517329446683126">我的世界复刻版</a></b><br>
-<sub><i>“Claude Opus 5.6 just built a Minecraft clone.”</i></sub><br>
-<sub><a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · 4,824 播放 · 153 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/Haleeeemahh/status/2125517329446683126">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125517085442801664/vid/avc1/1280x788/xjDP7w55kP3BSZWG.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rinaorc-430130.md"><img src="../assets/covers/rinaorc-430130.webp" width="400" alt="ZombieZ：持枪守卫方块城堡"></a><br>
+<b><a href="../works/rinaorc-430130.md">ZombieZ：持枪守卫方块城堡</a></b><br>
+<sub>@⁠Rinaorc · ▶ 2.7万 · ♥ 346</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Mr_Salio/status/2125222399809409109"><img src="https://pbs.twimg.com/amplify_video_thumb/2125222177028886528/img/I6nFGS4mAj0t9-js.jpg" width="260" alt="可玩的塔防游戏及其预告片"></a><br>
-<b><a href="https://x.com/Mr_Salio/status/2125222399809409109">可玩的塔防游戏及其预告片</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“Opus 5.6 my First output”</i></sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 6,797 播放 · 138 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/Mr_Salio/status/2125222399809409109">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125222177028886528/vid/avc1/1920x1080/OI-8cUJ0jlAQnBBP.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/agim-asf-491955.md"><img src="../assets/covers/agim-asf-491955.webp" width="400" alt="Dead Load：码头拆楼游戏"></a><br>
+<b><a href="../works/agim-asf-491955.md">Dead Load：码头拆楼游戏</a></b><br>
+<sub>@⁠aGim_asf · ▶ 7,348 · ♥ 178</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/leo114119/status/2127974233531986016"><img src="https://pbs.twimg.com/amplify_video_thumb/2127974121615273984/img/7Duc6dpygf2O9O_f.jpg" width="260" alt="一句话生成的镜海邮路交互网页"></a><br>
-<b><a href="https://x.com/leo114119/status/2127974233531986016">一句话生成的镜海邮路交互网页</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“灰测版 Opus 5.6 这前端审美和代码能力真是断层级的。”</i></sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 1.5 万 播放 · 130 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/leo114119/status/2127974233531986016">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127974121615273984/vid/avc1/1802x816/l0GBQFzHmhwqt7Fo.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nolarth/status/2130252919400243681"><img src="https://pbs.twimg.com/amplify_video_thumb/2130251765790478336/img/_71I_op4nzLKxOzT.jpg" width="260" alt="伊斯坦布尔无尽驾驶游戏"></a><br>
-<b><a href="https://x.com/nolarth/status/2130252919400243681">伊斯坦布尔无尽驾驶游戏</a></b><br>
-<sub>🧩 纯代码 · ⚡ 一句提示 · Three.js</sub><br>
-<sub><i>“Bu oyunu Opus 5.6 (Next) ile tek bir promptla yaptım. İstanbul'da geçen bir sonsuz sürüş oyunu ya…”</i></sub><br>
-<sub><a href="https://x.com/nolarth">@nolarth</a> · 1.4 万 播放 · 129 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/nolarth/status/2130252919400243681">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130251765790478336/vid/avc1/1920x1080/wJ5vp6A-fvza-yv8.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/haleeeemahh-683126.md"><img src="../assets/covers/haleeeemahh-683126.webp" width="400" alt="我的世界复刻：湖畔樱花山崖"></a><br>
+<b><a href="../works/haleeeemahh-683126.md">我的世界复刻：湖畔樱花山崖</a></b><br>
+<sub>@⁠Haleeeemahh · ▶ 4,824 · ♥ 153</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2127434428104228928"><img src="https://pbs.twimg.com/amplify_video_thumb/2127433988776091649/img/6hMoFWQy3T45SmLf.jpg" width="260" alt="Three.js 反重力赛车游戏"></a><br>
-<b><a href="https://x.com/vib3coded/status/2127434428104228928">Three.js 反重力赛车游戏</a></b><br>
-<sub>Three.js</sub><br>
-<sub><i>“I’m honestly blown away by what Opus 5.6 can do”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 6,241 播放 · 116 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2127434428104228928">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127433988776091649/vid/avc1/2560x1590/P0ManfmjYsiko_eg.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/mr-salio-409109.md"><img src="../assets/covers/mr-salio-409109.webp" width="400" alt="塔防最终 Boss 振翅登场"></a><br>
+<b><a href="../works/mr-salio-409109.md">塔防最终 Boss 振翅登场</a></b><br>
+<sub>@⁠Mr_Salio · ▶ 6,797 · ♥ 138</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2131808376493617470"><img src="https://pbs.twimg.com/amplify_video_thumb/2131808201259577344/img/r_ZRcPr_QSS4Y_sj.jpg" width="260" alt="GTA 风格的游戏复刻"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2131808376493617470">GTA 风格的游戏复刻</a></b><br>
-<sub><i>“Opus 5.6 created the BEST GTA clone yet, this is extraordinary... oh, and here's the artifact :)”</i></sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 8,361 播放 · 89 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ/status/2131808376493617470">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131808201259577344/vid/avc1/2560x1440/YeQ2mrVNjDhqoASy.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/genkifine_hero/status/2126499640648568961"><img src="https://pbs.twimg.com/amplify_video_thumb/2126498161820901376/img/2gsKk9TNyonAPvIZ.jpg" width="260" alt="可在线游玩的游戏 Amekiri"></a><br>
-<b><a href="https://x.com/genkifine_hero/status/2126499640648568961">可在线游玩的游戏 Amekiri</a></b><br>
-<sub><i>“例のOpus5.6にゲームを作ってもらったよ!なかなかイケてるのでは!?️”</i></sub><br>
-<sub><a href="https://x.com/genkifine_hero">@genkifine_hero</a> · 1.5 万 播放 · 85 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/genkifine_hero/status/2126499640648568961">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126498161820901376/vid/avc1/1920x1080/6MlQwoR5esdZTzMD.mp4">▶ MP4</a> · <a href="https://genkifine.com/play/amekiri/">在线体验</a></sub>
+<td width="50%" valign="top">
+<a href="../works/leo114119-986016.md"><img src="../assets/covers/leo114119-986016.webp" width="400" alt="镜海邮路：车篮载着鹈鹕骑行"></a><br>
+<b><a href="../works/leo114119-986016.md">镜海邮路：车篮载着鹈鹕骑行</a></b><br>
+<sub>@⁠leo114119 · ▶ 1.5万 · ♥ 130</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2131867991856017747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131867648317161472/img/1K_HCC3iw2uzBDxo.jpg" width="260" alt="可玩的 COD 僵尸模式复刻"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2131867991856017747">可玩的 COD 僵尸模式复刻</a></b><br>
-<sub><i>“OPUS 5.6 MADE THIS COD ZOMBIES CLONE AND IT IS THE BEST PLAY IT HERE (wtf):”</i></sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 2,592 播放 · 39 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ/status/2131867991856017747">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131867648317161472/vid/avc1/2560x1440/xL-BmjCN5GezzzQr.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/nolarth-243681.md"><img src="../assets/covers/nolarth-243681.webp" width="400" alt="无尽驾驶：夕阳下的博斯普鲁斯大桥"></a><br>
+<b><a href="../works/nolarth-243681.md">无尽驾驶：夕阳下的博斯普鲁斯大桥</a></b><br>
+<sub>@⁠nolarth · ▶ 1.4万 · ♥ 129</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/masamunecode/status/2130327753828217039"><img src="https://pbs.twimg.com/amplify_video_thumb/2130327633640431616/img/2qtZNfh4aSmMnpkd.jpg" width="260" alt="浏览器里可驾驶的夜间压雪车"></a><br>
-<b><a href="https://x.com/masamunecode/status/2130327753828217039">浏览器里可驾驶的夜间压雪车</a></b><br>
-<sub>Blender · Three.js · Python</sub><br>
-<sub><i>“opus 5.6 built a f*cking snowcat you can drive in your browser. 90 moving track cleats,…”</i></sub><br>
-<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 645 播放 · 16 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/masamunecode/status/2130327753828217039">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130327633640431616/vid/avc1/1920x1080/3lb67xAekUm0UzpJ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nazimadakli/status/2127080090680889733"><img src="https://pbs.twimg.com/amplify_video_thumb/2127080005196771328/img/_JN7f19mtYEJLN2a.jpg" width="260" alt="几小时做出的游戏生态场景"></a><br>
-<b><a href="https://x.com/nazimadakli/status/2127080090680889733">几小时做出的游戏生态场景</a></b><br>
-<sub><i>“Opus 5.6 created this biome for my game in a few hours.”</i></sub><br>
-<sub><a href="https://x.com/nazimadakli">@nazimadakli</a> · 821 播放 · 12 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/nazimadakli/status/2127080090680889733">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127080005196771328/vid/avc1/1280x720/fgcPvQNktvpTNXja.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-228928.md"><img src="../assets/covers/vib3coded-228928.webp" width="400" alt="反重力赛车大奖赛起跑线"></a><br>
+<b><a href="../works/vib3coded-228928.md">反重力赛车大奖赛起跑线</a></b><br>
+<sub>@⁠vib3coded · ▶ 6,241 · ♥ 116</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shashin_bhaskar/status/2125307163325415515"><img src="https://pbs.twimg.com/amplify_video_thumb/2125307091477024768/img/GC4tpBzn9P-JrpAd.jpg" width="260" alt="单 HTML 的 Jensen 主题游戏"></a><br>
-<b><a href="https://x.com/shashin_bhaskar/status/2125307163325415515">单 HTML 的 Jensen 主题游戏</a></b><br>
-<sub>HTML</sub><br>
-<sub><i>“I asked Opus 5.6 to make a Jensen game in a single HTML”</i></sub><br>
-<sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · 337 播放 · 10 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/shashin_bhaskar/status/2125307163325415515">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125307091477024768/vid/avc1/1920x1080/MMXBKWn-_XBkRuUp.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-617470.md"><img src="../assets/covers/andrewonxyz-617470.webp" width="400" alt="GTA 风开放世界：阳光老街"></a><br>
+<b><a href="../works/andrewonxyz-617470.md">GTA 风开放世界：阳光老街</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 8,361 · ♥ 89</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/sshayahmet/status/2125650902321344775"><img src="https://pbs.twimg.com/amplify_video_thumb/2125650786948620288/img/i9nU4evfjd6HDXfz.jpg" width="260" alt="夜间车内视角的特斯拉泊车演示"></a><br>
-<b><a href="https://x.com/sshayahmet/status/2125650902321344775">夜间车内视角的特斯拉泊车演示</a></b><br>
-<sub>Three.js · Blender</sub><br>
-<sub><i>“Opus 5.6 is actually insane. My account got stealth routed (passed the Karpathy check) a…”</i></sub><br>
-<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · 1,566 播放 · 5 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/sshayahmet/status/2125650902321344775">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125650786948620288/vid/avc1/2290x1308/RLDOD1dz9mnqrlx-.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/mvqsiim/status/2127769436065263869"><img src="https://pbs.twimg.com/amplify_video_thumb/2127603392797114368/img/oW4gEWNUYx9g7SL2.jpg" width="260" alt="通宵开发的 Roblox 游戏"></a><br>
-<b><a href="https://x.com/mvqsiim/status/2127769436065263869">通宵开发的 Roblox 游戏</a></b><br>
-<sub>Roblox</sub><br>
-<sub><i>“I let Opus 5.6 cook all night on my Roblox game.”</i></sub><br>
-<sub><a href="https://x.com/mvqsiim">@mvqsiim</a> · 1,495 播放 · 5 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/mvqsiim/status/2127769436065263869">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127603392797114368/vid/avc1/1280x720/hlnzuHOZwphjy0mi.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/genkifine-hero-568961.md"><img src="../assets/covers/genkifine-hero-568961.webp" width="400" alt="Amekiri：像素风大战粉色巨章鱼"></a><br>
+<b><a href="../works/genkifine-hero-568961.md">Amekiri：像素风大战粉色巨章鱼</a></b><br>
+<sub>@⁠genkifine_hero · ▶ 1.5万 · ♥ 85</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/MeOH_GAME/status/2125842697907003512"><img src="https://pbs.twimg.com/amplify_video_thumb/2125841607522197504/img/M9DwoE7c8U1w0g1a.jpg" width="260" alt="淋浴间互动网页小游戏"></a><br>
-<b><a href="https://x.com/MeOH_GAME/status/2125842697907003512">淋浴间互动网页小游戏</a></b><br>
-<sub><i>“灰度到OPUS 5.6後花了五輪改進”</i></sub><br>
-<sub><a href="https://x.com/MeOH_GAME">@MeOH_GAME</a> · 833 播放 · 5 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/MeOH_GAME/status/2125842697907003512">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125841607522197504/vid/avc1/720x900/R8lzLJpTSDabNZX6.mp4">▶ MP4</a> · <a href="https://glass-touch.vercel.app/?ref=x">在线体验</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-017747.md"><img src="../assets/covers/andrewonxyz-017747.webp" width="400" alt="可玩的 COD 僵尸模式：复古酒吧"></a><br>
+<b><a href="../works/andrewonxyz-017747.md">可玩的 COD 僵尸模式：复古酒吧</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 2,592 · ♥ 39</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/jannispkz/status/2130439708777837029"><img src="https://pbs.twimg.com/amplify_video_thumb/2130439086464794624/img/KjLn2nF71zW7y20t.jpg" width="260" alt="雪中浮空村庄 Minecraft 地图"></a><br>
-<b><a href="https://x.com/jannispkz/status/2130439708777837029">雪中浮空村庄 Minecraft 地图</a></b><br>
-<sub>⚡ 一句提示 · Minecraft</sub><br>
-<sub><i>“asked opus 5.6 / next for a nostalgic Minecraft map to play with friends. It made this in one shot.”</i></sub><br>
-<sub><a href="https://x.com/jannispkz">@jannispkz</a> · 340 播放 · 1 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/jannispkz/status/2130439708777837029">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130439086464794624/vid/avc1/1920x1080/Y1WqnWRQRObq5C3c.mp4">▶ MP4</a> · <a href="https://github.com/jannispkz/mc-the-last-adventure">代码</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/PikoCosmicPanda/status/2131829369064849889"><img src="https://pbs.twimg.com/amplify_video_thumb/2131829284495097856/img/HOhxIVqgUe6OSDQl.jpg" width="260" alt="印度神话题材小游戏"></a><br>
-<b><a href="https://x.com/PikoCosmicPanda/status/2131829369064849889">印度神话题材小游戏</a></b><br>
-<sub><i>“Asked Opus 5.6/Next to make a small game within Indian Mythos”</i></sub><br>
-<sub><a href="https://x.com/PikoCosmicPanda">@PikoCosmicPanda</a> · 250 播放 · 1 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/PikoCosmicPanda/status/2131829369064849889">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131829284495097856/vid/avc1/1920x1080/tkel03sJmFAWJZdJ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/masamunecode-217039.md"><img src="../assets/covers/masamunecode-217039.webp" width="400" alt="浏览器里开压雪车，夜间雪道推雪"></a><br>
+<b><a href="../works/masamunecode-217039.md">浏览器里开压雪车，夜间雪道推雪</a></b><br>
+<sub>@⁠masamunecode · ▶ 645 · ♥ 16</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Jarvis_uni/status/2126143578351296687"><img src="https://pbs.twimg.com/amplify_video_thumb/2126135782637527040/img/o_QTOszA680Gws4h.jpg" width="260" alt="Blender 建模的氛围感游戏"></a><br>
-<b><a href="https://x.com/Jarvis_uni/status/2126143578351296687">Blender 建模的氛围感游戏</a></b><br>
-<sub>🧩 纯代码 · Blender</sub><br>
-<sub><i>“Opus5.6是真的牛笔!这游戏氛围感拉满。”</i></sub><br>
-<sub><a href="https://x.com/Jarvis_uni">@Jarvis_uni</a> · 317 播放 · 0 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/Jarvis_uni/status/2126143578351296687">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126135782637527040/vid/avc1/3840x2160/wspYXr9wasd6U0ca.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/nazimadakli-889733.md"><img src="../assets/covers/nazimadakli-889733.webp" width="400" alt="蓝色外星生态：巨伞菌林与河岸"></a><br>
+<b><a href="../works/nazimadakli-889733.md">蓝色外星生态：巨伞菌林与河岸</a></b><br>
+<sub>@⁠nazimadakli · ▶ 821 · ♥ 12</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shashin-bhaskar-415515.md"><img src="../assets/covers/shashin-bhaskar-415515.webp" width="400" alt="黄仁勋小游戏：等距视角逛英伟达总部"></a><br>
+<b><a href="../works/shashin-bhaskar-415515.md">黄仁勋小游戏：等距视角逛英伟达总部</a></b><br>
+<sub>@⁠shashin_bhaskar · ▶ 337 · ♥ 10</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/sshayahmet-344775.md"><img src="../assets/covers/sshayahmet-344775.webp" width="400" alt="特斯拉中控视角：点个车位就自动停"></a><br>
+<b><a href="../works/sshayahmet-344775.md">特斯拉中控视角：点个车位就自动停</a></b><br>
+<sub>@⁠sshayahmet · ▶ 1,566 · ♥ 5</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/mvqsiim-263869.md"><img src="../assets/covers/mvqsiim-263869.webp" width="400" alt="Roblox 拳击手在灰色场地扭打"></a><br>
+<b><a href="../works/mvqsiim-263869.md">Roblox 拳击手在灰色场地扭打</a></b><br>
+<sub>@⁠mvqsiim · ▶ 1,495 · ♥ 5</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/meoh-game-003512.md"><img src="../assets/covers/meoh-game-003512.webp" width="400" alt="擦开起雾的淋浴玻璃：网页互动小游戏"></a><br>
+<b><a href="../works/meoh-game-003512.md">擦开起雾的淋浴玻璃：网页互动小游戏</a></b><br>
+<sub>@⁠MeOH_GAME · ▶ 833 · ♥ 5</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/autoken0-745934.md"><img src="../assets/covers/autoken0-745934.webp" width="400" alt="高斯泼溅做出的 GTA6 风海滩情侣"></a><br>
+<b><a href="../works/autoken0-745934.md">高斯泼溅做出的 GTA6 风海滩情侣</a></b><br>
+<sub>@⁠AuToken0 · ▶ 172 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/jannispkz-837029.md"><img src="../assets/covers/jannispkz-837029.webp" width="400" alt="浮空雪村地图：大战巨人 Boss"></a><br>
+<b><a href="../works/jannispkz-837029.md">浮空雪村地图：大战巨人 Boss</a></b><br>
+<sub>@⁠jannispkz · ▶ 340 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pikocosmicpanda-849889.md"><img src="../assets/covers/pikocosmicpanda-849889.webp" width="400" alt="Nila：印度神庙里的神话小游戏"></a><br>
+<b><a href="../works/pikocosmicpanda-849889.md">Nila：印度神庙里的神话小游戏</a></b><br>
+<sub>@⁠PikoCosmicPanda · ▶ 250 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/swelmchannel-508838.md"><img src="../assets/covers/swelmchannel-508838.webp" width="400" alt="ZEME：把整个地球变成驾驶游戏"></a><br>
+<b><a href="../works/swelmchannel-508838.md">ZEME：把整个地球变成驾驶游戏</a></b><br>
+<sub>@⁠SwelmChannel · ▶ 146 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/arya-006-241843.md"><img src="../assets/covers/arya-006-241843.webp" width="400" alt="黄金时刻沿棕榈公路飙超跑"></a><br>
+<b><a href="../works/arya-006-241843.md">黄金时刻沿棕榈公路飙超跑</a></b><br>
+<sub>@⁠Arya_006_ · ▶ 80 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/jarvis-uni-296687.md"><img src="../assets/covers/jarvis-uni-296687.webp" width="400" alt="守护发光核心的实验室射击游戏"></a><br>
+<b><a href="../works/jarvis-uni-296687.md">守护发光核心的实验室射击游戏</a></b><br>
+<sub>@⁠Jarvis_uni · ▶ 317 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/starexgames2026-378598.md"><img src="../assets/covers/starexgames2026-378598.webp" width="400" alt="一次写出的完整 Rust 游戏"></a><br>
+<b><a href="../works/starexgames2026-378598.md">一次写出的完整 Rust 游戏</a></b><br>
+<sub>@⁠Starexgames2026 · ▶ 173 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/j7oshua-025953.md"><img src="../assets/covers/j7oshua-025953.webp" width="400" alt="致敬《死亡细胞》：玫瑰花窗下的火环"></a><br>
+<b><a href="../works/j7oshua-025953.md">致敬《死亡细胞》：玫瑰花窗下的火环</a></b><br>
+<sub>@⁠J7oshua · ▶ 165 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/just2dudesgames-915807.md"><img src="../assets/covers/just2dudesgames-915807.webp" width="400" alt="无尽橙色汽车旅馆合作恐怖游戏"></a><br>
+<b><a href="../works/just2dudesgames-915807.md">无尽橙色汽车旅馆合作恐怖游戏</a></b><br>
+<sub>@⁠just2dudesgames · ▶ 66 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/ivanxai-526928.md"><img src="../assets/covers/ivanxai-526928.webp" width="400" alt="The Womb：单文件黑暗深坑游戏"></a><br>
+<b><a href="../works/ivanxai-526928.md">The Womb：单文件黑暗深坑游戏</a></b><br>
+<sub>@⁠ivanxAI · ▶ 54 · ♥ 0</sub>
 </td>
 </tr>
 </table>

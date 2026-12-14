@@ -3,57 +3,50 @@
 
 [← All categories](../README.md#categories) · [简体中文](agents.zh-CN.md)
 
-<sub>6 works · most liked first</sub>
+<sub>7 works · most liked first</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/semichenkko/status/2127108014154920206"><img src="https://pbs.twimg.com/amplify_video_thumb/2127107977626689536/img/gBwvBdpovtBMJHY1.jpg" width="260" alt="Goblin, first prompt vs two fixes later"></a><br>
-<b><a href="https://x.com/semichenkko/status/2127108014154920206">Goblin, first prompt vs two fixes later</a></b><br>
-<sub><i>“i gave opus 5.6 early access a goblin prompt”</i></sub><br>
-<sub><a href="https://x.com/semichenkko">@semichenkko</a> · 48.6K views · 289 likes · Nov 29</sub><br>
-<sub><a href="https://x.com/semichenkko/status/2127108014154920206">Post</a> · <a href="https://video.twimg.com/amplify_video/2127107977626689536/vid/avc1/1080x1156/nd2N0ZswkqXGDQgU.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/semichenkko-920206.md"><img src="../assets/covers/semichenkko-920206.webp" width="400" alt="Grinning goblin sculpted from 126 balls of clay"></a><br>
+<b><a href="../works/semichenkko-920206.md">Grinning goblin sculpted from 126 balls of clay</a></b><br>
+<sub>@⁠semichenkko · ▶ 48.6K · ♥ 289</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/alpha404ai/status/2127840218883711431"><img src="https://pbs.twimg.com/amplify_video_thumb/2127828032777842689/img/wi_nBb_W8MujWxsR.jpg" width="260" alt="Delta-neutral stat-arb trading agent on 25 perps"></a><br>
-<b><a href="https://x.com/alpha404ai/status/2127840218883711431">Delta-neutral stat-arb trading agent on 25 perps</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“OPUS 5.6 IS A QUANT KILLING MACHINE”</i></sub><br>
-<sub><a href="https://x.com/alpha404ai">@alpha404ai</a> · 1.2K views · 37 likes · Dec 1</sub><br>
-<sub><a href="https://x.com/alpha404ai/status/2127840218883711431">Post</a> · <a href="https://video.twimg.com/amplify_video/2127828032777842689/vid/avc1/1080x1080/H5zl8Gm3nm6lsGXi.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/fluixoo/status/2125933432333017584"><img src="https://pbs.twimg.com/amplify_video_thumb/2125933136089362432/img/H9tXt_vQ7InSPDsh.jpg" width="260" alt="Agent pipeline that cuts streams into vertical Shorts"></a><br>
-<b><a href="https://x.com/fluixoo/status/2125933432333017584">Agent pipeline that cuts streams into vertical Shorts</a></b><br>
-<sub>yt-dlp · PySceneDetect · WhisperX · auto-editor</sub><br>
-<sub><i>“HOLY F*CK. OPUS 5.6 IS THE MOST GENIUS MODEL EVER MADE, AND IT JUST MADE ME $12,256”</i></sub><br>
-<sub><a href="https://x.com/fluixoo">@fluixoo</a> · 1.1K views · 33 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/fluixoo/status/2125933432333017584">Post</a> · <a href="https://video.twimg.com/amplify_video/2125933136089362432/vid/avc1/1024x1280/on6K0qQ9Fxz520IW.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/alpha404ai-711431.md"><img src="../assets/covers/alpha404ai-711431.webp" width="400" alt="Stat-arb desk replay: 7/7 spreads snapped back"></a><br>
+<b><a href="../works/alpha404ai-711431.md">Stat-arb desk replay: 7/7 spreads snapped back</a></b><br>
+<sub>@⁠alpha404ai · ▶ 1.2K · ♥ 37</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ludoonchart/status/2126020440145461493"><img src="https://pbs.twimg.com/amplify_video_thumb/2126020373762174976/img/xg-q23v1ucFNUIuy.jpg" width="260" alt="Walk-forward backtest arena exposing overfitting"></a><br>
-<b><a href="https://x.com/ludoonchart/status/2126020440145461493">Walk-forward backtest arena exposing overfitting</a></b><br>
-<sub>TradingView · Claude Code</sub><br>
-<sub><i>“OPUS 5.6 is f*cking insane... it just exposed that most &quot;profitable&quot; backtests are fake…”</i></sub><br>
-<sub><a href="https://x.com/ludoonchart">@ludoonchart</a> · 3.9K views · 32 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/ludoonchart/status/2126020440145461493">Post</a> · <a href="https://video.twimg.com/amplify_video/2126020373762174976/vid/avc1/960x1416/BYH8CquG1NnYci2E.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/fluixoo-017584.md"><img src="../assets/covers/fluixoo-017584.webp" width="400" alt="Stream-to-Shorts pipeline: 31 clips, $12,256"></a><br>
+<b><a href="../works/fluixoo-017584.md">Stream-to-Shorts pipeline: 31 clips, $12,256</a></b><br>
+<sub>@⁠fluixoo · ▶ 1.1K · ♥ 33</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/fluixoo/status/2126264488978468908"><img src="https://pbs.twimg.com/amplify_video_thumb/2126264439334637568/img/NuzT9TPBTRijBmIL.jpg" width="260" alt="36-agent crypto trading graph on a cloud machine"></a><br>
-<b><a href="https://x.com/fluixoo/status/2126264488978468908">36-agent crypto trading graph on a cloud machine</a></b><br>
-<sub><i>“HOLY F*CK. Opus 5.6 made me $12,256 while i was shopping on black friday”</i></sub><br>
-<sub><a href="https://x.com/fluixoo">@fluixoo</a> · 980 views · 29 likes · Nov 27</sub><br>
-<sub><a href="https://x.com/fluixoo/status/2126264488978468908">Post</a> · <a href="https://video.twimg.com/amplify_video/2126264439334637568/vid/avc1/1080x1350/1K5KWvkoBcvmXcVA.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/ludoonchart-461493.md"><img src="../assets/covers/ludoonchart-461493.webp" width="400" alt="864 backtests show how overfitting fakes profits"></a><br>
+<b><a href="../works/ludoonchart-461493.md">864 backtests show how overfitting fakes profits</a></b><br>
+<sub>@⁠ludoonchart · ▶ 3.9K · ♥ 32</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/alpha404ai/status/2128203295600906511"><img src="https://pbs.twimg.com/amplify_video_thumb/2127820011565719553/img/HFdJ18lGRrrLbmTY.jpg" width="260" alt="Stat-arb trading agent across 25 perpetuals"></a><br>
-<b><a href="https://x.com/alpha404ai/status/2128203295600906511">Stat-arb trading agent across 25 perpetuals</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“All ou need one prompt, five formulas and Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/alpha404ai">@alpha404ai</a> · 241 views · 0 likes · Dec 2</sub><br>
-<sub><a href="https://x.com/alpha404ai/status/2128203295600906511">Post</a> · <a href="https://video.twimg.com/amplify_video/2127820011565719553/vid/avc1/1080x1080/Wx0cnJJych5t_bcW.mp4">▶ MP4</a> · <a href="http://ou.fit">Demo</a></sub>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/fluixoo-468908.md"><img src="../assets/covers/fluixoo-468908.webp" width="400" alt="36-agent crypto trading graph, Claude as brain"></a><br>
+<b><a href="../works/fluixoo-468908.md">36-agent crypto trading graph, Claude as brain</a></b><br>
+<sub>@⁠fluixoo · ▶ 980 · ♥ 29</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/alpha404ai-906511.md"><img src="../assets/covers/alpha404ai-906511.webp" width="400" alt="Retro green quant terminal: 4/4 snapped back"></a><br>
+<b><a href="../works/alpha404ai-906511.md">Retro green quant terminal: 4/4 snapped back</a></b><br>
+<sub>@⁠alpha404ai · ▶ 241 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/alexhod0x-294480.md"><img src="../assets/covers/alexhod0x-294480.webp" width="400" alt="Squirrel in a wheel runs a limit-order desk"></a><br>
+<b><a href="../works/alexhod0x-294480.md">Squirrel in a wheel runs a limit-order desk</a></b><br>
+<sub>@⁠AlexHod0x · ▶ 66 · ♥ 0</sub>
 </td>
 </tr>
 </table>

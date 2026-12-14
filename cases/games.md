@@ -3,191 +3,182 @@
 
 [← All categories](../README.md#categories) · [简体中文](games.zh-CN.md)
 
-<sub>22 works · most liked first</sub>
+<sub>29 works · most liked first</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/intheworldofai/status/2125385407806284196"><img src="https://pbs.twimg.com/amplify_video_thumb/2125385254915457024/img/3e7xp74sz2aOdfMM.jpg" width="260" alt="Ray-traced Minecraft clone in one HTML file"></a><br>
-<b><a href="https://x.com/intheworldofai/status/2125385407806284196">Ray-traced Minecraft clone in one HTML file</a></b><br>
-<sub>🧩 Pure code · HTML</sub><br>
-<sub><i>“Opus 5.6 Built This Minecraft Clone With Hytale Textures in a single HTML file.”</i></sub><br>
-<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 26K views · 502 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/intheworldofai/status/2125385407806284196">Post</a> · <a href="https://video.twimg.com/amplify_video/2125385254915457024/vid/avc1/1920x1080/h9IOL9MlDyPghu1s.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/intheworldofai-284196.md"><img src="../assets/covers/intheworldofai-284196.webp" width="400" alt="Flower meadow in a ray-traced Minecraft clone"></a><br>
+<b><a href="../works/intheworldofai-284196.md">Flower meadow in a ray-traced Minecraft clone</a></b><br>
+<sub>@⁠intheworldofai · ▶ 26K · ♥ 502</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125368341002924390"><img src="https://pbs.twimg.com/amplify_video_thumb/2125367649676713984/img/yhj7FLTQjONLAOS3.jpg" width="260" alt="First-person shooter in Three.js, built in three hours"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125368341002924390">First-person shooter in Three.js, built in three hours</a></b><br>
-<sub>🧩 Pure code · Three.js</sub><br>
-<sub><i>“Opus 5.6 (next)”</i></sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 36.2K views · 424 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/RezAIT00/status/2125368341002924390">Post</a> · <a href="https://video.twimg.com/amplify_video/2125367649676713984/vid/avc1/1920x1080/KFHN9eR6VB-L_u26.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Octoberry/status/2129954704050295031"><img src="https://pbs.twimg.com/amplify_video_thumb/2129953779940237312/img/FP-OP4J8v00H1Ami.jpg" width="260" alt="A full game from a single prompt in an hour"></a><br>
-<b><a href="https://x.com/Octoberry/status/2129954704050295031">A full game from a single prompt in an hour</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“Opus 5.6 ONE-SHOT this entire game with a single prompt in just an hour.”</i></sub><br>
-<sub><a href="https://x.com/Octoberry">@Octoberry</a> · 21K views · 415 likes · Dec 7</sub><br>
-<sub><a href="https://x.com/Octoberry/status/2129954704050295031">Post</a> · <a href="https://video.twimg.com/amplify_video/2129953779940237312/vid/avc1/1920x1080/AD_WOK7IMMbM74Zy.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rezait00-924390.md"><img src="../assets/covers/rezait00-924390.webp" width="400" alt="Rainy FPS firefight against a mech, in Three.js"></a><br>
+<b><a href="../works/rezait00-924390.md">Rainy FPS firefight against a mech, in Three.js</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 36.2K · ♥ 424</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Rinaorc/status/2125833759488430130"><img src="https://pbs.twimg.com/amplify_video_thumb/2125833558602194944/img/CsdZCJPC5Kg8XHEB.jpg" width="260" alt="ZombieZ, a Minecraft game launching soon"></a><br>
-<b><a href="https://x.com/Rinaorc/status/2125833759488430130">ZombieZ, a Minecraft game launching soon</a></b><br>
-<sub><i>“Opus 5.6 is terrifying.”</i></sub><br>
-<sub><a href="https://x.com/Rinaorc">@Rinaorc</a> · 26.6K views · 346 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/Rinaorc/status/2125833759488430130">Post</a> · <a href="https://video.twimg.com/amplify_video/2125833558602194944/vid/avc1/1920x1200/qhn5GrBZPPS9Q41u.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/octoberry-295031.md"><img src="../assets/covers/octoberry-295031.webp" width="400" alt="Warships clash above a planet, one-prompt game"></a><br>
+<b><a href="../works/octoberry-295031.md">Warships clash above a planet, one-prompt game</a></b><br>
+<sub>@⁠Octoberry · ▶ 21K · ♥ 415</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/aGim_asf/status/2126268679893491955"><img src="https://pbs.twimg.com/amplify_video_thumb/2126268162588966912/img/BtJ6GIYvfRepJ552.jpg" width="260" alt="A game built in six hours from a single prompt"></a><br>
-<b><a href="https://x.com/aGim_asf/status/2126268679893491955">A game built in six hours from a single prompt</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“Opus 5.6 (routing) made this game in 6 hours from a single prompt🤯”</i></sub><br>
-<sub><a href="https://x.com/aGim_asf">@aGim_asf</a> · 7.3K views · 178 likes · Nov 27</sub><br>
-<sub><a href="https://x.com/aGim_asf/status/2126268679893491955">Post</a> · <a href="https://video.twimg.com/amplify_video/2126268162588966912/vid/avc1/1280x720/VGixrK33rJnYgt0e.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Haleeeemahh/status/2125517329446683126"><img src="https://pbs.twimg.com/amplify_video_thumb/2125517085442801664/img/AuFDgi2EmetjeZlR.jpg" width="260" alt="Minecraft clone"></a><br>
-<b><a href="https://x.com/Haleeeemahh/status/2125517329446683126">Minecraft clone</a></b><br>
-<sub><i>“Claude Opus 5.6 just built a Minecraft clone.”</i></sub><br>
-<sub><a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · 4.8K views · 153 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/Haleeeemahh/status/2125517329446683126">Post</a> · <a href="https://video.twimg.com/amplify_video/2125517085442801664/vid/avc1/1280x788/xjDP7w55kP3BSZWG.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rinaorc-430130.md"><img src="../assets/covers/rinaorc-430130.webp" width="400" alt="ZombieZ: gun in hand at a Minecraft castle gate"></a><br>
+<b><a href="../works/rinaorc-430130.md">ZombieZ: gun in hand at a Minecraft castle gate</a></b><br>
+<sub>@⁠Rinaorc · ▶ 26.6K · ♥ 346</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Mr_Salio/status/2125222399809409109"><img src="https://pbs.twimg.com/amplify_video_thumb/2125222177028886528/img/I6nFGS4mAj0t9-js.jpg" width="260" alt="Playable tower defense game and its trailer"></a><br>
-<b><a href="https://x.com/Mr_Salio/status/2125222399809409109">Playable tower defense game and its trailer</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“Opus 5.6 my First output”</i></sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 6.8K views · 138 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/Mr_Salio/status/2125222399809409109">Post</a> · <a href="https://video.twimg.com/amplify_video/2125222177028886528/vid/avc1/1920x1080/OI-8cUJ0jlAQnBBP.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/agim-asf-491955.md"><img src="../assets/covers/agim-asf-491955.webp" width="400" alt="Dead Load: harbor demolition game, one prompt"></a><br>
+<b><a href="../works/agim-asf-491955.md">Dead Load: harbor demolition game, one prompt</a></b><br>
+<sub>@⁠aGim_asf · ▶ 7.3K · ♥ 178</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/leo114119/status/2127974233531986016"><img src="https://pbs.twimg.com/amplify_video_thumb/2127974121615273984/img/7Duc6dpygf2O9O_f.jpg" width="260" alt="Mirror Sea Post Road, an interactive cycling web game"></a><br>
-<b><a href="https://x.com/leo114119/status/2127974233531986016">Mirror Sea Post Road, an interactive cycling web game</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“灰测版 Opus 5.6 这前端审美和代码能力真是断层级的。”</i></sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 15.4K views · 130 likes · Dec 2</sub><br>
-<sub><a href="https://x.com/leo114119/status/2127974233531986016">Post</a> · <a href="https://video.twimg.com/amplify_video/2127974121615273984/vid/avc1/1802x816/l0GBQFzHmhwqt7Fo.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nolarth/status/2130252919400243681"><img src="https://pbs.twimg.com/amplify_video_thumb/2130251765790478336/img/_71I_op4nzLKxOzT.jpg" width="260" alt="Endless driving game set in Istanbul, in Three.js"></a><br>
-<b><a href="https://x.com/nolarth/status/2130252919400243681">Endless driving game set in Istanbul, in Three.js</a></b><br>
-<sub>🧩 Pure code · ⚡ One prompt · Three.js</sub><br>
-<sub><i>“Bu oyunu Opus 5.6 (Next) ile tek bir promptla yaptım. İstanbul'da geçen bir sonsuz sürüş oyunu ya…”</i></sub><br>
-<sub><a href="https://x.com/nolarth">@nolarth</a> · 14.4K views · 129 likes · Dec 8</sub><br>
-<sub><a href="https://x.com/nolarth/status/2130252919400243681">Post</a> · <a href="https://video.twimg.com/amplify_video/2130251765790478336/vid/avc1/1920x1080/wJ5vp6A-fvza-yv8.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/haleeeemahh-683126.md"><img src="../assets/covers/haleeeemahh-683126.webp" width="400" alt="Minecraft clone: cherry blossoms over a lake"></a><br>
+<b><a href="../works/haleeeemahh-683126.md">Minecraft clone: cherry blossoms over a lake</a></b><br>
+<sub>@⁠Haleeeemahh · ▶ 4.8K · ♥ 153</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2127434428104228928"><img src="https://pbs.twimg.com/amplify_video_thumb/2127433988776091649/img/6hMoFWQy3T45SmLf.jpg" width="260" alt="Anti-gravity racing game in Three.js"></a><br>
-<b><a href="https://x.com/vib3coded/status/2127434428104228928">Anti-gravity racing game in Three.js</a></b><br>
-<sub>Three.js</sub><br>
-<sub><i>“I’m honestly blown away by what Opus 5.6 can do”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 6.2K views · 116 likes · Nov 30</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2127434428104228928">Post</a> · <a href="https://video.twimg.com/amplify_video/2127433988776091649/vid/avc1/2560x1590/P0ManfmjYsiko_eg.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/mr-salio-409109.md"><img src="../assets/covers/mr-salio-409109.webp" width="400" alt="Gravemaw takes wing: tower-defense final boss"></a><br>
+<b><a href="../works/mr-salio-409109.md">Gravemaw takes wing: tower-defense final boss</a></b><br>
+<sub>@⁠Mr_Salio · ▶ 6.8K · ♥ 138</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2131808376493617470"><img src="https://pbs.twimg.com/amplify_video_thumb/2131808201259577344/img/r_ZRcPr_QSS4Y_sj.jpg" width="260" alt="GTA-style game clone"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2131808376493617470">GTA-style game clone</a></b><br>
-<sub><i>“Opus 5.6 created the BEST GTA clone yet, this is extraordinary... oh, and here's the artifact :)”</i></sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 8.4K views · 89 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ/status/2131808376493617470">Post</a> · <a href="https://video.twimg.com/amplify_video/2131808201259577344/vid/avc1/2560x1440/YeQ2mrVNjDhqoASy.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/genkifine_hero/status/2126499640648568961"><img src="https://pbs.twimg.com/amplify_video_thumb/2126498161820901376/img/2gsKk9TNyonAPvIZ.jpg" width="260" alt="Amekiri, a playable web game"></a><br>
-<b><a href="https://x.com/genkifine_hero/status/2126499640648568961">Amekiri, a playable web game</a></b><br>
-<sub><i>“例のOpus5.6にゲームを作ってもらったよ!なかなかイケてるのでは!?️”</i></sub><br>
-<sub><a href="https://x.com/genkifine_hero">@genkifine_hero</a> · 14.8K views · 85 likes · Nov 28</sub><br>
-<sub><a href="https://x.com/genkifine_hero/status/2126499640648568961">Post</a> · <a href="https://video.twimg.com/amplify_video/2126498161820901376/vid/avc1/1920x1080/6MlQwoR5esdZTzMD.mp4">▶ MP4</a> · <a href="https://genkifine.com/play/amekiri/">Demo</a></sub>
+<td width="50%" valign="top">
+<a href="../works/leo114119-986016.md"><img src="../assets/covers/leo114119-986016.webp" width="400" alt="Cycling a mirror sea, pelican in the basket"></a><br>
+<b><a href="../works/leo114119-986016.md">Cycling a mirror sea, pelican in the basket</a></b><br>
+<sub>@⁠leo114119 · ▶ 15.4K · ♥ 130</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2131867991856017747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131867648317161472/img/1K_HCC3iw2uzBDxo.jpg" width="260" alt="Playable Call of Duty Zombies clone"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2131867991856017747">Playable Call of Duty Zombies clone</a></b><br>
-<sub><i>“OPUS 5.6 MADE THIS COD ZOMBIES CLONE AND IT IS THE BEST PLAY IT HERE (wtf):”</i></sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 2.6K views · 39 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ/status/2131867991856017747">Post</a> · <a href="https://video.twimg.com/amplify_video/2131867648317161472/vid/avc1/2560x1440/xL-BmjCN5GezzzQr.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/nolarth-243681.md"><img src="../assets/covers/nolarth-243681.webp" width="400" alt="Endless sunset drive over the Bosphorus Bridge"></a><br>
+<b><a href="../works/nolarth-243681.md">Endless sunset drive over the Bosphorus Bridge</a></b><br>
+<sub>@⁠nolarth · ▶ 14.4K · ♥ 129</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/masamunecode/status/2130327753828217039"><img src="https://pbs.twimg.com/amplify_video_thumb/2130327633640431616/img/2qtZNfh4aSmMnpkd.jpg" width="260" alt="Drivable snowcat on a night ski piste in the browser"></a><br>
-<b><a href="https://x.com/masamunecode/status/2130327753828217039">Drivable snowcat on a night ski piste in the browser</a></b><br>
-<sub>Blender · Three.js · Python</sub><br>
-<sub><i>“opus 5.6 built a f*cking snowcat you can drive in your browser. 90 moving track cleats,…”</i></sub><br>
-<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 645 views · 16 likes · Dec 8</sub><br>
-<sub><a href="https://x.com/masamunecode/status/2130327753828217039">Post</a> · <a href="https://video.twimg.com/amplify_video/2130327633640431616/vid/avc1/1920x1080/3lb67xAekUm0UzpJ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nazimadakli/status/2127080090680889733"><img src="https://pbs.twimg.com/amplify_video_thumb/2127080005196771328/img/_JN7f19mtYEJLN2a.jpg" width="260" alt="Game biome built in a few hours"></a><br>
-<b><a href="https://x.com/nazimadakli/status/2127080090680889733">Game biome built in a few hours</a></b><br>
-<sub><i>“Opus 5.6 created this biome for my game in a few hours.”</i></sub><br>
-<sub><a href="https://x.com/nazimadakli">@nazimadakli</a> · 821 views · 12 likes · Nov 29</sub><br>
-<sub><a href="https://x.com/nazimadakli/status/2127080090680889733">Post</a> · <a href="https://video.twimg.com/amplify_video/2127080005196771328/vid/avc1/1280x720/fgcPvQNktvpTNXja.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-228928.md"><img src="../assets/covers/vib3coded-228928.webp" width="400" alt="Anti-gravity racers on the Kitewake start grid"></a><br>
+<b><a href="../works/vib3coded-228928.md">Anti-gravity racers on the Kitewake start grid</a></b><br>
+<sub>@⁠vib3coded · ▶ 6.2K · ♥ 116</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shashin_bhaskar/status/2125307163325415515"><img src="https://pbs.twimg.com/amplify_video_thumb/2125307091477024768/img/GC4tpBzn9P-JrpAd.jpg" width="260" alt="A Jensen-themed game in a single HTML file"></a><br>
-<b><a href="https://x.com/shashin_bhaskar/status/2125307163325415515">A Jensen-themed game in a single HTML file</a></b><br>
-<sub>HTML</sub><br>
-<sub><i>“I asked Opus 5.6 to make a Jensen game in a single HTML”</i></sub><br>
-<sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · 337 views · 10 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/shashin_bhaskar/status/2125307163325415515">Post</a> · <a href="https://video.twimg.com/amplify_video/2125307091477024768/vid/avc1/1920x1080/MMXBKWn-_XBkRuUp.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-617470.md"><img src="../assets/covers/andrewonxyz-617470.webp" width="400" alt="GTA-style clone with a sunny old-town street"></a><br>
+<b><a href="../works/andrewonxyz-617470.md">GTA-style clone with a sunny old-town street</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 8.4K · ♥ 89</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/sshayahmet/status/2125650902321344775"><img src="https://pbs.twimg.com/amplify_video_thumb/2125650786948620288/img/i9nU4evfjd6HDXfz.jpg" width="260" alt="Playable Tesla FSD parking demo from the night cabin"></a><br>
-<b><a href="https://x.com/sshayahmet/status/2125650902321344775">Playable Tesla FSD parking demo from the night cabin</a></b><br>
-<sub>Three.js · Blender</sub><br>
-<sub><i>“Opus 5.6 is actually insane. My account got stealth routed (passed the Karpathy check) a…”</i></sub><br>
-<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · 1.6K views · 5 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/sshayahmet/status/2125650902321344775">Post</a> · <a href="https://video.twimg.com/amplify_video/2125650786948620288/vid/avc1/2290x1308/RLDOD1dz9mnqrlx-.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/mvqsiim/status/2127769436065263869"><img src="https://pbs.twimg.com/amplify_video_thumb/2127603392797114368/img/oW4gEWNUYx9g7SL2.jpg" width="260" alt="Roblox game built overnight"></a><br>
-<b><a href="https://x.com/mvqsiim/status/2127769436065263869">Roblox game built overnight</a></b><br>
-<sub>Roblox</sub><br>
-<sub><i>“I let Opus 5.6 cook all night on my Roblox game.”</i></sub><br>
-<sub><a href="https://x.com/mvqsiim">@mvqsiim</a> · 1.5K views · 5 likes · Dec 1</sub><br>
-<sub><a href="https://x.com/mvqsiim/status/2127769436065263869">Post</a> · <a href="https://video.twimg.com/amplify_video/2127603392797114368/vid/avc1/1280x720/hlnzuHOZwphjy0mi.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/genkifine-hero-568961.md"><img src="../assets/covers/genkifine-hero-568961.webp" width="400" alt="Amekiri: pixel duel with a giant pink octopus"></a><br>
+<b><a href="../works/genkifine-hero-568961.md">Amekiri: pixel duel with a giant pink octopus</a></b><br>
+<sub>@⁠genkifine_hero · ▶ 14.8K · ♥ 85</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/MeOH_GAME/status/2125842697907003512"><img src="https://pbs.twimg.com/amplify_video_thumb/2125841607522197504/img/M9DwoE7c8U1w0g1a.jpg" width="260" alt="Interactive shower-room mini game in the browser"></a><br>
-<b><a href="https://x.com/MeOH_GAME/status/2125842697907003512">Interactive shower-room mini game in the browser</a></b><br>
-<sub><i>“灰度到OPUS 5.6後花了五輪改進”</i></sub><br>
-<sub><a href="https://x.com/MeOH_GAME">@MeOH_GAME</a> · 833 views · 5 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/MeOH_GAME/status/2125842697907003512">Post</a> · <a href="https://video.twimg.com/amplify_video/2125841607522197504/vid/avc1/720x900/R8lzLJpTSDabNZX6.mp4">▶ MP4</a> · <a href="https://glass-touch.vercel.app/?ref=x">Demo</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-017747.md"><img src="../assets/covers/andrewonxyz-017747.webp" width="400" alt="Playable COD Zombies clone in a retro bar"></a><br>
+<b><a href="../works/andrewonxyz-017747.md">Playable COD Zombies clone in a retro bar</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 2.6K · ♥ 39</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/jannispkz/status/2130439708777837029"><img src="https://pbs.twimg.com/amplify_video_thumb/2130439086464794624/img/KjLn2nF71zW7y20t.jpg" width="260" alt="Snowy floating village Minecraft map with boss fights"></a><br>
-<b><a href="https://x.com/jannispkz/status/2130439708777837029">Snowy floating village Minecraft map with boss fights</a></b><br>
-<sub>⚡ One prompt · Minecraft</sub><br>
-<sub><i>“asked opus 5.6 / next for a nostalgic Minecraft map to play with friends. It made this in one shot.”</i></sub><br>
-<sub><a href="https://x.com/jannispkz">@jannispkz</a> · 340 views · 1 likes · Dec 8</sub><br>
-<sub><a href="https://x.com/jannispkz/status/2130439708777837029">Post</a> · <a href="https://video.twimg.com/amplify_video/2130439086464794624/vid/avc1/1920x1080/Y1WqnWRQRObq5C3c.mp4">▶ MP4</a> · <a href="https://github.com/jannispkz/mc-the-last-adventure">Code</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/PikoCosmicPanda/status/2131829369064849889"><img src="https://pbs.twimg.com/amplify_video_thumb/2131829284495097856/img/HOhxIVqgUe6OSDQl.jpg" width="260" alt="Small game set in Indian mythology"></a><br>
-<b><a href="https://x.com/PikoCosmicPanda/status/2131829369064849889">Small game set in Indian mythology</a></b><br>
-<sub><i>“Asked Opus 5.6/Next to make a small game within Indian Mythos”</i></sub><br>
-<sub><a href="https://x.com/PikoCosmicPanda">@PikoCosmicPanda</a> · 250 views · 1 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/PikoCosmicPanda/status/2131829369064849889">Post</a> · <a href="https://video.twimg.com/amplify_video/2131829284495097856/vid/avc1/1920x1080/tkel03sJmFAWJZdJ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/masamunecode-217039.md"><img src="../assets/covers/masamunecode-217039.webp" width="400" alt="Drive a snowcat down a night piste in-browser"></a><br>
+<b><a href="../works/masamunecode-217039.md">Drive a snowcat down a night piste in-browser</a></b><br>
+<sub>@⁠masamunecode · ▶ 645 · ♥ 16</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Jarvis_uni/status/2126143578351296687"><img src="https://pbs.twimg.com/amplify_video_thumb/2126135782637527040/img/o_QTOszA680Gws4h.jpg" width="260" alt="Atmospheric game with Blender-built architecture"></a><br>
-<b><a href="https://x.com/Jarvis_uni/status/2126143578351296687">Atmospheric game with Blender-built architecture</a></b><br>
-<sub>🧩 Pure code · Blender</sub><br>
-<sub><i>“Opus5.6是真的牛笔!这游戏氛围感拉满。”</i></sub><br>
-<sub><a href="https://x.com/Jarvis_uni">@Jarvis_uni</a> · 317 views · 0 likes · Nov 27</sub><br>
-<sub><a href="https://x.com/Jarvis_uni/status/2126143578351296687">Post</a> · <a href="https://video.twimg.com/amplify_video/2126135782637527040/vid/avc1/3840x2160/wspYXr9wasd6U0ca.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/nazimadakli-889733.md"><img src="../assets/covers/nazimadakli-889733.webp" width="400" alt="Blue alien biome under giant fungal canopies"></a><br>
+<b><a href="../works/nazimadakli-889733.md">Blue alien biome under giant fungal canopies</a></b><br>
+<sub>@⁠nazimadakli · ▶ 821 · ♥ 12</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shashin-bhaskar-415515.md"><img src="../assets/covers/shashin-bhaskar-415515.webp" width="400" alt="Jensen game: isometric walk through NVIDIA HQ"></a><br>
+<b><a href="../works/shashin-bhaskar-415515.md">Jensen game: isometric walk through NVIDIA HQ</a></b><br>
+<sub>@⁠shashin_bhaskar · ▶ 337 · ♥ 10</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/sshayahmet-344775.md"><img src="../assets/covers/sshayahmet-344775.webp" width="400" alt="Tesla FSD view: tap a spot, the car parks itself"></a><br>
+<b><a href="../works/sshayahmet-344775.md">Tesla FSD view: tap a spot, the car parks itself</a></b><br>
+<sub>@⁠sshayahmet · ▶ 1.6K · ♥ 5</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/mvqsiim-263869.md"><img src="../assets/covers/mvqsiim-263869.webp" width="400" alt="Roblox boxers in a clinch, coded overnight"></a><br>
+<b><a href="../works/mvqsiim-263869.md">Roblox boxers in a clinch, coded overnight</a></b><br>
+<sub>@⁠mvqsiim · ▶ 1.5K · ♥ 5</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/meoh-game-003512.md"><img src="../assets/covers/meoh-game-003512.webp" width="400" alt="Wipe the fogged glass in a browser shower game"></a><br>
+<b><a href="../works/meoh-game-003512.md">Wipe the fogged glass in a browser shower game</a></b><br>
+<sub>@⁠MeOH_GAME · ▶ 833 · ♥ 5</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/autoken0-745934.md"><img src="../assets/covers/autoken0-745934.webp" width="400" alt="GTA 6-style beach couple, splatted in Three.js"></a><br>
+<b><a href="../works/autoken0-745934.md">GTA 6-style beach couple, splatted in Three.js</a></b><br>
+<sub>@⁠AuToken0 · ▶ 172 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/jannispkz-837029.md"><img src="../assets/covers/jannispkz-837029.webp" width="400" alt="Minecraft map: snowy sky village and The Giant"></a><br>
+<b><a href="../works/jannispkz-837029.md">Minecraft map: snowy sky village and The Giant</a></b><br>
+<sub>@⁠jannispkz · ▶ 340 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pikocosmicpanda-849889.md"><img src="../assets/covers/pikocosmicpanda-849889.webp" width="400" alt="Nila: Indian myth game, she drank the poison"></a><br>
+<b><a href="../works/pikocosmicpanda-849889.md">Nila: Indian myth game, she drank the poison</a></b><br>
+<sub>@⁠PikoCosmicPanda · ▶ 250 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/swelmchannel-508838.md"><img src="../assets/covers/swelmchannel-508838.webp" width="400" alt="ZEME: the whole planet as a driving game"></a><br>
+<b><a href="../works/swelmchannel-508838.md">ZEME: the whole planet as a driving game</a></b><br>
+<sub>@⁠SwelmChannel · ▶ 146 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/arya-006-241843.md"><img src="../assets/covers/arya-006-241843.webp" width="400" alt="Playable supercar run down a palm highway"></a><br>
+<b><a href="../works/arya-006-241843.md">Playable supercar run down a palm highway</a></b><br>
+<sub>@⁠Arya_006_ · ▶ 80 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/jarvis-uni-296687.md"><img src="../assets/covers/jarvis-uni-296687.webp" width="400" alt="Lab shooter guarding a glowing green core"></a><br>
+<b><a href="../works/jarvis-uni-296687.md">Lab shooter guarding a glowing green core</a></b><br>
+<sub>@⁠Jarvis_uni · ▶ 317 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/starexgames2026-378598.md"><img src="../assets/covers/starexgames2026-378598.webp" width="400" alt="A whole game in Rust, one shot, bound for Steam"></a><br>
+<b><a href="../works/starexgames2026-378598.md">A whole game in Rust, one shot, bound for Steam</a></b><br>
+<sub>@⁠Starexgames2026 · ▶ 173 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/j7oshua-025953.md"><img src="../assets/covers/j7oshua-025953.webp" width="400" alt="Dead Cells-style fire ring under a rose window"></a><br>
+<b><a href="../works/j7oshua-025953.md">Dead Cells-style fire ring under a rose window</a></b><br>
+<sub>@⁠J7oshua · ▶ 165 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/just2dudesgames-915807.md"><img src="../assets/covers/just2dudesgames-915807.webp" width="400" alt="Co-op horror in an endless orange motel"></a><br>
+<b><a href="../works/just2dudesgames-915807.md">Co-op horror in an endless orange motel</a></b><br>
+<sub>@⁠just2dudesgames · ▶ 66 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/ivanxai-526928.md"><img src="../assets/covers/ivanxai-526928.webp" width="400" alt="The Womb: lantern-lit pit game in one HTML file"></a><br>
+<b><a href="../works/ivanxai-526928.md">The Womb: lantern-lit pit game in one HTML file</a></b><br>
+<sub>@⁠ivanxAI · ▶ 54 · ♥ 0</sub>
 </td>
 </tr>
 </table>

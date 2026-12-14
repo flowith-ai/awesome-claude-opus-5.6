@@ -3,102 +3,86 @@
 
 [← All categories](../README.md#categories) · [简体中文](education.zh-CN.md)
 
-<sub>12 works · most liked first</sub>
+<sub>13 works · most liked first</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/dummerspast39/status/2128978801996824662"><img src="https://pbs.twimg.com/amplify_video_thumb/2128978645540614144/img/tNbv9Q62tgRq4Ci1.jpg" width="260" alt="60-second explainer on what if P = BQP were proved"></a><br>
-<b><a href="https://x.com/dummerspast39/status/2128978801996824662">60-second explainer on what if P = BQP were proved</a></b><br>
-<sub><i>“Explained in 60 seconds. Made entirely by Opus 5.6.”</i></sub><br>
-<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · 366K views · 2.6K likes · Dec 4</sub><br>
-<sub><a href="https://x.com/dummerspast39/status/2128978801996824662">Post</a> · <a href="https://video.twimg.com/amplify_video/2128978645540614144/vid/avc1/1080x1920/yB5RDQATkTxWkcVD.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/dummerspast39-824662.md"><img src="../assets/covers/dummerspast39-824662.webp" width="400" alt="What if P = BQP? AES-256 explained in 60 seconds"></a><br>
+<b><a href="../works/dummerspast39-824662.md">What if P = BQP? AES-256 explained in 60 seconds</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 366K · ♥ 2.6K</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xMovez/status/2129628888464851003"><img src="https://pbs.twimg.com/amplify_video_thumb/2129628055593209857/img/HesFH0bmuwhSEKu8.jpg" width="260" alt="Interactive robotics lab site with 3D boards and circuits"></a><br>
-<b><a href="https://x.com/0xMovez/status/2129628888464851003">Interactive robotics lab site with 3D boards and circuits</a></b><br>
-<sub><i>“f*ck, i just solved &quot;Robotics Engineering&quot; education with Opus 5.6 forever..”</i></sub><br>
-<sub><a href="https://x.com/0xMovez">@0xMovez</a> · 118K views · 2.1K likes · Dec 6</sub><br>
-<sub><a href="https://x.com/0xMovez/status/2129628888464851003">Post</a> · <a href="https://video.twimg.com/amplify_video/2129628055593209857/vid/avc1/1864x1080/G0kQFff2nGyiPVSl.mp4">▶ MP4</a> · <a href="http://robotics-lab-app.vercel.app">Demo</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lemomo_ai/status/2125560147820921199"><img src="https://pbs.twimg.com/amplify_video_thumb/2125543313596092416/img/_sCxj1jpsz3hG4qA.jpg" width="260" alt="Letter from the Sky, a snowflake falling 5,000 m"></a><br>
-<b><a href="https://x.com/lemomo_ai/status/2125560147820921199">Letter from the Sky, a snowflake falling 5,000 m</a></b><br>
-<sub><i>“Claude Opus 5.6 灰度测试 - 科普类视频”</i></sub><br>
-<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 8K views · 91 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/lemomo_ai/status/2125560147820921199">Post</a> · <a href="https://video.twimg.com/amplify_video/2125543313596092416/vid/avc1/1920x1080/4YMvyJQiYd6e8KAp.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/0xmovez-851003.md"><img src="../assets/covers/0xmovez-851003.webp" width="400" alt="Wire and solder a 3D Raspberry Pi in the browser"></a><br>
+<b><a href="../works/0xmovez-851003.md">Wire and solder a 3D Raspberry Pi in the browser</a></b><br>
+<sub>@⁠0xMovez · ▶ 118K · ♥ 2.1K</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/dummerspast39/status/2130326032196444434"><img src="https://pbs.twimg.com/amplify_video_thumb/2130144987857715200/img/UewP7KJL3_hXFDHP.jpg" width="260" alt="Explainer on the abc conjecture"></a><br>
-<b><a href="https://x.com/dummerspast39/status/2130326032196444434">Explainer on the abc conjecture</a></b><br>
-<sub><i>“Asked Opus 5.6 to explains it”</i></sub><br>
-<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · 10.3K views · 77 likes · Dec 8</sub><br>
-<sub><a href="https://x.com/dummerspast39/status/2130326032196444434">Post</a> · <a href="https://video.twimg.com/amplify_video/2130144987857715200/vid/avc1/1080x1920/QEYy0HXU2Am5qBn3.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/lemomo-ai-921199.md"><img src="../assets/covers/lemomo-ai-921199.webp" width="400" alt="Letter from the Sky: a snowflake's 5,000 m fall"></a><br>
+<b><a href="../works/lemomo-ai-921199.md">Letter from the Sky: a snowflake's 5,000 m fall</a></b><br>
+<sub>@⁠lemomo_ai · ▶ 8K · ♥ 91</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pbs.twimg.com/amplify_video_thumb/2128151355692834816/img/b3oFmZITMt_S3Ndh.jpg" width="260" alt="3D explainer of the WWII B-25 bomber engine"></a><br>
-<b><a href="https://x.com/exploraX_/status/2128152511726891075">3D explainer of the WWII B-25 bomber engine</a></b><br>
-<sub>🧩 Pure code · Three.js</sub><br>
-<sub><i>“Opus 5.6 (routing) built this 3D explainer video of the WWII B-25 bomber engine.”</i></sub><br>
-<sub><a href="https://x.com/exploraX_">@exploraX_</a> · 4K views · 61 likes · Dec 2</sub><br>
-<sub><a href="https://x.com/exploraX_/status/2128152511726891075">Post</a> · <a href="https://video.twimg.com/amplify_video/2128151355692834816/vid/avc1/1920x1080/2ej79GqqdPVATeYb.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shashin_bhaskar/status/2125829222874898917"><img src="https://pbs.twimg.com/amplify_video_thumb/2125828886554664960/img/O4lJA5bWvMaUfEcO.jpg" width="260" alt="Video explainer on the Riemann hypothesis"></a><br>
-<b><a href="https://x.com/shashin_bhaskar/status/2125829222874898917">Video explainer on the Riemann hypothesis</a></b><br>
-<sub><i>“Claude Opus 5.6 makes a video on Riemann hypothesis:”</i></sub><br>
-<sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · 3.7K views · 25 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/shashin_bhaskar/status/2125829222874898917">Post</a> · <a href="https://video.twimg.com/amplify_video/2125828886554664960/vid/avc1/1280x720/U7X2DKjIs-Rk7KcM.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/dummerspast39-444434.md"><img src="../assets/covers/dummerspast39-444434.webp" width="400" alt="The abc conjecture: a 500-page fight, explained"></a><br>
+<b><a href="../works/dummerspast39-444434.md">The abc conjecture: a 500-page fight, explained</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 10.3K · ♥ 77</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/anstapnever/status/2125697347749589023"><img src="https://pbs.twimg.com/amplify_video_thumb/2125692854924410880/img/vutxLyPfPsrBkq7G.jpg" width="260" alt="Vox-style map explainer: Manhattan traded for nutmeg"></a><br>
-<b><a href="https://x.com/anstapnever/status/2125697347749589023">Vox-style map explainer: Manhattan traded for nutmeg</a></b><br>
-<sub>⚡ One prompt · Python · numpy · OpenCV · Pillow</sub><br>
-<sub><i>“vox style map animations are stupidly easy to make with opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · 1.7K views · 22 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/anstapnever/status/2125697347749589023">Post</a> · <a href="https://video.twimg.com/amplify_video/2125692854924410880/vid/avc1/1080x1920/TfnjoIHEwHin6h11.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/explorax-891075.md"><img src="../assets/covers/explorax-891075.webp" width="400" alt="How the B-25's 14-piston engine works, in 3D"></a><br>
+<b><a href="../works/explorax-891075.md">How the B-25's 14-piston engine works, in 3D</a></b><br>
+<sub>@⁠exploraX_ · ▶ 4K · ♥ 61</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/FinanceYF5/status/2126118682870894674"><img src="https://pbs.twimg.com/amplify_video_thumb/2126118204237869056/img/mHtcV3ryfqoyeCY2.jpg" width="260" alt="Video on recursive self-improvement"></a><br>
-<b><a href="https://x.com/FinanceYF5/status/2126118682870894674">Video on recursive self-improvement</a></b><br>
-<sub><i>“Claude Opus 5.6 制作了一段关于递归自我改进(RSI)的视频:”</i></sub><br>
-<sub><a href="https://x.com/FinanceYF5">@FinanceYF5</a> · 6.9K views · 11 likes · Nov 27</sub><br>
-<sub><a href="https://x.com/FinanceYF5/status/2126118682870894674">Post</a> · <a href="https://video.twimg.com/amplify_video/2126118204237869056/vid/avc1/1920x1080/HZPVov7s5X1xzM18.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dorianxxbt/status/2130658981920010386"><img src="https://pbs.twimg.com/amplify_video_thumb/2130658873669304320/img/7za3Zzel7UtqW9cL.jpg" width="260" alt="Pistol firing simulator with X-ray view of internals"></a><br>
-<b><a href="https://x.com/Dorianxxbt/status/2130658981920010386">Pistol firing simulator with X-ray view of internals</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“Claude Opus 5.6 just built a fully working pistol firing simulator with X-ray internals from one prompt. 1…”</i></sub><br>
-<sub><a href="https://x.com/Dorianxxbt">@Dorianxxbt</a> · 1.1K views · 9 likes · Dec 9</sub><br>
-<sub><a href="https://x.com/Dorianxxbt/status/2130658981920010386">Post</a> · <a href="https://video.twimg.com/amplify_video/2130658873669304320/vid/avc1/1920x1080/mzpxDwzdwQw9DoRD.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/shashin-bhaskar-898917.md"><img src="../assets/covers/shashin-bhaskar-898917.webp" width="400" alt="Riemann hypothesis explainer in cozy flat art"></a><br>
+<b><a href="../works/shashin-bhaskar-898917.md">Riemann hypothesis explainer in cozy flat art</a></b><br>
+<sub>@⁠shashin_bhaskar · ▶ 3.7K · ♥ 25</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/thinkszyg/status/2126225531259748656"><img src="https://pbs.twimg.com/amplify_video_thumb/2126224817670295552/img/AMKWrjuvZJyFiwjq.jpg" width="260" alt="Huawei's in-house HBM chip design explained"></a><br>
-<b><a href="https://x.com/thinkszyg/status/2126225531259748656">Huawei's in-house HBM chip design explained</a></b><br>
-<sub><i>“by Opus 5.6 制作”</i></sub><br>
-<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 459 views · 2 likes · Nov 27</sub><br>
-<sub><a href="https://x.com/thinkszyg/status/2126225531259748656">Post</a> · <a href="https://video.twimg.com/amplify_video/2126224817670295552/vid/avc1/1920x1080/P_UtTfFU0b7aoHB8.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/anstapnever-589023.md"><img src="../assets/covers/anstapnever-589023.webp" width="400" alt="Map explainer: Manhattan swapped for nutmeg"></a><br>
+<b><a href="../works/anstapnever-589023.md">Map explainer: Manhattan swapped for nutmeg</a></b><br>
+<sub>@⁠anstapnever · ▶ 1.7K · ♥ 22</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/thinkszyg/status/2126603053558362401"><img src="https://pbs.twimg.com/amplify_video_thumb/2126601244366245888/img/-k8cgvRFc90FV3ug.jpg" width="260" alt="How Huawei uses magnets to flatten the foldable crease"></a><br>
-<b><a href="https://x.com/thinkszyg/status/2126603053558362401">How Huawei uses magnets to flatten the foldable crease</a></b><br>
-<sub><i>“Claude Opus 5.6 制作”</i></sub><br>
-<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 218 views · 2 likes · Nov 28</sub><br>
-<sub><a href="https://x.com/thinkszyg/status/2126603053558362401">Post</a> · <a href="https://video.twimg.com/amplify_video/2126601244366245888/vid/avc1/1920x1080/ZCgXaua-lnrIssIi.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/dorianxxbt-010386.md"><img src="../assets/covers/dorianxxbt-010386.webp" width="400" alt="X-ray pistol that fires, every moving part shown"></a><br>
+<b><a href="../works/dorianxxbt-010386.md">X-ray pistol that fires, every moving part shown</a></b><br>
+<sub>@⁠Dorianxxbt · ▶ 1.1K · ♥ 9</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/thinkszyg/status/2126977647221875024"><img src="https://pbs.twimg.com/amplify_video_thumb/2126977393504169984/img/wUrUuazc3xR6A3Fm.jpg" width="260" alt="Explainer on wire delay in stacked chips and Chinese EDA"></a><br>
-<b><a href="https://x.com/thinkszyg/status/2126977647221875024">Explainer on wire delay in stacked chips and Chinese EDA</a></b><br>
-<sub><i>“by Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 215 views · 1 likes · Nov 29</sub><br>
-<sub><a href="https://x.com/thinkszyg/status/2126977647221875024">Post</a> · <a href="https://video.twimg.com/amplify_video/2126977393504169984/vid/avc1/1920x1080/5Tv9yGUnbQ--kuKD.mp4">▶ MP4</a></sub>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/thinkszyg-748656.md"><img src="../assets/covers/thinkszyg-748656.webp" width="400" alt="Huawei's in-house HBM with 4,096 data lines"></a><br>
+<b><a href="../works/thinkszyg-748656.md">Huawei's in-house HBM with 4,096 data lines</a></b><br>
+<sub>@⁠thinkszyg · ▶ 459 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/thinkszyg-362401.md"><img src="../assets/covers/thinkszyg-362401.webp" width="400" alt="How Huawei's magnets flatten a foldable crease"></a><br>
+<b><a href="../works/thinkszyg-362401.md">How Huawei's magnets flatten a foldable crease</a></b><br>
+<sub>@⁠thinkszyg · ▶ 218 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/sadkay0k1-526367.md"><img src="../assets/covers/sadkay0k1-526367.webp" width="400" alt="P vs NP site: 'P =' stenciled on a ship at dusk"></a><br>
+<b><a href="../works/sadkay0k1-526367.md">P vs NP site: 'P =' stenciled on a ship at dusk</a></b><br>
+<sub>@⁠sadkay0k1 · ▶ 88 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/thinkszyg-875024.md"><img src="../assets/covers/thinkszyg-875024.webp" width="400" alt="Two wires, which is slower? A chip EDA explainer"></a><br>
+<b><a href="../works/thinkszyg-875024.md">Two wires, which is slower? A chip EDA explainer</a></b><br>
+<sub>@⁠thinkszyg · ▶ 215 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/guowseu-133452.md"><img src="../assets/covers/guowseu-133452.webp" width="400" alt="How 30,000 slipped past 400,000: Chishui map"></a><br>
+<b><a href="../works/guowseu-133452.md">How 30,000 slipped past 400,000: Chishui map</a></b><br>
+<sub>@⁠guowseu · ▶ 148 · ♥ 0</sub>
 </td>
 </tr>
 </table>

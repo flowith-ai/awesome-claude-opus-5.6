@@ -10,8 +10,9 @@ import { ROOT, loadData, flowithUrl, categoryOf, excerpt } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const data = loadData();
-const TOP = 60;
-const PER_PAGE = 300;
+const TOP = 60;          // the hottest works on the README
+const FEATURED = 14;     // side-by-side tests on the README when the data names none
+const PER_PAGE = 200;
 const REPO = 'flowith-ai/awesome-claude-opus-5.6';
 const RAW = `https://raw.githubusercontent.com/${REPO}/main`;
 const BLOB = `https://github.com/${REPO}/blob/main`;
@@ -26,6 +27,11 @@ const order = (a, b) => (b.stats.likes ?? 0) - (a.stats.likes ?? 0) || (b.stats.
 const byLikes = [...shown].sort(order);
 const apartByLikes = [...apart].sort(order);
 byLikes.forEach((p, i) => { p.rank = i + 1; });
+const works = byLikes.filter((p) => p.verdict !== 'compare');
+const tests = byLikes.filter((p) => p.verdict === 'compare');
+// The README's side-by-side section: the ids picked in data.featured.compare, else the most liked.
+const featured = (data.featured?.compare || []).map((id) => tests.find((p) => p.id === id)).filter(Boolean);
+const featuredTests = featured.length ? featured : tests.slice(0, FEATURED);
 
 // ---------- words ----------
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -43,6 +49,15 @@ function num(n, lang) {
   if (n >= 1e3) return `${+(n / 1e3).toFixed(n >= 1e5 ? 0 : 1)}K`;
   return String(n);
 }
+// The one line under a card: ▶ views · ♥ likes, short.
+function short(n, lang) {
+  if (n == null) return '–';
+  if (lang === 'zh') return n >= 1e4 ? `${+(n / 1e4).toFixed(n >= 1e6 ? 0 : 1)}万` : n.toLocaleString('en-US');
+  return num(n, 'en');
+}
+// An X handle as text: a word joiner after the @ keeps GitHub from linking it to a GitHub user of the same name.
+// The numbers after it don't break apart, so a narrow card wraps only after the handle.
+const xh = (p) => p.x.handle.replace(/^@/, '@\u2060');
 const pick = (o, lang) => (o && (o[lang] || o.en)) || '';
 const sum = (list, k) => list.reduce((s, p) => s + (p.stats?.[k] || 0), 0);
 const totalViews = sum(shown, 'views');
@@ -55,15 +70,18 @@ const L = {
     hero: 'assets/hero.webp',
     heroAlt: (n) => `Awesome Claude Opus 5.6: ${n} things people made with it, from X`,
     lead: (n) => `**${n} things people made with Claude Opus 5.6 and posted on X**, every one checked against the original post.`,
-    lead2: 'Films written as code, 3D worlds, games, web pages and side-by-side tests, each with its cover, MP4, the author’s own words and X’s numbers.',
+    lead2: 'Films written as code, 3D worlds, games, web pages and side-by-side tests. Each has its own page with the video, the author’s own words and X’s numbers.',
     star: '⭐ <b>Star</b> to see new works first',
     nav: '[🔥 Hottest](#top) · [🗂 Categories](#categories) · [🧰 Make your own](#make) · [🤖 For agents](#agents) · [✅ Rules](#rules)',
-    asOf: (n) => `${n} works · most liked first · numbers read from X ${day(readFrom, 'en')}, ${hm(readFrom)}${day(readFrom, 'en') === day(readTo, 'en') ? `–${hm(readTo)}` : ` – ${day(readTo, 'en')}, ${hm(readTo)}`} UTC`,
+    asOf: (n) => `${works.length} works and ${tests.length} side-by-side tests · most liked first · numbers read from X ${day(readFrom, 'en')}, ${hm(readFrom)}${day(readFrom, 'en') === day(readTo, 'en') ? `–${hm(readTo)}` : ` – ${day(readTo, 'en')}, ${hm(readTo)}`} UTC`,
     noteShort: 'Opus 5.6 isn’t officially out yet. Every work here is one whose author says Opus 5.6 made it.',
     ctaLine: (u) => `🧰 <b>Make one yourself:</b> Claude Code on a cloud Mac with Blender, nothing to install → <a href="${u.cc}"><b>Open it on Flowith</b></a>`,
     noteTitle: 'Not out yet.',
     note: (since, apartN) => `Anthropic hasn’t announced Claude Opus 5.6 (checked ${day(data.model.checkedAt, 'en')}). Since ${day(since, 'en')}, people have posted work they say a newer Claude model made, and they call it Opus 5.6. We list a work only when its author names Opus 5.6 in the post or their own thread, and we can’t confirm the model ourselves. ${apartN} posts that say only “Opus Next”, or “5.6 or 6”, are on [their own page](cases/unconfirmed.md) and not counted.`,
-    hottest: `🔥 The ${TOP} most liked`,
+    hottest: `🔥 The ${TOP} most liked works`,
+    tests: '⚖️ Opus 5.6, side by side',
+    testsIntro: (n, u) => `The same prompt given to Opus 5.6 and to another model, or to Opus 5.5 and 5.6. ${n} tests in all: **[see every one →](${u})**`,
+    cardLine: (p) => `${xh(p)} · ▶\u00a0${short(p.stats.views, 'en')}\u00a0·\u00a0♥\u00a0${short(p.stats.likes, 'en')}`,
     makeTitle: '🧰 Make your own',
     makeShort: (u) => `Almost everything here is code: films rendered from code, Three.js and Blender scenes, browser games. On **[Flowith](${u.home})**, Claude Code runs on a Mac in the cloud of its own, with a terminal, a browser and Blender, and there is nothing to install. Give it a brief: it writes the code, renders the MP4 or the Blender scene, checks the result and puts it on your canvas.`,
     makeLinks: (u) => `**[▶ Open Claude Code on Flowith](${u.cc})** · **[Start a blank canvas](${u.start})** · **[Already use Claude Code? Add Flowith to it](${u.agent})**`,
@@ -79,22 +97,25 @@ const L = {
     named: { thread: 'named in the author’s thread', 'self-quote': 'named in the post it quotes' },
     page: (c, n, pages, page) => `${n} works${pages > 1 ? ` · page ${page} of ${pages}` : ''} · most liked first`,
     back: '← All categories',
-    footer: (u) => `CC0 covers the list text, data and scripts in this repo. The works, posts, covers and videos belong to their authors: they are shown from X and are not part of this repo or its license. Claude and Opus are Anthropic’s names; this list is not made or endorsed by Anthropic. Maintained by [Flowith](${u}).`,
+    footer: (u) => `CC0 covers the list text, data and scripts in this repo. The works, posts and videos belong to their authors and are not part of that license; videos play from X, and each cover is a small 16:9 frame from the post’s own video so the grid lines up. Authors can have theirs taken down at any time. Claude and Opus are Anthropic’s names; this list is not made or endorsed by Anthropic. Maintained by [Flowith](${u}).`,
   },
   zh: {
     suffix: '.zh-CN', other: '[English](README.md)', otherPage: (f) => `[English](${f.replace(/\.zh-CN\.md$/, '.md')})`,
     hero: 'assets/hero.zh-CN.webp',
     heroAlt: (n) => `Awesome Claude Opus 5.6：大家用它做的 ${n} 件作品，来自 X`,
     lead: (n) => `**大家用 Claude Opus 5.6 做出来、发在 X 上的 ${n} 件作品**，每一条都回原帖核过。`,
-    lead2: '代码写出来的短片、3D 场景、游戏、网页和同题对比，每张卡片都有封面、MP4、作者原话和 X 上的数据。',
+    lead2: '代码写出来的短片、3D 场景、游戏、网页和同题对比。每件都有自己的页面：视频、作者原话和 X 上的数据。',
     star: '⭐ <b>点 Star</b>，新作品第一时间看到',
     nav: '[🔥 最热](#top) · [🗂 分类](#categories) · [🧰 自己做一个](#make) · [🤖 给 Agent 用](#agents) · [✅ 收录规则](#rules)',
-    asOf: (n) => `${n} 件作品 · 按点赞排序 · 数据读自 X，${day(readFrom, 'zh')} ${hm(readFrom)}${day(readFrom, 'zh') === day(readTo, 'zh') ? `–${hm(readTo)}` : ` 至 ${day(readTo, 'zh')} ${hm(readTo)}`}（UTC）`,
+    asOf: (n) => `作品 ${works.length} 件、同题对比 ${tests.length} 组 · 按点赞排序 · 数据读自 X，${day(readFrom, 'zh')} ${hm(readFrom)}${day(readFrom, 'zh') === day(readTo, 'zh') ? `–${hm(readTo)}` : ` 至 ${day(readTo, 'zh')} ${hm(readTo)}`}（UTC）`,
     noteShort: 'Opus 5.6 还没正式发布。这里每一件，作者都明说是 Opus 5.6 做的。',
     ctaLine: (u) => `🧰 <b>自己做一个：</b>云端 Mac 上的 Claude Code，带 Blender，什么都不用装 → <a href="${u.cc}"><b>在 Flowith 打开</b></a>`,
     noteTitle: '还没正式发布。',
     note: (since, apartN) => `Anthropic 还没发布 Claude Opus 5.6（${day(data.model.checkedAt, 'zh')}查过）。从 ${day(since, 'zh')}起，有人在 X 上发作品，说是一个更新的 Claude 模型做的，大家叫它 Opus 5.6。作者在帖子或自己的串里写明 Opus 5.6 的，我们才收；模型本身我们没法确认。只写「Opus Next」或「5.6 还是 6」的 ${apartN} 条放在[另一页](cases/unconfirmed.zh-CN.md)，不计数。`,
-    hottest: `🔥 点赞最多的 ${TOP} 件`,
+    hottest: `🔥 点赞最多的 ${TOP} 件作品`,
+    tests: '⚖️ Opus 5.6 同题对比',
+    testsIntro: (n, u) => `同一句提示交给 Opus 5.6 和另一个模型，或者交给 Opus 5.5 和 5.6。一共 ${n} 组：**[全部看 →](${u})**`,
+    cardLine: (p) => `${xh(p)} · ▶\u00a0${short(p.stats.views, 'zh')}\u00a0·\u00a0♥\u00a0${short(p.stats.likes, 'zh')}`,
     makeTitle: '🧰 自己做一个',
     makeShort: (u) => `这里几乎全是代码做的：代码渲染的短片、Three.js 和 Blender 场景、网页游戏。在 **[Flowith](${u.home})** 上，Claude Code 跑在一台它自己的云端 Mac 上，有终端、浏览器和 Blender，什么都不用装。给它一段需求：它写代码，渲染出 MP4 或 Blender 场景，自己检查，再把结果放到你的画布上。`,
     makeLinks: (u) => `**[▶ 在 Flowith 打开 Claude Code](${u.cc})** · **[新建空白画布](${u.start})** · **[已经在用 Claude Code？把 Flowith 加进去](${u.agent})**`,
@@ -110,7 +131,7 @@ const L = {
     named: { thread: '作者在自己的串里写明', 'self-quote': '写在作者引用的自己的帖子里' },
     page: (c, n, pages, page) => `${n} 件${pages > 1 ? ` · 第 ${page}/${pages} 页` : ''} · 按点赞排序`,
     back: '← 全部分类',
-    footer: (u) => `本仓库的列表文字、数据和脚本以 CC0 发布。作品、帖子、封面和视频归作者所有：它们直接从 X 加载，不在本仓库里，也不适用本仓库的许可。Claude 和 Opus 是 Anthropic 的名称；本列表不是 Anthropic 做的，也没有得到它的认可。由 [Flowith](${u}) 维护。`,
+    footer: (u) => `本仓库的列表文字、数据和脚本以 CC0 发布。作品、帖子和视频归作者所有，不适用这个许可；视频在 X 上播放，封面是从原帖视频里取的一小张 16:9 画面，为了让格子对齐。作者随时可以申请下架。Claude 和 Opus 是 Anthropic 的名称；本列表不是 Anthropic 做的，也没有得到它的认可。由 [Flowith](${u}) 维护。`,
   },
 };
 
@@ -124,31 +145,23 @@ const ccModels = (lang) => {
 const fillModel = (s, lang) => { const v = ccModels(lang); return s.replace('{models}', v.models).replace('{checked}', v.checked); };
 
 // ---------- a card ----------
-function card(p, lang, { prefix = '' } = {}) {
+// A card is the cover, the title and one line (author · views · likes). Both lead to the work's own page, which has the
+// author's words, the video, the post and the links. base is the way back to the repo root from the page it is on.
+const workFile = (p) => `works/${p.id}.md`;
+const coverFile = (p) => `assets/covers/${p.id}.webp`;
+function card(p, lang, base = '') {
   const t = L[lang];
-  const title = pick(p.title, lang);
-  const tags = [];
-  if (p.verdict === 'compare') tags.push(t.vsTag);
-  if (p.pureCode) tags.push(t.pure);
-  if (p.oneShot) tags.push(t.oneShot);
-  const tools = (p.tools || []).slice(0, 4);
-  const how = [...tags, ...tools].join(' · ');
-  const quote = excerpt(p.proof, 110).replace(/@(?=\w)/g, '@\u2060');
-  const where = p.namedIn && p.namedIn !== 'post' ? ` <i>(${t.named[p.namedIn]})</i>` : '';
-  const links = [`<a href="${esc(p.x.url)}">${t.post}</a>`];
-  if (p.media?.mp4) links.push(`<a href="${esc(p.media.mp4)}">${t.watch}</a>`);
-  for (const l of p.links || []) links.push(`<a href="${esc(l.url)}">${esc(lang === 'zh' ? (l.zh || l.label) : l.label)}</a>`);
-  const cover = p.media?.cover ? `<a href="${esc(p.x.url)}"><img src="${esc(p.media.cover)}" width="260" alt="${esc(title)}"></a><br>\n` : '';
-  return `<td width="33%" valign="top">
-${cover}<b><a href="${esc(p.x.url)}">${esc(title)}</a></b><br>
-${how ? `<sub>${esc(how)}</sub><br>\n` : ''}<sub><i>“${esc(quote)}”</i>${where}</sub><br>
-<sub><a href="https://x.com/${esc(p.x.handle.replace(/^@/, ''))}">${esc(p.x.handle)}</a> · ${num(p.stats.views, lang)} ${t.views} · ${num(p.stats.likes, lang)} ${t.likes} · ${day(p.x.posted, lang)}</sub><br>
-<sub>${links.join(' · ')}</sub>
+  const title = esc(pick(p.title, lang));
+  const href = `${base}${workFile(p)}`;
+  return `<td width="50%" valign="top">
+<a href="${href}"><img src="${base}${coverFile(p)}" width="400" alt="${title}"></a><br>
+<b><a href="${href}">${title}</a></b><br>
+<sub>${esc(t.cardLine(p))}</sub>
 </td>`;
 }
-function grid(list, lang, opts) {
+function grid(list, lang, base = '') {
   const rows = [];
-  for (let i = 0; i < list.length; i += 3) rows.push(`<tr>\n${list.slice(i, i + 3).map((p) => card(p, lang, opts)).join('\n')}\n</tr>`);
+  for (let i = 0; i < list.length; i += 2) rows.push(`<tr>\n${list.slice(i, i + 2).map((p) => card(p, lang, base)).join('\n')}\n</tr>`);
   return `<table>\n${rows.join('\n')}\n</table>`;
 }
 
@@ -166,7 +179,7 @@ function categoryTable(lang) {
   const t = L[lang];
   const rows = used().map((c) => {
     const top = catList(c)[0];
-    return `| ${c.icon} | [${pick(c, lang)}](${catFile(c, lang)}) | ${catList(c).length} | [${esc(pick(top.title, lang))}](${top.x.url}) · ${num(top.stats.likes, lang)} ${t.likes} |`;
+    return `| ${c.icon} | [${pick(c, lang)}](${catFile(c, lang)}) | ${catList(c).length} | [${esc(pick(top.title, lang))}](${workFile(top)}) · ♥ ${short(top.stats.likes, lang)} |`;
   });
   if (apart.length) rows.push(t.apartRow(apart.length));
   return `${t.catHead}\n${rows.join('\n')}`;
@@ -201,7 +214,14 @@ ${t.ctaLine(u)}
 
 <sub>${t.asOf(n)}</sub>
 
-${grid(byLikes.slice(0, TOP), lang)}
+${grid(works.slice(0, TOP), lang)}
+
+<a id="side-by-side"></a>
+## ${t.tests}
+
+${t.testsIntro(tests.length, catFile(categoryOf(data, 'compare'), lang))}
+
+${grid(featuredTests, lang)}
 
 <a id="categories"></a>
 ## ${t.categories}
@@ -251,28 +271,28 @@ function agentsSection(lang) {
 - **装 skill：** ${install}。然后问它，比如：「找几个用 Opus 5.6 和 Three.js 做的游戏，说说作者是怎么做的。」
 - **或者直接读数据：** [\`data/cases.jsonl\`](data/cases.jsonl) 一行一件作品，点赞多的在前：作者、原帖、数据、链接、作者说的工具和做法。[\`llms.txt\`](llms.txt) 是索引。
 - **在 Flowith 上：** 把 skill 的 GitHub 地址 \`https://github.com/${REPO}/tree/main/skills/claude-opus-5-6-cases\` 加到你的 [Skills](${flowithUrl('/skills', 'agents-skills')})。
-- 用到哪件作品，请写上作者、附上原帖链接；封面和视频留在 X 上，别复制。`;
+- 用到哪件作品，请写上作者、附上原帖链接。`;
   return `Give Claude Code, Codex or any agent the whole list as data, so it can find ideas and reference cases for what you are making.
 
 - **Install the skill:** ${install}. Then ask, for example: “Find Opus 5.6 games built with Three.js, and how their authors made them.”
 - **Or point it at the data:** [\`data/cases.jsonl\`](data/cases.jsonl) has one work per line, most liked first: author, original post, numbers, links, and the tools and method when the author said. [\`llms.txt\`](llms.txt) indexes everything.
 - **On Flowith:** add the skill to your [Skills](${flowithUrl('/skills', 'agents-skills')}) from its GitHub link, \`https://github.com/${REPO}/tree/main/skills/claude-opus-5-6-cases\`.
-- Name the author and link the original post when you use a case; covers and videos stay on X.`;
+- Name the author and link the original post when you use a case.`;
 }
 
 function rulesSection(lang) {
   if (lang === 'zh') return `1. 作者在帖子里（或自己的串里）明确写了 Opus 5.6 是做这件作品的模型。只写「Opus Next」、写「5.6 还是 6」这类说不准的，放到[未确认](cases/unconfirmed.zh-CN.md)，不计数。只是提到 Opus 5.6、作品其实是别的模型做的，不收。
 2. 有东西可看：视频、能打开的链接或代码仓库。
-3. 写明作者、链接原帖。封面和视频都直接从 X 加载，不往仓库里复制任何人的视频和图片。
+3. 写明作者、链接原帖。视频在 X 上播放；封面是从原帖视频里取的一张 16:9 画面（X 的封面太暗时，从视频里挑一帧），只为让格子对齐。
 4. 数据是 X 上的，带读取时间。作者对自己作品的说法（纯代码、一句提示）标成作者说的。
-5. 在 X 上至少 200 播放或 10 个赞。
+5. 不设播放和点赞门槛：作者明说是 Opus 5.6 做的就收。
 
 DK 给的 ${data.sources?.['dk-1213']?.rows?.toLocaleString('en-US') || ''} 条线索每条都回原帖重新核过，没过的原因见 [CHANGELOG](CHANGELOG.md)。`;
   return `1. The author says, in the post or their own thread, that Opus 5.6 made the work. Posts that only say “Opus Next”, or hedge (“5.6 or 6”), go to [Unconfirmed](cases/unconfirmed.md) and are not counted. A post that only mentions Opus 5.6 while showing another model’s work is not listed.
 2. There is something to see: a video, a link you can open or a repository.
-3. The author is credited and the original post is linked. Covers and videos load from X itself; no one’s video or picture is copied into this repo.
+3. The author is credited and the original post is linked. Videos play from X; each cover is one 16:9 frame from the post’s own video (X’s thumbnail, or a frame from the video when the thumbnail is dark), so the grid lines up.
 4. Numbers are X’s, with the time we read them. What authors say about their own work (pure code, one prompt) is shown as their claim.
-5. At least 200 views or 10 likes on X.
+5. No minimum of views or likes: if the author says Opus 5.6 made it, it is listed.
 
 Every one of the ${data.sources?.['dk-1213']?.rows?.toLocaleString('en-US') || ''} leads we started from was checked against its original post; what was left out and why is in the [CHANGELOG](CHANGELOG.md).`;
 }
@@ -296,7 +316,7 @@ function categoryPage(c, lang, page = 1) {
 
 <sub>${t.page(c, list.length, pages, page)}</sub>${nav}
 
-${grid(slice, lang)}
+${grid(slice, lang, '../')}
 ${nav}
 
 ${t.makeShort(flowith(`cat-${c.id}`))}
@@ -317,7 +337,64 @@ function apartPage(lang) {
 
 ${intro}
 
-${grid(apartByLikes, lang)}
+${grid(apartByLikes, lang, '../')}
+`;
+}
+
+// ---------- a work's own page ----------
+// One page per work, in English and Chinese together: the bigger cover, the video, the post, the author's own words,
+// what they said about how it was made, the numbers with when they were read, and how to make one like it.
+function workPage(p) {
+  const c = categoryOf(data, p.category);
+  const en = pick(p.title, 'en'), zh = pick(p.title, 'zh');
+  const handle = p.x.handle.replace(/^@/, '');
+  const u = flowith(p.id);
+  const quote = excerpt(p.proof, 220).replace(/@(?=\w)/g, '@⁠');
+  const where = { post: 'in the post · 帖子原文', thread: 'in the author’s own thread · 作者自己的串', 'self-quote': 'in the author’s post it quotes · 作者引用的自己的帖子' }[p.namedIn] || '';
+  const actions = [];
+  if (p.media?.mp4) actions.push(`**[▶ Watch the video · 看视频](${p.media.mp4})**`);
+  actions.push(`**[Open the post on X · 打开原帖](${p.x.url})**`);
+  for (const l of p.links || []) actions.push(`[${l.label} · ${l.zh || l.label}](${l.url})`);
+  const made = [];
+  if (p.verdict === 'compare') made.push('⚖️ Side by side · 同题对比');
+  if (p.pureCode) made.push('🧩 Pure code, the author says · 作者说是纯代码');
+  if (p.oneShot) made.push('⚡ One prompt, the author says · 作者说一句提示');
+  if ((p.tools || []).length) made.push(p.tools.join(', '));
+  const stats = `▶ ${num(p.stats.views, 'en')} views · ♥ ${num(p.stats.likes, 'en')} likes${p.stats.reposts != null ? ` · ${num(p.stats.reposts, 'en')} reposts` : ''}`;
+  const apartNote = p.named === 'unconfirmed'
+    ? `\n> [!NOTE]\n> **Unconfirmed · 未确认.** The author says only “Opus Next”, or isn’t sure it is 5.6, so this post is not counted in the list. 作者只写了「Opus Next」或说不准是不是 5.6，所以不计入主列表。\n`
+    : '';
+  return `<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->
+[← Awesome Claude Opus 5.6](../README.md) · [中文首页](../README.zh-CN.md) · ${c.icon} [${c.en}](../${catFile(c, 'en')}) · [${c.zh}](../${catFile(c, 'zh')})
+
+# ${esc(en)}
+
+**${esc(zh)}**
+${apartNote}
+<a href="${p.media?.mp4 || p.x.url}"><img src="../${coverFile(p)}" width="100%" alt="${esc(en)}"></a>
+
+${actions.join(' · ')}
+
+> “${quote}”
+>
+> — [${esc(p.x.name || handle)} (@${handle})](https://x.com/${handle}), ${where}
+
+| | |
+|:--|:--|
+| **Author · 作者** | [${esc(p.x.name || handle)} (@${handle})](https://x.com/${handle}) |
+| **Posted · 发布** | ${day(p.x.posted, 'en')}, ${new Date(p.x.posted).getUTCFullYear()} · ${new Date(p.x.posted).getUTCFullYear()} 年 ${day(p.x.posted, 'zh')} |
+| **On X · X 上的数据** | ${stats} <sub>(read ${day(p.stats.at, 'en')}, ${hm(p.stats.at)} UTC)</sub> |
+${made.length ? `| **How it was made · 怎么做的** | ${made.join(' · ')} |\n` : ''}| **Category · 分类** | ${c.icon} [${c.en}](../${catFile(c, 'en')}) · [${c.zh}](../${catFile(c, 'zh')}) |
+
+### 🧰 Make one like it · 做一个类似的
+
+On [Flowith](${u.home}), Claude Code runs on a cloud Mac with Blender; give it a brief and it writes the code, renders the video or scene and puts it on your canvas. Opus 5.6 itself isn’t available anywhere until Anthropic releases it.
+
+在 Flowith 上，Claude Code 跑在带 Blender 的云端 Mac 上：给它一段需求，它写代码、渲染出视频或场景，放到你的画布上。Opus 5.6 本身要等 Anthropic 发布后才能用。
+
+**[▶ Open Claude Code on Flowith · 在 Flowith 打开 Claude Code](${u.cc})**
+
+<sub>The work, the post and the video belong to ${esc(p.x.name || handle)}. Want it taken down? [Open an issue](https://github.com/${REPO}/issues/new?template=take-my-post-down.yml) or email support@flowith.cc. · 作品、帖子和视频归作者所有，申请下架请开 issue 或发邮件。</sub>
 `;
 }
 
@@ -338,9 +415,9 @@ function agentCase(p) {
     author: { name: p.x.name, handle: p.x.handle, url: `https://x.com/${p.x.handle.replace(/^@/, '')}` },
     post: p.x.url, posted: p.x.posted, quote: excerpt(p.proof, 200), namedIn: p.namedIn,
     views: p.stats.views, likes: p.stats.likes, statsAt: p.stats.at,
-    cover: p.media?.cover || null, mp4: p.media?.mp4 || null, links: p.links || [],
+    cover: `${RAW}/${coverFile(p)}`, mp4: p.media?.mp4 || null, links: p.links || [],
     tools: p.tools || [], pureCode: !!p.pureCode, oneShot: !!p.oneShot, sideBySide: p.verdict === 'compare',
-    page: `${BLOB}/${pageOf(p)}`,
+    page: `${BLOB}/${workFile(p)}`,
   };
 }
 const jsonl = (rows) => rows.map((x) => JSON.stringify(x)).join('\n') + '\n';
@@ -349,7 +426,7 @@ function llmsTxt() {
 
 > ${shown.length.toLocaleString('en-US')} things people made with what they call Claude Opus 5.6 (not announced by Anthropic) and posted on X: films and animation in code, 3D, games, UI and side-by-side tests, each with the author, the original post, X's numbers and, when the author said, the tools. Maintained by Flowith.
 
-Name the author and link the original post when you use a case. Covers and videos are served by X: link them, don't copy them.
+Name the author and link the original post when you use a case. Videos are served by X: link them, don't re-host them.
 
 ## Data
 
@@ -372,6 +449,7 @@ const outputs = {
   'data/cases.jsonl': jsonl(byLikes.map(agentCase)),
   'llms.txt': llmsTxt(),
 };
+for (const p of [...byLikes, ...apartByLikes]) outputs[workFile(p)] = workPage(p);
 for (const c of used()) for (const lang of ['en', 'zh']) for (let pg = 1; pg <= pagesOf(catList(c).length); pg++) outputs[catFile(c, lang, pg)] = categoryPage(c, lang, pg);
 
 if (args.includes('--check')) {
@@ -379,7 +457,7 @@ if (args.includes('--check')) {
   if (stale.length) { console.error(`out of date: ${stale.join(', ')}\nrun: node scripts/build.mjs`); process.exit(1); }
   console.log(`up to date: ${Object.keys(outputs).length} files`);
 } else {
-  for (const f of fs.readdirSync(path.join(ROOT, 'cases'))) if (!outputs[`cases/${f}`]) fs.rmSync(path.join(ROOT, 'cases', f));
+  for (const dir of ['cases', 'works']) { fs.mkdirSync(path.join(ROOT, dir), { recursive: true }); for (const f of fs.readdirSync(path.join(ROOT, dir))) if (!outputs[`${dir}/${f}`]) fs.rmSync(path.join(ROOT, dir, f)); }
   for (const [f, s] of Object.entries(outputs)) { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), s); }
   console.log(`wrote ${Object.keys(outputs).length} files: ${shown.length} works in ${used().length} categories, ${apart.length} unconfirmed, ${num(totalViews, 'en')} views`);
   if (args.includes('--hero')) {

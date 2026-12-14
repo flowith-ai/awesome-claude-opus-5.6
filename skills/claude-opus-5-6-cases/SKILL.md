@@ -15,7 +15,7 @@ https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/data/c
 
 1. Fetch the file fresh each time; it changes as works are added and numbers are re-read. In a clone of the repository, read `data/cases.jsonl` instead.
 2. Narrow it to what the user is making: search `title`, `quote` and `tools` for their words, and filter by `category` (`av` films and animation in code, `compare` side-by-side tests, `3d`, `games`, `ui`, `visuals`, `agents`, `education`, `engineering`, `more`).
-3. Keep the order (likes on X) unless the user wants something else, such as the newest (`posted`), only pure-code works (`pureCode`), or only works with code or a demo (`links`).
+3. Keep the order (likes on X) unless the user wants something else, such as the newest (`posted`), only pure-code works (`pureCode`), only works with code or a demo (`links`), or no side-by-side tests (`sideBySide`).
 4. Show 3 to 8 that fit.
 
 ```sh
@@ -26,10 +26,10 @@ jq -c 'select(.category == "games" and .pureCode) | {title: .title.en, post, lik
 
 ## Show a case
 
-For each case give: the title, the author (`author.handle`) linked to the original post (`post`), the likes and views with the date they were read (`statsAt`), the MP4 (`mp4`) and any code or demo (`links`), and what the author said about how they made it (`quote`, `tools`, `pureCode`, `oneShot`), marked as the author's claim.
+For each case give: the title, the author (`author.handle`) linked to the original post (`post`), the likes and views with the date they were read (`statsAt`), the MP4 (`mp4`) and any code or demo (`links`), and what the author said about how they made it (`quote`, `tools`, `pureCode`, `oneShot`), marked as the author's claim. `page` is the work's own page in the list; `cover` is a 16:9 frame from the post's video.
 
 - Name the author and link the original post every time.
-- Link covers and videos where X serves them (`cover`, `mp4`); don't download or re-host them.
+- Link the video where X serves it (`mp4`); don't re-host it.
 - Don't present it as an official Anthropic model: say the author calls it Opus 5.6.
 
 ## Make one like it

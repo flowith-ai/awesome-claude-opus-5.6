@@ -1,6 +1,8 @@
 // The rules in CONTRIBUTING.md, checked on data/projects.json. Exit 1 on any miss.
 //   node scripts/lint.mjs
-import { loadData, BAR } from './lib.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { loadData, ROOT } from './lib.mjs';
 
 const data = loadData();
 const errs = [];
@@ -18,15 +20,15 @@ for (const p of data.projects) {
   if (p.named === 'opus-5.6' && !['post', 'thread', 'self-quote'].includes(p.namedIn)) err('namedIn must say where the author named it');
   // 2. Something to see.
   if (!p.media?.mp4 && !(p.links || []).length) err('nothing to see: no video and no link');
-  // 3. Credit, and nobody's media copied: covers and videos only from X's own addresses.
+  // 3. Credit; the source cover and the video stay X's own addresses.
   if (!/^https:\/\/x\.com\/[^/]+\/status\/\d+$/.test(p.x?.url || '')) err('x.url is not a post link');
   if (!p.x?.handle?.startsWith('@')) err('x.handle');
   if (p.media?.cover && !/^https:\/\/pbs\.twimg\.com\//.test(p.media.cover)) err('cover not served by X');
   if (p.media?.mp4 && !/^https:\/\/video\.twimg\.com\//.test(p.media.mp4)) err('mp4 not served by X');
   // 4. Numbers are X's, with when they were read.
   if (p.stats?.from !== 'x' || !p.stats?.at) err('stats must be read from X, with a time');
-  // 5. The bar.
-  if ((p.stats?.views ?? 0) < BAR.views && (p.stats?.likes ?? 0) < BAR.likes) err('under the bar (200 views or 10 likes)');
+  // Every card has its 16:9 cover, made by .work/tools/covers.py from the post's own video.
+  if (!fs.existsSync(path.join(ROOT, 'assets/covers', `${p.id}.webp`))) err('no cover in assets/covers');
   // Plain words in what we write.
   if (!p.title?.en || !p.title?.zh) err('title needs en and zh');
   if (HYPE.test(`${p.title?.en} ${p.title?.zh}`)) err(`hype word in title: ${p.title.en} / ${p.title.zh}`);

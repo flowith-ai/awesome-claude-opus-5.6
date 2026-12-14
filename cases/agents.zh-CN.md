@@ -3,57 +3,50 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](agents.md)
 
-<sub>6 件 · 按点赞排序</sub>
+<sub>7 件 · 按点赞排序</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/semichenkko/status/2127108014154920206"><img src="https://pbs.twimg.com/amplify_video_thumb/2127107977626689536/img/gBwvBdpovtBMJHY1.jpg" width="260" alt="哥布林：首个提示与两次修改后"></a><br>
-<b><a href="https://x.com/semichenkko/status/2127108014154920206">哥布林：首个提示与两次修改后</a></b><br>
-<sub><i>“i gave opus 5.6 early access a goblin prompt”</i></sub><br>
-<sub><a href="https://x.com/semichenkko">@semichenkko</a> · 4.9 万 播放 · 289 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/semichenkko/status/2127108014154920206">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127107977626689536/vid/avc1/1080x1156/nd2N0ZswkqXGDQgU.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/semichenkko-920206.md"><img src="../assets/covers/semichenkko-920206.webp" width="400" alt="126 颗黏土球捏成的龇牙哥布林"></a><br>
+<b><a href="../works/semichenkko-920206.md">126 颗黏土球捏成的龇牙哥布林</a></b><br>
+<sub>@⁠semichenkko · ▶ 4.9万 · ♥ 289</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/alpha404ai/status/2127840218883711431"><img src="https://pbs.twimg.com/amplify_video_thumb/2127828032777842689/img/wi_nBb_W8MujWxsR.jpg" width="260" alt="25 个永续合约的统计套利代理"></a><br>
-<b><a href="https://x.com/alpha404ai/status/2127840218883711431">25 个永续合约的统计套利代理</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“OPUS 5.6 IS A QUANT KILLING MACHINE”</i></sub><br>
-<sub><a href="https://x.com/alpha404ai">@alpha404ai</a> · 1,168 播放 · 37 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/alpha404ai/status/2127840218883711431">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127828032777842689/vid/avc1/1080x1080/H5zl8Gm3nm6lsGXi.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/fluixoo/status/2125933432333017584"><img src="https://pbs.twimg.com/amplify_video_thumb/2125933136089362432/img/H9tXt_vQ7InSPDsh.jpg" width="260" alt="把直播剪成竖屏短视频的 Agent"></a><br>
-<b><a href="https://x.com/fluixoo/status/2125933432333017584">把直播剪成竖屏短视频的 Agent</a></b><br>
-<sub>yt-dlp · PySceneDetect · WhisperX · auto-editor</sub><br>
-<sub><i>“HOLY F*CK. OPUS 5.6 IS THE MOST GENIUS MODEL EVER MADE, AND IT JUST MADE ME $12,256”</i></sub><br>
-<sub><a href="https://x.com/fluixoo">@fluixoo</a> · 1,147 播放 · 33 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/fluixoo/status/2125933432333017584">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125933136089362432/vid/avc1/1024x1280/on6K0qQ9Fxz520IW.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/alpha404ai-711431.md"><img src="../assets/covers/alpha404ai-711431.webp" width="400" alt="统计套利面板：7 组价差全部回归"></a><br>
+<b><a href="../works/alpha404ai-711431.md">统计套利面板：7 组价差全部回归</a></b><br>
+<sub>@⁠alpha404ai · ▶ 1,168 · ♥ 37</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ludoonchart/status/2126020440145461493"><img src="https://pbs.twimg.com/amplify_video_thumb/2126020373762174976/img/xg-q23v1ucFNUIuy.jpg" width="260" alt="揭示过拟合的滚动回测竞技场"></a><br>
-<b><a href="https://x.com/ludoonchart/status/2126020440145461493">揭示过拟合的滚动回测竞技场</a></b><br>
-<sub>TradingView · Claude Code</sub><br>
-<sub><i>“OPUS 5.6 is f*cking insane... it just exposed that most &quot;profitable&quot; backtests are fake…”</i></sub><br>
-<sub><a href="https://x.com/ludoonchart">@ludoonchart</a> · 3,888 播放 · 32 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/ludoonchart/status/2126020440145461493">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126020373762174976/vid/avc1/960x1416/BYH8CquG1NnYci2E.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/fluixoo-017584.md"><img src="../assets/covers/fluixoo-017584.webp" width="400" alt="自动剪短视频，赚了 $12,256"></a><br>
+<b><a href="../works/fluixoo-017584.md">自动剪短视频，赚了 $12,256</a></b><br>
+<sub>@⁠fluixoo · ▶ 1,147 · ♥ 33</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/fluixoo/status/2126264488978468908"><img src="https://pbs.twimg.com/amplify_video_thumb/2126264439334637568/img/NuzT9TPBTRijBmIL.jpg" width="260" alt="36 个代理组成的加密交易系统"></a><br>
-<b><a href="https://x.com/fluixoo/status/2126264488978468908">36 个代理组成的加密交易系统</a></b><br>
-<sub><i>“HOLY F*CK. Opus 5.6 made me $12,256 while i was shopping on black friday”</i></sub><br>
-<sub><a href="https://x.com/fluixoo">@fluixoo</a> · 980 播放 · 29 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/fluixoo/status/2126264488978468908">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126264439334637568/vid/avc1/1080x1350/1K5KWvkoBcvmXcVA.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/ludoonchart-461493.md"><img src="../assets/covers/ludoonchart-461493.webp" width="400" alt="864 次回测，拆穿过拟合的假盈利"></a><br>
+<b><a href="../works/ludoonchart-461493.md">864 次回测，拆穿过拟合的假盈利</a></b><br>
+<sub>@⁠ludoonchart · ▶ 3,888 · ♥ 32</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/alpha404ai/status/2128203295600906511"><img src="https://pbs.twimg.com/amplify_video_thumb/2127820011565719553/img/HFdJ18lGRrrLbmTY.jpg" width="260" alt="覆盖 25 个永续合约的统计套利交易智能体"></a><br>
-<b><a href="https://x.com/alpha404ai/status/2128203295600906511">覆盖 25 个永续合约的统计套利交易智能体</a></b><br>
-<sub>⚡ 一句提示</sub><br>
-<sub><i>“All ou need one prompt, five formulas and Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/alpha404ai">@alpha404ai</a> · 241 播放 · 0 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/alpha404ai/status/2128203295600906511">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127820011565719553/vid/avc1/1080x1080/Wx0cnJJych5t_bcW.mp4">▶ MP4</a> · <a href="http://ou.fit">在线体验</a></sub>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/fluixoo-468908.md"><img src="../assets/covers/fluixoo-468908.webp" width="400" alt="36 个智能体的加密交易图谱"></a><br>
+<b><a href="../works/fluixoo-468908.md">36 个智能体的加密交易图谱</a></b><br>
+<sub>@⁠fluixoo · ▶ 980 · ♥ 29</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/alpha404ai-906511.md"><img src="../assets/covers/alpha404ai-906511.webp" width="400" alt="绿色终端里的量化台：4 组全部回归"></a><br>
+<b><a href="../works/alpha404ai-906511.md">绿色终端里的量化台：4 组全部回归</a></b><br>
+<sub>@⁠alpha404ai · ▶ 241 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/alexhod0x-294480.md"><img src="../assets/covers/alexhod0x-294480.webp" width="400" alt="跑轮松鼠驱动的限价单交易台"></a><br>
+<b><a href="../works/alexhod0x-294480.md">跑轮松鼠驱动的限价单交易台</a></b><br>
+<sub>@⁠AlexHod0x · ▶ 66 · ♥ 0</sub>
 </td>
 </tr>
 </table>

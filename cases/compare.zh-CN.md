@@ -3,2609 +3,1209 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](compare.md)
 
-<sub>406 件 · 第 1/2 页 · 按点赞排序</sub>
+<sub>373 件 · 第 1/2 页 · 按点赞排序</sub>
 
 **1** · [2](compare-2.zh-CN.md)
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2125285452274126856"><img src="https://pbs.twimg.com/amplify_video_thumb/2125285247784792064/img/p4uB2rh4OiaC7Vu7.jpg" width="260" alt="日落加油站场景左右对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2125285452274126856">日落加油站场景左右对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.5 and Opus 5.6 look a decade apart 👀”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 59.7 万 播放 · 3,324 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2125285452274126856">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125285247784792064/vid/avc1/1516x1410/tFeMuURbfQRLZsSf.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/jackyang886/status/2130928813618110848"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421005344464899/img/bjrpmuJg7_Spnfkc.jpg" width="260" alt="三个模型的结果并排对比"></a><br>
-<b><a href="https://x.com/jackyang886/status/2130928813618110848">三个模型的结果并排对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“结果 Opus 5.6、Astra 6.3、Neon 4 摆在一起......”</i></sub><br>
-<sub><a href="https://x.com/jackyang886">@jackyang886</a> · 204 万 播放 · 2,714 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/jackyang886/status/2130928813618110848">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130421005344464899/vid/avc1/1080x1920/nHQphACI25nJy8Kv.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/marcthecreatorr/status/2125254550416175477"><img src="https://pbs.twimg.com/amplify_video_thumb/2125254332035588096/img/4TLDVUoh4vKvKS63.jpg" width="260" alt="同一提示下的 SVG 动画短片对比"></a><br>
-<b><a href="https://x.com/marcthecreatorr/status/2125254550416175477">同一提示下的 SVG 动画短片对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · SVG</sub><br>
-<sub><i>“Opus 5.6 vs Opus 5.5 [animated SVG short film]”</i></sub><br>
-<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · 35.1 万 播放 · 1,727 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/marcthecreatorr/status/2125254550416175477">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125254332035588096/vid/avc1/1440x1440/L0srf5EAxCh_9yqx.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/semichenkko/status/2126043501057994862"><img src="https://pbs.twimg.com/amplify_video_thumb/2126043445978435584/img/zHSZAjYF8MDoTGWs.jpg" width="260" alt="防毒面具建模同题对比"></a><br>
-<b><a href="https://x.com/semichenkko/status/2126043501057994862">防毒面具建模同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 isn’t even out yet”</i></sub><br>
-<sub><a href="https://x.com/semichenkko">@semichenkko</a> · 30.1 万 播放 · 1,203 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/semichenkko/status/2126043501057994862">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126043445978435584/vid/avc1/1080x1156/KcqGRklZHPSkkV6j.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Haruk9an/status/2131037324163035526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131036973515018240/img/xdBzE6ntZJtaQTZd.jpg" width="260" alt="参照 GTA 6 的沼泽气垫船场景"></a><br>
-<b><a href="https://x.com/Haruk9an/status/2131037324163035526">参照 GTA 6 的沼泽气垫船场景</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 (high, 47 mins, $16) - slower, more expensive”</i></sub><br>
-<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 638 万 播放 · 1,142 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/Haruk9an/status/2131037324163035526">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131036973515018240/vid/avc1/1920x1080/9ELRZMo48wDfzmyp.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2128786014760013898"><img src="https://pbs.twimg.com/amplify_video_thumb/2128785858320814080/img/6BB7v-mGM8HjWcuP.jpg" width="260" alt="胡桃夹子建模同题对比"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2128786014760013898">胡桃夹子建模同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“minimax m4 just f*cking embarrassed opus 5.6. with a chainsaw”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 18.8 万 播放 · 1,024 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2128786014760013898">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128785858320814080/vid/avc1/1080x1350/v3m6GbwD3JQ0Bug9.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="https://pbs.twimg.com/amplify_video_thumb/2129369366990872576/img/u9z17X6qN7q72HCV.jpg" width="260" alt="按参考图制作玩具士兵对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2129369655806713966">按参考图制作玩具士兵对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 52.7 万 播放 · 994 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2129369655806713966">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129369366990872576/vid/avc1/1080x1504/T0K66Ux7-svzZ6Bw.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0chob/status/2130723847787712981"><img src="https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg" width="260" alt="圣诞夜开回家的红色超跑"></a><br>
-<b><a href="https://x.com/0chob/status/2130723847787712981">圣诞夜开回家的红色超跑</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game”</i></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 42 万 播放 · 970 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/0chob/status/2130723847787712981">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130687117881647104/vid/avc1/1080x1350/2iYdm8TDYha5R4sC.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/HHAJIMINB/status/2129348166936039480"><img src="https://pbs.twimg.com/amplify_video_thumb/2129304467287748608/img/l6KtzvZIMWESNkpX.jpg" width="260" alt="两个模型的同题对比"></a><br>
-<b><a href="https://x.com/HHAJIMINB/status/2129348166936039480">两个模型的同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“对不起Opus 5.6 ...”</i></sub><br>
-<sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 54 万 播放 · 952 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/HHAJIMINB/status/2129348166936039480">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129304467287748608/vid/avc1/1080x1350/MeN3C6FC-yw4OUDh.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2126671870447817084"><img src="https://pbs.twimg.com/amplify_video_thumb/2126671716277420032/img/3CdXCueCLwrjLrJq.jpg" width="260" alt="Three.js 场景双模型对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2126671870447817084">Three.js 场景双模型对比</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“Opus 5.6 keeps doing the impossible”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 7.8 万 播放 · 681 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2126671870447817084">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126671716277420032/vid/avc1/1440x1796/LbHqs_FX-LI-tpKz.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="https://pbs.twimg.com/amplify_video_thumb/2125301145312600064/img/zDcFZz4fe_ZOCaUg.jpg" width="260" alt="可交互 3D 场景新旧版对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2125301257439170740">可交互 3D 场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 isn't out yet... but some of us got routed”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 7.2 万 播放 · 647 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2125301257439170740">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125301145312600064/vid/avc1/1440x1796/heIcuUGu-uSXoajH.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/sjparthi93/status/2129602056902353148"><img src="https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg" width="260" alt="根据一张照片搭建埃菲尔铁塔"></a><br>
-<b><a href="https://x.com/sjparthi93/status/2129602056902353148">根据一张照片搭建埃菲尔铁塔</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra just f*cking beat Opus 5.6. I didn't think I'd ever type that”</i></sub><br>
-<sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 12.8 万 播放 · 641 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/sjparthi93/status/2129602056902353148">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2128410542515552304"><img src="https://pbs.twimg.com/amplify_video_thumb/2128410129322180608/img/ArEK_kQX4ZidVLPZ.jpg" width="260" alt="姜饼人建模同题对比"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2128410542515552304">姜饼人建模同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“everyone's hyping opus 5.6. minimax m4 in early testing just f*cking beat it”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 16.4 万 播放 · 615 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2128410542515552304">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128410129322180608/vid/avc1/1080x1350/St9mxrglLTcTUPT9.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/mylesBaiM/status/2129258230702583829"><img src="https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg" width="260" alt="同提示复刻《天气之子》对比"></a><br>
-<b><a href="https://x.com/mylesBaiM/status/2129258230702583829">同提示复刻《天气之子》对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“6.3 Astra 灰测和 Opus 5.6灰测”</i></sub><br>
-<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 21.2 万 播放 · 586 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/mylesBaiM/status/2129258230702583829">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2127696590420795501"><img src="https://pbs.twimg.com/amplify_video_thumb/2127696486968254464/img/05cnUbhsCY9LGIhu.jpg" width="260" alt="新旧两版模型同题对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2127696590420795501">新旧两版模型同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Has Anthropic already released Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 12.9 万 播放 · 586 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2127696590420795501">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127696486968254464/vid/avc1/1440x1796/TgxnKkaCzytbsY0E.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2125671456948597154"><img src="https://pbs.twimg.com/amplify_video_thumb/2125671357945978880/img/ZRLDo-zQpWnuSd_G.jpg" width="260" alt="日落场景新旧版对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2125671456948597154">日落场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“What if Anthropic is quietly switching us over to Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6.9 万 播放 · 530 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2125671456948597154">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125671357945978880/vid/avc1/1516x1410/Py_au7n49S5k9Agw.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2131348975219519627"><img src="https://pbs.twimg.com/amplify_video_thumb/2131346770114318336/img/ExlH0Ud2IhPtUtGD.jpg" width="260" alt="两模型同题对比：成本与耗时"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2131348975219519627">两模型同题对比：成本与耗时</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.3 Astra still outclasses Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 7.1 万 播放 · 459 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2131348975219519627">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131346770114318336/vid/avc1/1440x1796/xrRLT5vFPuFeVBqU.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/theaidesk_/status/2125972266273943911"><img src="https://pbs.twimg.com/amplify_video_thumb/2125972229322072064/img/Tx5WP7xM7t-iWyB3.jpg" width="260" alt="岩石地貌场景新旧版对比"></a><br>
-<b><a href="https://x.com/theaidesk_/status/2125972266273943911">岩石地貌场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.5 vs. 5.6 is a huge leap 👀”</i></sub><br>
-<sub><a href="https://x.com/theaidesk_">@theaidesk_</a> · 3.2 万 播放 · 405 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/theaidesk_/status/2125972266273943911">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125972229322072064/vid/avc1/1516x1120/4LFHM53GWIYp4IM7.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2125563003462615488"><img src="https://pbs.twimg.com/amplify_video_thumb/2125562778916163584/img/CJD6xB6RDqkQz-52.jpg" width="260" alt="中国帆船场景同题对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2125563003462615488">中国帆船场景同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 is a league above Opus 5.5 👀”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.5 万 播放 · 390 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2125563003462615488">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125562778916163584/vid/avc1/1280x1568/SBKGnyzrJ_uB968o.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/JamesMalsawm/status/2125779072470986927"><img src="https://pbs.twimg.com/amplify_video_thumb/2125625767094788096/img/hp_PkPadsL9zoGNA.jpg" width="260" alt="SVG 动画短片双模型同题对比"></a><br>
-<b><a href="https://x.com/JamesMalsawm/status/2125779072470986927">SVG 动画短片双模型同题对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · SVG</sub><br>
-<sub><i>“Opus 5.6 vs Gemini 4 Neon [animated SVG short film]”</i></sub><br>
-<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 5.4 万 播放 · 362 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/JamesMalsawm/status/2125779072470986927">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125625767094788096/vid/avc1/1440x1440/JaW2Pv-Kzwv9a5OI.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2126790233543123361"><img src="https://pbs.twimg.com/amplify_video_thumb/2126764248457969664/img/yfLUp_iX9TPsJJqs.jpg" width="260" alt="新旧两版模型同题对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2126790233543123361">新旧两版模型同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“How is Opus 5.6 this much better than Opus 5.5??”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3.7 万 播放 · 360 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2126790233543123361">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126764248457969664/vid/avc1/1440x1796/RaQeJ2wgo6k4lnVc.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2129162286090625478"><img src="https://pbs.twimg.com/amplify_video_thumb/2129161199946240000/img/EyN8Dl3XyKgPUOQ-.jpg" width="260" alt="巧克力圣诞老人同题对比"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2129162286090625478">巧克力圣诞老人同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“minimax m4 vs opus 5.6, same chocolate santa. one of them printed the f*cking label backwards”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 23.4 万 播放 · 331 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2129162286090625478">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129161199946240000/vid/avc1/1080x1350/7gxDytHYoi7J1_Q_.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0chob/status/2129988062264307994"><img src="https://pbs.twimg.com/amplify_video_thumb/2129987847427866624/img/-_5boEj2nPR2x3O8.jpg" width="260" alt="根据一张照片建造巨石阵"></a><br>
-<b><a href="https://x.com/0chob/status/2129988062264307994">根据一张照片建造巨石阵</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra just f*cking humbled Opus 5.6. never thought I'd say that about Opus”</i></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 10 万 播放 · 325 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/0chob/status/2129988062264307994">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129987847427866624/vid/avc1/1080x1350/NnmZYFZIvFzu9CTA.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/semichenkko/status/2126422075162402821"><img src="https://pbs.twimg.com/amplify_video_thumb/2126422020304912384/img/5p7IB0UW2bn25eiL.jpg" width="260" alt="按参考图在 Blender 复刻宇航员"></a><br>
-<b><a href="https://x.com/semichenkko/status/2126422075162402821">按参考图在 Blender 复刻宇航员</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“i got early access to opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/semichenkko">@semichenkko</a> · 12.3 万 播放 · 318 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/semichenkko/status/2126422075162402821">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126422020304912384/vid/avc1/1080x1156/JdCThkulaO49C_cS.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2129514686630539387"><img src="https://pbs.twimg.com/amplify_video_thumb/2129513572526882817/img/i263OVkO1_Y9ALhJ.jpg" width="260" alt="两模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2129514686630539387">两模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“New Astra 6.3 beats the hyped Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.1 万 播放 · 316 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2129514686630539387">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129513572526882817/vid/avc1/1440x1796/otwT3W8MSAAWkbl2.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2130331962069917927"><img src="https://pbs.twimg.com/amplify_video_thumb/2130329539121168385/img/AG-uVJsqRl0otq_D.jpg" width="260" alt="两模型同题对比质量与耗时"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2130331962069917927">两模型同题对比质量与耗时</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Astra 6.3 and Opus 5.6 pulled off the impossible”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 6.2 万 播放 · 311 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2130331962069917927">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130329539121168385/vid/avc1/1440x1796/6aWuOYWpD1YffZqF.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2127459889727598954"><img src="https://pbs.twimg.com/amplify_video_thumb/2127459735477587968/img/nkGTctEQLjKlz-Pp.jpg" width="260" alt="在 Blender 复刻机长手办"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2127459889727598954">在 Blender 复刻机长手办</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 13 万 播放 · 307 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2127459889727598954">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127459735477587968/vid/avc1/1080x1240/fiFp5m50zeTfAeZE.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/andreysuperior/status/2129701397130358853"><img src="https://pbs.twimg.com/amplify_video_thumb/2129697672768438272/img/dbKiwhWTsc9VX987.jpg" width="260" alt="按参考图制作直升机对比"></a><br>
-<b><a href="https://x.com/andreysuperior/status/2129701397130358853">按参考图制作直升机对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT 6.3 Astra vs Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6.2 万 播放 · 298 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/andreysuperior/status/2129701397130358853">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129697672768438272/vid/avc1/1920x1080/EHfLQxZLuEv_iDem.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2126387773015810285"><img src="https://pbs.twimg.com/amplify_video_thumb/2126343646152642560/img/OFwEGUs3rNmlRi0J.jpg" width="260" alt="Blender 制作 1650 年瘟疫医生面具"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2126387773015810285">Blender 制作 1650 年瘟疫医生面具</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking embarrassed it”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 4.6 万 播放 · 298 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2126387773015810285">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126343646152642560/vid/avc1/1080x1156/LPgk0h1MGJ6j836d.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2126070591015026855"><img src="https://pbs.twimg.com/amplify_video_thumb/2126068869932478466/img/borcUrcbOzmtcST0.jpg" width="260" alt="豹 2A7 坦克新旧版对比"></a><br>
-<b><a href="https://x.com/vib3coded/status/2126070591015026855">豹 2A7 坦克新旧版对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Sonnet 5.6 rumors already? 👀”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2.3 万 播放 · 274 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2126070591015026855">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126068869932478466/vid/avc1/1440x1860/-Ks42icnr27Opfn5.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2126806687852150815"><img src="https://pbs.twimg.com/amplify_video_thumb/2126806601046605824/img/M3TPnLOzwLB8E4ps.jpg" width="260" alt="按参考图在 Blender 制作头盔"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2126806687852150815">按参考图在 Blender 制作头盔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 7.4 万 播放 · 266 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2126806687852150815">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126806601046605824/vid/avc1/1080x1264/GqivmZOT4I15ZUKz.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2127084673738133825"><img src="https://pbs.twimg.com/amplify_video_thumb/2127081151185514496/img/-gNuv_FdMIdpv3-S.jpg" width="260" alt="新旧两版模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2127084673738133825">新旧两版模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 just ran over Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 6.3 万 播放 · 262 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2127084673738133825">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127081151185514496/vid/avc1/1440x1796/IeeG_7KUU1KVQ3xs.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lucian__03/status/2125410894939111807"><img src="https://pbs.twimg.com/amplify_video_thumb/2125318296396599296/img/nsyj91V1XqpkBQnB.jpg" width="260" alt="单 HTML 文件的 3D 挖掘机模拟器"></a><br>
-<b><a href="https://x.com/lucian__03/status/2125410894939111807">单 HTML 文件的 3D 挖掘机模拟器</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · ⚡ 一句提示 · Three.js · HTML</sub><br>
-<sub><i>“Opus 5.6 vs Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/lucian__03">@lucian__03</a> · 2.8 万 播放 · 240 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/lucian__03/status/2125410894939111807">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125318296396599296/vid/avc1/3840x1850/KruLbFeM1AWwpUtG.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2126374228475723924"><img src="https://pbs.twimg.com/amplify_video_thumb/2126343422474596352/img/5jPUMbSr-5vDTS9w.jpg" width="260" alt="Blender 雕刻 1940 年代潜水头盔"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2126374228475723924">Blender 雕刻 1940 年代潜水头盔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 sculpted a 1940s diving helmet in Blender. Gemini 4 Neon made a f*cking bath toy.”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 4.8 万 播放 · 234 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2126374228475723924">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126343422474596352/vid/avc1/1080x1204/ZvgbWsObbS67eD8W.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2131054081179357265"><img src="https://pbs.twimg.com/amplify_video_thumb/2131050256645115904/img/4qCfWsgzX1h8A8la.jpg" width="260" alt="两模型同题成本与耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2131054081179357265">两模型同题成本与耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.3 Astra just wrecked Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3.4 万 播放 · 215 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2131054081179357265">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131050256645115904/vid/avc1/1440x1796/0fwlmIa_7MsSR6Ew.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/OmedVibeCodes/status/2130379187760615753"><img src="https://pbs.twimg.com/amplify_video_thumb/2130378701237833728/img/5jMLCLDhYVCzZo2x.jpg" width="260" alt="新旧两版模型对比"></a><br>
-<b><a href="https://x.com/OmedVibeCodes/status/2130379187760615753">新旧两版模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“This is unbelievable - Opus 5.5 vs Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · 2 万 播放 · 215 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/OmedVibeCodes/status/2130379187760615753">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130378701237833728/vid/avc1/1920x1080/SqVrErxxJj6vyGZu.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Maxq5xs/status/2130845751328780481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130807743506198528/img/LlinztwWTuwIPrNe.jpg" width="260" alt="3D 冰霜之剑双模型对比"></a><br>
-<b><a href="https://x.com/Maxq5xs/status/2130845751328780481">3D 冰霜之剑双模型对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“Opus 5.6 跟 GPT-6.3 Astra 灰测正面对比”</i></sub><br>
-<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 5.4 万 播放 · 210 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/Maxq5xs/status/2130845751328780481">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130807743506198528/vid/avc1/1600x1080/vlRtgCoOT35uwMCx.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2127113254552113269"><img src="https://pbs.twimg.com/amplify_video_thumb/2127112822945439744/img/u_SB8XxSaLRDq1lS.jpg" width="260" alt="在 Blender 重建图坦卡蒙面具"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2127113254552113269">在 Blender 重建图坦卡蒙面具</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 rebuilt Tutankhamun's mask in Blender. Gemini 4 Neon made a f*cking Minion.”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8.5 万 播放 · 201 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2127113254552113269">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127112822945439744/vid/avc1/1080x1350/8UJfoT1dtMmkyPbk.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125161952263442564"><img src="https://pbs.twimg.com/amplify_video_thumb/2125161720335208448/img/4RZNtFV1pavfIhau.jpg" width="260" alt="Three.js 场景新旧版对比"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125161952263442564">Three.js 场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Three.js</sub><br>
-<sub><i>“Opus 5.6 (next) vs Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1.6 万 播放 · 186 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/RezAIT00/status/2125161952263442564">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125161720335208448/vid/avc1/1920x960/JiCShQyMM0WBHj-9.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2125313222488252689"><img src="https://pbs.twimg.com/amplify_video_thumb/2125312834934358016/img/fPar8AfxDl2aCJ9e.jpg" width="260" alt="Three.js 艾布拉姆斯坦克新旧版对比"></a><br>
-<b><a href="https://x.com/vib3coded/status/2125313222488252689">Three.js 艾布拉姆斯坦克新旧版对比</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“Opus 5.6 is a cut above Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 1.3 万 播放 · 179 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2125313222488252689">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125312834934358016/vid/avc1/1280x1600/yl6HaTJRl3JcRZRQ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2125665412885200938"><img src="https://pbs.twimg.com/amplify_video_thumb/2125664426296549376/img/DaHpRys37afmpq-u.jpg" width="260" alt="新旧两版模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2125665412885200938">新旧两版模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Nobody's talking about it, but Opus 5.6 might already be in your Claude”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3 万 播放 · 175 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2125665412885200938">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125664426296549376/vid/avc1/1440x1796/fjVNDonjcY6dPMCp.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2129530007483515107"><img src="https://pbs.twimg.com/amplify_video_thumb/2129529832308420609/img/8I78LLWtLmtSqlvK.jpg" width="260" alt="冰块雕刻圣诞树对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2129530007483515107">冰块雕刻圣诞树对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.7 万 播放 · 175 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2129530007483515107">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129529832308420609/vid/avc1/1080x1504/HgNEgdi72SL41GON.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2127766490543784392"><img src="https://pbs.twimg.com/amplify_video_thumb/2127766455802327040/img/_SqMieXHGg6G-wTS.jpg" width="260" alt="在 Blender 复刻乐高战斗机飞行员"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2127766490543784392">在 Blender 复刻乐高战斗机飞行员</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.5 万 播放 · 167 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2127766490543784392">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127766455802327040/vid/avc1/1080x1240/ZMLcVIYUMQNO_Xkx.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/devdivygoyal/status/2131476264276140538"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476168146857984/img/MYbc4RrQKs4e5ECY.jpg" width="260" alt="两个模型的同题对比"></a><br>
-<b><a href="https://x.com/devdivygoyal/status/2131476264276140538">两个模型的同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Chatgpt 6.3 Astra vs Opus 5.6 (routed)”</i></sub><br>
-<sub><a href="https://x.com/devdivygoyal">@devdivygoyal</a> · 3.8 万 播放 · 164 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/devdivygoyal/status/2131476264276140538">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476168146857984/vid/avc1/1280x720/7Wpl1Z7DPr6_bLNw.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2128101809130770468"><img src="https://pbs.twimg.com/amplify_video_thumb/2128101256635834368/img/sk5Lxd-42sr7TvvV.jpg" width="260" alt="同提示建造宇宙飞船对比"></a><br>
-<b><a href="https://x.com/vib3coded/status/2128101809130770468">同提示建造宇宙飞船对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“If this is Opus 5.6, give me back my Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2.2 万 播放 · 163 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2128101809130770468">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128101256635834368/vid/avc1/1080x1216/0KDBpanbpHEbSbAe.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/zuvexxx/status/2129309864174211575"><img src="https://pbs.twimg.com/amplify_video_thumb/2129309656564609025/img/TBe-i9eJbLg4q-EM.jpg" width="260" alt="按参考图制作水晶刺角色对比"></a><br>
-<b><a href="https://x.com/zuvexxx/status/2129309864174211575">按参考图制作水晶刺角色对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“top: opus 5.6. crystal quills, energy arcs through the hands, eyes that ignite, fur on the chest”</i></sub><br>
-<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 3 万 播放 · 162 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/zuvexxx/status/2129309864174211575">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129309656564609025/vid/avc1/1080x1350/5RKyT52XzROPkDVY.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2126328315602452812"><img src="https://pbs.twimg.com/amplify_video_thumb/2126328118180782080/img/GczNr_TTJqjkudby.jpg" width="260" alt="一个模型对比另外两个模型"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2126328315602452812">一个模型对比另外两个模型</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 just destroyed two models at once”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 2.6 万 播放 · 161 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2126328315602452812">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126328118180782080/vid/avc1/1440x1796/VnZvvbTNpBLfmQ-i.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/SPAC89/status/2125260198654644288"><img src="https://pbs.twimg.com/amplify_video_thumb/2125259834840731648/img/Md7Ba9Zgq8GIsnZD.jpg" width="260" alt="新旧两版模型对比"></a><br>
-<b><a href="https://x.com/SPAC89/status/2125260198654644288">新旧两版模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/SPAC89">@SPAC89</a> · 1.6 万 播放 · 158 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/SPAC89/status/2125260198654644288">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125259834840731648/vid/avc1/1080x1080/SPSzf9uU-ipcMWYv.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2127682865315942455"><img src="https://pbs.twimg.com/amplify_video_thumb/2127682245070630912/img/W2iwiis5Yw0mjGjh.jpg" width="260" alt="同参考图的防化潜水员三方对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2127682865315942455">同参考图的防化潜水员三方对比</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 and Astra 6.2 in Blender vs Tencent's new Hy3D 3.6”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.6 万 播放 · 158 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2127682865315942455">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127682245070630912/vid/avc1/1080x2032/Gs-K-mikAYWwzvgQ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2126011438485643591"><img src="https://pbs.twimg.com/amplify_video_thumb/2126010833960370176/img/SMozQ2Tz48QELJk3.jpg" width="260" alt="陨石撞击场景新旧版对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2126011438485643591">陨石撞击场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 just dropped a meteor on Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 2.1 万 播放 · 155 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2126011438485643591">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126010833960370176/vid/avc1/1440x1796/XaGH7Fd6gOJaleGN.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2128405477927051540"><img src="https://pbs.twimg.com/amplify_video_thumb/2128404979077562369/img/3L-DDqY5495g1XnT.jpg" width="260" alt="同参考图挥刀武士对比"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2128405477927051540">同参考图挥刀武士对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“还在内测的 MiniMax M4,已经把 Opus 5.6 打爆了。只要 $8”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2.5 万 播放 · 154 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2128405477927051540">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128404979077562369/vid/avc1/1440x1608/Z7mCNLThg_4gNIqV.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2129907270561468486"><img src="https://pbs.twimg.com/amplify_video_thumb/2129906625301360640/img/xaggGYpmHCzwPuNl.jpg" width="260" alt="按照片搭乐高 R2-D2 四模型对比"></a><br>
-<b><a href="https://x.com/noclipepe/status/2129907270561468486">按照片搭乐高 R2-D2 四模型对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Three.js</sub><br>
-<sub><i>“Qwen4-35B built R2-D2 on my RTX 3060. Opus 5.6 called the lawyers 💀”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2.1 万 播放 · 153 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2129907270561468486">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129906625301360640/vid/avc1/1200x1200/p6mOd00V74bxSis3.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125069082093359527"><img src="https://pbs.twimg.com/amplify_video_thumb/2125069034756390912/img/Xd4l46Ntnl64wbi-.jpg" width="260" alt="一次生成的东京场景新旧版对比"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125069082093359527">一次生成的东京场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“Opus 5.6(next) vs Opus 5.5 Tokyo one shot generation”</i></sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 2.1 万 播放 · 148 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/RezAIT00/status/2125069082093359527">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125069034756390912/vid/avc1/1920x960/x5qqPlq7CnsRJkSg.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xtobiet_/status/2130024548313510271"><img src="https://pbs.twimg.com/amplify_video_thumb/2129694314355646464/img/SMW9HLnSTgFfdhDx.jpg" width="260" alt="两个模型的同题对比"></a><br>
-<b><a href="https://x.com/0xtobiet_/status/2130024548313510271">两个模型的同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“routed Opus 5.6 and Astra 6.3 test using the same prompt on XHigh”</i></sub><br>
-<sub><a href="https://x.com/0xtobiet_">@0xtobiet_</a> · 4,441 播放 · 148 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/0xtobiet_/status/2130024548313510271">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129694314355646464/vid/avc1/1440x1796/lf06uYifDFp_jKmB.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2130689591766405136"><img src="https://pbs.twimg.com/amplify_video_thumb/2130686975866732544/img/X8abWj4dicuXOSJc.jpg" width="260" alt="山路驾驶场景同题对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2130689591766405136">山路驾驶场景同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Sent Astra 6.3 and Opus 5.6 into the mountains”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.5 万 播放 · 145 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2130689591766405136">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130686975866732544/vid/avc1/1440x1796/hjB8Pk10Ono-_O5p.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2125548561890771349"><img src="https://pbs.twimg.com/amplify_video_thumb/2125548132440190976/img/S6WpwDf8dKdzyvZr.jpg" width="260" alt="Three.js 红热铁球对八件物体"></a><br>
-<b><a href="https://x.com/noclipepe/status/2125548561890771349">Three.js 红热铁球对八件物体</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Three.js</sub><br>
-<sub><i>“Opus 5.6 vs Opus 5.5: red hot ball vs 8 objects”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 6 万 播放 · 140 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2125548561890771349">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125548132440190976/vid/avc1/1200x1200/XU1AMiQIfTVoQdZ_.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2130330895538147502"><img src="https://pbs.twimg.com/amplify_video_thumb/2130330393567952896/img/Osk4FydkYwpnbUBW.jpg" width="260" alt="诅咒之剑双模型对比"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2130330895538147502">诅咒之剑双模型对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“Did GPT-6.3 Astra just humble the hyped Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1.3 万 播放 · 140 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2130330895538147502">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130330393567952896/vid/avc1/1600x1080/yYN9mBxNQzBh8tNW.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Marlenuii/status/2127096953678840159"><img src="https://pbs.twimg.com/amplify_video_thumb/2127096701366284288/img/2lm2DwXqLfQN1Ejw.jpg" width="260" alt="Blender 按参考图制作瘟疫医生"></a><br>
-<b><a href="https://x.com/Marlenuii/status/2127096953678840159">Blender 按参考图制作瘟疫医生</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Claude Opus 5.6 and Gemini 4 Neon approach 3D modeling like two completely different species 😭”</i></sub><br>
-<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 2.3 万 播放 · 139 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/Marlenuii/status/2127096953678840159">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127096701366284288/vid/avc1/1080x1156/nN0yIITMHekP-Uxl.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2130098864833097917"><img src="https://pbs.twimg.com/amplify_video_thumb/2130098663464529920/img/Qg2Ac5rBBdRMUPOJ.jpg" width="260" alt="同参考图双模型耗时成本对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2130098864833097917">同参考图双模型耗时成本对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“New GPT-6.3 Astra beats the hyped Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 5.1 万 播放 · 136 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2130098864833097917">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130098663464529920/vid/avc1/1080x1416/6djNo9t9PlUFSYzv.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2126718485614964866"><img src="https://pbs.twimg.com/amplify_video_thumb/2126718098426171392/img/2i8R8NAlzAzXcRct.jpg" width="260" alt="3 美元预算在 Blender 搭埃菲尔铁塔"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2126718485614964866">3 美元预算在 Blender 搭埃菲尔铁塔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 built 3x more Eiffel Tower than 5.5 for the same $3, and Anthropic still pretends it doesn't exist.”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 2.1 万 播放 · 135 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2126718485614964866">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126718098426171392/vid/avc1/1080x1350/DyUD9v8ADaUraLSv.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2127447181577900387"><img src="https://pbs.twimg.com/amplify_video_thumb/2127447047506628608/img/H8DKQA3Kr8BOUDpE.jpg" width="260" alt="雪景场景新旧版对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2127447181577900387">雪景场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 just buried Opus 5.5 in snow”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 1.6 万 播放 · 134 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2127447181577900387">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127447047506628608/vid/avc1/1440x1796/6B88U7KErSVfxDNS.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2128881765393821712"><img src="https://pbs.twimg.com/amplify_video_thumb/2128728471744421888/img/4Rt_u9SuBy_9oSQu.jpg" width="260" alt="两模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2128881765393821712">两模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Still think Opus 5.6 is fake?”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 2.1 万 播放 · 132 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2128881765393821712">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128728471744421888/vid/avc1/1440x1796/nkk9XE3X049pKqlv.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2127134354958668129"><img src="https://pbs.twimg.com/amplify_video_thumb/2127134292878708736/img/XvNuDNu5fAwB6gvY.jpg" width="260" alt="按参考图在 Blender 复刻头盔"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2127134354958668129">按参考图在 Blender 复刻头盔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 spent 14 extra minutes on this helmet. Can you tell?”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3.1 万 播放 · 126 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2127134354958668129">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127134292878708736/vid/avc1/1080x1240/bexH_EiljeJYt9xZ.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/athensxbt/status/2131474505310577138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474418257756161/img/OL_Aw_PR4wp0a070.jpg" width="260" alt="雪夜驶过高架桥的圣诞列车"></a><br>
-<b><a href="https://x.com/athensxbt/status/2131474505310577138">雪夜驶过高架桥的圣诞列车</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“ChatGPT 6.3 Astra just made Claude Opus 5.6 look like a f*cking PS1 game”</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 6.1 万 播放 · 125 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/athensxbt/status/2131474505310577138">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131474418257756161/vid/avc1/1080x1350/E1GXy4Pxd66qLzec.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2126981012001288440"><img src="https://pbs.twimg.com/amplify_video_thumb/2126980909433819136/img/-X0k1SF-kgmhVTE5.jpg" width="260" alt="两模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2126981012001288440">两模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 just cleaned up a potential competitor”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 2.2 万 播放 · 124 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2126981012001288440">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126980909433819136/vid/avc1/1440x1796/wpHO5vGMc8NHlpKQ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xCodder/status/2127789646042042791"><img src="https://pbs.twimg.com/amplify_video_thumb/2127789421042737152/img/bEdeoEfRph_3zEuh.jpg" width="260" alt="按参考图在 Blender 复刻瓦力"></a><br>
-<b><a href="https://x.com/0xCodder/status/2127789646042042791">按参考图在 Blender 复刻瓦力</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“opus 5.6 isn’t even out yet and astra 6.2 is already in trouble”</i></sub><br>
-<sub><a href="https://x.com/0xCodder">@0xCodder</a> · 2.2 万 播放 · 124 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/0xCodder/status/2127789646042042791">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127789421042737152/vid/avc1/1080x1156/UAqOQ-NGNI8jmhX8.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2128779652483145939"><img src="https://pbs.twimg.com/amplify_video_thumb/2128779545134137344/img/m9y2coN7FMsxYM5p.jpg" width="260" alt="Blender 同参考图制作初音未来"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2128779652483145939">Blender 同参考图制作初音未来</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 把初音做成了他妈的宜家家具。MiniMax M4 做出了演唱会版的她”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2 万 播放 · 119 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2128779652483145939">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128779545134137344/vid/avc1/1080x1350/sB70gz_a8iI_dKgA.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2130612518846681345"><img src="https://pbs.twimg.com/amplify_video_thumb/2130612099453685760/img/JXBqGG3wU60kFcxn.jpg" width="260" alt="同参考图双模型耗时成本对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2130612518846681345">同参考图双模型耗时成本对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.3 Astra and Opus 5.6 dropping soon?”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.7 万 播放 · 119 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2130612518846681345">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130612099453685760/vid/avc1/1080x1408/MyC1319Bq4zLyfKZ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2126296482982543761"><img src="https://pbs.twimg.com/amplify_video_thumb/2126295435195158529/img/5uq6FFtC0olxF9nR.jpg" width="260" alt="三个模型同题对比"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2126296482982543761">三个模型同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“What the f*ck, Claude Opus 5.6 just destroyed Claude Opus 5.5 and Gemini 4 Neon.”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1.5 万 播放 · 114 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2126296482982543761">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126295435195158529/vid/avc1/1080x1350/Q7UHPD-h7lcoUwJF.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2130680651338637604"><img src="https://pbs.twimg.com/amplify_video_thumb/2130680619155800064/img/uQT8J5PgazLwWDxu.jpg" width="260" alt="三模型同题制作猫咪"></a><br>
-<b><a href="https://x.com/noclipepe/status/2130680651338637604">三模型同题制作猫咪</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 cost 3x more than GPT-6.3 Astra and made the creepier cat”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2.4 万 播放 · 113 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2130680651338637604">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130680619155800064/vid/avc1/1080x1920/RjfToo_H_Fi2eeTk.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/hnyonh/status/2130858108822114708"><img src="https://pbs.twimg.com/amplify_video_thumb/2130855955319672832/img/a9Am40xlJcjjUZVJ.jpg" width="260" alt="水獭咖啡馆游戏地图同题对比"></a><br>
-<b><a href="https://x.com/hnyonh/status/2130858108822114708">水獭咖啡馆游戏地图同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT 6.2 Astra vs Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/hnyonh">@hnyonh</a> · 6,033 播放 · 113 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/hnyonh/status/2130858108822114708">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130855955319672832/vid/avc1/1920x1080/gBFSZIP5UCD7a0HV.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2129942813420769523"><img src="https://pbs.twimg.com/amplify_video_thumb/2129941432769376257/img/UtIWQJxN9E5kb0HQ.jpg" width="260" alt="果冻维京峡湾双模型对比"></a><br>
-<b><a href="https://x.com/vib3coded/status/2129942813420769523">果冻维京峡湾双模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 - $9.22 and 27 minutes”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 6,001 播放 · 113 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2129942813420769523">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129941432769376257/vid/avc1/1080x1216/e5nQK-v9bKh4tfGP.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xCodder/status/2127024932995391777"><img src="https://pbs.twimg.com/amplify_video_thumb/2127024874887454720/img/BuIAIROaebyujRsd.jpg" width="260" alt="按参考图在 Blender 制作霸王龙"></a><br>
-<b><a href="https://x.com/0xCodder/status/2127024932995391777">按参考图在 Blender 制作霸王龙</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“got early access to opus 5.6 before anyone else”</i></sub><br>
-<sub><a href="https://x.com/0xCodder">@0xCodder</a> · 1.9 万 播放 · 107 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/0xCodder/status/2127024932995391777">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127024874887454720/vid/avc1/1080x1156/LLMhmMh0M8vqc-Oh.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2125910525284638881"><img src="https://pbs.twimg.com/amplify_video_thumb/2125910329863417856/img/l3CV-fvIZdWa7wYp.jpg" width="260" alt="12 段多米诺连锁反应对比"></a><br>
-<b><a href="https://x.com/noclipepe/status/2125910525284638881">12 段多米诺连锁反应对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“Opus Next (5.6) vs Opus 5.5: a 12-stage chain reaction”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1.6 万 播放 · 107 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2125910525284638881">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125910329863417856/vid/avc1/1200x1200/xi4bEyXWNyMoPq1b.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2126381294569292123"><img src="https://pbs.twimg.com/amplify_video_thumb/2126378780633485313/img/Du1QAl5KyZN8QZjw.jpg" width="260" alt="用 Python 在 Blender 搭建德罗宁"></a><br>
-<b><a href="https://x.com/noclipepe/status/2126381294569292123">用 Python 在 Blender 搭建德罗宁</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Blender · Python</sub><br>
-<sub><i>“Opus 5.6 vs GPT-6.2 Astra built a DeLorean in Blender”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1.6 万 播放 · 105 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2126381294569292123">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126378780633485313/vid/avc1/1200x1200/wpO_2kmJMzgk6_hH.mp4">▶ MP4</a> · <a href="https://github.com/noclipepe/blender-ai-autopilot">代码</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/smartcoin69/status/2131063895494140111"><img src="https://pbs.twimg.com/amplify_video_thumb/2131053614953029632/img/UfRXWizb1IZ0p-eL.jpg" width="260" alt="圣诞夜开回家的红色超跑"></a><br>
-<b><a href="https://x.com/smartcoin69/status/2131063895494140111">圣诞夜开回家的红色超跑</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“I gave ChatGPT-6.3 Astra and Opus 5.6 the exact same prompt”</i></sub><br>
-<sub><a href="https://x.com/smartcoin69">@smartcoin69</a> · 4,237 播放 · 105 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/smartcoin69/status/2131063895494140111">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131053614953029632/vid/avc1/1080x1350/x6xh6xOA7KTL1W_9.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/theaidesk_/status/2126289355954426274"><img src="https://pbs.twimg.com/amplify_video_thumb/2126286979172028416/img/lVFiIVn7yMhDPMw9.jpg" width="260" alt="同一场景新旧版对比"></a><br>
-<b><a href="https://x.com/theaidesk_/status/2126289355954426274">同一场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.5 vs. 5.6 👀”</i></sub><br>
-<sub><a href="https://x.com/theaidesk_">@theaidesk_</a> · 9,804 播放 · 104 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/theaidesk_/status/2126289355954426274">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126286979172028416/vid/avc1/1516x1120/1_YdHYNBFXCppTjG.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125430728305369324"><img src="https://pbs.twimg.com/amplify_video_thumb/2125430694075572225/img/a_Nm8XoFF-whlmTa.jpg" width="260" alt="一次生成的中国场景三模型对比"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125430728305369324">一次生成的中国场景三模型对比</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示 · Devin</sub><br>
-<sub><i>“Opus 5.6 (next) vs Fable 5.2 vs Opus 5.5 in Devin: one shot China”</i></sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1.2 万 播放 · 97 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/RezAIT00/status/2125430728305369324">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125430694075572225/vid/avc1/1920x640/F7jvldm1wP0T_wih.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2127796654082572431"><img src="https://pbs.twimg.com/amplify_video_thumb/2127795226785763328/img/RrLmFV7jyMSb_zU_.jpg" width="260" alt="新旧两版模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2127796654082572431">新旧两版模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“And nobody's saying Opus 5.6 is out yet?”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 1.1 万 播放 · 96 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2127796654082572431">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127795226785763328/vid/avc1/1440x1796/5wVTMq-nqqPMwcf-.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Apexxxzz/status/2131127580824895787"><img src="https://pbs.twimg.com/amplify_video_thumb/2131127550889918465/img/msVxeDz2wph52Bfa.jpg" width="260" alt="猫咪照片转 3D 模型三方对比"></a><br>
-<b><a href="https://x.com/Apexxxzz/status/2131127580824895787">猫咪照片转 3D 模型三方对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 y Neon 4 convierten una foto de gato en un modelo 3D hiperrealista, con buen movimiento…”</i></sub><br>
-<sub><a href="https://x.com/Apexxxzz">@Apexxxzz</a> · 8.6 万 播放 · 94 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/Apexxxzz/status/2131127580824895787">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131127550889918465/vid/avc1/1080x1920/marv-FyUA8b71h5n.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2130749005462204886"><img src="https://pbs.twimg.com/amplify_video_thumb/2130748859865329664/img/WHlunoB4kwUFIuDZ.jpg" width="260" alt="切开柠檬里的微型水上乐园"></a><br>
-<b><a href="https://x.com/noclipepe/status/2130749005462204886">切开柠檬里的微型水上乐园</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6: 1h 35m, routed”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1.4 万 播放 · 94 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2130749005462204886">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130748859865329664/vid/avc1/1600x900/ESvu_ZHTSeSJsfPo.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2129884509847814263"><img src="https://pbs.twimg.com/amplify_video_thumb/2129883469484335104/img/NnqPmoMuBuwgv73h.jpg" width="260" alt="同参考图双模型耗时成本对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2129884509847814263">同参考图双模型耗时成本对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.3 Astra is clearly pulling ahead of Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.7 万 播放 · 93 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2129884509847814263">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129883469484335104/vid/avc1/1080x1416/KaIpQgsS_i-vnKOv.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/andreysuperior/status/2127073670430445753"><img src="https://pbs.twimg.com/amplify_video_thumb/2127073490285002752/img/e4eirwbTvweeY-Pk.jpg" width="260" alt="在 Blender 从零搭建飞机对比"></a><br>
-<b><a href="https://x.com/andreysuperior/status/2127073670430445753">在 Blender 从零搭建飞机对比</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“i got early access to opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 5,770 播放 · 93 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/andreysuperior/status/2127073670430445753">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127073490285002752/vid/avc1/1920x1080/xFfXb6jbOtvG6Cle.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/karanC_12/status/2125855188133228916"><img src="https://pbs.twimg.com/amplify_video_thumb/2125847584677957633/img/7QOpQ1r6Kyf-_pzL.jpg" width="260" alt="两个模型的对比"></a><br>
-<b><a href="https://x.com/karanC_12/status/2125855188133228916">两个模型的对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs Gemini 4 Neon”</i></sub><br>
-<sub><a href="https://x.com/karanC_12">@karanC_12</a> · 7,648 播放 · 91 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/karanC_12/status/2125855188133228916">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125847584677957633/vid/avc1/1440x1440/rknGzh8dBRnDagKb.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2131097449972539864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131097378304208896/img/BWlPn_pzcSVeUhnr.jpg" width="260" alt="两模型同题耗时成本对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2131097449972539864">两模型同题耗时成本对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 (routed) - 1 hour 15 minutes and $33.75”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 7,010 播放 · 91 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2131097449972539864">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131097378304208896/vid/avc1/1996x670/OIjhpluzq_0RkuAp.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/zuvexxx/status/2130339384364876007"><img src="https://pbs.twimg.com/amplify_video_thumb/2130339271508635648/img/Qs7jRFBgtv28CY48.jpg" width="260" alt="同参考图制作 R34 跑车对比"></a><br>
-<b><a href="https://x.com/zuvexxx/status/2130339384364876007">同参考图制作 R34 跑车对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“I GOT EARLY ACCESS TO GPT-6.3 ASTRA. SAME R34, SAME PROMPT AS OPUS 5.6. ONE OF THEM FORGOT THE F*CKING…”</i></sub><br>
-<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 6,391 播放 · 91 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/zuvexxx/status/2130339384364876007">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130339271508635648/vid/avc1/1080x1350/4hUj_oa4SZU0wmQf.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2128906056843632815"><img src="https://pbs.twimg.com/amplify_video_thumb/2128905101133701120/img/tOTueS_BRcHBRBtK.jpg" width="260" alt="太空站同题对比"></a><br>
-<b><a href="https://x.com/vib3coded/status/2128906056843632815">太空站同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“What’s up with my Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 5,967 播放 · 90 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2128906056843632815">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128905101133701120/vid/avc1/1280x1600/xsTWAWKunf_rl5RU.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xDeliriumm/status/2130068227870851440"><img src="https://pbs.twimg.com/amplify_video_thumb/2130068142302875649/img/9emttwonETwOVaWp.jpg" width="260" alt="按参考图制作保时捷对比"></a><br>
-<b><a href="https://x.com/0xDeliriumm/status/2130068227870851440">按参考图制作保时捷对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.2 - early access to both”</i></sub><br>
-<sub><a href="https://x.com/0xDeliriumm">@0xDeliriumm</a> · 9.5 万 播放 · 86 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/0xDeliriumm/status/2130068227870851440">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130068142302875649/vid/avc1/1920x1080/TmxjgnfREl2S0MbQ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2127007209557045563"><img src="https://pbs.twimg.com/amplify_video_thumb/2127007177768312832/img/qWUk-B2fXGilYGwr.jpg" width="260" alt="按参考图在 Blender 制作角斗士头盔"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2127007209557045563">按参考图在 Blender 制作角斗士头盔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.2 in Blender. Same gladiator helmet reference”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 7,236 播放 · 85 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2127007209557045563">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127007177768312832/vid/avc1/1080x1264/awyHkil8PxPc0MBk.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/andreysuperior/status/2127327527190351882"><img src="https://pbs.twimg.com/amplify_video_thumb/2127326869598912512/img/97U7Y9hvDEIdyEEQ.jpg" width="260" alt="在 Blender 从零搭建骑士对比"></a><br>
-<b><a href="https://x.com/andreysuperior/status/2127327527190351882">在 Blender 从零搭建骑士对比</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“i got early access to opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6,095 播放 · 83 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/andreysuperior/status/2127327527190351882">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127326869598912512/vid/avc1/1080x1156/NucH2Pc3ODKCPXLG.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2130421837179806111"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421691452968961/img/f_97M9raGCeFKbyI.jpg" width="260" alt="两模型同题成本与耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2130421837179806111">两模型同题成本与耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 and Astra 6.3 are still crushing the competition”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 9,051 播放 · 82 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2130421837179806111">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130421691452968961/vid/avc1/1440x1796/lU2tgFbG8-x0Hu-z.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2125298800646602976"><img src="https://pbs.twimg.com/amplify_video_thumb/2125296298610061313/img/BT0Vz1t7HOjlKat8.jpg" width="260" alt="创意前端开发者网站对比"></a><br>
-<b><a href="https://x.com/notjazii/status/2125298800646602976">创意前端开发者网站对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.5 vs Opus 5.6 (routed model)”</i></sub><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · 4,868 播放 · 81 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/notjazii/status/2125298800646602976">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125296298610061313/vid/avc1/2520x1080/CprMsY2EzzbEPL5z.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2129962508345897105"><img src="https://pbs.twimg.com/amplify_video_thumb/2129961519651643392/img/VSJ4EmbJVcRxVrdL.jpg" width="260" alt="两模型同题成本与耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2129962508345897105">两模型同题成本与耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 (routed) - $9.66, 37 min”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 6,463 播放 · 80 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2129962508345897105">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129961519651643392/vid/avc1/1440x1796/2JHFHvaC5XaHw3da.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/andreysuperior/status/2126689636147765736"><img src="https://pbs.twimg.com/amplify_video_thumb/2126689550592270336/img/Y5hOrRuEMPbFnl9w.jpg" width="260" alt="在 Blender 从零搭建武士对比"></a><br>
-<b><a href="https://x.com/andreysuperior/status/2126689636147765736">在 Blender 从零搭建武士对比</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“opus 5.6 isn't even out yet”</i></sub><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6,210 播放 · 80 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/andreysuperior/status/2126689636147765736">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126689550592270336/vid/avc1/1080x1920/JBfmZE0jly64N7RN.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dav338876/status/2126749118085427413"><img src="https://pbs.twimg.com/amplify_video_thumb/2126727167161647104/img/Ypp_c3QDotYHCwgz.jpg" width="260" alt="新旧两版模型同题耗时对比"></a><br>
-<b><a href="https://x.com/Dav338876/status/2126749118085427413">新旧两版模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“🔥Claude Opus 5.6 泄露!!!”</i></sub><br>
-<sub><a href="https://x.com/Dav338876">@Dav338876</a> · 1.5 万 播放 · 79 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/Dav338876/status/2126749118085427413">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126727167161647104/vid/avc1/1876x1030/yL-cGuS7lIul9HVm.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2127334664214053093"><img src="https://pbs.twimg.com/amplify_video_thumb/2127333958534696960/img/XlPV009L625oNjd4.jpg" width="260" alt="两模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2127334664214053093">两模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 left Grok 4.7 no chance.”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 1.4 万 播放 · 77 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2127334664214053093">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127333958534696960/vid/avc1/1440x1796/xZDmyAF45A-6i8vT.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2127363486347051449"><img src="https://pbs.twimg.com/amplify_video_thumb/2127363458416943104/img/DVVYV9jqX33m5S3z.jpg" width="260" alt="在 Blender 复刻建筑工人手办"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2127363486347051449">在 Blender 复刻建筑工人手办</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.6 万 播放 · 76 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2127363486347051449">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127363458416943104/vid/avc1/1080x1240/5tNHn3WWghj98Xvp.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/IryhaCodex/status/2129714482591207497"><img src="https://pbs.twimg.com/amplify_video_thumb/2129714173370040320/img/s6vaRXEmnjH1BWEZ.jpg" width="260" alt="碗中日式庭园对比"></a><br>
-<b><a href="https://x.com/IryhaCodex/status/2129714482591207497">碗中日式庭园对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 (XHigh) - 21 minutes and $7.54”</i></sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 5,205 播放 · 76 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/IryhaCodex/status/2129714482591207497">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129714173370040320/vid/avc1/1280x1440/c_7jXpyy1aQX00PV.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2127496218964087280"><img src="https://pbs.twimg.com/amplify_video_thumb/2127495308028280833/img/D1xRZIW2rPJzDxD-.jpg" width="260" alt="在 Blender 雕刻大卫像"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2127496218964087280">在 Blender 雕刻大卫像</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 sculpted Michelangelo's David in Blender. Gemini 4 Neon made a f*cking Mr. Potato Head.”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1.6 万 播放 · 75 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2127496218964087280">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127495308028280833/vid/avc1/1080x1350/jtnrkD-NqO8-mf7D.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2128157692308938808"><img src="https://pbs.twimg.com/amplify_video_thumb/2128156205512048640/img/p2hAVWNQOesYdKPH.jpg" width="260" alt="两模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2128157692308938808">两模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Right now, Opus 5.6 is doing something unreal”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 1.6 万 播放 · 75 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2128157692308938808">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128156205512048640/vid/avc1/1440x1796/MqRAZi2eDBohcPYS.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/zuvexxx/status/2131117307048886656"><img src="https://pbs.twimg.com/amplify_video_thumb/2131117230066749440/img/d6hcSNTLHxda0XgF.jpg" width="260" alt="王者之剑：精简代码与大模型文件"></a><br>
-<b><a href="https://x.com/zuvexxx/status/2131117307048886656">王者之剑：精简代码与大模型文件</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ASTRA 6.3 SHIPPED 118 MB. OPUS 5.6 BUILT THE SAME EXCALIBUR IN 96 KB OF F*CKING CODE”</i></sub><br>
-<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 1.2 万 播放 · 75 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/zuvexxx/status/2131117307048886656">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131117230066749440/vid/avc1/1600x1080/XODuo8bw8dMv_1SX.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2130969508185862585"><img src="https://pbs.twimg.com/amplify_video_thumb/2130968733967405056/img/BXk_YlbAgPcUxgkb.jpg" width="260" alt="两模型同题成本与耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2130969508185862585">两模型同题成本与耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 (routed) - $13.32, 33 min”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4,867 播放 · 74 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2130969508185862585">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130968733967405056/vid/avc1/1440x1796/7kUSPfBWgN56n1oz.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/kinderlayer/status/2126635061927632959"><img src="https://pbs.twimg.com/amplify_video_thumb/2126634917190647808/img/e8YkDwa6YM4_VK-L.jpg" width="260" alt="两模型对弈整盘国际象棋"></a><br>
-<b><a href="https://x.com/kinderlayer/status/2126635061927632959">两模型对弈整盘国际象棋</a></b><br>
-<sub>⚖️ 同题对比 · Stockfish</sub><br>
-<sub><i>“…king fascinating - I made Claude fight itself again. Claude Opus 5.6 vs Claude Fable 5.2, a full game of…”</i></sub><br>
-<sub><a href="https://x.com/kinderlayer">@kinderlayer</a> · 3,782 播放 · 72 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/kinderlayer/status/2126635061927632959">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126634917190647808/vid/avc1/1280x720/GOegMMYHwNTd4qy6.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Leviwoyun/status/2130841884037890331"><img src="https://pbs.twimg.com/amplify_video_thumb/2130841695415857152/img/zeKrQcfiNL7gcHce.jpg" width="260" alt="《盗梦空间》同提示三模型对比"></a><br>
-<b><a href="https://x.com/Leviwoyun/status/2130841884037890331">《盗梦空间》同提示三模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT 6.3sol vs Opus 5.6 vs Sonnet 5.6”</i></sub><br>
-<sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · 1.8 万 播放 · 70 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/Leviwoyun/status/2130841884037890331">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130841695415857152/vid/avc1/1080x1920/kYzLXTW3ECCDQ5Kj.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/IryhaCodex/status/2130045304561184906"><img src="https://pbs.twimg.com/amplify_video_thumb/2130043719638224898/img/7SqIXF2Gj-Pout11.jpg" width="260" alt="两模型同题成本与耗时对比"></a><br>
-<b><a href="https://x.com/IryhaCodex/status/2130045304561184906">两模型同题成本与耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“New MiniMax M4 beats the hyped Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 5,484 播放 · 68 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/IryhaCodex/status/2130045304561184906">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130043719638224898/vid/avc1/1920x2160/2h3MKX_YoSAqX2OG.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2127159730241941645"><img src="https://pbs.twimg.com/amplify_video_thumb/2127159000542191616/img/ByyOvd12jCAYj1MH.jpg" width="260" alt="Three.js 搭建 PzH 2000 榴弹炮"></a><br>
-<b><a href="https://x.com/vib3coded/status/2127159730241941645">Three.js 搭建 PzH 2000 榴弹炮</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“Claude Opus 5.6 vs ChatGPT-6.2 Astra. Same task: build a PzH 2000 in Three.js”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3,577 播放 · 68 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2127159730241941645">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127159000542191616/vid/avc1/1440x1860/uu0cXE67cV170rmp.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Marlenuii/status/2128081477879369993"><img src="https://pbs.twimg.com/amplify_video_thumb/2128081436372508672/img/gkba9wLc3JILM3a2.jpg" width="260" alt="Blender 按参考图制作古战士头盔"></a><br>
-<b><a href="https://x.com/Marlenuii/status/2128081477879369993">Blender 按参考图制作古战士头盔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“GPT-6.2 Astra finished 14 minutes before Claude Opus 5.6, but I think those extra minutes were actually…”</i></sub><br>
-<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 1.4 万 播放 · 65 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/Marlenuii/status/2128081477879369993">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128081436372508672/vid/avc1/1080x1264/qpRz05hQIZcmWFJg.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2127902271274922309"><img src="https://pbs.twimg.com/amplify_video_thumb/2127901567877586944/img/bmOry1-eVz2CN8-V.jpg" width="260" alt="低思考档位下新旧版对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2127902271274922309">低思考档位下新旧版对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 is still &quot;not released&quot;... sure”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4,204 播放 · 65 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2127902271274922309">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127901567877586944/vid/avc1/1440x1796/2l7rhqRy8HXuM_0e.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2126772668603277458"><img src="https://pbs.twimg.com/amplify_video_thumb/2126772561895714817/img/baq9VvEv9wmBXIl1.jpg" width="260" alt="Blender 制作古希腊科林斯头盔"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2126772668603277458">Blender 制作古希腊科林斯头盔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking DESTROYED it again”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2 万 播放 · 64 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2126772668603277458">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126772561895714817/vid/avc1/1080x1156/ALM53KISe53nj8c-.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2131469609093984621"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469573023027200/img/M2UpL6Op2vWkUUDU.jpg" width="260" alt="圣诞蛋糕双模型对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2131469609093984621">圣诞蛋糕双模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 - $7.22 and 22 min”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.8 万 播放 · 64 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2131469609093984621">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131469573023027200/vid/avc1/1080x1408/3rTw8TTlcXMq2K_f.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2129353558512611505"><img src="https://pbs.twimg.com/amplify_video_thumb/2129352042313314304/img/MgPWdwiSEMA2Hduk.jpg" width="260" alt="按六视图在 Blender 建兰博基尼"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2129353558512611505">按六视图在 Blender 建兰博基尼</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Blender · Python</sub><br>
-<sub><i>“Claude Opus 5.6: 46 min”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 6,458 播放 · 64 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2129353558512611505">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129352042313314304/vid/avc1/1920x1080/9Q7d9AT-23iaVS9a.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2130791988652114372"><img src="https://pbs.twimg.com/amplify_video_thumb/2130791885094494209/img/3loEG3lXeMNuZJK-.jpg" width="260" alt="按参考图铸造青铜骑士对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2130791988652114372">按参考图铸造青铜骑士对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 5,590 播放 · 64 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2130791988652114372">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130791885094494209/vid/avc1/1080x1408/HVYpGVE9Mvg0qtbL.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/zuvexxx/status/2129666151424938087"><img src="https://pbs.twimg.com/amplify_video_thumb/2129666034785214464/img/mf5Yf71kWljEeu-s.jpg" width="260" alt="圣诞袜同题对比"></a><br>
-<b><a href="https://x.com/zuvexxx/status/2129666151424938087">圣诞袜同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“MINIMAX M4 VS OPUS 5.6. SAME CHRISTMAS STOCKING. ONE OF THEM LOST THE F*CKING PLAID”</i></sub><br>
-<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 1,990 播放 · 63 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/zuvexxx/status/2129666151424938087">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129666034785214464/vid/avc1/1080x1350/b9qx5I5_O3-edkqt.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2128835758303727913"><img src="https://pbs.twimg.com/amplify_video_thumb/2128835271009398784/img/mNkwNm3aN_5COLON.jpg" width="260" alt="橙色防化服三方对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2128835758303727913">橙色防化服三方对比</a></b><br>
-<sub>⚖️ 同题对比 · Blender · Tripo</sub><br>
-<sub><i>“I gave Opus 5.6 and Astra 6.2 the same orange hazmat reference to recreate in Blender, then uploaded that…”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1 万 播放 · 62 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2128835758303727913">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128835271009398784/vid/avc1/1080x1854/mT6X3d9F-bMTpmVM.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Super_Nius/status/2125017830479515814"><img src="https://pbs.twimg.com/amplify_video_thumb/2125017799773024256/img/kBtbuRVYL6D1wsrf.jpg" width="260" alt="鹈鹕骑车双模型对比"></a><br>
-<b><a href="https://x.com/Super_Nius/status/2125017830479515814">鹈鹕骑车双模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“🤯Claude Opus5.6 Vs Fable5.2 大提升”</i></sub><br>
-<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 2.6 万 播放 · 61 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/Super_Nius/status/2125017830479515814">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125017799773024256/vid/avc1/1080x1240/Yko3GEXtFtwE5KSC.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2127516873264873570"><img src="https://pbs.twimg.com/amplify_video_thumb/2127516807732883456/img/NWkSlPYYxgx659n6.jpg" width="260" alt="按参考图在 Blender 制作复古潜水服"></a><br>
-<b><a href="https://x.com/vib3coded/status/2127516873264873570">按参考图在 Blender 制作复古潜水服</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3,444 播放 · 61 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2127516873264873570">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127516807732883456/vid/avc1/1080x1216/KSHT0FHvlZb7Mpkl.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/bobaaa_ai/status/2127726256707776756"><img src="https://pbs.twimg.com/amplify_video_thumb/2127723634466643968/img/zGXFtEsv2Uk2c6S_.jpg" width="260" alt="按参考图在 Blender 雕刻宇航员"></a><br>
-<b><a href="https://x.com/bobaaa_ai/status/2127726256707776756">按参考图在 Blender 雕刻宇航员</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示 · Blender · MCP</sub><br>
-<sub><i>“Opus 5.6 sculpted an astronaut in Blender. Astra 6.2 made a f*cking Michelin Man”</i></sub><br>
-<sub><a href="https://x.com/bobaaa_ai">@bobaaa_ai</a> · 1,908 播放 · 61 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/bobaaa_ai/status/2127726256707776756">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127723634466643968/vid/avc1/1080x1920/jJ5OeiD2jXiO_8ex.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2127136624328769595"><img src="https://pbs.twimg.com/amplify_video_thumb/2127136181053792256/img/9d9mlCtZYsfPeBNf.jpg" width="260" alt="Blender 制作带面甲的武士头盔"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2127136624328769595">Blender 制作带面甲的武士头盔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking HUMILIATED it”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 1.5 万 播放 · 60 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2127136624328769595">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127136181053792256/vid/avc1/1080x1350/ofD6zYlzTGwjDSMc.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2127002599262167092"><img src="https://pbs.twimg.com/amplify_video_thumb/2127000769597411328/img/mZ4NCYO5rydRdi-_.jpg" width="260" alt="在 Blender 里做搅拌机打果昔"></a><br>
-<b><a href="https://x.com/noclipepe/status/2127002599262167092">在 Blender 里做搅拌机打果昔</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“I asked Opus 5.6 and GPT-6.2 Astra to make a blender in Blender”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 7,050 播放 · 60 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2127002599262167092">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127000769597411328/vid/avc1/1200x1200/qyfLK_OqQPSDRnlu.mp4">▶ MP4</a> · <a href="https://github.com/noclipepe/blender-ai-autopilot">代码</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Marlenuii/status/2128440332631113861"><img src="https://pbs.twimg.com/amplify_video_thumb/2128440287580110848/img/MqcoVX-L4FjaqWQm.jpg" width="260" alt="轨道飞船电影感场景对比"></a><br>
-<b><a href="https://x.com/Marlenuii/status/2128440332631113861">轨道飞船电影感场景对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.2 Astra finished a cinematic spaceship scene almost 11 minutes before Claude Opus 5.6.”</i></sub><br>
-<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 2,455 播放 · 60 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/Marlenuii/status/2128440332631113861">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128440287580110848/vid/avc1/1080x1216/HJllcLp1tmE0IIU6.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AKirtesh/status/2130510965703942215"><img src="https://pbs.twimg.com/amplify_video_thumb/2130510938281529344/img/O_5UdNvrdDfnRz14.jpg" width="260" alt="新旧两版模型对比"></a><br>
-<b><a href="https://x.com/AKirtesh/status/2130510965703942215">新旧两版模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs Opus 5.5,”</i></sub><br>
-<sub><a href="https://x.com/AKirtesh">@AKirtesh</a> · 2,312 播放 · 60 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/AKirtesh/status/2130510965703942215">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130510938281529344/vid/avc1/720x724/DtQ0zc0DyPy-nIGd.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2126764014004793356"><img src="https://pbs.twimg.com/amplify_video_thumb/2126763936233988096/img/TcjWD4qNEbmTVSsO.jpg" width="260" alt="Blender 制作 1900 年金怀表"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2126764014004793356">Blender 制作 1900 年金怀表</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 made a gold pocket watch from 1900. Gemini 4 Neon made a f*cking kitchen clock.”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1 万 播放 · 59 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2126764014004793356">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126763936233988096/vid/avc1/1080x1204/cnI1U66d4Gby_pQe.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2130975859112890827"><img src="https://pbs.twimg.com/amplify_video_thumb/2130975799159193600/img/JwW2KKdPhQWLf3sO.jpg" width="260" alt="同参考图冰雕对比"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2130975859112890827">同参考图冰雕对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Is the new GPT-6.3 Astra already beating the much-hyped Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6,197 播放 · 59 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2130975859112890827">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130975799159193600/vid/avc1/1080x1408/NLD3j8kto9ultszR.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2132058194914505163"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052102255874048/img/nel59aBGBfM4rfl_.jpg" width="260" alt="两模型同题成本与耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2132058194914505163">两模型同题成本与耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 still ahead of GPT-6.3 Astra?”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5,847 播放 · 59 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2132058194914505163">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132052102255874048/vid/avc1/1440x1796/1hpb2WTxH60j7_O1.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2129521973642580065"><img src="https://pbs.twimg.com/amplify_video_thumb/2129521851034370048/img/FhMDQSeHtkiIhQU9.jpg" width="260" alt="同图雕塑上色人物对比"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2129521973642580065">同图雕塑上色人物对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6,我一直站你这边的...”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2.1 万 播放 · 58 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2129521973642580065">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129521851034370048/vid/avc1/1080x1350/mS0lWtP7mS9Mk7km.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0chob/status/2129323669235101932"><img src="https://pbs.twimg.com/amplify_video_thumb/2129322854239916032/img/FvwMDsymnz_TrBDy.jpg" width="260" alt="炸甜甜圈同题对比"></a><br>
-<b><a href="https://x.com/0chob/status/2129323669235101932">炸甜甜圈同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“HOLY F*CK. OPENAI'S SECRET GPT-6.3 ASTRA FRIED A REAL DONUT. OPUS 5.6 MADE A PINK TIRE”</i></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 8,923 播放 · 58 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/0chob/status/2129323669235101932">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129322854239916032/vid/avc1/1080x1350/W_LfOGrmvuI9WwmJ.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Dorianxxbt/status/2130439754458230880"><img src="https://pbs.twimg.com/amplify_video_thumb/2130437629258682368/img/bpSUDnjy3zgo1PMF.jpg" width="260" alt="五阶段制作水晶暗影角色对比"></a><br>
-<b><a href="https://x.com/Dorianxxbt/status/2130439754458230880">五阶段制作水晶暗影角色对比</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“Claude Opus 5.6 vs GPT-6.2 Astra. same reference, same prompt, 21 seconds”</i></sub><br>
-<sub><a href="https://x.com/Dorianxxbt">@Dorianxxbt</a> · 6,788 播放 · 58 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/Dorianxxbt/status/2130439754458230880">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130437629258682368/vid/avc1/1080x1350/A_4a81_OaZOf5Od2.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2131694473990344740"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679345672380416/img/1tcGUFBiQrDIrQIy.jpg" width="260" alt="两模型同题成本与耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2131694473990344740">两模型同题成本与耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 (routed) - $49.63, 37 min”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3,582 播放 · 58 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2131694473990344740">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131679345672380416/vid/avc1/1440x1796/DX59OPrw_UFmPA7Y.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2130984564638310755"><img src="https://pbs.twimg.com/amplify_video_thumb/2130982909477601280/img/J607eW-nzlDfFpon.jpg" width="260" alt="按照片制作双雪人水晶球"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2130984564638310755">按照片制作双雪人水晶球</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking fish tank”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 9,084 播放 · 57 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2130984564638310755">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130982909477601280/vid/avc1/1080x1350/f5LksOiDIH7k8ShR.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2130243180549300578"><img src="https://pbs.twimg.com/amplify_video_thumb/2130242995530207232/img/CRfKdFHzqsqgBbfV.jpg" width="260" alt="巴比伦空中花园同题对比"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2130243180549300578">巴比伦空中花园同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“I asked opus 5.6 to build babylon and it gave me f*cking broccoli”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 4,851 播放 · 57 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2130243180549300578">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130242995530207232/vid/avc1/1080x1350/clFEEkVLY8eoDhr8.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/IryhaCodex/status/2130805957458342138"><img src="https://pbs.twimg.com/amplify_video_thumb/2130803844418359296/img/C97eQ7n5ra1cJLwR.jpg" width="260" alt="两模型同题成本与耗时对比"></a><br>
-<b><a href="https://x.com/IryhaCodex/status/2130805957458342138">两模型同题成本与耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“MiniMax M4 beating Opus 5.6 now?”</i></sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 3,060 播放 · 57 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/IryhaCodex/status/2130805957458342138">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130803844418359296/vid/avc1/1080x1408/uSArsiWg43D3vnvL.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ambassador_grim/status/2130232248205275418"><img src="https://pbs.twimg.com/amplify_video_thumb/2130232224108941313/img/E9tlYKQCRBiMr_Ss.jpg" width="260" alt="一个模型对比另外两个模型"></a><br>
-<b><a href="https://x.com/ambassador_grim/status/2130232248205275418">一个模型对比另外两个模型</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 (0h 45 min)”</i></sub><br>
-<sub><a href="https://x.com/ambassador_grim">@ambassador_grim</a> · 1,481 播放 · 57 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/ambassador_grim/status/2130232248205275418">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130232224108941313/vid/avc1/720x720/pMmgPeTlLjn41lrn.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2129535772889956676"><img src="https://pbs.twimg.com/amplify_video_thumb/2129534046963154944/img/Vs3n0UHiWwl8gJgQ.jpg" width="260" alt="姜饼人建造姜饼屋对比"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2129535772889956676">姜饼人建造姜饼屋对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra built a gingerbread house with 8 gingerbread men and a crane. Claude Opus 5.6's crew made…”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6,384 播放 · 55 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2129535772889956676">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129534046963154944/vid/avc1/1080x1350/R0DfYQiTMBoHqaTZ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2128612686091243541"><img src="https://pbs.twimg.com/amplify_video_thumb/2128602962406563840/img/1Qf7M_iAqmUO1K8-.jpg" width="260" alt="两模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2128612686091243541">两模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 just paved over GPT-6.2 Astra”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4,855 播放 · 55 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2128612686091243541">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128602962406563840/vid/avc1/1440x1796/AoK-5hDE_VxfRouO.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/vib3coded/status/2132165698474459270"><img src="https://pbs.twimg.com/amplify_video_thumb/2132165627435425792/img/mlCRK8sBNGBDGq95.jpg" width="260" alt="果冻岛上的热带别墅对比"></a><br>
-<b><a href="https://x.com/vib3coded/status/2132165698474459270">果冻岛上的热带别墅对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“New GPT-6.3 Astra outperforms the much-hyped Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 1,898 播放 · 55 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2132165698474459270">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132165627435425792/vid/avc1/1280x1440/CX08AEHqnz1T5dCu.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2130031460044165227"><img src="https://pbs.twimg.com/amplify_video_thumb/2130031062210289665/img/yB6ROLqZsI0DvWKL.jpg" width="260" alt="红发女英雄角色同题对比"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2130031460044165227">红发女英雄角色同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“再看看 Opus 5.6,它直接忘了给她做脸”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 1.2 万 播放 · 54 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2130031460044165227">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130031062210289665/vid/avc1/1080x1350/yfBfFfO7lslcffps.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2128245050060706296"><img src="https://pbs.twimg.com/amplify_video_thumb/2128244954182938624/img/8vtnzYqW_vwQyf3T.jpg" width="260" alt="两模型同题耗时对比"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2128245050060706296">两模型同题耗时对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 is doing something unreal again”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 7,823 播放 · 54 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2128245050060706296">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128244954182938624/vid/avc1/1440x1796/XTHihpPzDN7WxaJw.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2126018023827935395"><img src="https://pbs.twimg.com/amplify_video_thumb/2126017625599733760/img/ejjd8bJxgKsg1fm2.jpg" width="260" alt="重建 Windows 98 双模型对比"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2126018023827935395">重建 Windows 98 双模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 is finally here. Same f*cking Claude.”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6,514 播放 · 54 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2126018023827935395">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126017625599733760/vid/avc1/1080x1222/o-wDT2rEDnlQ5UM7.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2125637284049432578"><img src="https://pbs.twimg.com/amplify_video_thumb/2125606385731670016/img/vsLlCXCCeudk5Yng.jpg" width="260" alt="夏日海边的日本铁路道口"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2125637284049432578">夏日海边的日本铁路道口</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“One of these looks like a f*cking SNES game. The other is Claude Opus 5.6.”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 4,759 播放 · 53 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2125637284049432578">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125606385731670016/vid/avc1/1080x1226/qdtOIb3IX6srUZQ8.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/DeepStarts/status/2131726997147766919"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726969691938816/img/2vQzXhiJxtPIq3nU.jpg" width="260" alt="按照片制作 3D 猫咪对比"></a><br>
-<b><a href="https://x.com/DeepStarts/status/2131726997147766919">按照片制作 3D 猫咪对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra just made Opus 5.6 look like a Roblox cat”</i></sub><br>
-<sub><a href="https://x.com/DeepStarts">@DeepStarts</a> · 2,603 播放 · 53 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/DeepStarts/status/2131726997147766919">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131726969691938816/vid/avc1/1080x1276/yN1IvaxlMjlV5mp_.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2130741506948337961"><img src="https://pbs.twimg.com/amplify_video_thumb/2130740448255778816/img/S9Ct1YaJBtAFJfVp.jpg" width="260" alt="纯高斯泼溅场景双模型对比"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2130741506948337961">纯高斯泼溅场景双模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 and Astra 6.3 just broke something”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,367 播放 · 52 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2130741506948337961">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130740448255778816/vid/avc1/1080x1920/utHPblqdxelZU-64.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2125978916569436380"><img src="https://pbs.twimg.com/amplify_video_thumb/2125977557577142272/img/Xuvl6zHbJDThLGK-.jpg" width="260" alt="红热铁球对八件物体四模型对比"></a><br>
-<b><a href="https://x.com/noclipepe/status/2125978916569436380">红热铁球对八件物体四模型对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Three.js</sub><br>
-<sub><i>“Can Opus 5.6 (Next) hold up against the newest GPT-6.2?”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 4,885 播放 · 52 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2125978916569436380">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125977557577142272/vid/avc1/1920x1080/W3THBYuV7nbQiTVK.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2129908523702030669"><img src="https://pbs.twimg.com/amplify_video_thumb/2129908432203386880/img/-7Q7Ghqaw7SpcMJB.jpg" width="260" alt="车床旋制装饰件同题对比"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2129908523702030669">车床旋制装饰件同题对比</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“chatgpt-6.3 astra vs opus 5.6. 2026 vs 2003. look at the f*cking quality gap”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8,110 播放 · 51 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2129908523702030669">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129908432203386880/vid/avc1/1080x1350/DQe-3TH7u_ft4dN-.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Lumesssss/status/2130060387878084683"><img src="https://pbs.twimg.com/amplify_video_thumb/2130059994808700929/img/_WL5vqcncilvCWEa.jpg" width="260" alt="同参考图双模型耗时成本对比"></a><br>
-<b><a href="https://x.com/Lumesssss/status/2130060387878084683">同参考图双模型耗时成本对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs ChatGPT 6.3 Astra”</i></sub><br>
-<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 7,949 播放 · 50 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/Lumesssss/status/2130060387878084683">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130059994808700929/vid/avc1/1920x1080/oy0eJ5V0EoCKq1l_.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/JamesMalsawm/status/2129765339265175809"><img src="https://pbs.twimg.com/amplify_video_thumb/2129611883317690368/img/xUVxmmplImOPgTJO.jpg" width="260" alt="按参考图制作玩具士兵对比"></a><br>
-<b><a href="https://x.com/JamesMalsawm/status/2129765339265175809">按参考图制作玩具士兵对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6???”</i></sub><br>
-<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 7,157 播放 · 50 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/JamesMalsawm/status/2129765339265175809">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129611883317690368/vid/avc1/1080x1080/16wxk9AaxFOHiaqY.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2129573576575758528"><img src="https://pbs.twimg.com/amplify_video_thumb/2129571210727993344/img/tQimge58frozoQVL.jpg" width="260" alt="红热铁球对九件圣诞物品"></a><br>
-<b><a href="https://x.com/noclipepe/status/2129573576575758528">红热铁球对九件圣诞物品</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Three.js</sub><br>
-<sub><i>“GPT-6.3 Astra vs Opus 5.6: red hot ball vs 9 Christmas objects 🎄”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3,889 播放 · 50 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2129573576575758528">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129571210727993344/vid/avc1/1200x1200/PzaYYfve4waAYNWX.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xCodder/status/2129730665490821340"><img src="https://pbs.twimg.com/amplify_video_thumb/2129730628459384833/img/aks39jqm3jOdZUqb.jpg" width="260" alt="按参考图在 Blender 复刻海绵宝宝"></a><br>
-<b><a href="https://x.com/0xCodder/status/2129730665490821340">按参考图在 Blender 复刻海绵宝宝</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“i gave opus 5.6 the exact same reference in blender”</i></sub><br>
-<sub><a href="https://x.com/0xCodder">@0xCodder</a> · 1.9 万 播放 · 49 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/0xCodder/status/2129730665490821340">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129730628459384833/vid/avc1/1080x1156/uZpz6O6Z_C2YmjWt.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2131048844913684670"><img src="https://pbs.twimg.com/amplify_video_thumb/2131048283745173504/img/M_PIGyjsAKmciJSO.jpg" width="260" alt="水晶作品：代码建模与大模型文件"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2131048844913684670">水晶作品：代码建模与大模型文件</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示 · Python</sub><br>
-<sub><i>“Opus 5.6 (routed) High: 109K tris, 127 KB Python”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,053 播放 · 49 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2131048844913684670">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131048283745173504/vid/avc1/1600x1080/CLOBHciyYuwBO9yR.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lingo24/status/2125840615384752141"><img src="https://pbs.twimg.com/amplify_video_thumb/2125836082243919872/img/TooYJzOvO-H2CAZH.jpg" width="260" alt="两个模型的对比"></a><br>
-<b><a href="https://x.com/lingo24/status/2125840615384752141">两个模型的对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 VS GPT 6.2 Astra”</i></sub><br>
-<sub><a href="https://x.com/lingo24">@lingo24</a> · 3.3 万 播放 · 48 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/lingo24/status/2125840615384752141">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125836082243919872/vid/avc1/1280x1664/s65F3fEDY9dMye_l.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/xiaosangawa/status/2129827302431142054"><img src="https://pbs.twimg.com/amplify_video_thumb/2129827246101721088/img/6r3jWuyB7pWbwrJK.jpg" width="260" alt="两个模型的同题对比"></a><br>
-<b><a href="https://x.com/xiaosangawa/status/2129827302431142054">两个模型的同题对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“拜拜了Opus 5.6 ...🦑”</i></sub><br>
-<sub><a href="https://x.com/xiaosangawa">@xiaosangawa</a> · 1.1 万 播放 · 48 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/xiaosangawa/status/2129827302431142054">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129827246101721088/vid/avc1/1080x1350/ov8pUvSXBvn9n1Rf.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2125249887411614109"><img src="https://pbs.twimg.com/amplify_video_thumb/2125249651091832832/img/E7H94h3NGFy4sUcK.jpg" width="260" alt="可交互 3D 海盗船场景新旧版对比"></a><br>
-<b><a href="https://x.com/notjazii/status/2125249887411614109">可交互 3D 海盗船场景新旧版对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“opus 5.5 was good 2 months ago but now it looks so bad lmaoo. we need opus 5.6 now”</i></sub><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · 7,139 播放 · 48 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/notjazii/status/2125249887411614109">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125249651091832832/vid/avc1/1920x1080/Zh_UC17rIzbgHXtc.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Marlenuii/status/2127409611061784891"><img src="https://pbs.twimg.com/amplify_video_thumb/2127409561053106177/img/ftlutX_MNaubYeDu.jpg" width="260" alt="Blender 古董怀表，对比 Gemini"></a><br>
-<b><a href="https://x.com/Marlenuii/status/2127409611061784891">Blender 古董怀表，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Claude Opus 5.6 started with 144 balls of clay and somehow made Gemini 4 Neon look like it was modeling a…”</i></sub><br>
-<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 6,312 播放 · 47 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/Marlenuii/status/2127409611061784891">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127409561053106177/vid/avc1/1080x1204/kYe6SmSC6LvLomRx.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Octoberry/status/2125388351494824265"><img src="https://pbs.twimg.com/amplify_video_thumb/2125387772701646848/img/2rW7h9ULF3DbjOUv.jpg" width="260" alt="交互式 3D 海盗船场景，对比 5.5"></a><br>
-<b><a href="https://x.com/Octoberry/status/2125388351494824265">交互式 3D 海盗船场景，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“Opus 5.6 vs Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/Octoberry">@Octoberry</a> · 1,887 播放 · 47 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/Octoberry/status/2125388351494824265">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125387772701646848/vid/avc1/1356x1526/EfG1ALWVL8L_77jB.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2131152142832386259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131152006949502976/img/u0CFAIJPOYX8N8Kw.jpg" width="260" alt="带锁链铆钉的武器模型，对比 Astra"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2131152142832386259">带锁链铆钉的武器模型，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Python</sub><br>
-<sub><i>“Astra 6.3 lands soon. Can freshly released Opus 5.6 hold its ground?”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 3,558 播放 · 46 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2131152142832386259">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131152006949502976/vid/avc1/1600x1080/OTx6Fe08F8K7-H07.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AbirOnAI/status/2125384278678933560"><img src="https://pbs.twimg.com/amplify_video_thumb/2125384248752472064/img/BDYPOXb1nCD9R6Wp.jpg" width="260" alt="日落加油站，对比 5.5"></a><br>
-<b><a href="https://x.com/AbirOnAI/status/2125384278678933560">日落加油站，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.5 and Opus 5.6 look a decade apart 👀”</i></sub><br>
-<sub><a href="https://x.com/AbirOnAI">@AbirOnAI</a> · 2,314 播放 · 46 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/AbirOnAI/status/2125384278678933560">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125384248752472064/vid/avc1/1516x1410/gfUyNBR-ecr_Rvz1.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2130764580137619715"><img src="https://pbs.twimg.com/amplify_video_thumb/2130764400969539584/img/yqtBHtzSanA40EP4.jpg" width="260" alt="姜饼屋，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2130764580137619715">姜饼屋，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“same gingerbread house, against claude opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6,133 播放 · 44 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2130764580137619715">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130764400969539584/vid/avc1/1080x1350/-ilyNDhdmIgZAMQy.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2128236569744089094"><img src="https://pbs.twimg.com/amplify_video_thumb/2128234884984369153/img/SosY6qmjW5goFgB5.jpg" width="260" alt="百炮战列舰，对比 Fable 5.2"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2128236569744089094">百炮战列舰，对比 Fable 5.2</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“I gave Claude Opus 5.6 and Claude Fable 5.2 the same task: build a 100-gun ship of the line”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3,555 播放 · 44 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2128236569744089094">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128234884984369153/vid/avc1/1280x1600/TuabFcs-meBkzmkk.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Haruk9an/status/2128990969970213144"><img src="https://pbs.twimg.com/amplify_video_thumb/2128989522868191232/img/a95HcnrQU35IHecV.jpg" width="260" alt="飞空艇场景，与 Fable 比时间和成本"></a><br>
-<b><a href="https://x.com/Haruk9an/status/2128990969970213144">飞空艇场景，与 Fable 比时间和成本</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 just beat Fable 5.2 on time and price”</i></sub><br>
-<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 4,825 播放 · 43 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/Haruk9an/status/2128990969970213144">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128989522868191232/vid/avc1/1600x1920/ibcwptekUB1RCZL1.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/quadcode_ai/status/2125639394467963154"><img src="https://pbs.twimg.com/amplify_video_thumb/2125639195628609536/img/nO5SaicCcuTUVJpN.jpg" width="260" alt="同一场景，用时对比 5.5"></a><br>
-<b><a href="https://x.com/quadcode_ai/status/2125639394467963154">同一场景，用时对比 5.5</a></b><br>
-<sub>⚖️ 同题对比 · Quadcode AI</sub><br>
-<sub><i>“Claude Opus 5.6 did in 14 minutes what 5.5 needed 51 for”</i></sub><br>
-<sub><a href="https://x.com/quadcode_ai">@quadcode_ai</a> · 3,224 播放 · 43 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/quadcode_ai/status/2125639394467963154">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125639195628609536/vid/avc1/1440x1796/fWtjg9dWDJn4YB8v.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2129175930903904460"><img src="https://pbs.twimg.com/amplify_video_thumb/2129175352802988032/img/FoGka-ZFCpmOY4nO.jpg" width="260" alt="Three.js 机器人，对比 MiniMax"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2129175930903904460">Three.js 机器人，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“MiniMax just beat Claude Opus 5.6... on a 3D robot built entirely in code???”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2,286 播放 · 41 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2129175930903904460">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129175352802988032/vid/avc1/1080x1920/WqGAiWtLsUdJtMnm.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/insomnia_vip/status/2128429126226710534"><img src="https://pbs.twimg.com/amplify_video_thumb/2128426978231402496/img/sBX4y7xAXWd68tGA.jpg" width="260" alt="Blender 照图建模宇航员，对比 Astra"></a><br>
-<b><a href="https://x.com/insomnia_vip/status/2128429126226710534">Blender 照图建模宇航员，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“put opus 5.6 and astra 6.2 through the same blender challenge”</i></sub><br>
-<sub><a href="https://x.com/insomnia_vip">@insomnia_vip</a> · 1,526 播放 · 41 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/insomnia_vip/status/2128429126226710534">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128426978231402496/vid/avc1/1440x1440/SrfKE1W-BcC5Eh9G.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2126609502170485147"><img src="https://pbs.twimg.com/amplify_video_thumb/2126609337938223104/img/F0VWpvbnRIog3Y2Y.jpg" width="260" alt="翻页立体书，对比 GPT-6.2 Astra"></a><br>
-<b><a href="https://x.com/noclipepe/status/2126609502170485147">翻页立体书，对比 GPT-6.2 Astra</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Three.js</sub><br>
-<sub><i>“Opus 5.6 made a pop-up book I'd buy for my kid. GPT-6.2 Astra made the free one from McDonald's”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3,209 播放 · 40 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2126609502170485147">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126609337938223104/vid/avc1/1200x1200/olrp3PMCiDSGqqlv.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/NFT_Chen/status/2125576191398871317"><img src="https://pbs.twimg.com/amplify_video_thumb/2125575397492629504/img/6RgqIj5kScmndS2c.jpg" width="260" alt="书房小狐狸与云海神鸟动画，对比 5.5"></a><br>
-<b><a href="https://x.com/NFT_Chen/status/2125576191398871317">书房小狐狸与云海神鸟动画，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“Opus 5.6 vs Opus 5.5 差距肉眼可见!同一句提示词,纯代码生成,效果天差地别!”</i></sub><br>
-<sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 2.7 万 播放 · 39 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/NFT_Chen/status/2125576191398871317">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125575397492629504/vid/avc1/720x720/QQSw_cFKXUzaLz2k.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2131369549928767883"><img src="https://pbs.twimg.com/amplify_video_thumb/2131368980149334017/img/ER2LctidYHJk1TSc.jpg" width="260" alt="圣诞玩具工厂，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2131369549928767883">圣诞玩具工厂，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“OpenAI spent months on GPT-6.3 Astra. Anthropic's Opus 5.6 embarrassed it in one prompt”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1.2 万 播放 · 39 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2131369549928767883">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131368980149334017/vid/avc1/1080x1304/FrVWcA7ldFRFoFc6.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/JamesMalsawm/status/2127591011463377100"><img src="https://pbs.twimg.com/amplify_video_thumb/2127438448542052352/img/Nnih2mw8dYA-X8uT.jpg" width="260" alt="代码重建公元80年古罗马，对比 Gemini"></a><br>
-<b><a href="https://x.com/JamesMalsawm/status/2127591011463377100">代码重建公元80年古罗马，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 routed vs Gemini 4 Neon to rebuild Ancient Rome.”</i></sub><br>
-<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 3,094 播放 · 39 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/JamesMalsawm/status/2127591011463377100">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127438448542052352/vid/avc1/1920x1080/Eale2qAwVoBo3BTj.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/semichenkko/status/2128179024467783827"><img src="https://pbs.twimg.com/amplify_video_thumb/2128178995476807680/img/oKDo8mZwntfD6IrT.jpg" width="260" alt="Blender 照图建模猫娘，对比 Astra"></a><br>
-<b><a href="https://x.com/semichenkko/status/2128179024467783827">Blender 照图建模猫娘，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“i gave unreleased opus 5.6 and astra 6.2 the same catgirl reference in blender”</i></sub><br>
-<sub><a href="https://x.com/semichenkko">@semichenkko</a> · 9,470 播放 · 38 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/semichenkko/status/2128179024467783827">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128178995476807680/vid/avc1/1080x1156/0Z9c_LZDxlbWIjbN.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/masamunecode/status/2127816340853432752"><img src="https://pbs.twimg.com/amplify_video_thumb/2127816260100526081/img/mVD1VzQp1YPaS5oU.jpg" width="260" alt="Blender 雕刻纳芙蒂蒂，对比 Gemini"></a><br>
-<b><a href="https://x.com/masamunecode/status/2127816340853432752">Blender 雕刻纳芙蒂蒂，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“opus 5.6 started from a lump of clay and kept the swan neck, the heavy lids, the uraeus and the missing left…”</i></sub><br>
-<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 6,693 播放 · 38 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/masamunecode/status/2127816340853432752">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127816260100526081/vid/avc1/1080x1350/0QKw2r76sgMfXqsg.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2130385069491548496"><img src="https://pbs.twimg.com/amplify_video_thumb/2130384919318736896/img/clxvcL3_eASd-4b4.jpg" width="260" alt="整块冰雕城堡，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2130385069491548496">整块冰雕城堡，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.3 Astra vs Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3,936 播放 · 38 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2130385069491548496">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130384919318736896/vid/avc1/1080x1416/UqERanB91MFk61kg.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2127380585496621531"><img src="https://pbs.twimg.com/amplify_video_thumb/2127380098051366913/img/gE8crw3t5NjBMVPc.jpg" width="260" alt="Blender 变色龙，对比 Fable 5.2"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2127380585496621531">Blender 变色龙，对比 Fable 5.2</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“New Claude Opus 5.6 is 8x cheaper than Claude Fable 5.2 on max effort and built almost the same chameleon in…”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 3,486 播放 · 38 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2127380585496621531">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127380098051366913/vid/avc1/1080x1350/aFCSppwmUTgDpCzh.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2129630992201658439"><img src="https://pbs.twimg.com/amplify_video_thumb/2129630941425369089/img/qcg6nqV46HgK2aGJ.jpg" width="260" alt="同一参考图任务，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2129630992201658439">同一参考图任务，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 4,433 播放 · 37 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2129630992201658439">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129630941425369089/vid/avc1/1080x1504/LhpjlmUBFG_R1iyb.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2128084579496173588"><img src="https://pbs.twimg.com/amplify_video_thumb/2128084467457708032/img/SsSceM3hklkEzQXY.jpg" width="260" alt="Blender 极地探险家手办，对比 Astra"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2128084579496173588">Blender 极地探险家手办，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“I gave Opus 5.6 and Astra 6.2 the same reference and asked them to recreate a polar explorer figurine in…”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,236 播放 · 37 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2128084579496173588">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128084467457708032/vid/avc1/1080x1240/nqLtF5WOPvIuzkwf.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2125935427655729268"><img src="https://pbs.twimg.com/amplify_video_thumb/2125935358529404928/img/kb5OZzaflIxYBKKB.jpg" width="260" alt="玻璃罐里的四季，对比 5.5"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2125935427655729268">玻璃罐里的四季，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“What the f*ck did Anthropic just build. Opus 5.6, their new model, grew a whole year of seasons in a glass…”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1,984 播放 · 37 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2125935427655729268">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125935358529404928/vid/avc1/1080x1350/x2P283N3yB0OkKcx.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ovrin_official/status/2131103579930812495"><img src="https://pbs.twimg.com/amplify_video_thumb/2131103456807006208/img/BmcauyI7er30y17G.jpg" width="260" alt="Three.js 机器人，对比 MiniMax"></a><br>
-<b><a href="https://x.com/ovrin_official/status/2131103579930812495">Three.js 机器人，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“MiniMax just outperformed Claude Opus 5.6 on a fully code-generated 3D robot scene.”</i></sub><br>
-<sub><a href="https://x.com/ovrin_official">@ovrin_official</a> · 5.6 万 播放 · 36 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/ovrin_official/status/2131103579930812495">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131103456807006208/vid/avc1/1080x1920/v5wiFecJou3Ocshs.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2130387708866408827"><img src="https://pbs.twimg.com/amplify_video_thumb/2130386998070226944/img/JhSUIjOcv5_NZkK7.jpg" width="260" alt="比萨斜塔，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2130387708866408827">比萨斜塔，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“gpt-6.3 astra built 850 years of the leaning tower of pisa in 20 seconds. opus 5.6 put it on a f*cking…”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6,306 播放 · 36 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2130387708866408827">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130386998070226944/vid/avc1/1080x1350/kxrQCLMhCyY4hljg.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xpeepai/status/2126443069667234238"><img src="https://pbs.twimg.com/amplify_video_thumb/2126443034820624384/img/RvreQC3SI0sMHkFA.jpg" width="260" alt="下龙湾红帆船，对比 5.5"></a><br>
-<b><a href="https://x.com/0xpeepai/status/2126443069667234238">下龙湾红帆船，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.5 vs Opus 5.6. one built a boat. the other built a festival on the water”</i></sub><br>
-<sub><a href="https://x.com/0xpeepai">@0xpeepai</a> · 4,175 播放 · 36 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/0xpeepai/status/2126443069667234238">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126443034820624384/vid/avc1/720x882/-wJPTQlM4wuNZbmv.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/andreysuperior/status/2128619717061677384"><img src="https://pbs.twimg.com/amplify_video_thumb/2128619365570371584/img/T1wu9_NmHBb2pzMQ.jpg" width="260" alt="Blender 照图雕刻，对比 Fable"></a><br>
-<b><a href="https://x.com/andreysuperior/status/2128619717061677384">Blender 照图雕刻，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“opus 5.6 destroyed fable 5.2”</i></sub><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 3,435 播放 · 36 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/andreysuperior/status/2128619717061677384">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128619365570371584/vid/avc1/1080x1156/o5-ZWwg-Sj5WfBy_.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xCodder/status/2127542872052289914"><img src="https://pbs.twimg.com/amplify_video_thumb/2127542635141160960/img/1trt5SYCXiUR6III.jpg" width="260" alt="Blender 复刻大白，对比 Astra"></a><br>
-<b><a href="https://x.com/0xCodder/status/2127542872052289914">Blender 复刻大白，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“i got early access to opus 5.6 and put it against astra 6.2”</i></sub><br>
-<sub><a href="https://x.com/0xCodder">@0xCodder</a> · 5,726 播放 · 35 赞 · 11 月 30 日</sub><br>
-<sub><a href="https://x.com/0xCodder/status/2127542872052289914">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127542635141160960/vid/avc1/1080x1156/IDZ8k3hOPS3rNk-u.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xpeepai/status/2126277945207472564"><img src="https://pbs.twimg.com/amplify_video_thumb/2126277921316732929/img/9IJfqA1rGsuCubdd.jpg" width="260" alt="悬崖城堡，对比 5.5"></a><br>
-<b><a href="https://x.com/0xpeepai/status/2126277945207472564">悬崖城堡，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“the jump from Opus 5.5 to 5.6 is actually insane...”</i></sub><br>
-<sub><a href="https://x.com/0xpeepai">@0xpeepai</a> · 2,859 播放 · 35 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/0xpeepai/status/2126277945207472564">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126277921316732929/vid/avc1/974x720/Er7MkatlQbthHq-X.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2131006910203662646"><img src="https://pbs.twimg.com/amplify_video_thumb/2131006429137928192/img/UwmHR8LZYrnYZ43a.jpg" width="260" alt="Blender 坎卜斯手办动画，对比 Astra"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2131006910203662646">Blender 坎卜斯手办动画，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Gave Claude Opus 5.6 and GPT-6.3 Astra a photo of a Krampus figurine and asked them to sculpt it in Blender…”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 6,153 播放 · 34 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2131006910203662646">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131006429137928192/vid/avc1/1080x1282/eZnW-zs5oYkr5jcN.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2126253248155705814"><img src="https://pbs.twimg.com/amplify_video_thumb/2126253200822894592/img/3WHh5_S8Yu593FPi.jpg" width="260" alt="照图雕刻防毒面具，对比 Astra"></a><br>
-<b><a href="https://x.com/noclipepe/status/2126253248155705814">照图雕刻防毒面具，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“OPUS 5.6 STARTED AS A SHAPELESS BLOB AND STILL OUTSCULPTED GPT-6.2 ASTRA 🤯”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 5,669 播放 · 34 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2126253248155705814">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126253200822894592/vid/avc1/1200x1200/gG-6g6aTnTdrxLjN.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Marlenuii/status/2126742231646097581"><img src="https://pbs.twimg.com/amplify_video_thumb/2126742188658769920/img/hAFrMew7pFpwpQZj.jpg" width="260" alt="Blender 老式潜水头盔，对比 Gemini"></a><br>
-<b><a href="https://x.com/Marlenuii/status/2126742231646097581">Blender 老式潜水头盔，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Claude Opus 5.6 just made Gemini 4 Neon look like it was sculpting with Play-Doh 😭”</i></sub><br>
-<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 4,910 播放 · 34 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/Marlenuii/status/2126742231646097581">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126742188658769920/vid/avc1/1080x1204/q9DAWSyIWNOTGceQ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2130374207041093877"><img src="https://pbs.twimg.com/amplify_video_thumb/2130373591417966592/img/hJlGXAYdWu6gIJSa.jpg" width="260" alt="石中剑，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2130374207041093877">石中剑，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“gpt-6.3 astra just f*cking destroyed opus 5.6 with excalibur”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 3,994 播放 · 34 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2130374207041093877">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130373591417966592/vid/avc1/1080x1350/Ku367pMqPoPwPGJv.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/IryhaCodex/status/2131479522776416305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131479136573026304/img/9Woaf7iQwbAdmTUP.jpg" width="260" alt="3D 猴子，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/IryhaCodex/status/2131479522776416305">3D 猴子，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 (XHigh) - 26 minutes and $12.86”</i></sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 4,668 播放 · 33 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131479136573026304/vid/avc1/1280x1440/2SYUjN4jhVy6ZD40.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/srikanthvaluri/status/2126921606903763443"><img src="https://pbs.twimg.com/amplify_video_thumb/2126919429816823808/img/ZUvWjfUfT3AXpPq6.jpg" width="260" alt="Three.js 空客直升机，对比 5.5"></a><br>
-<b><a href="https://x.com/srikanthvaluri/status/2126921606903763443">Three.js 空客直升机，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示 · Three.js</sub><br>
-<sub><i>“Opus 5.6 (Next) vs Opus 5.5 on a single-shot Airbus H160 Helicopter in Three.js.”</i></sub><br>
-<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · 3,271 播放 · 33 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/srikanthvaluri/status/2126921606903763443">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126919429816823808/vid/avc1/2160x3056/hZb_w0KEHaaAIvSd.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0chob/status/2131139109821317255"><img src="https://pbs.twimg.com/amplify_video_thumb/2131139071200157696/img/08vScHEBMbz0GF-f.jpg" width="260" alt="冰雕驯鹿，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/0chob/status/2131139109821317255">冰雕驯鹿，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“asked ChatGPT-6.3 Astra and Opus 5.6 to carve a reindeer out of a block of ice”</i></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 6,497 播放 · 32 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/0chob/status/2131139109821317255">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131139071200157696/vid/avc1/1080x1350/dkZQo-j-6p4bDyJW.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2131372338541150558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131370172963262465/img/puDyrVtSJF3i45S7.jpg" width="260" alt="成本与用时测试，对比 Astra 6.3"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2131372338541150558">成本与用时测试，对比 Astra 6.3</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Astra 6.3 leaves Opus 5.6 behind”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1,695 播放 · 32 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2131372338541150558">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131370172963262465/vid/avc1/1600x1080/eDSeNDURuRskdnH0.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Klonzu/status/2126724878908760221"><img src="https://pbs.twimg.com/amplify_video_thumb/2126724439047884800/img/5eKiznE_VfHuaLpm.jpg" width="260" alt="雨中救援直升机与灯塔，对比 5.5"></a><br>
-<b><a href="https://x.com/Klonzu/status/2126724878908760221">雨中救援直升机与灯塔，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“I ran Opus 5.6 against Opus 5.5 on the same task. 17 minutes vs 47.”</i></sub><br>
-<sub><a href="https://x.com/Klonzu">@Klonzu</a> · 990 播放 · 32 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/Klonzu/status/2126724878908760221">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126724439047884800/vid/avc1/1440x1796/lclatJAyBVg5rIQc.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2129918608184664316"><img src="https://pbs.twimg.com/amplify_video_thumb/2129917587152613376/img/PSfMdiFMVdwBMcWH.jpg" width="260" alt="Blender 桦木雕驯鹿，对比 Fable"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2129918608184664316">Blender 桦木雕驯鹿，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Blender</sub><br>
-<sub><i>“Anthropic's new Claude Opus 5.6 just matched Fable 5.2 while costing 2.4x less”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 3,020 播放 · 31 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2129918608184664316">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129917587152613376/vid/avc1/1080x1350/1Ka8nJncoPn-DKiK.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0chob/status/2130341414584320481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130281503359741952/img/m7uytf3GguQsMSBX.jpg" width="260" alt="照片重建斗兽场，对比 Astra"></a><br>
-<b><a href="https://x.com/0chob/status/2130341414584320481">照片重建斗兽场，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“ChatGPT-6.3 Astra built the Colosseum like a Roman engineer. Opus 5.6 built a f*cking birthday cake”</i></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 2,743 播放 · 29 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/0chob/status/2130341414584320481">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130281503359741952/vid/avc1/1080x1350/VCUxZ7XbXhVs-bzd.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2130052203305947239"><img src="https://pbs.twimg.com/amplify_video_thumb/2130051760303558656/img/GbQG1zRe3yI0zT1k.jpg" width="260" alt="雨中拉面小巷昼夜循环，对比 Astra"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2130052203305947239">雨中拉面小巷昼夜循环，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“Opus 5.6 (routed): $12.11”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2,590 播放 · 29 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2130052203305947239">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130051760303558656/vid/avc1/1080x1496/-HbYC2Hq2ubhMXbB.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2125709598048809075"><img src="https://pbs.twimg.com/amplify_video_thumb/2125709305286393856/img/3MB-ZPB8LqEBs1q8.jpg" width="260" alt="同一提示词对比 Sonnet"></a><br>
-<b><a href="https://x.com/noclipepe/status/2125709598048809075">同一提示词对比 Sonnet</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“SONNET 5.6 VS OPUS 5.6 ON THE SAME PROMPT 👀”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1,445 播放 · 29 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2125709598048809075">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125709305286393856/vid/avc1/1200x1200/9xeXYy6s09WWF-0L.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/make_claude/status/2125348185455448417"><img src="https://pbs.twimg.com/amplify_video_thumb/2125348018228445184/img/L3XEThVAoBKPO1LO.jpg" width="260" alt="可交互 3D 场景，对比 5.5"></a><br>
-<b><a href="https://x.com/make_claude/status/2125348185455448417">可交互 3D 场景，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“如果 Opus 5.6 发布时就是这个水平,Opus 5.5 已经算旧模型了”</i></sub><br>
-<sub><a href="https://x.com/make_claude">@make_claude</a> · 6,263 播放 · 28 赞 · 11 月 24 日</sub><br>
-<sub><a href="https://x.com/make_claude/status/2125348185455448417">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125348018228445184/vid/avc1/1440x1796/KgfCc6vqihIV9ujC.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2131116492116869203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131116259731263488/img/cXLbmN1Aejje0vuH.jpg" width="260" alt="照片生成圣诞雪橇，对比 Astra"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2131116492116869203">照片生成圣诞雪橇，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“Opus 5.6 拿到同一张照片,做了一个汤碗”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 3,866 播放 · 28 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2131116492116869203">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131116259731263488/vid/avc1/1080x1350/tGzNoKpa8x7YWRsD.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2125649842282066278"><img src="https://pbs.twimg.com/amplify_video_thumb/2125593008653385729/img/s922Tat7NZ9__eY5.jpg" width="260" alt="黄昏路边的日本便利店，对比 5.5"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2125649842282066278">黄昏路边的日本便利店，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.5 made pixels. Opus 5.6 made a f*cking movie.”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 2,550 播放 · 28 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2125649842282066278">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125593008653385729/vid/avc1/1080x1350/ZmjOR5SKeL44-sAU.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2127848933023981843"><img src="https://pbs.twimg.com/amplify_video_thumb/2127848839428128768/img/1O1ONcYJ2zwNCLHG.jpg" width="260" alt="Blender 乐高焊工，对比 Astra"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2127848933023981843">Blender 乐高焊工，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,214 播放 · 28 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2127848933023981843">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127848839428128768/vid/avc1/1080x1240/3ALozVB7HHB7QJH9.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2131336778925985820"><img src="https://pbs.twimg.com/amplify_video_thumb/2131336666577092608/img/YKhzHviChiKIHswW.jpg" width="260" alt="糖果积木火车，对比 MiniMax"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2131336778925985820">糖果积木火车，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“MiniMax M4 built a whole train. Opus 5.6 f*cking forgot the driver”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1,326 播放 · 28 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2131336778925985820">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131336666577092608/vid/avc1/1080x1350/iKrIvme_E-lxSij1.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lateascent/status/2130022574847357055"><img src="https://pbs.twimg.com/amplify_video_thumb/2130022186240925696/img/vrkaz_m-SO6mentT.jpg" width="260" alt="乐高饥饿游戏都城列车，三模型对比"></a><br>
-<b><a href="https://x.com/lateascent/status/2130022574847357055">乐高饥饿游戏都城列车，三模型对比</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Three.js</sub><br>
-<sub><i>“opus 5.6 built the hunger games capitol train out of 1,612 LEGO parts.”</i></sub><br>
-<sub><a href="https://x.com/lateascent">@lateascent</a> · 489 播放 · 28 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/lateascent/status/2130022574847357055">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130022186240925696/vid/avc1/1920x1080/mY4DvI0dnTVmW-ln.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Haruk9an/status/2129162743655649618"><img src="https://pbs.twimg.com/amplify_video_thumb/2129162394190438400/img/xg1SrxIJfk0M8uFf.jpg" width="260" alt="冬夜暴风雪场景，对比 Fable"></a><br>
-<b><a href="https://x.com/Haruk9an/status/2129162743655649618">冬夜暴风雪场景，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Fable 5.2 vs Opus 5.6 on the exact same prompt”</i></sub><br>
-<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 3,362 播放 · 27 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/Haruk9an/status/2129162743655649618">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129162394190438400/vid/avc1/1600x1920/sl7_bjped_FwIrRI.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/everygen/status/2126001285182713882"><img src="https://pbs.twimg.com/amplify_video_thumb/2125857529980731392/img/WT4-JENIEI7ccvc5.jpg" width="260" alt="雨夜 90 年代餐厅，对比 5.5"></a><br>
-<b><a href="https://x.com/everygen/status/2126001285182713882">雨夜 90 年代餐厅，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.5 and Opus 5.6 look generations apart 👀”</i></sub><br>
-<sub><a href="https://x.com/everygen">@everygen</a> · 2,656 播放 · 27 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/everygen/status/2126001285182713882">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125857529980731392/vid/avc1/2274x2116/mpRD4QiKnlhhvRBq.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2128263992120422880"><img src="https://pbs.twimg.com/amplify_video_thumb/2128259495117692928/img/xbO8QDIus6EkUI16.jpg" width="260" alt="Blender 挑战者3坦克，对比 Fable"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2128263992120422880">Blender 挑战者3坦克，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Blender · Python</sub><br>
-<sub><i>“Fable 5.2 just destroyed Opus 5.6. It's not even close.”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 3,769 播放 · 26 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2128263992120422880">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128259495117692928/vid/avc1/1920x2160/Y2qpNzLPNi0Bx0Qi.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2130285942464520669"><img src="https://pbs.twimg.com/amplify_video_thumb/2130282516850298880/img/yMMk8Lp9x-8xR79A.jpg" width="260" alt="帕特农神庙，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2130285942464520669">帕特农神庙，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.3 Astra 还原了公元前 432 年的帕特农神庙。Opus 5.6 盖了一栋他妈的海景房”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2,907 播放 · 25 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2130285942464520669">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130282516850298880/vid/avc1/1080x1350/LpgyTA4rtGXZTUcJ.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/leo114119/status/2131622577441317296"><img src="https://pbs.twimg.com/amplify_video_thumb/2131573949960265728/img/8deX3IphY1S-pdS9.jpg" width="260" alt="3D 鹈鹕环岛骑行，对比 Astra"></a><br>
-<b><a href="https://x.com/leo114119/status/2131622577441317296">3D 鹈鹕环岛骑行，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“巅峰对比:GPT 6.3 Astra VS Claude Opus 5.6 3D鹈鹕环岛骑车终极 PK:”</i></sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 2,622 播放 · 25 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/leo114119/status/2131622577441317296">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131573949960265728/vid/avc1/1854x1876/qFRhZXJ2A3AoJxV-.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2131473695461814564"><img src="https://pbs.twimg.com/amplify_video_thumb/2131473523142983680/img/rKOh3VscMbelLA6R.jpg" width="260" alt="同提示词高档位，对比 Astra 6.3"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2131473695461814564">同提示词高档位，对比 Astra 6.3</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs Astra 6.3, same prompt, both on High”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2,425 播放 · 25 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2131473695461814564">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131473523142983680/vid/avc1/1600x1080/X17DdhVhy2dViKOA.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2132242394381000955"><img src="https://pbs.twimg.com/amplify_video_thumb/2132241745509224450/img/vCK_3MloERZzR7kF.jpg" width="260" alt="照参考图还原，对比 Astra"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2132242394381000955">照参考图还原，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.3 Astra just crush Opus 5.6 again?”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,149 播放 · 25 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2132242394381000955">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132241745509224450/vid/avc1/1080x1350/qHLL9Vou0ET1SCSr.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2127786136202309677"><img src="https://pbs.twimg.com/amplify_video_thumb/2127781069915131904/img/wfx8rXawmdxISsU2.jpg" width="260" alt="Blender 礼仪武士刀，对比 Fable"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2127786136202309677">Blender 礼仪武士刀，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Python · Blender</sub><br>
-<sub><i>“Bottom: Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1,700 播放 · 25 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2127786136202309677">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127781069915131904/vid/avc1/1080x1920/Cj9samMeURXm5Bsl.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2129917173376471504"><img src="https://pbs.twimg.com/amplify_video_thumb/2129913248086474752/img/5jh0iwEqKJ_mLk0c.jpg" width="260" alt="火星最后花园的机器人，对比 MiniMax"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2129917173376471504">火星最后花园的机器人，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“MiniMax M4 is catching up with Opus 5.6 faster than I expected”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 3,176 播放 · 24 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2129917173376471504">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129913248086474752/vid/avc1/1080x1920/B_O9OiiYXlOvFVg2.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2132211112485716114"><img src="https://pbs.twimg.com/amplify_video_thumb/2132211058848702464/img/jHYxXOGRjUP0JhUj.jpg" width="260" alt="粉彩月亮镰刀，对比 Astra"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2132211112485716114">粉彩月亮镰刀，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 just got humbled by a model nobody's talking about”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2,185 播放 · 24 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2132211112485716114">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132211058848702464/vid/avc1/1600x1080/eTW3lOWHZ_TwhfXA.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2129566816808636796"><img src="https://pbs.twimg.com/amplify_video_thumb/2129565304883752960/img/mmL6xgGpWLf2eR55.jpg" width="260" alt="羊毛织圣诞毛衣，三模型对比"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2129566816808636796">羊毛织圣诞毛衣，三模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Anthropic's new model Opus 5.6 just ripped apart OpenAI's strongest model. GPT-6.2 Astra knitted the…”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1,782 播放 · 24 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2129566816808636796">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129565304883752960/vid/avc1/1080x1920/TzoCToWav2TJ6X-L.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2129294220590518754"><img src="https://pbs.twimg.com/amplify_video_thumb/2129292765418618880/img/knnA7Ea21YLrwlQ5.jpg" width="260" alt="从零做拐杖糖，对比 Astra"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2129294220590518754">从零做拐杖糖，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Anthropic's new model Claude Opus 5.6 just destroyed GPT-6.2 Astra, OpenAI's strongest model”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1,673 播放 · 24 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2129294220590518754">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129292765418618880/vid/avc1/1080x1310/xU2Qwh_5PWRajKMS.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Marlenuii/status/2128185714374328823"><img src="https://pbs.twimg.com/amplify_video_thumb/2128185676751323136/img/2EFlbbjqS3BurKJs.jpg" width="260" alt="中世纪头盔，对比 GPT-6.2 Astra"></a><br>
-<b><a href="https://x.com/Marlenuii/status/2128185714374328823">中世纪头盔，对比 GPT-6.2 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 made GPT-6.2 Astra's helmet look like a plastic Halloween costume 😭”</i></sub><br>
-<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 3,620 播放 · 23 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/Marlenuii/status/2128185714374328823">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128185676751323136/vid/avc1/1080x1240/KJK8zSbVpg1p-GUI.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/semichenkko/status/2129728702745579921"><img src="https://pbs.twimg.com/amplify_video_thumb/2129728648198410240/img/CRns4QNr6RbrAlaA.jpg" width="260" alt="Blender 尤达宝宝，对比 Astra"></a><br>
-<b><a href="https://x.com/semichenkko/status/2129728702745579921">Blender 尤达宝宝，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“i gave Opus 5.6 the exact same reference”</i></sub><br>
-<sub><a href="https://x.com/semichenkko">@semichenkko</a> · 2,896 播放 · 23 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/semichenkko/status/2129728702745579921">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129728648198410240/vid/avc1/1080x1156/_RSt6krZc_T5kcSN.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/athensxbt/status/2131704275696787857"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704208151748608/img/ztqW8QUjXqWvpI5S.jpg" width="260" alt="圣诞夜雪橇飞越城市，对比 Astra"></a><br>
-<b><a href="https://x.com/athensxbt/status/2131704275696787857">圣诞夜雪橇飞越城市，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“ChatGPT 6.3 Astra just made Claude Opus 5.6 look like a f*cking PS1 game”</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 2,735 播放 · 23 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/athensxbt/status/2131704275696787857">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131704208151748608/vid/avc1/1080x1350/qKzftLwckqzxMvoX.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xRhinoX/status/2130607754859417810"><img src="https://pbs.twimg.com/amplify_video_thumb/2130589414002696192/img/3Nk79vBn_GtIu9-w.jpg" width="260" alt="Blender 圣诞蛋糕，对比 MiniMax"></a><br>
-<b><a href="https://x.com/0xRhinoX/status/2130607754859417810">Blender 圣诞蛋糕，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“holy f*ck, minimax m4 is a better baker than me and opus 5.6 combined”</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1,709 播放 · 23 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/0xRhinoX/status/2130607754859417810">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130589414002696192/vid/avc1/1080x1350/zTh0iqjupzyAXy_z.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2128916039056445495"><img src="https://pbs.twimg.com/amplify_video_thumb/2128915697677807620/img/fCliX6GQJohiflPp.jpg" width="260" alt="三种提示词长度的怪兽，对比 Gemini"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2128916039056445495">三种提示词长度的怪兽，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“I paid Claude Opus 5.6 10x more than Gemini 4 Neon to build the same monster. Watch what the extra money…”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1,085 播放 · 23 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2128916039056445495">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128915697677807620/vid/avc1/1080x1350/Usogf_CtQIPEwIRA.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2131733443222614406"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732617187758080/img/wDxpnFubAspJWash.jpg" width="260" alt="纯高斯泼溅场景，对比 Astra"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2131733443222614406">纯高斯泼溅场景，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 (routed) - $12.53”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1,075 播放 · 23 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2131733443222614406">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131732617187758080/vid/avc1/1600x1080/xhG-srooTxO_xr3B.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2130744517254840757"><img src="https://pbs.twimg.com/amplify_video_thumb/2130744319212490752/img/5beoSyp8LCRp3RbH.jpg" width="260" alt="Three.js 水晶球，对比 Astra"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2130744517254840757">Three.js 水晶球，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示 · Three.js</sub><br>
-<sub><i>“ChatGPT-6.3 Astra 刚刚他妈的把 Opus 5.6 按在地上了。没想到我会说这句话”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 3,983 播放 · 22 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2130744517254840757">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130744319212490752/vid/avc1/1080x1348/-0jQhaiaTjzFBuaT.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/BilalGreyrat/status/2126231864524337319"><img src="https://pbs.twimg.com/amplify_video_thumb/2126071275143430144/img/HVqaXtslf3pkz7_g.jpg" width="260" alt="同一提示词，对比 Gemini 4 Neon"></a><br>
-<b><a href="https://x.com/BilalGreyrat/status/2126231864524337319">同一提示词，对比 Gemini 4 Neon</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs Gemini 4 Neon”</i></sub><br>
-<sub><a href="https://x.com/BilalGreyrat">@BilalGreyrat</a> · 1,945 播放 · 22 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/BilalGreyrat/status/2126231864524337319">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126071275143430144/vid/avc1/1440x1440/kMxgCo8XIoSIMrce.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2127824271380459699"><img src="https://pbs.twimg.com/amplify_video_thumb/2127823647889117184/img/WS8jDeOXcACo-cIn.jpg" width="260" alt="Blender 自由女神像，对比 Astra"></a><br>
-<b><a href="https://x.com/noclipepe/status/2127824271380459699">Blender 自由女神像，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“OPUS 5.6 vs GPT-6.2 ASTRA BUILT THE STATUE OF LIBERTY IN BLENDER. ONLY ONE KNEW IT WAS COPPER FIRST 🗽”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1,288 播放 · 22 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2127824271380459699">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127823647889117184/vid/avc1/1200x1200/7GYMDMlLTg5yUgh0.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Marlenuii/status/2129158480011370744"><img src="https://pbs.twimg.com/amplify_video_thumb/2129158380535042048/img/kPmqot_-pLpfOmKa.jpg" width="260" alt="悬崖中世纪城堡，对比 Astra"></a><br>
-<b><a href="https://x.com/Marlenuii/status/2129158480011370744">悬崖中世纪城堡，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 made a medieval castle look like a scene from Game of Thrones, while GPT-6 Astra made it…”</i></sub><br>
-<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 1,274 播放 · 22 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/Marlenuii/status/2129158480011370744">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129158380535042048/vid/avc1/1516x1120/2GgAdnk5wQTN_o6o.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/leo114119/status/2128667604093165931"><img src="https://pbs.twimg.com/amplify_video_thumb/2128643992095236096/img/ZQ2K1yMwLS3_7qlO.jpg" width="260" alt="纯代码 3D 太空飞船，对比 MiniMax"></a><br>
-<b><a href="https://x.com/leo114119/status/2128667604093165931">纯代码 3D 太空飞船，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“MiniMax M4 vs Claude Opus 5.6,同一提示词纯代码手搓 3D 太空飞船。”</i></sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 2,813 播放 · 21 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/leo114119/status/2128667604093165931">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128643992095236096/vid/avc1/1920x1600/NSnREwBhyOwtCN3l.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/BreezeOg1/status/2130620402808266977"><img src="https://pbs.twimg.com/media/HZF79OxW0AAGZe7.jpg" width="260" alt="可玩冰川游戏，对比 MiniMax"></a><br>
-<b><a href="https://x.com/BreezeOg1/status/2130620402808266977">可玩冰川游戏，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“Opus Next (5.6) vs MiniMax M4”</i></sub><br>
-<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 995 播放 · 21 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/BreezeOg1/status/2130620402808266977">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130620126412050432/vid/avc1/720x720/AQN_i72amYzGe-As.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/IryhaCodex/status/2132190491059908903"><img src="https://pbs.twimg.com/amplify_video_thumb/2132188049815601152/img/vULYyZBDqEO4NyHf.jpg" width="260" alt="同提示词 XHigh，对比 Astra"></a><br>
-<b><a href="https://x.com/IryhaCodex/status/2132190491059908903">同提示词 XHigh，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT-6.3 Astra just made Opus 5.6 look expensive 👀”</i></sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 746 播放 · 21 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/IryhaCodex/status/2132190491059908903">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132188049815601152/vid/avc1/2160x2700/uQ4bd_p8GZ3ZDDv9.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AmsterFlow/status/2132081241570873577"><img src="https://pbs.twimg.com/amplify_video_thumb/2132081163682631680/img/kOWA9imyV6BnSAbU.jpg" width="260" alt="同提示词画面，对比 Astra 6.3"></a><br>
-<b><a href="https://x.com/AmsterFlow/status/2132081241570873577">同提示词画面，对比 Astra 6.3</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“Opus 5.6: ⏱ 1 hour 💰 $30.15”</i></sub><br>
-<sub><a href="https://x.com/AmsterFlow">@AmsterFlow</a> · 592 播放 · 21 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/AmsterFlow/status/2132081241570873577">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132081163682631680/vid/avc1/720x1280/jmQjT0ioyJCMnIeb.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/NoirConseil/status/2130765307757330760"><img src="https://pbs.twimg.com/amplify_video_thumb/2130765185585422336/img/vcgtXanW8WWJzjfr.jpg" width="260" alt="战机穿越夜城五幕，对比 Astra"></a><br>
-<b><a href="https://x.com/NoirConseil/status/2130765307757330760">战机穿越夜城五幕，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 finished 9 minutes faster. And somehow looks better.”</i></sub><br>
-<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 9,161 播放 · 20 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/NoirConseil/status/2130765307757330760">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130765185585422336/vid/avc1/1080x1920/ocH8oBLZ27DE8-TU.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2129290302032658918"><img src="https://pbs.twimg.com/amplify_video_thumb/2129290151314542592/img/4sXmAZ9piwZ4tWYK.jpg" width="260" alt="Blender 纸折醒狮，对比 Gemini"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2129290302032658918">Blender 纸折醒狮，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“上:Opus 5.6。打印、裁剪、折叠、粘好,头顶的「吉」、舌头上的「福」、一片片鳞,跟着鼓点低头张嘴”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2,408 播放 · 20 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2129290302032658918">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129290151314542592/vid/avc1/1080x1350/jvjQ06sWxHTdUlaN.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Flandermaxx/status/2131109752667005041"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109606222905345/img/ZmeY8VwKm6WHX7Ux.jpg" width="260" alt="日出富士山与五重塔，对比 Astra"></a><br>
-<b><a href="https://x.com/Flandermaxx/status/2131109752667005041">日出富士山与五重塔，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 vs astra 6.3 and it isn't even close”</i></sub><br>
-<sub><a href="https://x.com/Flandermaxx">@Flandermaxx</a> · 5,092 播放 · 19 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/Flandermaxx/status/2131109752667005041">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131109606222905345/vid/avc1/1080x1390/RmMYL1c_fIMjObe_.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/masamunecode/status/2128094713160847613"><img src="https://pbs.twimg.com/amplify_video_thumb/2128094488807534592/img/hnrgNvOPVaeuvS_o.jpg" width="260" alt="Blender 照图角色，对比 Fable"></a><br>
-<b><a href="https://x.com/masamunecode/status/2128094713160847613">Blender 照图角色，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比 · Blender · bpy</sub><br>
-<sub><i>“opus 5.6 copied the reference. fable 5.2 improved it. fight me”</i></sub><br>
-<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 4,753 播放 · 17 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/masamunecode/status/2128094713160847613">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128094488807534592/vid/avc1/1080x1350/qvxW4__XS_pKj-YO.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/infernoxbt/status/2131402298869928068"><img src="https://pbs.twimg.com/amplify_video_thumb/2131402119924072448/img/V3L4F05lD3tZBbqW.jpg" width="260" alt="照图还原直升机，对比 Astra"></a><br>
-<b><a href="https://x.com/infernoxbt/status/2131402298869928068">照图还原直升机，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“GPT 6.3 Astra vs Claude Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/infernoxbt">@infernoxbt</a> · 1,558 播放 · 17 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/infernoxbt/status/2131402298869928068">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131402119924072448/vid/avc1/1920x1080/BP7FgXTnzzqRApjh.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/TopviewAIhq/status/2126155485179158777"><img src="https://pbs.twimg.com/amplify_video_thumb/2126154973511876609/img/PILBfEQ7QgSHJH_S.jpg" width="260" alt="代码动画正面对决，对比 Gemini"></a><br>
-<b><a href="https://x.com/TopviewAIhq/status/2126155485179158777">代码动画正面对决，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“#Opus56 #creativecoding #generativeart #AIart #Gemini”</i></sub><br>
-<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 1,244 播放 · 17 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/TopviewAIhq/status/2126155485179158777">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126154973511876609/vid/avc1/1440x1440/KJgyLjQ1lEyHNCNt.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ditherxyz/status/2131142950973268472"><img src="https://pbs.twimg.com/amplify_video_thumb/2131142769301176320/img/xFBXCph5go2xjvED.jpg" width="260" alt="照图坐姿猫，三模型对比"></a><br>
-<b><a href="https://x.com/ditherxyz/status/2131142950973268472">照图坐姿猫，三模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6: 83 min, $13.60”</i></sub><br>
-<sub><a href="https://x.com/ditherxyz">@ditherxyz</a> · 1,078 播放 · 17 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/ditherxyz/status/2131142950973268472">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131142769301176320/vid/avc1/1080x1920/CZrmn2G279WU4WRh.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/sammy_capital/status/2131711359154893152"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710255012712448/img/lNlmfmWZ7ikQS0H_.jpg" width="260" alt="3D 雪球穿入村庄，三模型对比"></a><br>
-<b><a href="https://x.com/sammy_capital/status/2131711359154893152">3D 雪球穿入村庄，三模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Astra 6.3 just made Opus 5.6 look like a f*cking ripoff”</i></sub><br>
-<sub><a href="https://x.com/sammy_capital">@sammy_capital</a> · 715 播放 · 17 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/sammy_capital/status/2131711359154893152">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131710255012712448/vid/avc1/1920x1080/Xwny23x4qDedXZe8.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2132109729816043586"><img src="https://pbs.twimg.com/amplify_video_thumb/2132108841194049537/img/dZg4rq-pjdRnjZNr.jpg" width="260" alt="Blender 姜饼人合体巨人，对比 Astra"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2132109729816043586">Blender 姜饼人合体巨人，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Holy sh*t. I'm shocked by the gap between two brand new models: Anthropic's Claude Opus 5.6 and OpenAI's…”</i></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 648 播放 · 17 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/AIMind_Ai/status/2132109729816043586">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132108841194049537/vid/avc1/1080x1920/DwgyuYq9YYFuqoNB.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ignattoo/status/2131177889722990948"><img src="https://pbs.twimg.com/amplify_video_thumb/2131176110909976577/img/y4UQop9KwklsPYjU.jpg" width="260" alt="Blender 代码滑雪靴，对比 Tripo"></a><br>
-<b><a href="https://x.com/ignattoo/status/2131177889722990948">Blender 代码滑雪靴，对比 Tripo</a></b><br>
-<sub>⚖️ 同题对比 · Blender · Tripo</sub><br>
-<sub><i>“being a lucky mf to get my hands on claude's opus 5.6 early release, here is what happened”</i></sub><br>
-<sub><a href="https://x.com/ignattoo">@ignattoo</a> · 611 播放 · 17 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/ignattoo/status/2131177889722990948">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131176110909976577/vid/avc1/1080x1350/5NIU0or24RN4oAfd.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2128630758348582990"><img src="https://pbs.twimg.com/amplify_video_thumb/2128630334593933312/img/ipZFaPIAlYjkqfQD.jpg" width="260" alt="Blender 劳斯莱斯幻影，对比 Fable"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2128630758348582990">Blender 劳斯莱斯幻影，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 High: also a Phantom. Then it kept going and recreated what the Phantom looks like after a very bad…”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1,285 播放 · 16 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2128630758348582990">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128630334593933312/vid/avc1/1920x1080/TXyxrA6IJtsZpc1l.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2128502091274416292"><img src="https://pbs.twimg.com/amplify_video_thumb/2128500048384114689/img/0jv9qnnxzOWg5vBc.jpg" width="260" alt="Blender 勒克莱尔坦克，对比 Fable"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2128502091274416292">Blender 勒克莱尔坦克，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Blender · Python</sub><br>
-<sub><i>“Opus 5.6: ~43 min”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 893 播放 · 16 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2128502091274416292">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128500048384114689/vid/avc1/1920x2160/jbm0ePB0S-CRaW1X.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/sorennxbt/status/2131091083878715748"><img src="https://pbs.twimg.com/amplify_video_thumb/2131090831255744513/img/5FrjLcUa-R52YjJR.jpg" width="260" alt="比萨斜塔建造，对比 Astra"></a><br>
-<b><a href="https://x.com/sorennxbt/status/2131091083878715748">比萨斜塔建造，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“…BUILT THE LEANING TOWER OF PISA LIKE A 12TH CENTURY MASON. Opus 5.6 got the same prompt and built a f*cking…”</i></sub><br>
-<sub><a href="https://x.com/sorennxbt">@sorennxbt</a> · 837 播放 · 16 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/sorennxbt/status/2131091083878715748">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131090831255744513/vid/avc1/1080x1350/_CE8lUJS6M17bRw8.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xkumaa/status/2129531752007782576"><img src="https://pbs.twimg.com/amplify_video_thumb/2129531660441952258/img/FjYaUvGS-d46Nbu9.jpg" width="260" alt="721 块乐高龙，对比 Gemini"></a><br>
-<b><a href="https://x.com/0xkumaa/status/2129531752007782576">721 块乐高龙，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 vs gemini 4 neon, same lego dragon. gemini built a f*cking chicken nugget with wings”</i></sub><br>
-<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1,300 播放 · 15 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/0xkumaa/status/2129531752007782576">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129531660441952258/vid/avc1/1080x1350/Mma6M9mIX_Cw2BWp.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xkumaa/status/2129288805756629184"><img src="https://pbs.twimg.com/amplify_video_thumb/2129288344701956096/img/JW3LJp8dx5bOqcM3.jpg" width="260" alt="积木姜饼屋，对比 Gemini"></a><br>
-<b><a href="https://x.com/0xkumaa/status/2129288805756629184">积木姜饼屋，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 vs gemini 4 neon, same gingerbread house. gemini's looks like santa drove into it drunk as f*ck”</i></sub><br>
-<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1,151 播放 · 15 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/0xkumaa/status/2129288805756629184">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129288344701956096/vid/avc1/1080x1350/_ieeFqFmepf_SAXK.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shmopixbzn/status/2132134013490114680"><img src="https://pbs.twimg.com/amplify_video_thumb/2132129413001003008/img/35Wl7JAE3ZhrInJ7.jpg" width="260" alt="夜间街头漂移赛，对比 Astra"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2132134013490114680">夜间街头漂移赛，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Gave GPT-6.3 Astra and Opus 5.6 the exact same night street race to build”</i></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 617 播放 · 15 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2132134013490114680">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132129413001003008/vid/avc1/1080x1452/lZ73K3kmEZtBiwAB.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Haruk9an/status/2131887577078620317"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883708885929984/img/5G9htkn-pcy4qtxL.jpg" width="260" alt="成本与用时对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/Haruk9an/status/2131887577078620317">成本与用时对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Who even needs Opus 5.6 now if Astra 6.3 exists?”</i></sub><br>
-<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 2,175 播放 · 14 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/Haruk9an/status/2131887577078620317">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131883708885929984/vid/avc1/1368x1900/Z9S75exOz1n3KxhC.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/masamunecode/status/2129584631917707459"><img src="https://pbs.twimg.com/amplify_video_thumb/2129584497607704576/img/ua-_BG09NRxgn8Vf.jpg" width="260" alt="原木雕匹诺曹，对比 Astra"></a><br>
-<b><a href="https://x.com/masamunecode/status/2129584631917707459">原木雕匹诺曹，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 stopped when it said it did”</i></sub><br>
-<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 1,708 播放 · 14 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/masamunecode/status/2129584631917707459">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129584497607704576/vid/avc1/1080x1350/UUFeRlZQPC58VGSA.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/RJasonHA/status/2125476206615351408"><img src="https://pbs.twimg.com/amplify_video_thumb/2125476064667590656/img/XkPlsA9sbsLc0b8Q.jpg" width="260" alt="霸王龙手冲咖啡，对比 5.5"></a><br>
-<b><a href="https://x.com/RJasonHA/status/2125476206615351408">霸王龙手冲咖啡，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.5 vs Opus 5.6 对比测试!!💥💥”</i></sub><br>
-<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 1,685 播放 · 14 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/RJasonHA/status/2125476206615351408">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125476064667590656/vid/avc1/1080x1920/i1HYjSYECPphKzkK.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Flinzu/status/2129743630818775150"><img src="https://pbs.twimg.com/amplify_video_thumb/2129743458055172096/img/rf9ODfyIjESgcQfT.jpg" width="260" alt="秋林拉力赛道，对比 Astra"></a><br>
-<b><a href="https://x.com/Flinzu/status/2129743630818775150">秋林拉力赛道，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“bottom: Claude Opus 5.6, 35 minutes”</i></sub><br>
-<sub><a href="https://x.com/Flinzu">@Flinzu</a> · 1,218 播放 · 14 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/Flinzu/status/2129743630818775150">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129743458055172096/vid/avc1/1440x1796/34735FAiRD5nzqTT.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xkumaa/status/2128887568980713625"><img src="https://pbs.twimg.com/amplify_video_thumb/2128887108697763840/img/ey7hIfPqj5rvQaON.jpg" width="260" alt="跺脚的特朗普黏土小人，对比 Gemini"></a><br>
-<b><a href="https://x.com/0xkumaa/status/2128887568980713625">跺脚的特朗普黏土小人，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“gave gemini 4 neon and opus 5.6 the same prompt: &quot;make trump a little 3d figure, stomping and pointing at…”</i></sub><br>
-<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1,108 播放 · 14 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/0xkumaa/status/2128887568980713625">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128887108697763840/vid/avc1/1080x1350/puUOUbqD-pVRw3YH.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/athensxbt/status/2131109558651359404"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109460923867137/img/UwdUuMx_L3sct1GZ.jpg" width="260" alt="日落海滨大道粉色跑车，对比 Astra"></a><br>
-<b><a href="https://x.com/athensxbt/status/2131109558651359404">日落海滨大道粉色跑车，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“ChatGPT 6.3 Astra just made Claude Opus 5.6 look like a f*cking PS1 game”</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 845 播放 · 14 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/athensxbt/status/2131109558651359404">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131109460923867137/vid/avc1/1080x1350/k1mSszDxylgEShUQ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xDxtrX/status/2129315823563026471"><img src="https://pbs.twimg.com/amplify_video_thumb/2129306130413240320/img/k704p2Y-MLysurff.jpg" width="260" alt="纸糊圣诞老人，对比 Astra"></a><br>
-<b><a href="https://x.com/0xDxtrX/status/2129315823563026471">纸糊圣诞老人，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“卧槽,我刚拿到 chatgpt 6.3 astra 的内测资格,第一件事就是拿它跟 opus 5.6 比。差距他妈的太大了”</i></sub><br>
-<sub><a href="https://x.com/0xDxtrX">@0xDxtrX</a> · 8,558 播放 · 13 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/0xDxtrX/status/2129315823563026471">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129306130413240320/vid/avc1/1080x1350/_s7ATW64n8EJrqe7.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Marlenuii/status/2128876303990268214"><img src="https://pbs.twimg.com/amplify_video_thumb/2128876247962750976/img/x3t95L97D1WxOQ3f.jpg" width="260" alt="3D 格林奇，对比 Astra"></a><br>
-<b><a href="https://x.com/Marlenuii/status/2128876303990268214">3D 格林奇，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.6 made a convincing 3D Grinch in 20 minutes, while GPT-6 Astra spent 30 minutes turning him…”</i></sub><br>
-<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 1,904 播放 · 13 赞 · 12 月 4 日</sub><br>
-<sub><a href="https://x.com/Marlenuii/status/2128876303990268214">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128876247962750976/vid/avc1/1080x1350/W3QuiDs9wyzxarjq.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/aifindr/status/2129711431218053448"><img src="https://pbs.twimg.com/amplify_video_thumb/2129711115911217152/img/06Axzw653z9ZdhHI.jpg" width="260" alt="飞翔的圣诞老人，四模型对比"></a><br>
-<b><a href="https://x.com/aifindr/status/2129711431218053448">飞翔的圣诞老人，四模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“minimax 4 vs opus 5.6, same f*cking flying santa. one of them did it for $1.90 less.”</i></sub><br>
-<sub><a href="https://x.com/aifindr">@aifindr</a> · 1,582 播放 · 13 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/aifindr/status/2129711431218053448">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129711115911217152/vid/avc1/1080x1920/isKnskKgNDiQGRp4.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/BKSLXM/status/2125605893064765607"><img src="https://pbs.twimg.com/amplify_video_thumb/2125604236134432769/img/LdjCx-QT1lNYxLc8.jpg" width="260" alt="代码动画，对比 Opus 5.5"></a><br>
-<b><a href="https://x.com/BKSLXM/status/2125605893064765607">代码动画，对比 Opus 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus5.6来了,这次的提升非常明显!”</i></sub><br>
-<sub><a href="https://x.com/BKSLXM">@BKSLXM</a> · 1,160 播放 · 13 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/BKSLXM/status/2125605893064765607">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125604236134432769/vid/avc1/1440x1440/OnwowDZvPBcLg3EO.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/artificialgent/status/2130412858563498358"><img src="https://pbs.twimg.com/amplify_video_thumb/2130412262166769664/img/9AvvyoqNkWSydJdO.jpg" width="260" alt="可玩 3D 驾驶清洗游戏，对比 Astra"></a><br>
-<b><a href="https://x.com/artificialgent/status/2130412858563498358">可玩 3D 驾驶清洗游戏，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“OPUS 5.6 vs ASTRA 6.2. Which AI would you hire?”</i></sub><br>
-<sub><a href="https://x.com/artificialgent">@artificialgent</a> · 786 播放 · 13 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/artificialgent/status/2130412858563498358">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130412262166769664/vid/avc1/1080x1350/Qn_1gPHfUZBSYgUn.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/fluid_ai_/status/2126722184097775870"><img src="https://pbs.twimg.com/amplify_video_thumb/2126722075255586816/img/RCJxW5sVkMl8_tJK.jpg" width="260" alt="同一任务，对比 Fable 加 Astra"></a><br>
-<b><a href="https://x.com/fluid_ai_/status/2126722184097775870">同一任务，对比 Fable 加 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Holy crap. Just look at this. Opus 5.6 competed against two models at once and still took first place.”</i></sub><br>
-<sub><a href="https://x.com/fluid_ai_">@fluid_ai_</a> · 607 播放 · 13 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/fluid_ai_/status/2126722184097775870">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126722075255586816/vid/avc1/1440x1796/kVYZUtQ-Tr4NaYoC.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/SamgreyAi/status/2129283911385538883"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268254610747393/img/HyG9DsPCGw4IvWtx.jpg" width="260" alt="锡纸巧克力圣诞老人，对比 MiniMax"></a><br>
-<b><a href="https://x.com/SamgreyAi/status/2129283911385538883">锡纸巧克力圣诞老人，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“MiniMax M4 vs Opus 5.6, both building the same chocolate santa from one picture. every step is code you can…”</i></sub><br>
-<sub><a href="https://x.com/SamgreyAi">@SamgreyAi</a> · 561 播放 · 13 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/SamgreyAi/status/2129283911385538883">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129268254610747393/vid/avc1/1080x1350/r-Zx6ka4EP4wMooc.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/athensxbt/status/2129294230535430518"><img src="https://pbs.twimg.com/amplify_video_thumb/2129294111085568000/img/HPgb5vYLJ4X7WCa1.jpg" width="260" alt="3D 武士头盔，对比 Gemini"></a><br>
-<b><a href="https://x.com/athensxbt/status/2129294230535430518">3D 武士头盔，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 forged a samurai helmet in 3D. Gemini 4 Neon made a f*cking salad bowl with horns”</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 537 播放 · 13 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/athensxbt/status/2129294230535430518">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129294111085568000/vid/avc1/1080x1350/j5HpE37KxceiwEom.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Emberxbt/status/2128207878364279102"><img src="https://pbs.twimg.com/amplify_video_thumb/2128205178868260864/img/mQSSDmOI2Q-sZOBK.jpg" width="260" alt="黏土保时捷 911，对比 Gemini"></a><br>
-<b><a href="https://x.com/Emberxbt/status/2128207878364279102">黏土保时捷 911，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比 · Blender · Claude Code</sub><br>
-<sub><i>“GEMINI NEON 4 BUILT A PORSCHE 911 2.6x FASTER THAN OPUS 5.6”</i></sub><br>
-<sub><a href="https://x.com/Emberxbt">@Emberxbt</a> · 4,151 播放 · 12 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/Emberxbt/status/2128207878364279102">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128205178868260864/vid/avc1/1080x1216/xZPshhQJqCmYOhyD.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/BreezeOg1/status/2126068924290945138"><img src="https://pbs.twimg.com/amplify_video_thumb/2126068750424141824/img/8uDAinGuEy2DCQUs.jpg" width="260" alt="解压物理循环动画，对比 Gemini"></a><br>
-<b><a href="https://x.com/BreezeOg1/status/2126068924290945138">解压物理循环动画，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Surprisingly, both Opus 5.6 and Gemini 4 neon nailed it although I thought gemini 4 neon had an edge because…”</i></sub><br>
-<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 1,228 播放 · 12 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/BreezeOg1/status/2126068924290945138">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126068750424141824/vid/avc1/1080x1080/wcwemF6N6ADGLKn3.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2131338578370199689"><img src="https://pbs.twimg.com/amplify_video_thumb/2131338395968212992/img/-lVn-K1yw3vtxHQu.jpg" width="260" alt="GTA 6 风沼泽气垫船，对比 Fable"></a><br>
-<b><a href="https://x.com/noclipepe/status/2131338578370199689">GTA 6 风沼泽气垫船，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs Fable 5.2: the GTA 6 airboat swamp”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 902 播放 · 12 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2131338578370199689">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131338395968212992/vid/avc1/1920x960/d_ywqZ7XJ0-uSzHP.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Flinzu/status/2131896767830458634"><img src="https://pbs.twimg.com/amplify_video_thumb/2131896476057890816/img/ysFVpLDqBWXG5zOa.jpg" width="260" alt="峡谷急流飞行，对比 Astra"></a><br>
-<b><a href="https://x.com/Flinzu/status/2131896767830458634">峡谷急流飞行，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 took 47 minutes and 13.22 dollars and came back with a smooth clay canyon and a flat blue river”</i></sub><br>
-<sub><a href="https://x.com/Flinzu">@Flinzu</a> · 850 播放 · 12 赞 · 12 月 12 日</sub><br>
-<sub><a href="https://x.com/Flinzu/status/2131896767830458634">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131896476057890816/vid/avc1/1440x1796/Jp55t_W3twlx-X9J.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/masamunecode/status/2131104884250247234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131104257575108608/img/FdwFUYisyrPHWonf.jpg" width="260" alt="Blender 瓶中船，对比 Fable"></a><br>
-<b><a href="https://x.com/masamunecode/status/2131104884250247234">Blender 瓶中船，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Blender</sub><br>
-<sub><i>“claude fable 5.2 vs claude opus 5.6. one photo of a ship in a bottle, same prompt. each one built the whole…”</i></sub><br>
-<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 801 播放 · 12 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/masamunecode/status/2131104884250247234">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131104257575108608/vid/avc1/1080x1350/EbDO9_LE_jUoCDmX.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/sorennxbt/status/2131320791727825177"><img src="https://pbs.twimg.com/amplify_video_thumb/2131320653554823168/img/lPAjt5x95H2mvP7p.jpg" width="260" alt="斗兽场两千年变迁，对比 Astra"></a><br>
-<b><a href="https://x.com/sorennxbt/status/2131320791727825177">斗兽场两千年变迁，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“…south wall, the iron clamps people pried out of the stone. Opus 5.6 built a beige cylinder”</i></sub><br>
-<sub><a href="https://x.com/sorennxbt">@sorennxbt</a> · 656 播放 · 12 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/sorennxbt/status/2131320791727825177">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131320653554823168/vid/avc1/1080x1350/qtHuTYGjYf_zy7yq.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Phavorable/status/2126575206349377603"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2126575139894824961/pu/img/1Fearb75jKlrTFyk.jpg" width="260" alt="冰殿幼龙飞向日出，对比 5.5"></a><br>
-<b><a href="https://x.com/Phavorable/status/2126575206349377603">冰殿幼龙飞向日出，对比 5.5</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“Same prompt, Opus 5.6 vs Opus 5.5, a baby dragon wakes in an ice temple and flies off into the sunrise”</i></sub><br>
-<sub><a href="https://x.com/Phavorable">@Phavorable</a> · 353 播放 · 12 赞 · 11 月 28 日</sub><br>
-<sub><a href="https://x.com/Phavorable/status/2126575206349377603">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2126575139894824961/pu/vid/avc1/846x720/IoQkDben4IGX777b.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xDxtrX/status/2129543314827518278"><img src="https://pbs.twimg.com/amplify_video_thumb/2129542135082872832/img/La3az7VIcK4ADFCc.jpg" width="260" alt="软糖熊，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/0xDxtrX/status/2129543314827518278">软糖熊，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“下:opus 5.6。一串粘在一起的葡萄”</i></sub><br>
-<sub><a href="https://x.com/0xDxtrX">@0xDxtrX</a> · 3,248 播放 · 11 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/0xDxtrX/status/2129543314827518278">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129542135082872832/vid/avc1/1080x1350/vC3Ljr83Tj0G-Ic2.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/bbfu0382/status/2130483719698014616"><img src="https://pbs.twimg.com/amplify_video_thumb/2130483343364124672/img/JV3U_hnbs37SW7wp.jpg" width="260" alt="四个词做猫，三模型对比"></a><br>
-<b><a href="https://x.com/bbfu0382/status/2130483719698014616">四个词做猫，三模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 — real Agent bill, zero prompt engineering.”</i></sub><br>
-<sub><a href="https://x.com/bbfu0382">@bbfu0382</a> · 3,013 播放 · 11 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/bbfu0382/status/2130483719698014616">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130483343364124672/vid/avc1/1080x1920/ZOSc5ydEwKJplSpZ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dav338876/status/2125934892244754856"><img src="https://pbs.twimg.com/amplify_video_thumb/2125933660901642240/img/ixlU3YTvHqDDbeF7.jpg" width="260" alt="与 Opus 5.5 并排对比"></a><br>
-<b><a href="https://x.com/Dav338876/status/2125934892244754856">与 Opus 5.5 并排对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“🔥Claude Opus 5.6 Vs Claude Opus 5.5”</i></sub><br>
-<sub><a href="https://x.com/Dav338876">@Dav338876</a> · 1,153 播放 · 11 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/Dav338876/status/2125934892244754856">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125933660901642240/vid/avc1/1080x1350/M0Mm9NbVApbGPhs3.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/iskunzhenbai/status/2129789259393745096"><img src="https://pbs.twimg.com/amplify_video_thumb/2129789147397431296/img/hjnH-vtV7r28M8WK.jpg" width="260" alt="灰测对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/iskunzhenbai/status/2129789259393745096">灰测对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“6.3 Astra 灰测和 Opus 5.6灰测对比”</i></sub><br>
-<sub><a href="https://x.com/iskunzhenbai">@iskunzhenbai</a> · 1,089 播放 · 11 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/iskunzhenbai/status/2129789259393745096">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129789147397431296/vid/avc1/2226x2160/OHEqLD13BUMnPzMN.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ignattoo/status/2128118628457275529"><img src="https://pbs.twimg.com/amplify_video_thumb/2128118563617546240/img/RR5JsV2TODufX9Nq.jpg" width="260" alt="会走路的姜饼人，对比 Gemini"></a><br>
-<b><a href="https://x.com/ignattoo/status/2128118628457275529">会走路的姜饼人，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“claude opus 5.6 rolled 240 clay balls, smoothed them into one cookie, piped the icing, then bui…”</i></sub><br>
-<sub><a href="https://x.com/ignattoo">@ignattoo</a> · 877 播放 · 11 赞 · 12 月 2 日</sub><br>
-<sub><a href="https://x.com/ignattoo/status/2128118628457275529">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128118563617546240/vid/avc1/1080x1350/KGpZWY5ZHvrgjjeB.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2126033985226805250"><img src="https://pbs.twimg.com/amplify_video_thumb/2126033874798907392/img/dS8kMT5uDU0_A7S5.jpg" width="260" alt="2006 年雪天卧室，对比 Gemini"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2126033985226805250">2006 年雪天卧室，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 is finally a f*cking real candidate for Gemini 4 Neon. Nothing from Claude came close until now.”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 824 播放 · 11 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2126033985226805250">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126033874798907392/vid/avc1/1080x1226/sonA9WDdUBC7kSWl.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dredd0x/status/2130324953262391608"><img src="https://pbs.twimg.com/amplify_video_thumb/2130324808491843584/img/lTFiG39g6C4ip_ml.jpg" width="260" alt="原木雕套娃，对比 Astra"></a><br>
-<b><a href="https://x.com/Dredd0x/status/2130324953262391608">原木雕套娃，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Early access test #3: Opus 5.6 vs GPT-6.3 Astra.”</i></sub><br>
-<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 798 播放 · 11 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/Dredd0x/status/2130324953262391608">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130324808491843584/vid/avc1/1080x1350/baKgowPDItU1QfLC.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ZeroOneCodes/status/2126254700840485325"><img src="https://pbs.twimg.com/amplify_video_thumb/2126253572249853952/img/5KdHbXVD4x9UuFBg.jpg" width="260" alt="纯代码循环短片，对比 Gemini"></a><br>
-<b><a href="https://x.com/ZeroOneCodes/status/2126254700840485325">纯代码循环短片，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码</sub><br>
-<sub><i>“Opus 5.6 vs. Gemini 4 Neon — Pure Code Short Film Battle.”</i></sub><br>
-<sub><a href="https://x.com/ZeroOneCodes">@ZeroOneCodes</a> · 1.1 万 播放 · 10 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/ZeroOneCodes/status/2126254700840485325">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126253572249853952/vid/avc1/1440x1440/G8TM974oJt7yR4zt.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/maindrovex/status/2129612401385304323"><img src="https://pbs.twimg.com/amplify_video_thumb/2129612378492776448/img/8ZYzjmeCDHu0a3t4.jpg" width="260" alt="照图玩具士兵，对比 Astra"></a><br>
-<b><a href="https://x.com/maindrovex/status/2129612401385304323">照图玩具士兵，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“🚨 GPT-6.3 ASTRA VS CLAUDE OPUS 5.6”</i></sub><br>
-<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 2,046 播放 · 10 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/maindrovex/status/2129612401385304323">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129612378492776448/vid/avc1/1080x1504/ubBC_wv5GX6PGS9m.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/guochen622/status/2130429212138050031"><img src="https://pbs.twimg.com/amplify_video_thumb/2130176692933255168/img/6kZrTxG1c7Sn2yeU.jpg" width="260" alt="同提示词，对比 Astra 与 Krypton"></a><br>
-<b><a href="https://x.com/guochen622/status/2130429212138050031">同提示词，对比 Astra 与 Krypton</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“🟠 Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/guochen622">@guochen622</a> · 1,765 播放 · 10 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/guochen622/status/2130429212138050031">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130176692933255168/vid/avc1/1920x2160/z-pFIPtjA01i4Umz.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Shohank9n1/status/2127014030737080669"><img src="https://pbs.twimg.com/amplify_video_thumb/2127013958460841985/img/ooahnTpxRytUfBUh.jpg" width="260" alt="Three.js 场景，对比 Astra"></a><br>
-<b><a href="https://x.com/Shohank9n1/status/2127014030737080669">Three.js 场景，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“Opus 5.6 keeps doing incredible things!”</i></sub><br>
-<sub><a href="https://x.com/Shohank9n1">@Shohank9n1</a> · 1,289 播放 · 10 赞 · 11 月 29 日</sub><br>
-<sub><a href="https://x.com/Shohank9n1/status/2127014030737080669">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127013958460841985/vid/avc1/1440x1796/dUfCYZbM8iruM7ZG.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ArchimedesLore/status/2130447319300489661"><img src="https://pbs.twimg.com/amplify_video_thumb/2130447114857484288/img/FPY6zaiH2N1P0BTi.jpg" width="260" alt="自由女神像与港口，对比 Astra"></a><br>
-<b><a href="https://x.com/ArchimedesLore/status/2130447319300489661">自由女神像与港口，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 vs astra, the statue of liberty”</i></sub><br>
-<sub><a href="https://x.com/ArchimedesLore">@ArchimedesLore</a> · 855 播放 · 10 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/ArchimedesLore/status/2130447319300489661">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130447114857484288/vid/avc1/1080x1390/2W6dZO8GsyoY9R8G.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/athensxbt/status/2130742302758891809"><img src="https://pbs.twimg.com/amplify_video_thumb/2130741865905377280/img/nP3Q_TFH1PWpytJG.jpg" width="260" alt="照片雕铜狮，三模型对比"></a><br>
-<b><a href="https://x.com/athensxbt/status/2130742302758891809">照片雕铜狮，三模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“ChatGPT 6.3 Astra vs Claude Opus 5.6 vs Neon 4”</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 442 播放 · 10 赞 · 12 月 9 日</sub><br>
-<sub><a href="https://x.com/athensxbt/status/2130742302758891809">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130741865905377280/vid/avc1/1080x1350/fEKnhJ1_L1apdwsi.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xDeliriumm/status/2130828073759125507"><img src="https://pbs.twimg.com/amplify_video_thumb/2130827920029466626/img/3RzGPrSW3zDECC10.jpg" width="260" alt="冰雕企鹅，对比 Astra"></a><br>
-<b><a href="https://x.com/0xDeliriumm/status/2130828073759125507">冰雕企鹅，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“Astra 6.3 and Opus 5.6 carved a penguin out of solid ice”</i></sub><br>
-<sub><a href="https://x.com/0xDeliriumm">@0xDeliriumm</a> · 3,608 播放 · 9 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/0xDeliriumm/status/2130828073759125507">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130827920029466626/vid/avc1/1080x1416/7foiDfGmdMcKjUFr.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Haruk9an/status/2130983011491418367"><img src="https://pbs.twimg.com/amplify_video_thumb/2130980988557590528/img/J4IklY4JWcTlxYWY.jpg" width="260" alt="风暴中的瓶中船，对比 Fable"></a><br>
-<b><a href="https://x.com/Haruk9an/status/2130983011491418367">风暴中的瓶中船，对比 Fable</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Is Fable 5.2 worth paying 50% more than Opus 5.6?”</i></sub><br>
-<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 1,389 播放 · 9 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/Haruk9an/status/2130983011491418367">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130980988557590528/vid/avc1/1920x1080/oL5bx-9e1XogJ7y_.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xkumaa/status/2127777989907636610"><img src="https://pbs.twimg.com/amplify_video_thumb/2127777392630411264/img/WTTCVXQFchfHEPiO.jpg" width="260" alt="糖果绿复古车，对比 Gemini"></a><br>
-<b><a href="https://x.com/0xkumaa/status/2127777989907636610">糖果绿复古车，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“how it feels giving opus 5.6 and gemini 4 neon the same 3D car reference”</i></sub><br>
-<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1,251 播放 · 9 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/0xkumaa/status/2127777989907636610">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127777392630411264/vid/avc1/1080x1350/2UmDiQpNFxCSDpWG.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xkumaa/status/2128465245345661074"><img src="https://pbs.twimg.com/amplify_video_thumb/2128465216358752256/img/wjekzbKqZSlS0DyM.jpg" width="260" alt="迷你东京街道，对比 Gemini 4 Neon"></a><br>
-<b><a href="https://x.com/0xkumaa/status/2128465245345661074">迷你东京街道，对比 Gemini 4 Neon</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“gave gemini 4 neon and opus 5.6 the exact same prompt: &quot;build me a tiny tokyo street&quot;”</i></sub><br>
-<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1,244 播放 · 9 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/0xkumaa/status/2128465245345661074">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128465216358752256/vid/avc1/1080x1350/7w7c_E1IqHmfnut4.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noclipepe/status/2128554145644675221"><img src="https://pbs.twimg.com/amplify_video_thumb/2128554095141101568/img/cPVaY5T9vba_ka3V.jpg" width="260" alt="3D 姜饼人，对比 MiniMax"></a><br>
-<b><a href="https://x.com/noclipepe/status/2128554145644675221">3D 姜饼人，对比 MiniMax</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“MiniMax M4 made an actual cookie. Opus 5.6 made a stack of balls”</i></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1,083 播放 · 9 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/noclipepe/status/2128554145644675221">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128554095141101568/vid/avc1/1080x1350/HUkDJB5gkzZhJ4Bz.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/MDsaifcg/status/2126304638999867528"><img src="https://pbs.twimg.com/amplify_video_thumb/2126304617843802112/img/9IbGnU_UsRlHpiqC.jpg" width="260" alt="岩石地貌场景，对比 Opus 5.5"></a><br>
-<b><a href="https://x.com/MDsaifcg/status/2126304638999867528">岩石地貌场景，对比 Opus 5.5</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Claude Opus 5.5 vs. 5.6 is a huge leap 😱”</i></sub><br>
-<sub><a href="https://x.com/MDsaifcg">@MDsaifcg</a> · 1,038 播放 · 9 赞 · 11 月 27 日</sub><br>
-<sub><a href="https://x.com/MDsaifcg/status/2126304638999867528">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126304617843802112/vid/avc1/1280x946/rIYawZz_zrPhcOap.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/lumenxbt/status/2130857209626288251"><img src="https://pbs.twimg.com/amplify_video_thumb/2130856960371130368/img/wJYa_xt0Nk0w7MwI.jpg" width="260" alt="土星五号火箭发射，对比 Astra 6.3"></a><br>
-<b><a href="https://x.com/lumenxbt/status/2130857209626288251">土星五号火箭发射，对比 Astra 6.3</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 is going to make astra's rockets look like a science fair project”</i></sub><br>
-<sub><a href="https://x.com/lumenxbt">@lumenxbt</a> · 959 播放 · 9 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/lumenxbt/status/2130857209626288251">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130856960371130368/vid/avc1/1080x1350/V3-foBzwcpOWu5I9.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/m1lad_az/status/2125516747054694677"><img src="https://pbs.twimg.com/amplify_video_thumb/2125516682995081216/img/i9DKiqnRfvf89sf7.jpg" width="260" alt="Three.js 坦克，对比 Opus 5.5"></a><br>
-<b><a href="https://x.com/m1lad_az/status/2125516747054694677">Three.js 坦克，对比 Opus 5.5</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“Opus 5.6 is a cut above Opus 5.5 🤯”</i></sub><br>
-<sub><a href="https://x.com/m1lad_az">@m1lad_az</a> · 711 播放 · 9 赞 · 11 月 25 日</sub><br>
-<sub><a href="https://x.com/m1lad_az/status/2125516747054694677">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125516682995081216/vid/avc1/720x900/8Zb2r-VGLxJsTTfw.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/low_perplexity/status/2130320366807531602"><img src="https://pbs.twimg.com/amplify_video_thumb/2130320314533883904/img/85ne4wQwr9ngjH4d.jpg" width="260" alt="雪花球，对比 GPT-6.2 Astra"></a><br>
-<b><a href="https://x.com/low_perplexity/status/2130320366807531602">雪花球，对比 GPT-6.2 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“astra 6.2 cooked opus 5.6 💀”</i></sub><br>
-<sub><a href="https://x.com/low_perplexity">@low_perplexity</a> · 676 播放 · 9 赞 · 12 月 8 日</sub><br>
-<sub><a href="https://x.com/low_perplexity/status/2130320366807531602">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130320314533883904/vid/avc1/1080x1350/4o53toRdImxT5Reb.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xVarian/status/2130841050335895677"><img src="https://pbs.twimg.com/amplify_video_thumb/2130840508314329088/img/BVy0-ZIP_CJrAESi.jpg" width="260" alt="黄昏大本钟与威斯敏斯特，对比 Astra"></a><br>
-<b><a href="https://x.com/0xVarian/status/2130841050335895677">黄昏大本钟与威斯敏斯特，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 hype, explained in one render”</i></sub><br>
-<sub><a href="https://x.com/0xVarian">@0xVarian</a> · 518 播放 · 9 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/0xVarian/status/2130841050335895677">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130840508314329088/vid/avc1/1080x1390/MfFfdtGgl7zquUji.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/athensxbt/status/2132106393951846475"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106288167333889/img/FE_Q2WSQcCmEIamZ.jpg" width="260" alt="滑雪者逃离雪崩，对比 Astra"></a><br>
-<b><a href="https://x.com/athensxbt/status/2132106393951846475">滑雪者逃离雪崩，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Three.js</sub><br>
-<sub><i>“ChatGPT-6.3 Astra just made Claude Opus 5.6 look like a f*cking PS4 game”</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 478 播放 · 9 赞 · 12 月 13 日</sub><br>
-<sub><a href="https://x.com/athensxbt/status/2132106393951846475">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132106288167333889/vid/avc1/1080x1350/cdGQutQMYhv3CRru.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/_Vasilievich_/status/2131362110689206546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131352347829846016/img/1YGTI5tmRn8Zq6aa.jpg" width="260" alt="法拉利 458 渲染，对比 Astra、Neon"></a><br>
-<b><a href="https://x.com/_Vasilievich_/status/2131362110689206546">法拉利 458 渲染，对比 Astra、Neon</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“6.3 Astra vs Neon 4 vs Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/_Vasilievich_">@_Vasilievich_</a> · 464 播放 · 9 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/_Vasilievich_/status/2131362110689206546">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131352347829846016/vid/avc1/1080x1560/2VvKy4IEBmTylTnQ.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xGatiti/status/2131209855968960844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131206701420269568/img/Jy8Eky-ScU2lv5f-.jpg" width="260" alt="隧道里的汽车，对比 Nano Banana 3"></a><br>
-<b><a href="https://x.com/0xGatiti/status/2131209855968960844">隧道里的汽车，对比 Nano Banana 3</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Nano Banana 3 just embarrassed Opus 5.6 on the same prompt”</i></sub><br>
-<sub><a href="https://x.com/0xGatiti">@0xGatiti</a> · 4,704 播放 · 8 赞 · 12 月 11 日</sub><br>
-<sub><a href="https://x.com/0xGatiti/status/2131209855968960844">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131206701420269568/vid/avc1/720x900/V87p5eGuoG-yyiPt.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Emberxbt/status/2128633104474526087"><img src="https://pbs.twimg.com/amplify_video_thumb/2128633071234592768/img/vNMNjoT-r3U8lqM8.jpg" width="260" alt="黏土卡通驯鹿，对比 Gemini Neon 4"></a><br>
-<b><a href="https://x.com/Emberxbt/status/2128633104474526087">黏土卡通驯鹿，对比 Gemini Neon 4</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Blender · Claude Code</sub><br>
-<sub><i>“CLAUDE OPUS 5.6 BURNED $14 IN BLENDER. GEMINI NEON 4 BEAT IT FOR 91 CENTS”</i></sub><br>
-<sub><a href="https://x.com/Emberxbt">@Emberxbt</a> · 3,217 播放 · 8 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/Emberxbt/status/2128633104474526087">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128633071234592768/vid/avc1/1080x1350/w4sZDRdswh3LfH41.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/venmilxbt/status/2129574470918525401"><img src="https://pbs.twimg.com/amplify_video_thumb/2129571692884152320/img/nyTJfZ4uc61tsrzV.jpg" width="260" alt="乐高奇异博士，对比 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/venmilxbt/status/2129574470918525401">乐高奇异博士，对比 GPT-6.3 Astra</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · Blender · Claude Code</sub><br>
-<sub><i>“I PAID CLAUDE OPUS 5.6 $31 TO BUILD A LEGO DOCTOR STRANGE. GPT-6.3 ASTRA DID IT FOR $2”</i></sub><br>
-<sub><a href="https://x.com/venmilxbt">@venmilxbt</a> · 2,503 播放 · 8 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/venmilxbt/status/2129574470918525401">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129571692884152320/vid/avc1/1080x1216/Vbdo6hFVFzxj7Abg.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AI_Video_Arena/status/2128478651884929050"><img src="https://pbs.twimg.com/amplify_video_thumb/2128478299722752000/img/ETh_jSrzQ3aOSgIZ.jpg" width="260" alt="Blender 乐高圣诞老人，对比 Astra"></a><br>
-<b><a href="https://x.com/AI_Video_Arena/status/2128478651884929050">Blender 乐高圣诞老人，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“I gave Claude Opus 5.6 and GPT-6 Astra the same LEGO Santa reference and asked each one to build a 3D…”</i></sub><br>
-<sub><a href="https://x.com/AI_Video_Arena">@AI_Video_Arena</a> · 1,109 播放 · 8 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/AI_Video_Arena/status/2128478651884929050">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128478299722752000/vid/avc1/1080x1920/Mf8-iFh_ye439xuj.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/oopssunnyy/status/2127710813742150110"><img src="https://pbs.twimg.com/amplify_video_thumb/2127710787351535616/img/3CTLf4XGx0qsNv1r.jpg" width="260" alt="防化潜水员模型，对比 Astra、Hy3D"></a><br>
-<b><a href="https://x.com/oopssunnyy/status/2127710813742150110">防化潜水员模型，对比 Astra、Hy3D</a></b><br>
-<sub>⚖️ 同题对比 · Blender</sub><br>
-<sub><i>“Opus 5.6 vs GPT-6.2 Astra vs Tencent Hy3D 3.6 in 3D generation. 👀”</i></sub><br>
-<sub><a href="https://x.com/oopssunnyy">@oopssunnyy</a> · 1,065 播放 · 8 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/oopssunnyy/status/2127710813742150110">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127710787351535616/vid/avc1/1080x2032/uIbtChiBIYPs_1sH.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xkumaa/status/2129210049893486605"><img src="https://pbs.twimg.com/amplify_video_thumb/2129209984411938816/img/Hl5PtG30CC5CYI5m.jpg" width="260" alt="蒸汽朋克相机，对比 Gemini 4 Neon"></a><br>
-<b><a href="https://x.com/0xkumaa/status/2129210049893486605">蒸汽朋克相机，对比 Gemini 4 Neon</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“my friend bet me $100 that gemini 4 neon would beat opus 5.6 at 3d. easiest money i ever made”</i></sub><br>
-<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1,065 播放 · 8 赞 · 12 月 5 日</sub><br>
-<sub><a href="https://x.com/0xkumaa/status/2129210049893486605">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129209984411938816/vid/avc1/1080x1350/xUD6gB4knuHLOG5q.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/0xDeniAi/status/2128472192929128639"><img src="https://pbs.twimg.com/amplify_video_thumb/2128471988960194560/img/xsvF0qndpCQEGZlk.jpg" width="260" alt="人台上的维多利亚束腰，对比 Gemini"></a><br>
-<b><a href="https://x.com/0xDeniAi/status/2128472192929128639">人台上的维多利亚束腰，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“gave gemini 4 neon and opus 5.6 the exact same prompt: &quot;build me a victorian corset on a mannequin&quot;”</i></sub><br>
-<sub><a href="https://x.com/0xDeniAi">@0xDeniAi</a> · 910 播放 · 8 赞 · 12 月 3 日</sub><br>
-<sub><a href="https://x.com/0xDeniAi/status/2128472192929128639">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128471988960194560/vid/avc1/1080x1350/Tus9gRPnMiEH9EUL.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/make_claude/status/2131118528208011569"><img src="https://pbs.twimg.com/amplify_video_thumb/2131117768342683648/img/q6xvduayvzTPS9PP.jpg" width="260" alt="匹诺曹 3D 制作，对比 MiniMax M4"></a><br>
-<b><a href="https://x.com/make_claude/status/2131118528208011569">匹诺曹 3D 制作，对比 MiniMax M4</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“minimax m4 直接把 opus 5.6 衬得像你手滑点到的垃圾模型。”</i></sub><br>
-<sub><a href="https://x.com/make_claude">@make_claude</a> · 901 播放 · 8 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/make_claude/status/2131118528208011569">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131117768342683648/vid/avc1/1080x1350/Z7U-hgOFlTpHw2S1.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xVarian/status/2131109881549631503"><img src="https://pbs.twimg.com/amplify_video_thumb/2131108946962161664/img/OhpMKkli3SNSWuIt.jpg" width="260" alt="云海上的马丘比丘，对比 Astra 6.3"></a><br>
-<b><a href="https://x.com/0xVarian/status/2131109881549631503">云海上的马丘比丘，对比 Astra 6.3</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“opus 5.6 vs astra 6.3. one of these is getting cooked”</i></sub><br>
-<sub><a href="https://x.com/0xVarian">@0xVarian</a> · 874 播放 · 8 赞 · 12 月 10 日</sub><br>
-<sub><a href="https://x.com/0xVarian/status/2131109881549631503">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131108946962161664/vid/avc1/1080x1390/AV7A-nuuU3W9l9MJ.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/aifindr/status/2127890668701859873"><img src="https://pbs.twimg.com/amplify_video_thumb/2127890607137837057/img/qI_9ROG7iqHjpFiA.jpg" width="260" alt="同提示词测试，对比 Opus 5.5"></a><br>
-<b><a href="https://x.com/aifindr/status/2127890668701859873">同提示词测试，对比 Opus 5.5</a></b><br>
-<sub>⚖️ 同题对比 · ⚡ 一句提示</sub><br>
-<sub><i>“Anthropic quietly dropped Opus 5.6.”</i></sub><br>
-<sub><a href="https://x.com/aifindr">@aifindr</a> · 723 播放 · 8 赞 · 12 月 1 日</sub><br>
-<sub><a href="https://x.com/aifindr/status/2127890668701859873">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127890607137837057/vid/avc1/1080x1350/KIZcwxbiL3FBWZ20.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/riffydays/status/2125975765338689845"><img src="https://pbs.twimg.com/amplify_video_thumb/2125975275054010368/img/iLhuCjfB_yCmj0Vs.jpg" width="260" alt="乐高边境牧羊犬双模型对比"></a><br>
-<b><a href="https://x.com/riffydays/status/2125975765338689845">乐高边境牧羊犬双模型对比</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Looks like everyone's having fun with Opus 5.6 routing, so I tried it too.”</i></sub><br>
-<sub><a href="https://x.com/riffydays">@riffydays</a> · 607 播放 · 8 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/riffydays/status/2125975765338689845">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125975275054010368/vid/avc1/1920x1080/BNux2Ruucafj4wQJ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dredd0x/status/2129953873376997501"><img src="https://pbs.twimg.com/amplify_video_thumb/2129953665608007681/img/8KdtJJmPCliZxv05.jpg" width="260" alt="锡兵的纸芭蕾舞女，对比 Astra"></a><br>
-<b><a href="https://x.com/Dredd0x/status/2129953873376997501">锡兵的纸芭蕾舞女，对比 Astra</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Same setup: early access to Opus 5.6 and GPT-6.3 Astra. I sent both the paper ballerina illustration from…”</i></sub><br>
-<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 598 播放 · 8 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/Dredd0x/status/2129953873376997501">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129953665608007681/vid/avc1/1080x1350/vFxtQO5b4tU9TqWi.mp4">▶ MP4</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/qingzhoucloud/status/2125889400806740146"><img src="https://pbs.twimg.com/amplify_video_thumb/2125887505367203841/img/5W4EwlQ7PcS3AIXx.jpg" width="260" alt="鹈鹕骑车基础测试，对比 Sonnet 5.6"></a><br>
-<b><a href="https://x.com/qingzhoucloud/status/2125889400806740146">鹈鹕骑车基础测试，对比 Sonnet 5.6</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 vs Sonnet 5.6 鹈鹕骑车基本版测试对比”</i></sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 580 播放 · 8 赞 · 11 月 26 日</sub><br>
-<sub><a href="https://x.com/qingzhoucloud/status/2125889400806740146">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125887505367203841/vid/avc1/1120x1280/bIzZfJ0A0ShvtE4o.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/athensxbt/status/2130000113757995421"><img src="https://pbs.twimg.com/amplify_video_thumb/2129998790891356160/img/-w1fk6Jc-OGM7uNg.jpg" width="260" alt="3D 铸造奥斯卡小金人，对比 Gemini"></a><br>
-<b><a href="https://x.com/athensxbt/status/2130000113757995421">3D 铸造奥斯卡小金人，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比</sub><br>
-<sub><i>“Opus 5.6 cast a golden oscar in 3D. Gemini 4 Neon made a f*cking gold bowling pin”</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 527 播放 · 8 赞 · 12 月 7 日</sub><br>
-<sub><a href="https://x.com/athensxbt/status/2130000113757995421">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129998790891356160/vid/avc1/1080x1350/gduYgCyqjU1I2wpa.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/NoirConseil/status/2129378638110101571"><img src="https://pbs.twimg.com/amplify_video_thumb/2129378553112240128/img/rmDLVUWVQrQpv63v.jpg" width="260" alt="代码圣诞树与彩灯，对比 Gemini"></a><br>
-<b><a href="https://x.com/NoirConseil/status/2129378638110101571">代码圣诞树与彩灯，对比 Gemini</a></b><br>
-<sub>⚖️ 同题对比 · 🧩 纯代码 · JavaScript</sub><br>
-<sub><i>“opus 5.6 was 30% cheaper than gemini on the same task. and it still built the better tree”</i></sub><br>
-<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 496 播放 · 8 赞 · 12 月 6 日</sub><br>
-<sub><a href="https://x.com/NoirConseil/status/2129378638110101571">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129378553112240128/vid/avc1/1080x1080/R8UR2MC5YVr0YTMw.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-126856.md"><img src="../assets/covers/n1njacodex-126856.webp" width="400" alt="5.5 对比 5.6：日落沙漠加油站"></a><br>
+<b><a href="../works/n1njacodex-126856.md">5.5 对比 5.6：日落沙漠加油站</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 59.7万 · ♥ 3,324</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/marcthecreatorr-175477.md"><img src="../assets/covers/marcthecreatorr-175477.webp" width="400" alt="5.6对比5.5：书房里的SVG狐狸"></a><br>
+<b><a href="../works/marcthecreatorr-175477.md">5.6对比5.5：书房里的SVG狐狸</a></b><br>
+<sub>@⁠marcthecreatorr · ▶ 35.1万 · ♥ 1,727</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/semichenkko-994862.md"><img src="../assets/covers/semichenkko-994862.webp" width="400" alt="Opus对比Astra：黏土防毒面具"></a><br>
+<b><a href="../works/semichenkko-994862.md">Opus对比Astra：黏土防毒面具</a></b><br>
+<sub>@⁠semichenkko · ▶ 30.1万 · ♥ 1,203</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/haruk9an-035526.md"><img src="../assets/covers/haruk9an-035526.webp" width="400" alt="Fable对比Opus：沼泽气垫船"></a><br>
+<b><a href="../works/haruk9an-035526.md">Fable对比Opus：沼泽气垫船</a></b><br>
+<sub>@⁠Haruk9an · ▶ 638万 · ♥ 1,142</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-013898.md"><img src="../assets/covers/0xrhinox-013898.webp" width="400" alt="MiniMax对比Opus：胡桃夹子"></a><br>
+<b><a href="../works/0xrhinox-013898.md">MiniMax对比Opus：胡桃夹子</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 18.8万 · ♥ 1,024</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-713966.md"><img src="../assets/covers/n1njacodex-713966.webp" width="400" alt="Astra对比Opus：木雕玩具士兵"></a><br>
+<b><a href="../works/n1njacodex-713966.md">Astra对比Opus：木雕玩具士兵</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 52.7万 · ♥ 994</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0chob-712981.md"><img src="../assets/covers/0chob-712981.webp" width="400" alt="Astra对比Opus：雪夜红色超跑"></a><br>
+<b><a href="../works/0chob-712981.md">Astra对比Opus：雪夜红色超跑</a></b><br>
+<sub>@⁠0chob · ▶ 42万 · ♥ 970</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/hhajiminb-039480.md"><img src="../assets/covers/hhajiminb-039480.webp" width="400" alt="Opus对比Astra：熬制拐杖糖"></a><br>
+<b><a href="../works/hhajiminb-039480.md">Opus对比Astra：熬制拐杖糖</a></b><br>
+<sub>@⁠HHAJIMINB · ▶ 54万 · ♥ 952</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-817084.md"><img src="../assets/covers/pr0mptcat-817084.webp" width="400" alt="Opus对比Astra：暴雪压雪车"></a><br>
+<b><a href="../works/pr0mptcat-817084.md">Opus对比Astra：暴雪压雪车</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 7.8万 · ♥ 681</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-170740.md"><img src="../assets/covers/pr0mptcat-170740.webp" width="400" alt="5.6对比5.5：暴风海面直升机"></a><br>
+<b><a href="../works/pr0mptcat-170740.md">5.6对比5.5：暴风海面直升机</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 7.2万 · ♥ 647</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-552304.md"><img src="../assets/covers/0xrhinox-552304.webp" width="400" alt="MiniMax对比Opus：姜饼小人"></a><br>
+<b><a href="../works/0xrhinox-552304.md">MiniMax对比Opus：姜饼小人</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 16.4万 · ♥ 615</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/mylesbaim-583829.md"><img src="../assets/covers/mylesbaim-583829.webp" width="400" alt="Astra对比Opus：天气之子暴雨"></a><br>
+<b><a href="../works/mylesbaim-583829.md">Astra对比Opus：天气之子暴雨</a></b><br>
+<sub>@⁠mylesBaiM · ▶ 21.2万 · ♥ 586</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-795501.md"><img src="../assets/covers/pr0mptcat-795501.webp" width="400" alt="5.6对比5.5：夜间林道拉力赛车"></a><br>
+<b><a href="../works/pr0mptcat-795501.md">5.6对比5.5：夜间林道拉力赛车</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 12.9万 · ♥ 586</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-597154.md"><img src="../assets/covers/n1njacodex-597154.webp" width="400" alt="5.5对比5.6：晚霞下的风车农舍"></a><br>
+<b><a href="../works/n1njacodex-597154.md">5.5对比5.6：晚霞下的风车农舍</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 6.9万 · ♥ 530</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-519627.md"><img src="../assets/covers/pr0mptcat-519627.webp" width="400" alt="Astra对比Opus：峭壁间的快艇"></a><br>
+<b><a href="../works/pr0mptcat-519627.md">Astra对比Opus：峭壁间的快艇</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 7.1万 · ♥ 459</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/theaidesk-943911.md"><img src="../assets/covers/theaidesk-943911.webp" width="400" alt="5.5对比5.6：雾中崖顶城堡"></a><br>
+<b><a href="../works/theaidesk-943911.md">5.5对比5.6：雾中崖顶城堡</a></b><br>
+<sub>@⁠theaidesk_ · ▶ 3.2万 · ♥ 405</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-615488.md"><img src="../assets/covers/n1njacodex-615488.webp" width="400" alt="5.5对比5.6：喀斯特海湾红帆船"></a><br>
+<b><a href="../works/n1njacodex-615488.md">5.5对比5.6：喀斯特海湾红帆船</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2.5万 · ♥ 390</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jamesmalsawm-986927.md"><img src="../assets/covers/jamesmalsawm-986927.webp" width="400" alt="Opus对比Neon：雪山灯笼小镇"></a><br>
+<b><a href="../works/jamesmalsawm-986927.md">Opus对比Neon：雪山灯笼小镇</a></b><br>
+<sub>@⁠JamesMalsawm · ▶ 5.4万 · ♥ 362</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-123361.md"><img src="../assets/covers/pr0mptcat-123361.webp" width="400" alt="5.6对比5.5：黄昏跑道上的客机"></a><br>
+<b><a href="../works/pr0mptcat-123361.md">5.6对比5.5：黄昏跑道上的客机</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 3.7万 · ♥ 360</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-625478.md"><img src="../assets/covers/0xrhinox-625478.webp" width="400" alt="MiniMax对比Opus：圣诞老人"></a><br>
+<b><a href="../works/0xrhinox-625478.md">MiniMax对比Opus：圣诞老人</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 23.4万 · ♥ 331</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0chob-307994.md"><img src="../assets/covers/0chob-307994.webp" width="400" alt="Astra对比Opus：搭建巨石阵"></a><br>
+<b><a href="../works/0chob-307994.md">Astra对比Opus：搭建巨石阵</a></b><br>
+<sub>@⁠0chob · ▶ 10万 · ♥ 325</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/semichenkko-402821.md"><img src="../assets/covers/semichenkko-402821.webp" width="400" alt="Opus对比Astra：橙色宇航员"></a><br>
+<b><a href="../works/semichenkko-402821.md">Opus对比Astra：橙色宇航员</a></b><br>
+<sub>@⁠semichenkko · ▶ 12.3万 · ♥ 318</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-539387.md"><img src="../assets/covers/pr0mptcat-539387.webp" width="400" alt="Astra对比Opus：秋叶林道拉力"></a><br>
+<b><a href="../works/pr0mptcat-539387.md">Astra对比Opus：秋叶林道拉力</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 5.1万 · ♥ 316</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-917927.md"><img src="../assets/covers/pr0mptcat-917927.webp" width="400" alt="Astra对比Opus：雨夜街头超跑"></a><br>
+<b><a href="../works/pr0mptcat-917927.md">Astra对比Opus：雨夜街头超跑</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 6.2万 · ♥ 311</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-598954.md"><img src="../assets/covers/n1njacodex-598954.webp" width="400" alt="Opus对比Astra：墨镜机长手办"></a><br>
+<b><a href="../works/n1njacodex-598954.md">Opus对比Astra：墨镜机长手办</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 13万 · ♥ 307</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-358853.md"><img src="../assets/covers/andreysuperior-358853.webp" width="400" alt="Astra对比Opus：海崖直升机"></a><br>
+<b><a href="../works/andreysuperior-358853.md">Astra对比Opus：海崖直升机</a></b><br>
+<sub>@⁠andreysuperior · ▶ 6.2万 · ♥ 298</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-810285.md"><img src="../assets/covers/0xorionvega-810285.webp" width="400" alt="Neon对比Opus：瘟疫医生面具"></a><br>
+<b><a href="../works/0xorionvega-810285.md">Neon对比Opus：瘟疫医生面具</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 4.6万 · ♥ 298</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-026855.md"><img src="../assets/covers/vib3coded-026855.webp" width="400" alt="5.6对比5.5：雾林豹2A7坦克"></a><br>
+<b><a href="../works/vib3coded-026855.md">5.6对比5.5：雾林豹2A7坦克</a></b><br>
+<sub>@⁠vib3coded · ▶ 2.3万 · ♥ 274</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-150815.md"><img src="../assets/covers/n1njacodex-150815.webp" width="400" alt="Opus对比Astra：羽冠青铜头盔"></a><br>
+<b><a href="../works/n1njacodex-150815.md">Opus对比Astra：羽冠青铜头盔</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 7.4万 · ♥ 266</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-133825.md"><img src="../assets/covers/pr0mptcat-133825.webp" width="400" alt="5.6对比5.5：雨夜公路扫雪车"></a><br>
+<b><a href="../works/pr0mptcat-133825.md">5.6对比5.5：雨夜公路扫雪车</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 6.3万 · ♥ 262</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/lucian-03-111807.md"><img src="../assets/covers/lucian-03-111807.webp" width="400" alt="5.6对比5.5：挖掘机模拟器"></a><br>
+<b><a href="../works/lucian-03-111807.md">5.6对比5.5：挖掘机模拟器</a></b><br>
+<sub>@⁠lucian__03 · ▶ 2.8万 · ♥ 240</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-723924.md"><img src="../assets/covers/0xrhinox-723924.webp" width="400" alt="Opus对比Neon：黄铜潜水头盔"></a><br>
+<b><a href="../works/0xrhinox-723924.md">Opus对比Neon：黄铜潜水头盔</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 4.8万 · ♥ 234</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-357265.md"><img src="../assets/covers/pr0mptcat-357265.webp" width="400" alt="Astra对比Opus：红岩峡谷溪流"></a><br>
+<b><a href="../works/pr0mptcat-357265.md">Astra对比Opus：红岩峡谷溪流</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 3.4万 · ♥ 215</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/omedvibecodes-615753.md"><img src="../assets/covers/omedvibecodes-615753.webp" width="400" alt="5.5对比5.6：红岩沙漠神庙要塞"></a><br>
+<b><a href="../works/omedvibecodes-615753.md">5.5对比5.6：红岩沙漠神庙要塞</a></b><br>
+<sub>@⁠OmedVibeCodes · ▶ 2万 · ♥ 215</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/maxq5xs-780481.md"><img src="../assets/covers/maxq5xs-780481.webp" width="400" alt="Opus对比Astra：羊角冰霜之剑"></a><br>
+<b><a href="../works/maxq5xs-780481.md">Opus对比Astra：羊角冰霜之剑</a></b><br>
+<sub>@⁠Maxq5xs · ▶ 5.4万 · ♥ 210</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-113269.md"><img src="../assets/covers/0xrhinox-113269.webp" width="400" alt="Opus对比Neon：图坦卡蒙面具"></a><br>
+<b><a href="../works/0xrhinox-113269.md">Opus对比Neon：图坦卡蒙面具</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 8.5万 · ♥ 201</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/rezait00-442564.md"><img src="../assets/covers/rezait00-442564.webp" width="400" alt="5.6对比5.5：纯代码汽车大灯"></a><br>
+<b><a href="../works/rezait00-442564.md">5.6对比5.5：纯代码汽车大灯</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 1.6万 · ♥ 186</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-252689.md"><img src="../assets/covers/vib3coded-252689.webp" width="400" alt="5.6对比5.5：沙丘上的艾布拉姆斯"></a><br>
+<b><a href="../works/vib3coded-252689.md">5.6对比5.5：沙丘上的艾布拉姆斯</a></b><br>
+<sub>@⁠vib3coded · ▶ 1.3万 · ♥ 179</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-200938.md"><img src="../assets/covers/pr0mptcat-200938.webp" width="400" alt="5.6对比5.5：林火围湖航拍"></a><br>
+<b><a href="../works/pr0mptcat-200938.md">5.6对比5.5：林火围湖航拍</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 3万 · ♥ 175</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-515107.md"><img src="../assets/covers/n1njacodex-515107.webp" width="400" alt="Astra对比Opus：冰雕圣诞树"></a><br>
+<b><a href="../works/n1njacodex-515107.md">Astra对比Opus：冰雕圣诞树</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2.7万 · ♥ 175</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-784392.md"><img src="../assets/covers/n1njacodex-784392.webp" width="400" alt="Opus对比Astra：乐高飞行员"></a><br>
+<b><a href="../works/n1njacodex-784392.md">Opus对比Astra：乐高飞行员</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2.5万 · ♥ 167</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/devdivygoyal-140538.md"><img src="../assets/covers/devdivygoyal-140538.webp" width="400" alt="Astra对比Opus：落日直升机"></a><br>
+<b><a href="../works/devdivygoyal-140538.md">Astra对比Opus：落日直升机</a></b><br>
+<sub>@⁠devdivygoyal · ▶ 3.8万 · ♥ 164</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-770468.md"><img src="../assets/covers/vib3coded-770468.webp" width="400" alt="Astra对比Opus：地球轨道飞船"></a><br>
+<b><a href="../works/vib3coded-770468.md">Astra对比Opus：地球轨道飞船</a></b><br>
+<sub>@⁠vib3coded · ▶ 2.2万 · ♥ 163</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/zuvexxx-211575.md"><img src="../assets/covers/zuvexxx-211575.webp" width="400" alt="Opus对比Astra：水晶刺猬战士"></a><br>
+<b><a href="../works/zuvexxx-211575.md">Opus对比Astra：水晶刺猬战士</a></b><br>
+<sub>@⁠zuvexxx · ▶ 3万 · ♥ 162</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-452812.md"><img src="../assets/covers/pr0mptcat-452812.webp" width="400" alt="Opus对比双模型：起火钻井平台"></a><br>
+<b><a href="../works/pr0mptcat-452812.md">Opus对比双模型：起火钻井平台</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 2.6万 · ♥ 161</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/spac89-644288.md"><img src="../assets/covers/spac89-644288.webp" width="400" alt="5.6对比5.5：珠光螺纹曲面雕塑"></a><br>
+<b><a href="../works/spac89-644288.md">5.6对比5.5：珠光螺纹曲面雕塑</a></b><br>
+<sub>@⁠SPAC89 · ▶ 1.6万 · ♥ 158</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-942455.md"><img src="../assets/covers/n1njacodex-942455.webp" width="400" alt="三方对比：黄衣防化潜水员"></a><br>
+<b><a href="../works/n1njacodex-942455.md">三方对比：黄衣防化潜水员</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1.6万 · ♥ 158</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-643591.md"><img src="../assets/covers/pr0mptcat-643591.webp" width="400" alt="5.6对比5.5：坠向海面的陨石"></a><br>
+<b><a href="../works/pr0mptcat-643591.md">5.6对比5.5：坠向海面的陨石</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 2.1万 · ♥ 155</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-051540.md"><img src="../assets/covers/0xorionvega-051540.webp" width="400" alt="MiniMax对比Opus：挥刀武士"></a><br>
+<b><a href="../works/0xorionvega-051540.md">MiniMax对比Opus：挥刀武士</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 2.5万 · ♥ 154</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-468486.md"><img src="../assets/covers/noclipepe-468486.webp" width="400" alt="四模型对比：照片拼乐高R2-D2"></a><br>
+<b><a href="../works/noclipepe-468486.md">四模型对比：照片拼乐高R2-D2</a></b><br>
+<sub>@⁠noclipepe · ▶ 2.1万 · ♥ 153</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/rezait00-359527.md"><img src="../assets/covers/rezait00-359527.webp" width="400" alt="5.6对比5.5：漂浮岛上的东京"></a><br>
+<b><a href="../works/rezait00-359527.md">5.6对比5.5：漂浮岛上的东京</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 2.1万 · ♥ 148</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-405136.md"><img src="../assets/covers/pr0mptcat-405136.webp" width="400" alt="Astra对比Opus：山路超跑夜驰"></a><br>
+<b><a href="../works/pr0mptcat-405136.md">Astra对比Opus：山路超跑夜驰</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 5.5万 · ♥ 145</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-771349.md"><img src="../assets/covers/noclipepe-771349.webp" width="400" alt="5.6对比5.5：红热铁球烫西瓜"></a><br>
+<b><a href="../works/noclipepe-771349.md">5.6对比5.5：红热铁球烫西瓜</a></b><br>
+<sub>@⁠noclipepe · ▶ 6万 · ♥ 140</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-147502.md"><img src="../assets/covers/shmopixbzn-147502.webp" width="400" alt="Astra对比Opus：哥特诅咒之剑"></a><br>
+<b><a href="../works/shmopixbzn-147502.md">Astra对比Opus：哥特诅咒之剑</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 1.3万 · ♥ 140</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-097917.md"><img src="../assets/covers/n1njacodex-097917.webp" width="400" alt="Astra对比Opus：冰雕猫头鹰"></a><br>
+<b><a href="../works/n1njacodex-097917.md">Astra对比Opus：冰雕猫头鹰</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 5.1万 · ♥ 136</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-964866.md"><img src="../assets/covers/aimind-ai-964866.webp" width="400" alt="5.5对比5.6：3美元搭埃菲尔铁塔"></a><br>
+<b><a href="../works/aimind-ai-964866.md">5.5对比5.6：3美元搭埃菲尔铁塔</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 2.1万 · ♥ 135</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-900387.md"><img src="../assets/covers/pr0mptcat-900387.webp" width="400" alt="5.6对比5.5：雪地公路上的直升机"></a><br>
+<b><a href="../works/pr0mptcat-900387.md">5.6对比5.5：雪地公路上的直升机</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 1.6万 · ♥ 134</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-821712.md"><img src="../assets/covers/pr0mptcat-821712.webp" width="400" alt="Opus对比Astra：碧海摩托艇"></a><br>
+<b><a href="../works/pr0mptcat-821712.md">Opus对比Astra：碧海摩托艇</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 2.1万 · ♥ 132</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-668129.md"><img src="../assets/covers/n1njacodex-668129.webp" width="400" alt="Opus对比Astra：尖刺骑士头盔"></a><br>
+<b><a href="../works/n1njacodex-668129.md">Opus对比Astra：尖刺骑士头盔</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 3.1万 · ♥ 126</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/athensxbt-577138.md"><img src="../assets/covers/athensxbt-577138.webp" width="400" alt="Astra对比Opus：雪夜圣诞列车"></a><br>
+<b><a href="../works/athensxbt-577138.md">Astra对比Opus：雪夜圣诞列车</a></b><br>
+<sub>@⁠athensxbt · ▶ 6.1万 · ♥ 125</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-288440.md"><img src="../assets/covers/pr0mptcat-288440.webp" width="400" alt="Opus对比Astra：联合收割机"></a><br>
+<b><a href="../works/pr0mptcat-288440.md">Opus对比Astra：联合收割机</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 2.2万 · ♥ 124</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xcodder-042791.md"><img src="../assets/covers/0xcodder-042791.webp" width="400" alt="Opus对比Astra：锈迹瓦力"></a><br>
+<b><a href="../works/0xcodder-042791.md">Opus对比Astra：锈迹瓦力</a></b><br>
+<sub>@⁠0xCodder · ▶ 2.2万 · ♥ 124</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-145939.md"><img src="../assets/covers/0xorionvega-145939.webp" width="400" alt="Opus对比MiniMax：初音未来"></a><br>
+<b><a href="../works/0xorionvega-145939.md">Opus对比MiniMax：初音未来</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 2万 · ♥ 119</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-681345.md"><img src="../assets/covers/n1njacodex-681345.webp" width="400" alt="Astra对比Opus：亮灯姜饼屋"></a><br>
+<b><a href="../works/n1njacodex-681345.md">Astra对比Opus：亮灯姜饼屋</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1.7万 · ♥ 119</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-543761.md"><img src="../assets/covers/aimind-ai-543761.webp" width="400" alt="三模型对比：黄铜螺旋桨飞机"></a><br>
+<b><a href="../works/aimind-ai-543761.md">三模型对比：黄铜螺旋桨飞机</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 1.5万 · ♥ 114</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-637604.md"><img src="../assets/covers/noclipepe-637604.webp" width="400" alt="三模型对比：给自家猫建模"></a><br>
+<b><a href="../works/noclipepe-637604.md">三模型对比：给自家猫建模</a></b><br>
+<sub>@⁠noclipepe · ▶ 2.4万 · ♥ 113</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/hnyonh-114708.md"><img src="../assets/covers/hnyonh-114708.webp" width="400" alt="Astra对比Opus：水獭咖啡馆"></a><br>
+<b><a href="../works/hnyonh-114708.md">Astra对比Opus：水獭咖啡馆</a></b><br>
+<sub>@⁠hnyonh · ▶ 6,033 · ♥ 113</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-769523.md"><img src="../assets/covers/vib3coded-769523.webp" width="400" alt="MiniMax对比Opus：果冻峡湾"></a><br>
+<b><a href="../works/vib3coded-769523.md">MiniMax对比Opus：果冻峡湾</a></b><br>
+<sub>@⁠vib3coded · ▶ 6,001 · ♥ 113</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xcodder-391777.md"><img src="../assets/covers/0xcodder-391777.webp" width="400" alt="Opus对比Astra：条纹霸王龙"></a><br>
+<b><a href="../works/0xcodder-391777.md">Opus对比Astra：条纹霸王龙</a></b><br>
+<sub>@⁠0xCodder · ▶ 1.9万 · ♥ 107</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-638881.md"><img src="../assets/covers/noclipepe-638881.webp" width="400" alt="5.6对比5.5：12段连锁反应"></a><br>
+<b><a href="../works/noclipepe-638881.md">5.6对比5.5：12段连锁反应</a></b><br>
+<sub>@⁠noclipepe · ▶ 1.6万 · ♥ 107</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-292123.md"><img src="../assets/covers/noclipepe-292123.webp" width="400" alt="Opus对比Astra：德罗宁跑车"></a><br>
+<b><a href="../works/noclipepe-292123.md">Opus对比Astra：德罗宁跑车</a></b><br>
+<sub>@⁠noclipepe · ▶ 1.6万 · ♥ 105</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/theaidesk-426274.md"><img src="../assets/covers/theaidesk-426274.webp" width="400" alt="5.5对比5.6：夕阳下的自由女神"></a><br>
+<b><a href="../works/theaidesk-426274.md">5.5对比5.6：夕阳下的自由女神</a></b><br>
+<sub>@⁠theaidesk_ · ▶ 9,804 · ♥ 104</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/rezait00-369324.md"><img src="../assets/covers/rezait00-369324.webp" width="400" alt="三模型对比：浮空岛上的中国"></a><br>
+<b><a href="../works/rezait00-369324.md">三模型对比：浮空岛上的中国</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 1.2万 · ♥ 97</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-572431.md"><img src="../assets/covers/pr0mptcat-572431.webp" width="400" alt="5.6对比5.5：雪地摩托车队"></a><br>
+<b><a href="../works/pr0mptcat-572431.md">5.6对比5.5：雪地摩托车队</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 1.1万 · ♥ 96</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-204886.md"><img src="../assets/covers/noclipepe-204886.webp" width="400" alt="Astra对比Opus：柠檬水上乐园"></a><br>
+<b><a href="../works/noclipepe-204886.md">Astra对比Opus：柠檬水上乐园</a></b><br>
+<sub>@⁠noclipepe · ▶ 1.4万 · ♥ 94</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-445753.md"><img src="../assets/covers/andreysuperior-445753.webp" width="400" alt="Opus对比Fable：云上货运巨机"></a><br>
+<b><a href="../works/andreysuperior-445753.md">Opus对比Fable：云上货运巨机</a></b><br>
+<sub>@⁠andreysuperior · ▶ 5,770 · ♥ 93</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/karanc-12-228916.md"><img src="../assets/covers/karanc-12-228916.webp" width="400" alt="Opus对比Neon：冬日雪山村落"></a><br>
+<b><a href="../works/karanc-12-228916.md">Opus对比Neon：冬日雪山村落</a></b><br>
+<sub>@⁠karanC_12 · ▶ 7,648 · ♥ 91</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-539864.md"><img src="../assets/covers/n1njacodex-539864.webp" width="400" alt="Astra对比Opus：海上发光巨蛋"></a><br>
+<b><a href="../works/n1njacodex-539864.md">Astra对比Opus：海上发光巨蛋</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 7,010 · ♥ 91</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/zuvexxx-876007.md"><img src="../assets/covers/zuvexxx-876007.webp" width="400" alt="Astra对比Opus：蓝色R34"></a><br>
+<b><a href="../works/zuvexxx-876007.md">Astra对比Opus：蓝色R34</a></b><br>
+<sub>@⁠zuvexxx · ▶ 6,391 · ♥ 91</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-632815.md"><img src="../assets/covers/vib3coded-632815.webp" width="400" alt="Astra对比Opus：发光太空站"></a><br>
+<b><a href="../works/vib3coded-632815.md">Astra对比Opus：发光太空站</a></b><br>
+<sub>@⁠vib3coded · ▶ 5,967 · ♥ 90</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xdeliriumm-851440.md"><img src="../assets/covers/0xdeliriumm-851440.webp" width="400" alt="Opus对比Astra：霓虹保时捷"></a><br>
+<b><a href="../works/0xdeliriumm-851440.md">Opus对比Astra：霓虹保时捷</a></b><br>
+<sub>@⁠0xDeliriumm · ▶ 9.5万 · ♥ 86</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-045563.md"><img src="../assets/covers/n1njacodex-045563.webp" width="400" alt="Opus对比Astra：角斗士头盔"></a><br>
+<b><a href="../works/n1njacodex-045563.md">Opus对比Astra：角斗士头盔</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 7,236 · ♥ 85</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-351882.md"><img src="../assets/covers/andreysuperior-351882.webp" width="400" alt="Opus对比Gemini：红袍骑士"></a><br>
+<b><a href="../works/andreysuperior-351882.md">Opus对比Gemini：红袍骑士</a></b><br>
+<sub>@⁠andreysuperior · ▶ 6,095 · ♥ 83</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-806111.md"><img src="../assets/covers/pr0mptcat-806111.webp" width="400" alt="Opus对比Astra：迷彩涂装赛车"></a><br>
+<b><a href="../works/pr0mptcat-806111.md">Opus对比Astra：迷彩涂装赛车</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 9,051 · ♥ 82</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/notjazii-602976.md"><img src="../assets/covers/notjazii-602976.webp" width="400" alt="5.5对比5.6：前端开发者作品集"></a><br>
+<b><a href="../works/notjazii-602976.md">5.5对比5.6：前端开发者作品集</a></b><br>
+<sub>@⁠notjazii · ▶ 4,868 · ♥ 81</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-897105.md"><img src="../assets/covers/pr0mptcat-897105.webp" width="400" alt="MiniMax对比Opus：除雪车"></a><br>
+<b><a href="../works/pr0mptcat-897105.md">MiniMax对比Opus：除雪车</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 6,463 · ♥ 80</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-765736.md"><img src="../assets/covers/andreysuperior-765736.webp" width="400" alt="Opus对比Fable：铠甲武士"></a><br>
+<b><a href="../works/andreysuperior-765736.md">Opus对比Fable：铠甲武士</a></b><br>
+<sub>@⁠andreysuperior · ▶ 6,210 · ♥ 80</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/dav338876-427413.md"><img src="../assets/covers/dav338876-427413.webp" width="400" alt="5.5对比5.6：环形空间站战机"></a><br>
+<b><a href="../works/dav338876-427413.md">5.5对比5.6：环形空间站战机</a></b><br>
+<sub>@⁠Dav338876 · ▶ 1.5万 · ♥ 79</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-053093.md"><img src="../assets/covers/pr0mptcat-053093.webp" width="400" alt="Opus对比Grok：夜色摩天轮"></a><br>
+<b><a href="../works/pr0mptcat-053093.md">Opus对比Grok：夜色摩天轮</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 1.4万 · ♥ 77</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-051449.md"><img src="../assets/covers/n1njacodex-051449.webp" width="400" alt="Opus对比Astra：工地工人手办"></a><br>
+<b><a href="../works/n1njacodex-051449.md">Opus对比Astra：工地工人手办</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1.6万 · ♥ 76</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/iryhacodex-207497.md"><img src="../assets/covers/iryhacodex-207497.webp" width="400" alt="MiniMax对比Opus：碗中庭园"></a><br>
+<b><a href="../works/iryhacodex-207497.md">MiniMax对比Opus：碗中庭园</a></b><br>
+<sub>@⁠IryhaCodex · ▶ 5,205 · ♥ 76</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-087280.md"><img src="../assets/covers/0xrhinox-087280.webp" width="400" alt="Opus对比Neon：大卫雕像"></a><br>
+<b><a href="../works/0xrhinox-087280.md">Opus对比Neon：大卫雕像</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 1.6万 · ♥ 75</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-938808.md"><img src="../assets/covers/pr0mptcat-938808.webp" width="400" alt="Opus对比Astra：沙漠越野车"></a><br>
+<b><a href="../works/pr0mptcat-938808.md">Opus对比Astra：沙漠越野车</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 1.6万 · ♥ 75</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/zuvexxx-886656.md"><img src="../assets/covers/zuvexxx-886656.webp" width="400" alt="Opus对比Astra：王者之剑"></a><br>
+<b><a href="../works/zuvexxx-886656.md">Opus对比Astra：王者之剑</a></b><br>
+<sub>@⁠zuvexxx · ▶ 1.2万 · ♥ 75</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-862585.md"><img src="../assets/covers/pr0mptcat-862585.webp" width="400" alt="Opus对比MiniMax：樱花拉力"></a><br>
+<b><a href="../works/pr0mptcat-862585.md">Opus对比MiniMax：樱花拉力</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 4,867 · ♥ 74</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/kinderlayer-632959.md"><img src="../assets/covers/kinderlayer-632959.webp" width="400" alt="Opus对比Fable：国际象棋对弈"></a><br>
+<b><a href="../works/kinderlayer-632959.md">Opus对比Fable：国际象棋对弈</a></b><br>
+<sub>@⁠kinderlayer · ▶ 3,782 · ♥ 72</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/leviwoyun-890331.md"><img src="../assets/covers/leviwoyun-890331.webp" width="400" alt="三模型对比：《盗梦空间》陀螺"></a><br>
+<b><a href="../works/leviwoyun-890331.md">三模型对比：《盗梦空间》陀螺</a></b><br>
+<sub>@⁠Leviwoyun · ▶ 1.8万 · ♥ 70</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/iryhacodex-184906.md"><img src="../assets/covers/iryhacodex-184906.webp" width="400" alt="MiniMax对比Opus：海上帆船"></a><br>
+<b><a href="../works/iryhacodex-184906.md">MiniMax对比Opus：海上帆船</a></b><br>
+<sub>@⁠IryhaCodex · ▶ 5,484 · ♥ 68</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-941645.md"><img src="../assets/covers/vib3coded-941645.webp" width="400" alt="Opus对比Astra：自行榴弹炮"></a><br>
+<b><a href="../works/vib3coded-941645.md">Opus对比Astra：自行榴弹炮</a></b><br>
+<sub>@⁠vib3coded · ▶ 3,577 · ♥ 68</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-922309.md"><img src="../assets/covers/pr0mptcat-922309.webp" width="400" alt="5.6对比5.5：低档位黄色漂移车"></a><br>
+<b><a href="../works/pr0mptcat-922309.md">5.6对比5.5：低档位黄色漂移车</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 4,204 · ♥ 65</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-277458.md"><img src="../assets/covers/0xorionvega-277458.webp" width="400" alt="Neon对比Opus：科林斯头盔"></a><br>
+<b><a href="../works/0xorionvega-277458.md">Neon对比Opus：科林斯头盔</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 2万 · ♥ 64</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-984621.md"><img src="../assets/covers/n1njacodex-984621.webp" width="400" alt="Astra对比Opus：多层圣诞蛋糕"></a><br>
+<b><a href="../works/n1njacodex-984621.md">Astra对比Opus：多层圣诞蛋糕</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1.8万 · ♥ 64</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-611505.md"><img src="../assets/covers/shmopixbzn-611505.webp" width="400" alt="Astra对比Opus：橙色兰博基尼"></a><br>
+<b><a href="../works/shmopixbzn-611505.md">Astra对比Opus：橙色兰博基尼</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 6,458 · ♥ 64</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-114372.md"><img src="../assets/covers/n1njacodex-114372.webp" width="400" alt="Astra对比Opus：铸青铜骑士"></a><br>
+<b><a href="../works/n1njacodex-114372.md">Astra对比Opus：铸青铜骑士</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 5,590 · ♥ 64</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/zuvexxx-938087.md"><img src="../assets/covers/zuvexxx-938087.webp" width="400" alt="MiniMax对比Opus：圣诞袜"></a><br>
+<b><a href="../works/zuvexxx-938087.md">MiniMax对比Opus：圣诞袜</a></b><br>
+<sub>@⁠zuvexxx · ▶ 1,990 · ♥ 63</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-727913.md"><img src="../assets/covers/n1njacodex-727913.webp" width="400" alt="三方对比：橙色防化服"></a><br>
+<b><a href="../works/n1njacodex-727913.md">三方对比：橙色防化服</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1万 · ♥ 62</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/super-nius-515814.md"><img src="../assets/covers/super-nius-515814.webp" width="400" alt="Opus对比Fable：海边骑车鹈鹕"></a><br>
+<b><a href="../works/super-nius-515814.md">Opus对比Fable：海边骑车鹈鹕</a></b><br>
+<sub>@⁠Super_Nius · ▶ 2.6万 · ♥ 61</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-873570.md"><img src="../assets/covers/vib3coded-873570.webp" width="400" alt="Opus对比Astra：复古潜水服"></a><br>
+<b><a href="../works/vib3coded-873570.md">Opus对比Astra：复古潜水服</a></b><br>
+<sub>@⁠vib3coded · ▶ 3,444 · ♥ 61</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/bobaaa-ai-776756.md"><img src="../assets/covers/bobaaa-ai-776756.webp" width="400" alt="Opus对比Astra：背包宇航员"></a><br>
+<b><a href="../works/bobaaa-ai-776756.md">Opus对比Astra：背包宇航员</a></b><br>
+<sub>@⁠bobaaa_ai · ▶ 1,908 · ♥ 61</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-769595.md"><img src="../assets/covers/0xorionvega-769595.webp" width="400" alt="Neon对比Opus：武士盔与面甲"></a><br>
+<b><a href="../works/0xorionvega-769595.md">Neon对比Opus：武士盔与面甲</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 1.5万 · ♥ 60</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-167092.md"><img src="../assets/covers/noclipepe-167092.webp" width="400" alt="Opus对比Astra：搅拌机打草莓"></a><br>
+<b><a href="../works/noclipepe-167092.md">Opus对比Astra：搅拌机打草莓</a></b><br>
+<sub>@⁠noclipepe · ▶ 7,050 · ♥ 60</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/marlenuii-113861.md"><img src="../assets/covers/marlenuii-113861.webp" width="400" alt="Astra对比Opus：环形飞船绕地"></a><br>
+<b><a href="../works/marlenuii-113861.md">Astra对比Opus：环形飞船绕地</a></b><br>
+<sub>@⁠Marlenuii · ▶ 2,455 · ♥ 60</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-793356.md"><img src="../assets/covers/0xrhinox-793356.webp" width="400" alt="Opus对比Neon：古董金怀表"></a><br>
+<b><a href="../works/0xrhinox-793356.md">Opus对比Neon：古董金怀表</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 1万 · ♥ 59</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-890827.md"><img src="../assets/covers/n1njacodex-890827.webp" width="400" alt="Astra对比Opus：冰雕天鹅之心"></a><br>
+<b><a href="../works/n1njacodex-890827.md">Astra对比Opus：冰雕天鹅之心</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 6,197 · ♥ 59</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-505163.md"><img src="../assets/covers/pr0mptcat-505163.webp" width="400" alt="Opus对比Astra：跑道直线加速"></a><br>
+<b><a href="../works/pr0mptcat-505163.md">Opus对比Astra：跑道直线加速</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 5,847 · ♥ 59</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-580065.md"><img src="../assets/covers/0xorionvega-580065.webp" width="400" alt="Opus对比Astra：雕塑喷涂手办"></a><br>
+<b><a href="../works/0xorionvega-580065.md">Opus对比Astra：雕塑喷涂手办</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 2.1万 · ♥ 58</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0chob-101932.md"><img src="../assets/covers/0chob-101932.webp" width="400" alt="Astra对比Opus：现炸甜甜圈"></a><br>
+<b><a href="../works/0chob-101932.md">Astra对比Opus：现炸甜甜圈</a></b><br>
+<sub>@⁠0chob · ▶ 8,923 · ♥ 58</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/dorianxxbt-230880.md"><img src="../assets/covers/dorianxxbt-230880.webp" width="400" alt="Opus对比Astra：暗影水晶角色"></a><br>
+<b><a href="../works/dorianxxbt-230880.md">Opus对比Astra：暗影水晶角色</a></b><br>
+<sub>@⁠Dorianxxbt · ▶ 6,788 · ♥ 58</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-344740.md"><img src="../assets/covers/pr0mptcat-344740.webp" width="400" alt="Astra对比Opus：沙尘中的坦克"></a><br>
+<b><a href="../works/pr0mptcat-344740.md">Astra对比Opus：沙尘中的坦克</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 3,582 · ♥ 58</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-310755.md"><img src="../assets/covers/0xrhinox-310755.webp" width="400" alt="Astra对比Opus：雪人水晶球"></a><br>
+<b><a href="../works/0xrhinox-310755.md">Astra对比Opus：雪人水晶球</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 9,084 · ♥ 57</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-300578.md"><img src="../assets/covers/0xrhinox-300578.webp" width="400" alt="Opus对比Astra：建造巴比伦"></a><br>
+<b><a href="../works/0xrhinox-300578.md">Opus对比Astra：建造巴比伦</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 4,851 · ♥ 57</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/iryhacodex-342138.md"><img src="../assets/covers/iryhacodex-342138.webp" width="400" alt="MiniMax对比Opus：桌上小屋"></a><br>
+<b><a href="../works/iryhacodex-342138.md">MiniMax对比Opus：桌上小屋</a></b><br>
+<sub>@⁠IryhaCodex · ▶ 3,060 · ♥ 57</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/ambassador-grim-275418.md"><img src="../assets/covers/ambassador-grim-275418.webp" width="400" alt="Opus对比双模型：雾夜钻井平台"></a><br>
+<b><a href="../works/ambassador-grim-275418.md">Opus对比双模型：雾夜钻井平台</a></b><br>
+<sub>@⁠ambassador_grim · ▶ 1,481 · ♥ 57</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-956676.md"><img src="../assets/covers/0xrhinox-956676.webp" width="400" alt="Astra对比Opus：姜饼屋工地"></a><br>
+<b><a href="../works/0xrhinox-956676.md">Astra对比Opus：姜饼屋工地</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 6,384 · ♥ 55</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-243541.md"><img src="../assets/covers/pr0mptcat-243541.webp" width="400" alt="Opus对比Astra：夜间铺路车队"></a><br>
+<b><a href="../works/pr0mptcat-243541.md">Opus对比Astra：夜间铺路车队</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 4,855 · ♥ 55</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-459270.md"><img src="../assets/covers/vib3coded-459270.webp" width="400" alt="Astra对比Opus：果冻岛别墅"></a><br>
+<b><a href="../works/vib3coded-459270.md">Astra对比Opus：果冻岛别墅</a></b><br>
+<sub>@⁠vib3coded · ▶ 1,898 · ♥ 55</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-165227.md"><img src="../assets/covers/0xorionvega-165227.webp" width="400" alt="Astra对比Opus：红发女英雄"></a><br>
+<b><a href="../works/0xorionvega-165227.md">Astra对比Opus：红发女英雄</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 1.2万 · ♥ 54</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-706296.md"><img src="../assets/covers/pr0mptcat-706296.webp" width="400" alt="Opus对比Astra：夜色麦田收割"></a><br>
+<b><a href="../works/pr0mptcat-706296.md">Opus对比Astra：夜色麦田收割</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 7,823 · ♥ 54</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-935395.md"><img src="../assets/covers/0xrhinox-935395.webp" width="400" alt="Opus对比Neon：复刻Win98"></a><br>
+<b><a href="../works/0xrhinox-935395.md">Opus对比Neon：复刻Win98</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 6,514 · ♥ 54</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-432578.md"><img src="../assets/covers/0xorionvega-432578.webp" width="400" alt="5.6对比5.5：夏日海边道口"></a><br>
+<b><a href="../works/0xorionvega-432578.md">5.6对比5.5：夏日海边道口</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 4,759 · ♥ 53</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/deepstarts-766919.md"><img src="../assets/covers/deepstarts-766919.webp" width="400" alt="Astra对比Opus：虎斑猫建模"></a><br>
+<b><a href="../works/deepstarts-766919.md">Astra对比Opus：虎斑猫建模</a></b><br>
+<sub>@⁠DeepStarts · ▶ 2,603 · ♥ 53</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-337961.md"><img src="../assets/covers/shmopixbzn-337961.webp" width="400" alt="Opus对比Astra：高斯泼溅雪屋"></a><br>
+<b><a href="../works/shmopixbzn-337961.md">Opus对比Astra：高斯泼溅雪屋</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 5,367 · ♥ 52</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-436380.md"><img src="../assets/covers/noclipepe-436380.webp" width="400" alt="四模型对比：红热铁球烫冰块"></a><br>
+<b><a href="../works/noclipepe-436380.md">四模型对比：红热铁球烫冰块</a></b><br>
+<sub>@⁠noclipepe · ▶ 4,885 · ♥ 52</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-030669.md"><img src="../assets/covers/0xrhinox-030669.webp" width="400" alt="Astra对比Opus：车床旋转木马"></a><br>
+<b><a href="../works/0xrhinox-030669.md">Astra对比Opus：车床旋转木马</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 8,110 · ♥ 51</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/lumesssss-084683.md"><img src="../assets/covers/lumesssss-084683.webp" width="400" alt="Opus对比Astra：云海雪峰"></a><br>
+<b><a href="../works/lumesssss-084683.md">Opus对比Astra：云海雪峰</a></b><br>
+<sub>@⁠Lumesssss · ▶ 7,949 · ♥ 50</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jamesmalsawm-175809.md"><img src="../assets/covers/jamesmalsawm-175809.webp" width="400" alt="Astra对比Opus：原木刻玩具兵"></a><br>
+<b><a href="../works/jamesmalsawm-175809.md">Astra对比Opus：原木刻玩具兵</a></b><br>
+<sub>@⁠JamesMalsawm · ▶ 7,157 · ♥ 50</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-758528.md"><img src="../assets/covers/noclipepe-758528.webp" width="400" alt="Astra对比Opus：熔化圣诞冰块"></a><br>
+<b><a href="../works/noclipepe-758528.md">Astra对比Opus：熔化圣诞冰块</a></b><br>
+<sub>@⁠noclipepe · ▶ 3,889 · ♥ 50</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xcodder-821340.md"><img src="../assets/covers/0xcodder-821340.webp" width="400" alt="Opus对比Astra：海绵宝宝"></a><br>
+<b><a href="../works/0xcodder-821340.md">Opus对比Astra：海绵宝宝</a></b><br>
+<sub>@⁠0xCodder · ▶ 1.9万 · ♥ 49</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-684670.md"><img src="../assets/covers/shmopixbzn-684670.webp" width="400" alt="Opus对比Astra：冰晶之刃"></a><br>
+<b><a href="../works/shmopixbzn-684670.md">Opus对比Astra：冰晶之刃</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 5,053 · ♥ 49</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/lingo24-752141.md"><img src="../assets/covers/lingo24-752141.webp" width="400" alt="Opus对比Astra：骑车的鳄鱼"></a><br>
+<b><a href="../works/lingo24-752141.md">Opus对比Astra：骑车的鳄鱼</a></b><br>
+<sub>@⁠lingo24 · ▶ 3.3万 · ♥ 48</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/xiaosangawa-142054.md"><img src="../assets/covers/xiaosangawa-142054.webp" width="400" alt="Opus对比Astra：糖浆浇拐杖糖"></a><br>
+<b><a href="../works/xiaosangawa-142054.md">Opus对比Astra：糖浆浇拐杖糖</a></b><br>
+<sub>@⁠xiaosangawa · ▶ 1.1万 · ♥ 48</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/notjazii-614109.md"><img src="../assets/covers/notjazii-614109.webp" width="400" alt="5.6对比5.5：暮色中扬帆的海盗船"></a><br>
+<b><a href="../works/notjazii-614109.md">5.6对比5.5：暮色中扬帆的海盗船</a></b><br>
+<sub>@⁠notjazii · ▶ 7,139 · ♥ 48</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/octoberry-824265.md"><img src="../assets/covers/octoberry-824265.webp" width="400" alt="5.6对比5.5：夕阳下的三桅帆船"></a><br>
+<b><a href="../works/octoberry-824265.md">5.6对比5.5：夕阳下的三桅帆船</a></b><br>
+<sub>@⁠Octoberry · ▶ 1,887 · ♥ 47</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-386259.md"><img src="../assets/covers/shmopixbzn-386259.webp" width="400" alt="Opus对比Astra：绿焰弯月刃"></a><br>
+<b><a href="../works/shmopixbzn-386259.md">Opus对比Astra：绿焰弯月刃</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 3,558 · ♥ 46</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-619715.md"><img src="../assets/covers/0xrhinox-619715.webp" width="400" alt="Astra对比Opus：糖霜姜饼屋"></a><br>
+<b><a href="../works/0xrhinox-619715.md">Astra对比Opus：糖霜姜饼屋</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 6,133 · ♥ 44</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-089094.md"><img src="../assets/covers/n1njacodex-089094.webp" width="400" alt="Opus对比Fable：百炮战列舰"></a><br>
+<b><a href="../works/n1njacodex-089094.md">Opus对比Fable：百炮战列舰</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 3,555 · ♥ 44</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/haruk9an-213144.md"><img src="../assets/covers/haruk9an-213144.webp" width="400" alt="Opus对比Fable：极光号飞空艇"></a><br>
+<b><a href="../works/haruk9an-213144.md">Opus对比Fable：极光号飞空艇</a></b><br>
+<sub>@⁠Haruk9an · ▶ 4,825 · ♥ 43</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-904460.md"><img src="../assets/covers/shmopixbzn-904460.webp" width="400" alt="MiniMax对比Opus：锈机器人"></a><br>
+<b><a href="../works/shmopixbzn-904460.md">MiniMax对比Opus：锈机器人</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 2,286 · ♥ 41</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/insomnia-vip-710534.md"><img src="../assets/covers/insomnia-vip-710534.webp" width="400" alt="Opus对比Astra：旋转宇航服"></a><br>
+<b><a href="../works/insomnia-vip-710534.md">Opus对比Astra：旋转宇航服</a></b><br>
+<sub>@⁠insomnia_vip · ▶ 1,526 · ♥ 41</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-485147.md"><img src="../assets/covers/noclipepe-485147.webp" width="400" alt="Opus对比Astra：翻页立体书"></a><br>
+<b><a href="../works/noclipepe-485147.md">Opus对比Astra：翻页立体书</a></b><br>
+<sub>@⁠noclipepe · ▶ 3,209 · ♥ 40</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-767883.md"><img src="../assets/covers/aimind-ai-767883.webp" width="400" alt="Opus对比Astra：圣诞玩具工厂"></a><br>
+<b><a href="../works/aimind-ai-767883.md">Opus对比Astra：圣诞玩具工厂</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 1.2万 · ♥ 39</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jamesmalsawm-377100.md"><img src="../assets/covers/jamesmalsawm-377100.webp" width="400" alt="Opus对比Neon：公元80年罗马"></a><br>
+<b><a href="../works/jamesmalsawm-377100.md">Opus对比Neon：公元80年罗马</a></b><br>
+<sub>@⁠JamesMalsawm · ▶ 3,094 · ♥ 39</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/semichenkko-783827.md"><img src="../assets/covers/semichenkko-783827.webp" width="400" alt="Opus对比Astra：粉帽猫娘"></a><br>
+<b><a href="../works/semichenkko-783827.md">Opus对比Astra：粉帽猫娘</a></b><br>
+<sub>@⁠semichenkko · ▶ 9,470 · ♥ 38</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/masamunecode-432752.md"><img src="../assets/covers/masamunecode-432752.webp" width="400" alt="Opus对比Neon：纳芙蒂蒂胸像"></a><br>
+<b><a href="../works/masamunecode-432752.md">Opus对比Neon：纳芙蒂蒂胸像</a></b><br>
+<sub>@⁠masamunecode · ▶ 6,693 · ♥ 38</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-548496.md"><img src="../assets/covers/n1njacodex-548496.webp" width="400" alt="Astra对比Opus：冰雕城堡"></a><br>
+<b><a href="../works/n1njacodex-548496.md">Astra对比Opus：冰雕城堡</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 3,936 · ♥ 38</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-621531.md"><img src="../assets/covers/aimind-ai-621531.webp" width="400" alt="Opus对比Fable：枝头变色龙"></a><br>
+<b><a href="../works/aimind-ai-621531.md">Opus对比Fable：枝头变色龙</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 3,486 · ♥ 38</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-658439.md"><img src="../assets/covers/n1njacodex-658439.webp" width="400" alt="Astra对比Opus：凿刻木雕人偶"></a><br>
+<b><a href="../works/n1njacodex-658439.md">Astra对比Opus：凿刻木雕人偶</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 4,433 · ♥ 37</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-173588.md"><img src="../assets/covers/n1njacodex-173588.webp" width="400" alt="Opus对比Astra：极地探险家"></a><br>
+<b><a href="../works/n1njacodex-173588.md">Opus对比Astra：极地探险家</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2,236 · ♥ 37</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-729268.md"><img src="../assets/covers/aimind-ai-729268.webp" width="400" alt="5.6对比5.5：玻璃罐里的四季"></a><br>
+<b><a href="../works/aimind-ai-729268.md">5.6对比5.5：玻璃罐里的四季</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 1,984 · ♥ 37</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-408827.md"><img src="../assets/covers/0xorionvega-408827.webp" width="400" alt="Astra对比Opus：建造比萨斜塔"></a><br>
+<b><a href="../works/0xorionvega-408827.md">Astra对比Opus：建造比萨斜塔</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 6,306 · ♥ 36</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-677384.md"><img src="../assets/covers/andreysuperior-677384.webp" width="400" alt="Opus对比Fable：大耳小怪物"></a><br>
+<b><a href="../works/andreysuperior-677384.md">Opus对比Fable：大耳小怪物</a></b><br>
+<sub>@⁠andreysuperior · ▶ 3,435 · ♥ 36</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xcodder-289914.md"><img src="../assets/covers/0xcodder-289914.webp" width="400" alt="Opus对比Astra：大白建模"></a><br>
+<b><a href="../works/0xcodder-289914.md">Opus对比Astra：大白建模</a></b><br>
+<sub>@⁠0xCodder · ▶ 5,726 · ♥ 35</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-662646.md"><img src="../assets/covers/aimind-ai-662646.webp" width="400" alt="Opus对比Astra：坎卜斯手办"></a><br>
+<b><a href="../works/aimind-ai-662646.md">Opus对比Astra：坎卜斯手办</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 6,153 · ♥ 34</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-705814.md"><img src="../assets/covers/noclipepe-705814.webp" width="400" alt="Opus对比Astra：防毒面具雕塑"></a><br>
+<b><a href="../works/noclipepe-705814.md">Opus对比Astra：防毒面具雕塑</a></b><br>
+<sub>@⁠noclipepe · ▶ 5,669 · ♥ 34</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-093877.md"><img src="../assets/covers/0xrhinox-093877.webp" width="400" alt="Astra对比Opus：石中剑"></a><br>
+<b><a href="../works/0xrhinox-093877.md">Astra对比Opus：石中剑</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 3,994 · ♥ 34</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/iryhacodex-416305.md"><img src="../assets/covers/iryhacodex-416305.webp" width="400" alt="Astra对比Opus：蹲坐的猴子"></a><br>
+<b><a href="../works/iryhacodex-416305.md">Astra对比Opus：蹲坐的猴子</a></b><br>
+<sub>@⁠IryhaCodex · ▶ 4,668 · ♥ 33</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/srikanthvaluri-763443.md"><img src="../assets/covers/srikanthvaluri-763443.webp" width="400" alt="5.6对比5.5：空客H160直升机"></a><br>
+<b><a href="../works/srikanthvaluri-763443.md">5.6对比5.5：空客H160直升机</a></b><br>
+<sub>@⁠srikanthvaluri · ▶ 3,271 · ♥ 33</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0chob-317255.md"><img src="../assets/covers/0chob-317255.webp" width="400" alt="Astra对比Opus：冰雕驯鹿"></a><br>
+<b><a href="../works/0chob-317255.md">Astra对比Opus：冰雕驯鹿</a></b><br>
+<sub>@⁠0chob · ▶ 6,497 · ♥ 32</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-150558.md"><img src="../assets/covers/shmopixbzn-150558.webp" width="400" alt="Astra对比Opus：羊角恶魔头盔"></a><br>
+<b><a href="../works/shmopixbzn-150558.md">Astra对比Opus：羊角恶魔头盔</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 1,695 · ♥ 32</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-664316.md"><img src="../assets/covers/aimind-ai-664316.webp" width="400" alt="Opus对比Fable：桦木雕驯鹿"></a><br>
+<b><a href="../works/aimind-ai-664316.md">Opus对比Fable：桦木雕驯鹿</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 3,020 · ♥ 31</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0chob-320481.md"><img src="../assets/covers/0chob-320481.webp" width="400" alt="Astra对比Opus：建造斗兽场"></a><br>
+<b><a href="../works/0chob-320481.md">Astra对比Opus：建造斗兽场</a></b><br>
+<sub>@⁠0chob · ▶ 2,743 · ♥ 29</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-947239.md"><img src="../assets/covers/shmopixbzn-947239.webp" width="400" alt="Astra对比Opus：雨中拉面小巷"></a><br>
+<b><a href="../works/shmopixbzn-947239.md">Astra对比Opus：雨中拉面小巷</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 2,590 · ♥ 29</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-809075.md"><img src="../assets/covers/noclipepe-809075.webp" width="400" alt="Sonnet对比Opus：珍珠贝壳"></a><br>
+<b><a href="../works/noclipepe-809075.md">Sonnet对比Opus：珍珠贝壳</a></b><br>
+<sub>@⁠noclipepe · ▶ 1,445 · ♥ 29</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/make-claude-448417.md"><img src="../assets/covers/make-claude-448417.webp" width="400" alt="5.6对比5.5：雨夜直升机快近3倍"></a><br>
+<b><a href="../works/make-claude-448417.md">5.6对比5.5：雨夜直升机快近3倍</a></b><br>
+<sub>@⁠make_claude · ▶ 6,263 · ♥ 28</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-869203.md"><img src="../assets/covers/0xorionvega-869203.webp" width="400" alt="Astra对比Opus：灯饰圣诞雪橇"></a><br>
+<b><a href="../works/0xorionvega-869203.md">Astra对比Opus：灯饰圣诞雪橇</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 3,866 · ♥ 28</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-066278.md"><img src="../assets/covers/0xrhinox-066278.webp" width="400" alt="5.5对比5.6：黄昏路边便利店"></a><br>
+<b><a href="../works/0xrhinox-066278.md">5.5对比5.6：黄昏路边便利店</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 2,550 · ♥ 28</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-981843.md"><img src="../assets/covers/n1njacodex-981843.webp" width="400" alt="Opus对比Astra：乐高焊工"></a><br>
+<b><a href="../works/n1njacodex-981843.md">Opus对比Astra：乐高焊工</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2,214 · ♥ 28</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-985820.md"><img src="../assets/covers/0xrhinox-985820.webp" width="400" alt="MiniMax对比Opus：糖果火车"></a><br>
+<b><a href="../works/0xrhinox-985820.md">MiniMax对比Opus：糖果火车</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 1,326 · ♥ 28</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/lateascent-357055.md"><img src="../assets/covers/lateascent-357055.webp" width="400" alt="三模型对比：乐高都城列车"></a><br>
+<b><a href="../works/lateascent-357055.md">三模型对比：乐高都城列车</a></b><br>
+<sub>@⁠lateascent · ▶ 489 · ♥ 28</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/haruk9an-649618.md"><img src="../assets/covers/haruk9an-649618.webp" width="400" alt="Fable对比Opus：雪夜木屋雪人"></a><br>
+<b><a href="../works/haruk9an-649618.md">Fable对比Opus：雪夜木屋雪人</a></b><br>
+<sub>@⁠Haruk9an · ▶ 3,362 · ♥ 27</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/everygen-713882.md"><img src="../assets/covers/everygen-713882.webp" width="400" alt="5.5对比5.6：雨夜餐厅与出租车"></a><br>
+<b><a href="../works/everygen-713882.md">5.5对比5.6：雨夜餐厅与出租车</a></b><br>
+<sub>@⁠everygen · ▶ 2,656 · ♥ 27</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-422880.md"><img src="../assets/covers/shmopixbzn-422880.webp" width="400" alt="Fable对比Opus：挑战者3坦克"></a><br>
+<b><a href="../works/shmopixbzn-422880.md">Fable对比Opus：挑战者3坦克</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 3,769 · ♥ 26</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-520669.md"><img src="../assets/covers/0xorionvega-520669.webp" width="400" alt="Astra对比Opus：帕特农神庙"></a><br>
+<b><a href="../works/0xorionvega-520669.md">Astra对比Opus：帕特农神庙</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 2,907 · ♥ 25</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/leo114119-317296.md"><img src="../assets/covers/leo114119-317296.webp" width="400" alt="Astra对比Opus：鹈鹕环岛骑行"></a><br>
+<b><a href="../works/leo114119-317296.md">Astra对比Opus：鹈鹕环岛骑行</a></b><br>
+<sub>@⁠leo114119 · ▶ 2,622 · ♥ 25</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-814564.md"><img src="../assets/covers/shmopixbzn-814564.webp" width="400" alt="Opus对比Astra：新月宝珠法杖"></a><br>
+<b><a href="../works/shmopixbzn-814564.md">Opus对比Astra：新月宝珠法杖</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 2,425 · ♥ 25</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-000955.md"><img src="../assets/covers/n1njacodex-000955.webp" width="400" alt="Astra对比Opus：椴木小人雕刻"></a><br>
+<b><a href="../works/n1njacodex-000955.md">Astra对比Opus：椴木小人雕刻</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2,149 · ♥ 25</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-309677.md"><img src="../assets/covers/shmopixbzn-309677.webp" width="400" alt="Fable对比Opus：龙镡武士刀"></a><br>
+<b><a href="../works/shmopixbzn-309677.md">Fable对比Opus：龙镡武士刀</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 1,700 · ♥ 25</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-471504.md"><img src="../assets/covers/shmopixbzn-471504.webp" width="400" alt="MiniMax对比Opus：火星花园"></a><br>
+<b><a href="../works/shmopixbzn-471504.md">MiniMax对比Opus：火星花园</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 3,176 · ♥ 24</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-716114.md"><img src="../assets/covers/shmopixbzn-716114.webp" width="400" alt="Opus对比Astra：粉彩月亮镰刀"></a><br>
+<b><a href="../works/shmopixbzn-716114.md">Opus对比Astra：粉彩月亮镰刀</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 2,185 · ♥ 24</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-636796.md"><img src="../assets/covers/aimind-ai-636796.webp" width="400" alt="三模型对比：羊毛织圣诞毛衣"></a><br>
+<b><a href="../works/aimind-ai-636796.md">三模型对比：羊毛织圣诞毛衣</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 1,782 · ♥ 24</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-518754.md"><img src="../assets/covers/aimind-ai-518754.webp" width="400" alt="Opus对比Astra：铜锅熬拐杖糖"></a><br>
+<b><a href="../works/aimind-ai-518754.md">Opus对比Astra：铜锅熬拐杖糖</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 1,673 · ♥ 24</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/semichenkko-579921.md"><img src="../assets/covers/semichenkko-579921.webp" width="400" alt="Opus对比Astra：尤达宝宝"></a><br>
+<b><a href="../works/semichenkko-579921.md">Opus对比Astra：尤达宝宝</a></b><br>
+<sub>@⁠semichenkko · ▶ 2,896 · ♥ 23</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/athensxbt-787857.md"><img src="../assets/covers/athensxbt-787857.webp" width="400" alt="Astra对比Opus：雪橇飞越城市"></a><br>
+<b><a href="../works/athensxbt-787857.md">Astra对比Opus：雪橇飞越城市</a></b><br>
+<sub>@⁠athensxbt · ▶ 2,735 · ♥ 23</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-417810.md"><img src="../assets/covers/0xrhinox-417810.webp" width="400" alt="MiniMax对比Opus：圣诞蛋糕"></a><br>
+<b><a href="../works/0xrhinox-417810.md">MiniMax对比Opus：圣诞蛋糕</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 1,709 · ♥ 23</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-445495.md"><img src="../assets/covers/aimind-ai-445495.webp" width="400" alt="Opus对比Neon：粉色毛绒怪兽"></a><br>
+<b><a href="../works/aimind-ai-445495.md">Opus对比Neon：粉色毛绒怪兽</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 1,085 · ♥ 23</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-614406.md"><img src="../assets/covers/shmopixbzn-614406.webp" width="400" alt="Astra对比Opus：极光冰雪城堡"></a><br>
+<b><a href="../works/shmopixbzn-614406.md">Astra对比Opus：极光冰雪城堡</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 1,075 · ♥ 23</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-840757.md"><img src="../assets/covers/0xorionvega-840757.webp" width="400" alt="Astra对比Opus：木马水晶球"></a><br>
+<b><a href="../works/0xorionvega-840757.md">Astra对比Opus：木马水晶球</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 3,983 · ♥ 22</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-459699.md"><img src="../assets/covers/noclipepe-459699.webp" width="400" alt="Opus对比Astra：自由女神变绿"></a><br>
+<b><a href="../works/noclipepe-459699.md">Opus对比Astra：自由女神变绿</a></b><br>
+<sub>@⁠noclipepe · ▶ 1,288 · ♥ 22</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/marlenuii-370744.md"><img src="../assets/covers/marlenuii-370744.webp" width="400" alt="Opus对比Astra：风化悬崖城堡"></a><br>
+<b><a href="../works/marlenuii-370744.md">Opus对比Astra：风化悬崖城堡</a></b><br>
+<sub>@⁠Marlenuii · ▶ 1,274 · ♥ 22</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/leo114119-165931.md"><img src="../assets/covers/leo114119-165931.webp" width="400" alt="MiniMax对比Opus：环形飞船"></a><br>
+<b><a href="../works/leo114119-165931.md">MiniMax对比Opus：环形飞船</a></b><br>
+<sub>@⁠leo114119 · ▶ 2,813 · ♥ 21</sub>
 </td>
 </tr>
 </table>

@@ -3,352 +3,271 @@
 
 [← All categories](../README.md#categories) · [简体中文](more.zh-CN.md)
 
-<sub>43 works · most liked first</sub>
+<sub>44 works · most liked first</sub>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Ainthropos/status/2127051476904063206"><img src="https://pbs.twimg.com/amplify_video_thumb/2127050998568849408/img/igCWjo85e89s8qNH.jpg" width="260" alt="A whole world built in code in two hours"></a><br>
-<b><a href="https://x.com/Ainthropos/status/2127051476904063206">A whole world built in code in two hours</a></b><br>
-<sub>🧩 Pure code</sub><br>
-<sub><i>“OPUS 5.6 BUILT THIS WHOLE WORLD IN 2 HOURS !!!!!!!!!!!”</i></sub><br>
-<sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · 176K views · 1.5K likes · Nov 29</sub><br>
-<sub><a href="https://x.com/Ainthropos/status/2127051476904063206">Post</a> · <a href="https://video.twimg.com/amplify_video/2127050998568849408/vid/avc1/2560x1072/Amo2KcgIH4IXpCHk.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/ainthropos-063206.md"><img src="../assets/covers/ainthropos-063206.webp" width="400" alt="Amber glass halls and catwalks, built in 2 hours"></a><br>
+<b><a href="../works/ainthropos-063206.md">Amber glass halls and catwalks, built in 2 hours</a></b><br>
+<sub>@⁠Ainthropos · ▶ 176K · ♥ 1.5K</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Octoberry/status/2130303642154549535"><img src="https://pbs.twimg.com/amplify_video_thumb/2130299822414385153/img/rZc5CERUaG2DBB1U.jpg" width="260" alt="The Portal, built entirely in code"></a><br>
-<b><a href="https://x.com/Octoberry/status/2130303642154549535">The Portal, built entirely in code</a></b><br>
-<sub>🧩 Pure code · ⚡ One prompt</sub><br>
-<sub><i>“Opus 5.6: THE PORTAL”</i></sub><br>
-<sub><a href="https://x.com/Octoberry">@Octoberry</a> · 71K views · 815 likes · Dec 8</sub><br>
-<sub><a href="https://x.com/Octoberry/status/2130303642154549535">Post</a> · <a href="https://video.twimg.com/amplify_video/2130299822414385153/vid/avc1/1920x1080/RMv1ayYmi_4qs2KY.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2125235869716287677"><img src="https://pbs.twimg.com/amplify_video_thumb/2125235207796391936/img/Zo5usF7ti_qp43G7.jpg" width="260" alt="Pelican riding a bike"></a><br>
-<b><a href="https://x.com/notjazii/status/2125235869716287677">Pelican riding a bike</a></b><br>
-<sub><i>“opus 5.6: pelican riding bike”</i></sub><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · 120K views · 711 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/notjazii/status/2125235869716287677">Post</a> · <a href="https://video.twimg.com/amplify_video/2125235207796391936/vid/avc1/3840x2160/0nnMs2DSLw1Lvl_W.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/octoberry-549535.md"><img src="../assets/covers/octoberry-549535.webp" width="400" alt="The Portal: a glowing eye in purple tendrils"></a><br>
+<b><a href="../works/octoberry-549535.md">The Portal: a glowing eye in purple tendrils</a></b><br>
+<sub>@⁠Octoberry · ▶ 71K · ♥ 815</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Pulkit_Kudiwal/status/2127290730796441686"><img src="https://pbs.twimg.com/amplify_video_thumb/2127032879431766017/img/X2B41NRk7MsU79-K.jpg" width="260" alt="A piece made from one prompt"></a><br>
-<b><a href="https://x.com/Pulkit_Kudiwal/status/2127290730796441686">A piece made from one prompt</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“Made this with one prompt on Claude Opus 5.6 btw:”</i></sub><br>
-<sub><a href="https://x.com/Pulkit_Kudiwal">@Pulkit_Kudiwal</a> · 16.1K views · 378 likes · Nov 30</sub><br>
-<sub><a href="https://x.com/Pulkit_Kudiwal/status/2127290730796441686">Post</a> · <a href="https://video.twimg.com/amplify_video/2127032879431766017/vid/avc1/1920x1080/BimTVq00-x16iaBU.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/notjazii-287677.md"><img src="../assets/covers/notjazii-287677.webp" width="400" alt="Pelican cycles home with breakfast by the sea"></a><br>
+<b><a href="../works/notjazii-287677.md">Pelican cycles home with breakfast by the sea</a></b><br>
+<sub>@⁠notjazii · ▶ 120K · ♥ 711</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="https://pbs.twimg.com/amplify_video_thumb/2125284651417645056/img/euIEhADK6eB7hk2z.jpg" width="260" alt="A world inside a watch"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2125285225769164985">A world inside a watch</a></b><br>
-<sub><i>“Opus 5.6 makes a world within a watch”</i></sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 26.8K views · 356 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/RezAIT00/status/2125285225769164985">Post</a> · <a href="https://video.twimg.com/amplify_video/2125284651417645056/vid/avc1/1920x1080/CptKCtvYwaCabajc.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/dummerspast39/status/2129319575279771999"><img src="https://pbs.twimg.com/amplify_video_thumb/2129314516265472000/img/kbeNWobxl-3auCWO.jpg" width="260" alt="Explainer on what OpenAI and Anthropic broke"></a><br>
-<b><a href="https://x.com/dummerspast39/status/2129319575279771999">Explainer on what OpenAI and Anthropic broke</a></b><br>
-<sub><i>“Made entirely by Opus 5.6”</i></sub><br>
-<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · 35K views · 265 likes · Dec 5</sub><br>
-<sub><a href="https://x.com/dummerspast39/status/2129319575279771999">Post</a> · <a href="https://video.twimg.com/amplify_video/2129314516265472000/vid/avc1/1080x1920/hzDEJymECXDe9jsA.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/pulkit-kudiwal-441686.md"><img src="../assets/covers/pulkit-kudiwal-441686.webp" width="400" alt="Phone, bell and 'Earnings' sheet afloat in white"></a><br>
+<b><a href="../works/pulkit-kudiwal-441686.md">Phone, bell and 'Earnings' sheet afloat in white</a></b><br>
+<sub>@⁠Pulkit_Kudiwal · ▶ 16.1K · ♥ 378</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/GKev1n/status/2125114694113567093"><img src="https://pbs.twimg.com/amplify_video_thumb/2125105087085486080/img/nU7FweEbYOtfFz49.jpg" width="260" alt="Pelican riding a bike animation from one prompt"></a><br>
-<b><a href="https://x.com/GKev1n/status/2125114694113567093">Pelican riding a bike animation from one prompt</a></b><br>
-<sub>⚡ One prompt · Claude Desktop</sub><br>
-<sub><i>“恭迎 Claude Opus 5.6 真神归位,这绝对是我这么多年以来见过的最牛逼的鹈鹕骑单车动画!!”</i></sub><br>
-<sub><a href="https://x.com/GKev1n">@GKev1n</a> · 140K views · 263 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/GKev1n/status/2125114694113567093">Post</a> · <a href="https://video.twimg.com/amplify_video/2125105087085486080/vid/avc1/1920x1080/Cj4e3EnqXbLKQx1Y.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/rezait00-164985.md"><img src="../assets/covers/rezait00-164985.webp" width="400" alt="Watchmaker at a lamplit bench of tiny parts"></a><br>
+<b><a href="../works/rezait00-164985.md">Watchmaker at a lamplit bench of tiny parts</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 26.8K · ♥ 356</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2128340293288104163"><img src="https://pbs.twimg.com/amplify_video_thumb/2128339984855797760/img/YX-EL-wRlVr8Cjkp.jpg" width="260" alt="A goofy take on an aura-farming prompt"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2128340293288104163">A goofy take on an aura-farming prompt</a></b><br>
-<sub><i>“Asked Opus 5.6 to &quot;Aura farm&quot;, this is one of the goofiest things I have ever seen LMAO (kinda cooked tho)”</i></sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 11K views · 144 likes · Dec 3</sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ/status/2128340293288104163">Post</a> · <a href="https://video.twimg.com/amplify_video/2128339984855797760/vid/avc1/2560x1440/lkLJTRQ8ngiCxXQX.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Pulkit_Kudiwal/status/2125496783216447849"><img src="https://pbs.twimg.com/amplify_video_thumb/2125496698688737281/img/1kbhhxTQ-Cl5Ozct.jpg" width="260" alt="A piece made in one shot"></a><br>
-<b><a href="https://x.com/Pulkit_Kudiwal/status/2125496783216447849">A piece made in one shot</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“F*ck, Opus 5.6 one shotted this!💀”</i></sub><br>
-<sub><a href="https://x.com/Pulkit_Kudiwal">@Pulkit_Kudiwal</a> · 6.2K views · 140 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/Pulkit_Kudiwal/status/2125496783216447849">Post</a> · <a href="https://video.twimg.com/amplify_video/2125496698688737281/vid/avc1/1920x1080/vxOoEBDm6nYDDxz5.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/dummerspast39-771999.md"><img src="../assets/covers/dummerspast39-771999.webp" width="400" alt="Shattering cyan glass: why the NSA is panicking"></a><br>
+<b><a href="../works/dummerspast39-771999.md">Shattering cyan glass: why the NSA is panicking</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 35K · ♥ 265</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/vikktorrrre/status/2125306147838284205"><img src="https://pbs.twimg.com/amplify_video_thumb/2125306069287055360/img/ylnSENVo2Sw0kLZe.jpg" width="260" alt="Pelican riding a bicycle animation"></a><br>
-<b><a href="https://x.com/vikktorrrre/status/2125306147838284205">Pelican riding a bicycle animation</a></b><br>
-<sub><i>“Holy shit, Anthropic might have just attained AGI with Opus 5.6.”</i></sub><br>
-<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · 7.4K views · 135 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/vikktorrrre/status/2125306147838284205">Post</a> · <a href="https://video.twimg.com/amplify_video/2125306069287055360/vid/avc1/1280x788/cWORu4u3ccqp5jqc.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/gkev1n-567093.md"><img src="../assets/covers/gkev1n-567093.webp" width="400" alt="The Pelican Rider: seaside sunset bike ride"></a><br>
+<b><a href="../works/gkev1n-567093.md">The Pelican Rider: seaside sunset bike ride</a></b><br>
+<sub>@⁠GKev1n · ▶ 140K · ♥ 263</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2126017487758094450"><img src="https://pbs.twimg.com/amplify_video_thumb/2126017431583834112/img/_k1PKPCo__5DaZJh.jpg" width="260" alt="Plush shark made from a hand sketch"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2126017487758094450">Plush shark made from a hand sketch</a></b><br>
-<sub><i>“Why learn to draw when I’ve got Opus 5.6? 👀”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 18.6K views · 133 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2126017487758094450">Post</a> · <a href="https://video.twimg.com/amplify_video/2126017431583834112/vid/avc1/1080x1920/Ac3dSSptCmCch8FU.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2126267217696493967"><img src="https://pbs.twimg.com/amplify_video_thumb/2126267121537593344/img/DGfw0rId6BlIg21-.jpg" width="260" alt="Bouncing plush squirrel from a kid's drawing"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2126267217696493967">Bouncing plush squirrel from a kid's drawing</a></b><br>
-<sub><i>“Opus 5.6, how did you pull this off? 👀”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6.5K views · 120 likes · Nov 27</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2126267217696493967">Post</a> · <a href="https://video.twimg.com/amplify_video/2126267121537593344/vid/avc1/1080x1920/XPk0buBH7I85uN9F.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-104163.md"><img src="../assets/covers/andrewonxyz-104163.webp" width="400" alt="Tuxedo man with a starburst head farms aura"></a><br>
+<b><a href="../works/andrewonxyz-104163.md">Tuxedo man with a starburst head farms aura</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 11K · ♥ 144</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/kaizennpro/status/2130014486459293847"><img src="https://pbs.twimg.com/amplify_video_thumb/2129984588583731200/img/iL6zTi_93OoB4a1s.jpg" width="260" alt="A coded piece, content not described"></a><br>
-<b><a href="https://x.com/kaizennpro/status/2130014486459293847">A coded piece, content not described</a></b><br>
-<sub><i>“Opus 5.6 is actually insane”</i></sub><br>
-<sub><a href="https://x.com/kaizennpro">@kaizennpro</a> · 4.6K views · 120 likes · Dec 7</sub><br>
-<sub><a href="https://x.com/kaizennpro/status/2130014486459293847">Post</a> · <a href="https://video.twimg.com/amplify_video/2129984588583731200/vid/avc1/1280x720/j42_hG-lXHQWPnbO.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/pulkit-kudiwal-447849.md"><img src="../assets/covers/pulkit-kudiwal-447849.webp" width="400" alt="Glassy swap card: 250 HYPE to 1,342,500 NEST"></a><br>
+<b><a href="../works/pulkit-kudiwal-447849.md">Glassy swap card: 250 HYPE to 1,342,500 NEST</a></b><br>
+<sub>@⁠Pulkit_Kudiwal · ▶ 6.2K · ♥ 140</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/0xOrionVega/status/2127839045715923159"><img src="https://pbs.twimg.com/amplify_video_thumb/2127837371529871360/img/Oadfs1HyyuFT1Cur.jpg" width="260" alt="Anime swordswoman, first prompt vs final prompt"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2127839045715923159">Anime swordswoman, first prompt vs final prompt</a></b><br>
-<sub><i>“Opus 5.6,第一个提示词:脸是平的,眼睛像娃娃,就是个盗版手办”</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 44.2K views · 118 likes · Dec 1</sub><br>
-<sub><a href="https://x.com/0xOrionVega/status/2127839045715923159">Post</a> · <a href="https://video.twimg.com/amplify_video/2127837371529871360/vid/avc1/1440x1608/4hXi7ZH_6ht6kWbx.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/exploraX_/status/2125867231816896663"><img src="https://pbs.twimg.com/amplify_video_thumb/2125866238970650624/img/Y72x_gVQfZzi3o43.jpg" width="260" alt="Japanese rice terraces at three times of day"></a><br>
-<b><a href="https://x.com/exploraX_/status/2125867231816896663">Japanese rice terraces at three times of day</a></b><br>
-<sub><i>“🚨 Opus 5.6 is routing through 5.5, so i decided to test it out.”</i></sub><br>
-<sub><a href="https://x.com/exploraX_">@exploraX_</a> · 6.1K views · 114 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/exploraX_/status/2125867231816896663">Post</a> · <a href="https://video.twimg.com/amplify_video/2125866238970650624/vid/avc1/1920x1080/qRwEEKYCOVSZ95D7.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/vikktorrrre-284205.md"><img src="../assets/covers/vikktorrrre-284205.webp" width="400" alt="Pelican pedals a red bike past a lighthouse"></a><br>
+<b><a href="../works/vikktorrrre-284205.md">Pelican pedals a red bike past a lighthouse</a></b><br>
+<sub>@⁠vikktorrrre · ▶ 7.4K · ♥ 135</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2125927343336087688"><img src="https://pbs.twimg.com/amplify_video_thumb/2125926029189435392/img/XILJIc_sS1pXEZSk.jpg" width="260" alt="A natural disaster scene built in 37 minutes"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2125927343336087688">A natural disaster scene built in 37 minutes</a></b><br>
-<sub><i>“Day 3 of Opus 5.6 secretly living in my Claude”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4.6K views · 113 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2125927343336087688">Post</a> · <a href="https://video.twimg.com/amplify_video/2125926029189435392/vid/avc1/2560x1536/Wv0siH-sGWajNngJ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-094450.md"><img src="../assets/covers/n1njacodex-094450.webp" width="400" alt="Blue crayon shark sketch becomes a plush toy"></a><br>
+<b><a href="../works/n1njacodex-094450.md">Blue crayon shark sketch becomes a plush toy</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 18.6K · ♥ 133</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2131628696201216344"><img src="https://pbs.twimg.com/amplify_video_thumb/2131627709151256576/img/vnNQ_OGNHY-hvEQl.jpg" width="260" alt="An image made in code"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2131628696201216344">An image made in code</a></b><br>
-<sub><i>“Another Opus 5.6 banger... who needs image gen when you have code”</i></sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 4.2K views · 95 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ/status/2131628696201216344">Post</a> · <a href="https://video.twimg.com/amplify_video/2131627709151256576/vid/avc1/2560x1440/P6c-z0NpDufmCfV7.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/pr0mptcat/status/2129608510254264390"><img src="https://pbs.twimg.com/amplify_video_thumb/2129606279261732864/img/s3xl343SMAb7NUMc.jpg" width="260" alt="A scene built in 37 minutes"></a><br>
-<b><a href="https://x.com/pr0mptcat/status/2129608510254264390">A scene built in 37 minutes</a></b><br>
-<sub><i>“Opus 5.6 isn't out. So why did it just show up on my PC?”</i></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4.2K views · 83 likes · Dec 6</sub><br>
-<sub><a href="https://x.com/pr0mptcat/status/2129608510254264390">Post</a> · <a href="https://video.twimg.com/amplify_video/2129606279261732864/vid/avc1/1440x866/gu7aY2sKwdiQnBzt.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-493967.md"><img src="../assets/covers/n1njacodex-493967.webp" width="400" alt="Goofy kid's squirrel drawing, now a bouncy plush"></a><br>
+<b><a href="../works/n1njacodex-493967.md">Goofy kid's squirrel drawing, now a bouncy plush</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 6.5K · ♥ 120</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Mr_Salio/status/2125346704253755846"><img src="https://pbs.twimg.com/amplify_video_thumb/2125346669583589376/img/OUEuoXxmdQsvj4gp.jpg" width="260" alt="Tesla Roadster built from scratch"></a><br>
-<b><a href="https://x.com/Mr_Salio/status/2125346704253755846">Tesla Roadster built from scratch</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“Opus 5.6 built Tesla Roadster from scratch”</i></sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 4.3K views · 66 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/Mr_Salio/status/2125346704253755846">Post</a> · <a href="https://video.twimg.com/amplify_video/2125346669583589376/vid/avc1/1280x720/MhcW1JxkRnLlHkNa.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/explorax-896663.md"><img src="../assets/covers/explorax-896663.webp" width="400" alt="Misty Japanese terraces by a vending machine"></a><br>
+<b><a href="../works/explorax-896663.md">Misty Japanese terraces by a vending machine</a></b><br>
+<sub>@⁠exploraX_ · ▶ 6.1K · ♥ 114</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/laxmanacharyaa/status/2126409051680723448"><img src="https://pbs.twimg.com/amplify_video_thumb/2063288078639448064/img/eduSb9OJs4_n8Q3U.jpg" width="260" alt="A piece made in 1 min 15 s"></a><br>
-<b><a href="https://x.com/laxmanacharyaa/status/2126409051680723448">A piece made in 1 min 15 s</a></b><br>
-<sub><i>“Opus 5.6 did this in 1 min 15s”</i></sub><br>
-<sub><a href="https://x.com/laxmanacharyaa">@laxmanacharyaa</a> · 3.1K views · 66 likes · Nov 27</sub><br>
-<sub><a href="https://x.com/laxmanacharyaa/status/2126409051680723448">Post</a> · <a href="https://video.twimg.com/amplify_video/2063288078639448064/vid/avc1/3840x2160/b7s6-aQHt0hj1zNk.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/yanhua1010/status/2125783855860973585"><img src="https://pbs.twimg.com/amplify_video_thumb/2125783223481606144/img/O0vjQXY3lcOu-cFw.jpg" width="260" alt="A piece made directly from one prompt"></a><br>
-<b><a href="https://x.com/yanhua1010/status/2125783855860973585">A piece made directly from one prompt</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“Opus 5.6 一句提示词直接做出来的,真是要杀死比赛了。”</i></sub><br>
-<sub><a href="https://x.com/yanhua1010">@yanhua1010</a> · 19.2K views · 51 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/yanhua1010/status/2125783855860973585">Post</a> · <a href="https://video.twimg.com/amplify_video/2125783223481606144/vid/avc1/1920x1080/0ELGmfXYZV2hVmaT.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-087688.md"><img src="../assets/covers/pr0mptcat-087688.webp" width="400" alt="Steamship off an erupting volcano at night"></a><br>
+<b><a href="../works/pr0mptcat-087688.md">Steamship off an erupting volcano at night</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 4.6K · ♥ 113</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2126477464712904994"><img src="https://pbs.twimg.com/amplify_video_thumb/2126477397755109376/img/TABvi2KDwF0r8WBN.jpg" width="260" alt="Hopping plush mouse from a kid's drawing"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2126477464712904994">Hopping plush mouse from a kid's drawing</a></b><br>
-<sub><i>“Opus 5.6 made an absolute meme of a plush toy”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.6K views · 51 likes · Nov 28</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2126477464712904994">Post</a> · <a href="https://video.twimg.com/amplify_video/2126477397755109376/vid/avc1/1080x1920/PXJR6J_hbYllEjyS.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-216344.md"><img src="../assets/covers/andrewonxyz-216344.webp" width="400" alt="Wool-on-linen tapestry of riders, all in code"></a><br>
+<b><a href="../works/andrewonxyz-216344.md">Wool-on-linen tapestry of riders, all in code</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 4.2K · ♥ 95</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/mylesBaiM/status/2125561660157145187"><img src="https://pbs.twimg.com/amplify_video_thumb/2125558386750291968/img/Kz21MS4MjZNFAmPL.jpg" width="260" alt="Cloud sea above the sky, recreated from Weathering with You"></a><br>
-<b><a href="https://x.com/mylesBaiM/status/2125561660157145187">Cloud sea above the sky, recreated from Weathering with You</a></b><br>
-<sub><i>“我宣布Opus5.6直接杀死比赛 !!”</i></sub><br>
-<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 12K views · 45 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/mylesBaiM/status/2125561660157145187">Post</a> · <a href="https://video.twimg.com/amplify_video/2125558386750291968/vid/avc1/1920x976/ZyiuBW4vah90iFhH.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/SadAlbert10/status/2127173005914911107"><img src="https://pbs.twimg.com/amplify_video_thumb/2127127302509387776/img/8n68im93pmaY_ZTj.jpg" width="260" alt="An image built in code"></a><br>
-<b><a href="https://x.com/SadAlbert10/status/2127173005914911107">An image built in code</a></b><br>
-<sub><i>“This image is built by Claude (Opus 5.6)”</i></sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 3K views · 43 likes · Nov 29</sub><br>
-<sub><a href="https://x.com/SadAlbert10/status/2127173005914911107">Post</a> · <a href="https://video.twimg.com/amplify_video/2127127302509387776/vid/avc1/1918x1078/9KV9nNrpaiZ4fvgz.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-264390.md"><img src="../assets/covers/pr0mptcat-264390.webp" width="400" alt="Green supercar racing a palm-lined coast road"></a><br>
+<b><a href="../works/pr0mptcat-264390.md">Green supercar racing a palm-lined coast road</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 4.2K · ♥ 83</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AbirOnAI/status/2131726175714369976"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726062967201792/img/Nbl9DRu_88Ya9Jmc.jpg" width="260" alt="A whole world built from scratch in 2 hours, all code"></a><br>
-<b><a href="https://x.com/AbirOnAI/status/2131726175714369976">A whole world built from scratch in 2 hours, all code</a></b><br>
-<sub>🧩 Pure code</sub><br>
-<sub><i>“OPUS 5.6 BUILT THIS WHOLE WORLD IN 2 HOURS !!!!!!!!!!!”</i></sub><br>
-<sub><a href="https://x.com/AbirOnAI">@AbirOnAI</a> · 1.7K views · 43 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/AbirOnAI/status/2131726175714369976">Post</a> · <a href="https://video.twimg.com/amplify_video/2131726062967201792/vid/avc1/2560x1072/hqfgcIQ6Y0IAaJaZ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/mr-salio-755846.md"><img src="../assets/covers/mr-salio-755846.webp" width="400" alt="Tesla Roadster's tan leather cockpit, one prompt"></a><br>
+<b><a href="../works/mr-salio-755846.md">Tesla Roadster's tan leather cockpit, one prompt</a></b><br>
+<sub>@⁠Mr_Salio · ▶ 4.3K · ♥ 66</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/yangleiocx3/status/2125820021129494759"><img src="https://pbs.twimg.com/amplify_video_thumb/2125819619038375936/img/8Isj8z8qK6ufQOFq.jpg" width="260" alt="A partridge with lifelike eyes"></a><br>
-<b><a href="https://x.com/yangleiocx3/status/2125820021129494759">A partridge with lifelike eyes</a></b><br>
-<sub><i>“卧槽,卧槽!!我灰度到了 opus 5.6🔥 💥”</i></sub><br>
-<sub><a href="https://x.com/yangleiocx3">@yangleiocx3</a> · 7K views · 41 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/yangleiocx3/status/2125820021129494759">Post</a> · <a href="https://video.twimg.com/amplify_video/2125819619038375936/vid/avc1/1920x1080/vaqNieBBGFpjLcPX.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/mylesBaiM/status/2125499403402412059"><img src="https://pbs.twimg.com/amplify_video_thumb/2125498736570970112/img/ACORi4HMkOBVR8YO.jpg" width="260" alt="Recreation of the mysterious door in the ruins from Suzume"></a><br>
-<b><a href="https://x.com/mylesBaiM/status/2125499403402412059">Recreation of the mysterious door in the ruins from Suzume</a></b><br>
-<sub><i>“Opus 5.6 花了22分钟复刻的”</i></sub><br>
-<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 3.9K views · 41 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/mylesBaiM/status/2125499403402412059">Post</a> · <a href="https://video.twimg.com/amplify_video/2125498736570970112/vid/avc1/1920x1080/qCnT76S4Qbuo6TKT.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/laxmanacharyaa-723448.md"><img src="../assets/covers/laxmanacharyaa-723448.webp" width="400" alt="Rocket liftoff promo: 'Grab your spot today!'"></a><br>
+<b><a href="../works/laxmanacharyaa-723448.md">Rocket liftoff promo: 'Grab your spot today!'</a></b><br>
+<sub>@⁠laxmanacharyaa · ▶ 3.1K · ♥ 66</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/N1njaCodex/status/2126658066963927525"><img src="https://pbs.twimg.com/amplify_video_thumb/2126658021883293696/img/UzNgeR2p9ZOZxNUT.jpg" width="260" alt="Kid's lion drawing turned into a plushie"></a><br>
-<b><a href="https://x.com/N1njaCodex/status/2126658066963927525">Kid's lion drawing turned into a plushie</a></b><br>
-<sub><i>“Would you buy this little lion if Opus 5.6 made it into a real plushie? 👀”</i></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.9K views · 36 likes · Nov 28</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2126658066963927525">Post</a> · <a href="https://video.twimg.com/amplify_video/2126658021883293696/vid/avc1/900x1506/aYg06FUltUVCE-pO.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/yanhua1010-973585.md"><img src="../assets/covers/yanhua1010-973585.webp" width="400" alt="Paper boat at sunset: 'That is an anchor.'"></a><br>
+<b><a href="../works/yanhua1010-973585.md">Paper boat at sunset: 'That is an anchor.'</a></b><br>
+<sub>@⁠yanhua1010 · ▶ 19.2K · ♥ 51</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2129415799828082892"><img src="https://pbs.twimg.com/amplify_video_thumb/2129414676001820673/img/nLWmixbj7cEQdTqg.jpg" width="260" alt="A piece titled I have arrived"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2129415799828082892">A piece titled I have arrived</a></b><br>
-<sub><i>“Opus 5.6 “I have arrived” Did this two days ago, no longer routing :(”</i></sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 2.2K views · 29 likes · Dec 6</sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ/status/2129415799828082892">Post</a> · <a href="https://video.twimg.com/amplify_video/2129414676001820673/vid/avc1/1920x1080/CdM38LY4uMj7rlDl.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/BreezeOg1/status/2125878482026500149"><img src="https://pbs.twimg.com/media/HYCjM3yXQAAi7Xt.jpg" width="260" alt="A piece made in 20 minutes"></a><br>
-<b><a href="https://x.com/BreezeOg1/status/2125878482026500149">A piece made in 20 minutes</a></b><br>
-<sub><i>“Claude Opus 5.6 made this which is insane in my opinion”</i></sub><br>
-<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 2.3K views · 26 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/BreezeOg1/status/2125878482026500149">Post</a> · <a href="https://video.twimg.com/amplify_video/2125869381414494208/vid/avc1/1080x1080/hDB02X-iX11AzDFI.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-904994.md"><img src="../assets/covers/n1njacodex-904994.webp" width="400" alt="Scribble Mouse: one giant eye, scribbly tail"></a><br>
+<b><a href="../works/n1njacodex-904994.md">Scribble Mouse: one giant eye, scribbly tail</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2.6K · ♥ 51</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/mylesBaiM/status/2125585540573720832"><img src="https://pbs.twimg.com/amplify_video_thumb/2125584287349239808/img/ZnE8r6bHdd-hBTQT.jpg" width="260" alt="Abandoned amusement park from Suzume, recreated"></a><br>
-<b><a href="https://x.com/mylesBaiM/status/2125585540573720832">Abandoned amusement park from Suzume, recreated</a></b><br>
-<sub><i>“Opus5.6太好玩了 ! !”</i></sub><br>
-<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 2.3K views · 25 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/mylesBaiM/status/2125585540573720832">Post</a> · <a href="https://video.twimg.com/amplify_video/2125584287349239808/vid/avc1/1920x1080/H0JePWmYX9Be1dP2.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/mylesbaim-145187.md"><img src="../assets/covers/mylesbaim-145187.webp" width="400" alt="Sea of clouds above the sky, Weathering with You"></a><br>
+<b><a href="../works/mylesbaim-145187.md">Sea of clouds above the sky, Weathering with You</a></b><br>
+<sub>@⁠mylesBaiM · ▶ 12K · ♥ 45</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AndrewOnXYZ/status/2131874822229721211"><img src="https://pbs.twimg.com/amplify_video_thumb/2131873958081204226/img/UyVxLfn-SF0tjAQc.jpg" width="260" alt="A piece titled Singularitas"></a><br>
-<b><a href="https://x.com/AndrewOnXYZ/status/2131874822229721211">A piece titled Singularitas</a></b><br>
-<sub><i>“Opus 5.6 presents &quot;Singularitas&quot;”</i></sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 1.1K views · 24 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/AndrewOnXYZ/status/2131874822229721211">Post</a> · <a href="https://video.twimg.com/amplify_video/2131873958081204226/vid/avc1/2560x1440/EgjNMgTnZcba0A1u.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/RJasonHA/status/2125214401343128023"><img src="https://pbs.twimg.com/amplify_video_thumb/2125213767311187968/img/M24nOMUOT005_Jb1.jpg" width="260" alt="Detailed octopus demo"></a><br>
-<b><a href="https://x.com/RJasonHA/status/2125214401343128023">Detailed octopus demo</a></b><br>
-<sub><i>“Opus 5.6 灰度实测!!😋😋”</i></sub><br>
-<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 4.3K views · 23 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/RJasonHA/status/2125214401343128023">Post</a> · <a href="https://video.twimg.com/amplify_video/2125213767311187968/vid/avc1/1920x1080/JEheoMLkprABvhAd.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/sadalbert10-911107.md"><img src="../assets/covers/sadalbert10-911107.webp" width="400" alt="Pine forest beneath lilac snowy peaks, in code"></a><br>
+<b><a href="../works/sadalbert10-911107.md">Pine forest beneath lilac snowy peaks, in code</a></b><br>
+<sub>@⁠SadAlbert10 · ▶ 3K · ♥ 43</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Leviwoyun/status/2131218188482294265"><img src="https://pbs.twimg.com/amplify_video_thumb/2131217493083512832/img/Vfwgt3f1ojDBkAOb.jpg" width="260" alt="What happens as the temperature keeps rising"></a><br>
-<b><a href="https://x.com/Leviwoyun/status/2131218188482294265">What happens as the temperature keeps rising</a></b><br>
-<sub><i>“Claude Opus 5.6 灰度测试 —— 当温度逐渐升高,会发什么”</i></sub><br>
-<sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · 1.4K views · 23 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/Leviwoyun/status/2131218188482294265">Post</a> · <a href="https://video.twimg.com/amplify_video/2131217493083512832/vid/avc1/1920x1080/T0qnCK2jZsoNihcm.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/yangleiocx3-494759.md"><img src="../assets/covers/yangleiocx3-494759.webp" width="400" alt="Scarfed bird cycles a pier under a total eclipse"></a><br>
+<b><a href="../works/yangleiocx3-494759.md">Scarfed bird cycles a pier under a total eclipse</a></b><br>
+<sub>@⁠yangleiocx3 · ▶ 7K · ♥ 41</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/PromptRumble/status/2125630439910162523"><img src="https://pbs.twimg.com/amplify_video_thumb/2125628597880684544/img/aKw5AHxOQWrGtu_q.jpg" width="260" alt="A piece made in 20 seconds"></a><br>
-<b><a href="https://x.com/PromptRumble/status/2125630439910162523">A piece made in 20 seconds</a></b><br>
-<sub><i>“My Claude randomly switched to Opus 5.6 for a couple of minutes and I didn't even notice”</i></sub><br>
-<sub><a href="https://x.com/PromptRumble">@PromptRumble</a> · 357 views · 16 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/PromptRumble/status/2125630439910162523">Post</a> · <a href="https://video.twimg.com/amplify_video/2125628597880684544/vid/avc1/2560x1440/QFfxTxg8MIu0v-pg.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Spectromachina/status/2126011952795394274"><img src="https://pbs.twimg.com/amplify_video_thumb/2126011843806162944/img/pCdsCZB2c1oziHdu.jpg" width="260" alt="A piece made in 49 seconds"></a><br>
-<b><a href="https://x.com/Spectromachina/status/2126011952795394274">A piece made in 49 seconds</a></b><br>
-<sub><i>“Opus 5.6 made this in 49 seconds, impressive”</i></sub><br>
-<sub><a href="https://x.com/Spectromachina">@Spectromachina</a> · 803 views · 12 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/Spectromachina/status/2126011952795394274">Post</a> · <a href="https://video.twimg.com/amplify_video/2126011843806162944/vid/avc1/1920x1080/bYJKMrNOCBLxCxXf.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/mylesbaim-412059.md"><img src="../assets/covers/mylesbaim-412059.webp" width="400" alt="Suzume's lone door standing in a flooded ruin"></a><br>
+<b><a href="../works/mylesbaim-412059.md">Suzume's lone door standing in a flooded ruin</a></b><br>
+<sub>@⁠mylesBaiM · ▶ 3.9K · ♥ 41</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/lomdaso/status/2129617969818882101"><img src="https://pbs.twimg.com/amplify_video_thumb/2129616880436391936/img/yTbx9AS2XC2adPiC.jpg" width="260" alt="A build from a routed session"></a><br>
-<b><a href="https://x.com/lomdaso/status/2129617969818882101">A build from a routed session</a></b><br>
-<sub><i>“Opus 5.6 isn't out. So why did it just show up on my PC?”</i></sub><br>
-<sub><a href="https://x.com/lomdaso">@lomdaso</a> · 781 views · 8 likes · Dec 6</sub><br>
-<sub><a href="https://x.com/lomdaso/status/2129617969818882101">Post</a> · <a href="https://video.twimg.com/amplify_video/2129616880436391936/vid/avc1/1440x866/sODxeZsAuO94hcPJ.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-927525.md"><img src="../assets/covers/n1njacodex-927525.webp" width="400" alt="Crayon lion with an absurdly long neck, as plush"></a><br>
+<b><a href="../works/n1njacodex-927525.md">Crayon lion with an absurdly long neck, as plush</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1.9K · ♥ 36</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/shashin_bhaskar/status/2125313451505725907"><img src="https://pbs.twimg.com/amplify_video_thumb/2125313355456159744/img/dIldsRJvzYCsGy0A.jpg" width="260" alt="An unspecified one-shot piece"></a><br>
-<b><a href="https://x.com/shashin_bhaskar/status/2125313451505725907">An unspecified one-shot piece</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“opus 5.6 one shot”</i></sub><br>
-<sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · 227 views · 6 likes · Nov 24</sub><br>
-<sub><a href="https://x.com/shashin_bhaskar/status/2125313451505725907">Post</a> · <a href="https://video.twimg.com/amplify_video/2125313355456159744/vid/avc1/2376x1432/iKEZY-JKSlTBeIHZ.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/aliarifsoydas/status/2125861030878204104"><img src="https://pbs.twimg.com/amplify_video_thumb/2125858699092598784/img/DLowvdZiihpKlynL.jpg" width="260" alt="A one-shot piece made for istworkshops"></a><br>
-<b><a href="https://x.com/aliarifsoydas/status/2125861030878204104">A one-shot piece made for istworkshops</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“one shot prompt #opus56”</i></sub><br>
-<sub><a href="https://x.com/aliarifsoydas">@aliarifsoydas</a> · 209 views · 5 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/aliarifsoydas/status/2125861030878204104">Post</a> · <a href="https://video.twimg.com/amplify_video/2125858699092598784/vid/avc1/720x1280/lYECJSme7HXCXHHj.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-082892.md"><img src="../assets/covers/andrewonxyz-082892.webp" width="400" alt="I have arrived: cracked figure in a sun halo"></a><br>
+<b><a href="../works/andrewonxyz-082892.md">I have arrived: cracked figure in a sun halo</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 2.2K · ♥ 29</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Shohank9n1/status/2125473538614431954"><img src="https://pbs.twimg.com/amplify_video_thumb/2125473503994687488/img/3C2Tj-08PRGrHKTC.jpg" width="260" alt="Tesla Roadster from a single prompt"></a><br>
-<b><a href="https://x.com/Shohank9n1/status/2125473538614431954">Tesla Roadster from a single prompt</a></b><br>
-<sub>⚡ One prompt</sub><br>
-<sub><i>“An incredible Tesla Roadster created using Opus 5.6 with just a single prompt! 🤯”</i></sub><br>
-<sub><a href="https://x.com/Shohank9n1">@Shohank9n1</a> · 360 views · 3 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/Shohank9n1/status/2125473538614431954">Post</a> · <a href="https://video.twimg.com/amplify_video/2125473503994687488/vid/avc1/1280x720/PfJ8XHsJOspFtvp0.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/breezeog1-500149.md"><img src="../assets/covers/breezeog1-500149.webp" width="400" alt="Keyboard and a 'Hello.' note in drifting bokeh"></a><br>
+<b><a href="../works/breezeog1-500149.md">Keyboard and a 'Hello.' note in drifting bokeh</a></b><br>
+<sub>@⁠BreezeOg1 · ▶ 2.3K · ♥ 26</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dannyspvnk/status/2125520230202130703"><img src="https://pbs.twimg.com/amplify_video_thumb/2125520199193673728/img/kwPF87tA1cuHb6Qc.jpg" width="260" alt="Pure code piece, no external assets, in 13 minutes"></a><br>
-<b><a href="https://x.com/Dannyspvnk/status/2125520230202130703">Pure code piece, no external assets, in 13 minutes</a></b><br>
-<sub>🧩 Pure code</sub><br>
-<sub><i>“opus5.6灰度😘,纯代码生成,不引入外部资源,13分钟完成,消耗pro五小时额度14%,感觉还可以🤔”</i></sub><br>
-<sub><a href="https://x.com/Dannyspvnk">@Dannyspvnk</a> · 278 views · 2 likes · Nov 25</sub><br>
-<sub><a href="https://x.com/Dannyspvnk/status/2125520230202130703">Post</a> · <a href="https://video.twimg.com/amplify_video/2125520199193673728/vid/avc1/1280x574/BVfC-uKo9umXlcC5.mp4">▶ MP4</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/low_perplexity/status/2132201476877426996"><img src="https://pbs.twimg.com/amplify_video_thumb/2132201439522942976/img/gvwiAaWx6W_Mxvbz.jpg" width="260" alt="Self-written retopology tool for an anime face in Blender"></a><br>
-<b><a href="https://x.com/low_perplexity/status/2132201476877426996">Self-written retopology tool for an anime face in Blender</a></b><br>
-<sub>Blender · Python</sub><br>
-<sub><i>“retopo was the one part of 3d you couldn't skip. opus 5.6 just f*cking skipped it”</i></sub><br>
-<sub><a href="https://x.com/low_perplexity">@low_perplexity</a> · 203 views · 2 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/low_perplexity/status/2132201476877426996">Post</a> · <a href="https://video.twimg.com/amplify_video/2132201439522942976/vid/avc1/1080x1350/LWPXpGSanFmo0KVR.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/mylesbaim-720832.md"><img src="../assets/covers/mylesbaim-720832.webp" width="400" alt="Suzume's abandoned Ferris wheel, overgrown"></a><br>
+<b><a href="../works/mylesbaim-720832.md">Suzume's abandoned Ferris wheel, overgrown</a></b><br>
+<sub>@⁠mylesBaiM · ▶ 2.3K · ♥ 25</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/leo_xiaolei/status/2125783681843528052"><img src="https://pbs.twimg.com/amplify_video_thumb/2125776480869498881/img/e-3oT9i4jkIiXIfe.jpg" width="260" alt="A piece made in pure code"></a><br>
-<b><a href="https://x.com/leo_xiaolei/status/2125783681843528052">A piece made in pure code</a></b><br>
-<sub>🧩 Pure code</sub><br>
-<sub><i>“你敢相信吗?这是 opus5.6 通过纯代码做出来的。”</i></sub><br>
-<sub><a href="https://x.com/leo_xiaolei">@leo_xiaolei</a> · 832 views · 0 likes · Nov 26</sub><br>
-<sub><a href="https://x.com/leo_xiaolei/status/2125783681843528052">Post</a> · <a href="https://video.twimg.com/amplify_video/2125776480869498881/vid/avc1/3446x1832/3KomDgt3pyyRP22w.mp4">▶ MP4</a></sub>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-721211.md"><img src="../assets/covers/andrewonxyz-721211.webp" width="400" alt="Singularitas: a tunnel of jeweled rings"></a><br>
+<b><a href="../works/andrewonxyz-721211.md">Singularitas: a tunnel of jeweled rings</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 1.1K · ♥ 24</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/rjasonha-128023.md"><img src="../assets/covers/rjasonha-128023.webp" width="400" alt="Octopus chef pulls noodles in a neon city"></a><br>
+<b><a href="../works/rjasonha-128023.md">Octopus chef pulls noodles in a neon city</a></b><br>
+<sub>@⁠RJasonHA · ▶ 4.3K · ♥ 23</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/leviwoyun-294265.md"><img src="../assets/covers/leviwoyun-294265.webp" width="400" alt="'temp = 30': a canyon lake as the heat climbs"></a><br>
+<b><a href="../works/leviwoyun-294265.md">'temp = 30': a canyon lake as the heat climbs</a></b><br>
+<sub>@⁠Leviwoyun · ▶ 1.4K · ♥ 23</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/promptrumble-162523.md"><img src="../assets/covers/promptrumble-162523.webp" width="400" alt="Toy tugboat sails an old sea chart by lamplight"></a><br>
+<b><a href="../works/promptrumble-162523.md">Toy tugboat sails an old sea chart by lamplight</a></b><br>
+<sub>@⁠PromptRumble · ▶ 357 · ♥ 16</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/spectromachina-394274.md"><img src="../assets/covers/spectromachina-394274.webp" width="400" alt="Starfighter weaves through crystal asteroids"></a><br>
+<b><a href="../works/spectromachina-394274.md">Starfighter weaves through crystal asteroids</a></b><br>
+<sub>@⁠Spectromachina · ▶ 803 · ♥ 12</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shashin-bhaskar-725907.md"><img src="../assets/covers/shashin-bhaskar-725907.webp" width="400" alt="Tiny diorama of sheep on a patchwork meadow"></a><br>
+<b><a href="../works/shashin-bhaskar-725907.md">Tiny diorama of sheep on a patchwork meadow</a></b><br>
+<sub>@⁠shashin_bhaskar · ▶ 227 · ♥ 6</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/aliarifsoydas-204104.md"><img src="../assets/covers/aliarifsoydas-204104.webp" width="400" alt="Istanbul sunset bent around a glowing sphere"></a><br>
+<b><a href="../works/aliarifsoydas-204104.md">Istanbul sunset bent around a glowing sphere</a></b><br>
+<sub>@⁠aliarifsoydas · ▶ 209 · ♥ 5</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/zincharbor-520929.md"><img src="../assets/covers/zincharbor-520929.webp" width="400" alt="Tiny TV-head robot on a desk beside a mug"></a><br>
+<b><a href="../works/zincharbor-520929.md">Tiny TV-head robot on a desk beside a mug</a></b><br>
+<sub>@⁠zincharbor · ▶ 122 · ♥ 5</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/dannyspvnk-130703.md"><img src="../assets/covers/dannyspvnk-130703.webp" width="400" alt="Secretary bird cycles across the savanna"></a><br>
+<b><a href="../works/dannyspvnk-130703.md">Secretary bird cycles across the savanna</a></b><br>
+<sub>@⁠Dannyspvnk · ▶ 278 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/low-perplexity-426996.md"><img src="../assets/covers/low-perplexity-426996.webp" width="400" alt="Self-written retopo tool meshes an anime girl"></a><br>
+<b><a href="../works/low-perplexity-426996.md">Self-written retopo tool meshes an anime girl</a></b><br>
+<sub>@⁠low_perplexity · ▶ 203 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/leo-xiaolei-528052.md"><img src="../assets/covers/leo-xiaolei-528052.webp" width="400" alt="Selecting the Sun with a design-tool cursor"></a><br>
+<b><a href="../works/leo-xiaolei-528052.md">Selecting the Sun with a design-tool cursor</a></b><br>
+<sub>@⁠leo_xiaolei · ▶ 832 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/dboy-yi2025-591194.md"><img src="../assets/covers/dboy-yi2025-591194.webp" width="400" alt="Photoreal night traffic jam on a city boulevard"></a><br>
+<b><a href="../works/dboy-yi2025-591194.md">Photoreal night traffic jam on a city boulevard</a></b><br>
+<sub>@⁠dboy_yi2025 · ▶ 113 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/ayoub-obeidi-041971.md"><img src="../assets/covers/ayoub-obeidi-041971.webp" width="400" alt="Bright flat motion piece: a 26% fan and gears"></a><br>
+<b><a href="../works/ayoub-obeidi-041971.md">Bright flat motion piece: a 26% fan and gears</a></b><br>
+<sub>@⁠ayoub_obeidi · ▶ 112 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/mixiqp-538111.md"><img src="../assets/covers/mixiqp-538111.webp" width="400" alt="Pelican rides a moonlit pier in a spray of light"></a><br>
+<b><a href="../works/mixiqp-538111.md">Pelican rides a moonlit pier in a spray of light</a></b><br>
+<sub>@⁠Mixiqp · ▶ 87 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/888wing-237508.md"><img src="../assets/covers/888wing-237508.webp" width="400" alt="Toon Japanese castle glowing by the water"></a><br>
+<b><a href="../works/888wing-237508.md">Toon Japanese castle glowing by the water</a></b><br>
+<sub>@⁠888wing · ▶ 86 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/yinghao189761-223021.md"><img src="../assets/covers/yinghao189761-223021.webp" width="400" alt="Pelican in a red scarf cycling a sunset beach"></a><br>
+<b><a href="../works/yinghao189761-223021.md">Pelican in a red scarf cycling a sunset beach</a></b><br>
+<sub>@⁠Yinghao189761 · ▶ 53 · ♥ 0</sub>
 </td>
 </tr>
 </table>
