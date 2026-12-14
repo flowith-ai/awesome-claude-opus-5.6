@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](education.md)
 
-<sub>2 件 · 按点赞排序</sub>
+<sub>10 件 · 按点赞排序</sub>
 
 <table>
 <tr>
@@ -20,6 +20,71 @@
 <sub><i>“f*ck, i just solved &quot;Robotics Engineering&quot; education with Opus 5.6 forever..”</i></sub><br>
 <sub><a href="https://x.com/0xMovez">@0xMovez</a> · 11.8 万 播放 · 2,088 赞 · 12 月 6 日</sub><br>
 <sub><a href="https://x.com/0xMovez/status/2129628888464851003">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129628055593209857/vid/avc1/1864x1080/G0kQFff2nGyiPVSl.mp4">▶ MP4</a> · <a href="http://robotics-lab-app.vercel.app">在线体验</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lemomo_ai/status/2125560147820921199"><img src="https://pbs.twimg.com/amplify_video_thumb/2125543313596092416/img/_sCxj1jpsz3hG4qA.jpg" width="260" alt="科普短片《天上来信》：雪花下落"></a><br>
+<b><a href="https://x.com/lemomo_ai/status/2125560147820921199">科普短片《天上来信》：雪花下落</a></b><br>
+<sub><i>“Claude Opus 5.6 灰度测试 - 科普类视频”</i></sub><br>
+<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 8,014 播放 · 91 赞 · 11 月 25 日</sub><br>
+<sub><a href="https://x.com/lemomo_ai/status/2125560147820921199">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125543313596092416/vid/avc1/1920x1080/4YMvyJQiYd6e8KAp.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/dummerspast39/status/2130326032196444434"><img src="https://pbs.twimg.com/amplify_video_thumb/2130144987857715200/img/UewP7KJL3_hXFDHP.jpg" width="260" alt="abc 猜想讲解"></a><br>
+<b><a href="https://x.com/dummerspast39/status/2130326032196444434">abc 猜想讲解</a></b><br>
+<sub><i>“Asked Opus 5.6 to explains it”</i></sub><br>
+<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · 1 万 播放 · 77 赞 · 12 月 8 日</sub><br>
+<sub><a href="https://x.com/dummerspast39/status/2130326032196444434">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130144987857715200/vid/avc1/1080x1920/QEYy0HXU2Am5qBn3.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pbs.twimg.com/amplify_video_thumb/2128151355692834816/img/b3oFmZITMt_S3Ndh.jpg" width="260" alt="二战 B-25 轰炸机引擎 3D 讲解"></a><br>
+<b><a href="https://x.com/exploraX_/status/2128152511726891075">二战 B-25 轰炸机引擎 3D 讲解</a></b><br>
+<sub>🧩 纯代码 · Three.js</sub><br>
+<sub><i>“Opus 5.6 (routing) built this 3D explainer video of the WWII B-25 bomber engine.”</i></sub><br>
+<sub><a href="https://x.com/exploraX_">@exploraX_</a> · 3,959 播放 · 61 赞 · 12 月 2 日</sub><br>
+<sub><a href="https://x.com/exploraX_/status/2128152511726891075">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128151355692834816/vid/avc1/1920x1080/2ej79GqqdPVATeYb.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shashin_bhaskar/status/2125829222874898917"><img src="https://pbs.twimg.com/amplify_video_thumb/2125828886554664960/img/O4lJA5bWvMaUfEcO.jpg" width="260" alt="黎曼猜想讲解视频"></a><br>
+<b><a href="https://x.com/shashin_bhaskar/status/2125829222874898917">黎曼猜想讲解视频</a></b><br>
+<sub><i>“Claude Opus 5.6 makes a video on Riemann hypothesis:”</i></sub><br>
+<sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · 3,675 播放 · 25 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/shashin_bhaskar/status/2125829222874898917">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125828886554664960/vid/avc1/1280x720/U7X2DKjIs-Rk7KcM.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/anstapnever/status/2125697347749589023"><img src="https://pbs.twimg.com/amplify_video_thumb/2125692854924410880/img/vutxLyPfPsrBkq7G.jpg" width="260" alt="Vox 风地图动画：用曼哈顿换肉豆蔻"></a><br>
+<b><a href="https://x.com/anstapnever/status/2125697347749589023">Vox 风地图动画：用曼哈顿换肉豆蔻</a></b><br>
+<sub>⚡ 一句提示 · Python · numpy · OpenCV · Pillow</sub><br>
+<sub><i>“vox style map animations are stupidly easy to make with opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · 1,696 播放 · 22 赞 · 11 月 25 日</sub><br>
+<sub><a href="https://x.com/anstapnever/status/2125697347749589023">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125692854924410880/vid/avc1/1080x1920/TfnjoIHEwHin6h11.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FinanceYF5/status/2126118682870894674"><img src="https://pbs.twimg.com/amplify_video_thumb/2126118204237869056/img/mHtcV3ryfqoyeCY2.jpg" width="260" alt="关于递归自我改进的视频"></a><br>
+<b><a href="https://x.com/FinanceYF5/status/2126118682870894674">关于递归自我改进的视频</a></b><br>
+<sub><i>“Claude Opus 5.6 制作了一段关于递归自我改进(RSI)的视频:”</i></sub><br>
+<sub><a href="https://x.com/FinanceYF5">@FinanceYF5</a> · 6,876 播放 · 11 赞 · 11 月 27 日</sub><br>
+<sub><a href="https://x.com/FinanceYF5/status/2126118682870894674">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126118204237869056/vid/avc1/1920x1080/HZPVov7s5X1xzM18.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dorianxxbt/status/2130658981920010386"><img src="https://pbs.twimg.com/amplify_video_thumb/2130658873669304320/img/7za3Zzel7UtqW9cL.jpg" width="260" alt="透视内部结构的手枪击发模拟"></a><br>
+<b><a href="https://x.com/Dorianxxbt/status/2130658981920010386">透视内部结构的手枪击发模拟</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“Claude Opus 5.6 just built a fully working pistol firing simulator with X-ray internals from one prompt. 1…”</i></sub><br>
+<sub><a href="https://x.com/Dorianxxbt">@Dorianxxbt</a> · 1,086 播放 · 9 赞 · 12 月 9 日</sub><br>
+<sub><a href="https://x.com/Dorianxxbt/status/2130658981920010386">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130658873669304320/vid/avc1/1920x1080/mzpxDwzdwQw9DoRD.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/thinkszyg/status/2126977647221875024"><img src="https://pbs.twimg.com/amplify_video_thumb/2126977393504169984/img/wUrUuazc3xR6A3Fm.jpg" width="260" alt="讲解双层芯片线延迟与国产 EDA"></a><br>
+<b><a href="https://x.com/thinkszyg/status/2126977647221875024">讲解双层芯片线延迟与国产 EDA</a></b><br>
+<sub><i>“by Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 215 播放 · 1 赞 · 11 月 29 日</sub><br>
+<sub><a href="https://x.com/thinkszyg/status/2126977647221875024">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126977393504169984/vid/avc1/1920x1080/5Tv9yGUnbQ--kuKD.mp4">▶ MP4</a></sub>
 </td>
 </tr>
 </table>

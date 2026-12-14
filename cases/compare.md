@@ -3,7 +3,9 @@
 
 [← All categories](../README.md#categories) · [简体中文](compare.zh-CN.md)
 
-<sub>26 works · most liked first</sub>
+<sub>383 works · page 1 of 2 · most liked first</sub>
+
+**1** · [2](compare-2.md)
 
 <table>
 <tr>
@@ -86,6 +88,1236 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2126671870447817084"><img src="https://pbs.twimg.com/amplify_video_thumb/2126671716277420032/img/3CdXCueCLwrjLrJq.jpg" width="260" alt="Three.js scene, two models compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2126671870447817084">Three.js scene, two models compared</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“Opus 5.6 keeps doing the impossible”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 77.7K views · 681 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2126671870447817084">Post</a> · <a href="https://video.twimg.com/amplify_video/2126671716277420032/vid/avc1/1440x1796/LbHqs_FX-LI-tpKz.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2125301257439170740"><img src="https://pbs.twimg.com/amplify_video_thumb/2125301145312600064/img/zDcFZz4fe_ZOCaUg.jpg" width="260" alt="Interactive 3D scene, two model versions compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2125301257439170740">Interactive 3D scene, two model versions compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 isn't out yet... but some of us got routed”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 72.1K views · 647 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2125301257439170740">Post</a> · <a href="https://video.twimg.com/amplify_video/2125301145312600064/vid/avc1/1440x1796/heIcuUGu-uSXoajH.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sjparthi93/status/2129602056902353148"><img src="https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg" width="260" alt="Eiffel Tower built from one photo"></a><br>
+<b><a href="https://x.com/sjparthi93/status/2129602056902353148">Eiffel Tower built from one photo</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra just f*cking beat Opus 5.6. I didn't think I'd ever type that”</i></sub><br>
+<sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 128K views · 641 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/sjparthi93/status/2129602056902353148">Post</a> · <a href="https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2128410542515552304"><img src="https://pbs.twimg.com/amplify_video_thumb/2128410129322180608/img/ArEK_kQX4ZidVLPZ.jpg" width="260" alt="Gingerbread man model, same reference and prompt"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2128410542515552304">Gingerbread man model, same reference and prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“everyone's hyping opus 5.6. minimax m4 in early testing just f*cking beat it”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 164K views · 615 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2128410542515552304">Post</a> · <a href="https://video.twimg.com/amplify_video/2128410129322180608/vid/avc1/1080x1350/St9mxrglLTcTUPT9.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/mylesBaiM/status/2129258230702583829"><img src="https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg" width="260" alt="Weathering With You scene recreated on one prompt"></a><br>
+<b><a href="https://x.com/mylesBaiM/status/2129258230702583829">Weathering With You scene recreated on one prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“6.3 Astra 灰测和 Opus 5.6灰测”</i></sub><br>
+<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 212K views · 586 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/mylesBaiM/status/2129258230702583829">Post</a> · <a href="https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2127696590420795501"><img src="https://pbs.twimg.com/amplify_video_thumb/2127696486968254464/img/05cnUbhsCY9LGIhu.jpg" width="260" alt="Same scene by two model versions"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2127696590420795501">Same scene by two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Has Anthropic already released Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 129K views · 586 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2127696590420795501">Post</a> · <a href="https://video.twimg.com/amplify_video/2127696486968254464/vid/avc1/1440x1796/TgxnKkaCzytbsY0E.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2125671456948597154"><img src="https://pbs.twimg.com/amplify_video_thumb/2125671357945978880/img/ZRLDo-zQpWnuSd_G.jpg" width="260" alt="Sunset scene, two model versions side by side"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2125671456948597154">Sunset scene, two model versions side by side</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“What if Anthropic is quietly switching us over to Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 69K views · 530 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2125671456948597154">Post</a> · <a href="https://video.twimg.com/amplify_video/2125671357945978880/vid/avc1/1516x1410/Py_au7n49S5k9Agw.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2131348975219519627"><img src="https://pbs.twimg.com/amplify_video_thumb/2131346770114318336/img/ExlH0Ud2IhPtUtGD.jpg" width="260" alt="Same task by two models, cost and time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2131348975219519627">Same task by two models, cost and time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT-6.3 Astra still outclasses Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 70.8K views · 459 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2131348975219519627">Post</a> · <a href="https://video.twimg.com/amplify_video/2131346770114318336/vid/avc1/1440x1796/xrRLT5vFPuFeVBqU.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/theaidesk_/status/2125972266273943911"><img src="https://pbs.twimg.com/amplify_video_thumb/2125972229322072064/img/Tx5WP7xM7t-iWyB3.jpg" width="260" alt="Rocky landscape, two model versions side by side"></a><br>
+<b><a href="https://x.com/theaidesk_/status/2125972266273943911">Rocky landscape, two model versions side by side</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.5 vs. 5.6 is a huge leap 👀”</i></sub><br>
+<sub><a href="https://x.com/theaidesk_">@theaidesk_</a> · 32.4K views · 405 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/theaidesk_/status/2125972266273943911">Post</a> · <a href="https://video.twimg.com/amplify_video/2125972229322072064/vid/avc1/1516x1120/4LFHM53GWIYp4IM7.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2125563003462615488"><img src="https://pbs.twimg.com/amplify_video_thumb/2125562778916163584/img/CJD6xB6RDqkQz-52.jpg" width="260" alt="Chinese sailing ships scene on the same prompt"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2125563003462615488">Chinese sailing ships scene on the same prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 is a league above Opus 5.5 👀”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 24.7K views · 390 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2125563003462615488">Post</a> · <a href="https://video.twimg.com/amplify_video/2125562778916163584/vid/avc1/1280x1568/SBKGnyzrJ_uB968o.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/JamesMalsawm/status/2125779072470986927"><img src="https://pbs.twimg.com/amplify_video_thumb/2125625767094788096/img/hp_PkPadsL9zoGNA.jpg" width="260" alt="Animated SVG short film, two models on one prompt"></a><br>
+<b><a href="https://x.com/JamesMalsawm/status/2125779072470986927">Animated SVG short film, two models on one prompt</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · SVG</sub><br>
+<sub><i>“Opus 5.6 vs Gemini 4 Neon [animated SVG short film]”</i></sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 54.5K views · 362 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/JamesMalsawm/status/2125779072470986927">Post</a> · <a href="https://video.twimg.com/amplify_video/2125625767094788096/vid/avc1/1440x1440/JaW2Pv-Kzwv9a5OI.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2126790233543123361"><img src="https://pbs.twimg.com/amplify_video_thumb/2126764248457969664/img/yfLUp_iX9TPsJJqs.jpg" width="260" alt="Same scene by two model versions, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2126790233543123361">Same scene by two model versions, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“How is Opus 5.6 this much better than Opus 5.5??”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 37.2K views · 360 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2126790233543123361">Post</a> · <a href="https://video.twimg.com/amplify_video/2126764248457969664/vid/avc1/1440x1796/RaQeJ2wgo6k4lnVc.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2129162286090625478"><img src="https://pbs.twimg.com/amplify_video_thumb/2129161199946240000/img/EyN8Dl3XyKgPUOQ-.jpg" width="260" alt="Chocolate Santa, same reference and prompt"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2129162286090625478">Chocolate Santa, same reference and prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“minimax m4 vs opus 5.6, same chocolate santa. one of them printed the f*cking label backwards”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 234K views · 331 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2129162286090625478">Post</a> · <a href="https://video.twimg.com/amplify_video/2129161199946240000/vid/avc1/1080x1350/7gxDytHYoi7J1_Q_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2129988062264307994"><img src="https://pbs.twimg.com/amplify_video_thumb/2129987847427866624/img/-_5boEj2nPR2x3O8.jpg" width="260" alt="Building Stonehenge from a single photo"></a><br>
+<b><a href="https://x.com/0chob/status/2129988062264307994">Building Stonehenge from a single photo</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra just f*cking humbled Opus 5.6. never thought I'd say that about Opus”</i></sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 100K views · 325 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0chob/status/2129988062264307994">Post</a> · <a href="https://video.twimg.com/amplify_video/2129987847427866624/vid/avc1/1080x1350/NnmZYFZIvFzu9CTA.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/semichenkko/status/2126422075162402821"><img src="https://pbs.twimg.com/amplify_video_thumb/2126422020304912384/img/5p7IB0UW2bn25eiL.jpg" width="260" alt="Astronaut recreated in Blender from a reference"></a><br>
+<b><a href="https://x.com/semichenkko/status/2126422075162402821">Astronaut recreated in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“i got early access to opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/semichenkko">@semichenkko</a> · 123K views · 318 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/semichenkko/status/2126422075162402821">Post</a> · <a href="https://video.twimg.com/amplify_video/2126422020304912384/vid/avc1/1080x1156/JdCThkulaO49C_cS.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2129514686630539387"><img src="https://pbs.twimg.com/amplify_video_thumb/2129513572526882817/img/i263OVkO1_Y9ALhJ.jpg" width="260" alt="Same task by two models, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2129514686630539387">Same task by two models, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“New Astra 6.3 beats the hyped Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 50.7K views · 316 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2129514686630539387">Post</a> · <a href="https://video.twimg.com/amplify_video/2129513572526882817/vid/avc1/1440x1796/otwT3W8MSAAWkbl2.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2130331962069917927"><img src="https://pbs.twimg.com/amplify_video_thumb/2130329539121168385/img/AG-uVJsqRl0otq_D.jpg" width="260" alt="Same task by two models, quality and time"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2130331962069917927">Same task by two models, quality and time</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Astra 6.3 and Opus 5.6 pulled off the impossible”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 62.4K views · 311 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2130331962069917927">Post</a> · <a href="https://video.twimg.com/amplify_video/2130329539121168385/vid/avc1/1440x1796/6aWuOYWpD1YffZqF.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2127459889727598954"><img src="https://pbs.twimg.com/amplify_video_thumb/2127459735477587968/img/nkGTctEQLjKlz-Pp.jpg" width="260" alt="Airline pilot figurine recreated in Blender"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2127459889727598954">Airline pilot figurine recreated in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 130K views · 307 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2127459889727598954">Post</a> · <a href="https://video.twimg.com/amplify_video/2127459735477587968/vid/avc1/1080x1240/fiFp5m50zeTfAeZE.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/andreysuperior/status/2129701397130358853"><img src="https://pbs.twimg.com/amplify_video_thumb/2129697672768438272/img/dbKiwhWTsc9VX987.jpg" width="260" alt="Helicopter model from a reference"></a><br>
+<b><a href="https://x.com/andreysuperior/status/2129701397130358853">Helicopter model from a reference</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT 6.3 Astra vs Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 62K views · 298 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/andreysuperior/status/2129701397130358853">Post</a> · <a href="https://video.twimg.com/amplify_video/2129697672768438272/vid/avc1/1920x1080/EHfLQxZLuEv_iDem.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2126387773015810285"><img src="https://pbs.twimg.com/amplify_video_thumb/2126343646152642560/img/OFwEGUs3rNmlRi0J.jpg" width="260" alt="Plague doctor mask from 1650 in Blender"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2126387773015810285">Plague doctor mask from 1650 in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking embarrassed it”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 45.9K views · 298 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2126387773015810285">Post</a> · <a href="https://video.twimg.com/amplify_video/2126343646152642560/vid/avc1/1080x1156/LPgk0h1MGJ6j836d.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2126070591015026855"><img src="https://pbs.twimg.com/amplify_video_thumb/2126068869932478466/img/borcUrcbOzmtcST0.jpg" width="260" alt="Leopard 2A7 tank, two model versions"></a><br>
+<b><a href="https://x.com/vib3coded/status/2126070591015026855">Leopard 2A7 tank, two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Sonnet 5.6 rumors already? 👀”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 23.1K views · 274 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2126070591015026855">Post</a> · <a href="https://video.twimg.com/amplify_video/2126068869932478466/vid/avc1/1440x1860/-Ks42icnr27Opfn5.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2126806687852150815"><img src="https://pbs.twimg.com/amplify_video_thumb/2126806601046605824/img/M3TPnLOzwLB8E4ps.jpg" width="260" alt="Helmet from a reference, made in Blender"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2126806687852150815">Helmet from a reference, made in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 73.7K views · 266 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2126806687852150815">Post</a> · <a href="https://video.twimg.com/amplify_video/2126806601046605824/vid/avc1/1080x1264/GqivmZOT4I15ZUKz.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2127084673738133825"><img src="https://pbs.twimg.com/amplify_video_thumb/2127081151185514496/img/-gNuv_FdMIdpv3-S.jpg" width="260" alt="Same scene by two model versions, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2127084673738133825">Same scene by two model versions, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 just ran over Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 63.2K views · 262 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2127084673738133825">Post</a> · <a href="https://video.twimg.com/amplify_video/2127081151185514496/vid/avc1/1440x1796/IeeG_7KUU1KVQ3xs.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lucian__03/status/2125410894939111807"><img src="https://pbs.twimg.com/amplify_video_thumb/2125318296396599296/img/nsyj91V1XqpkBQnB.jpg" width="260" alt="3D excavator simulator in one HTML file"></a><br>
+<b><a href="https://x.com/lucian__03/status/2125410894939111807">3D excavator simulator in one HTML file</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · ⚡ One prompt · Three.js · HTML</sub><br>
+<sub><i>“Opus 5.6 vs Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · 28.4K views · 240 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/lucian__03/status/2125410894939111807">Post</a> · <a href="https://video.twimg.com/amplify_video/2125318296396599296/vid/avc1/3840x1850/KruLbFeM1AWwpUtG.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2126374228475723924"><img src="https://pbs.twimg.com/amplify_video_thumb/2126343422474596352/img/5jPUMbSr-5vDTS9w.jpg" width="260" alt="1940s diving helmet sculpted in Blender"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2126374228475723924">1940s diving helmet sculpted in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 sculpted a 1940s diving helmet in Blender. Gemini 4 Neon made a f*cking bath toy.”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 48.1K views · 234 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2126374228475723924">Post</a> · <a href="https://video.twimg.com/amplify_video/2126343422474596352/vid/avc1/1080x1204/ZvgbWsObbS67eD8W.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2131054081179357265"><img src="https://pbs.twimg.com/amplify_video_thumb/2131050256645115904/img/4qCfWsgzX1h8A8la.jpg" width="260" alt="Same task by two models, cost and time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2131054081179357265">Same task by two models, cost and time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT-6.3 Astra just wrecked Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 34.5K views · 215 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2131054081179357265">Post</a> · <a href="https://video.twimg.com/amplify_video/2131050256645115904/vid/avc1/1440x1796/0fwlmIa_7MsSR6Ew.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OmedVibeCodes/status/2130379187760615753"><img src="https://pbs.twimg.com/amplify_video_thumb/2130378701237833728/img/5jMLCLDhYVCzZo2x.jpg" width="260" alt="Side-by-side of two model versions"></a><br>
+<b><a href="https://x.com/OmedVibeCodes/status/2130379187760615753">Side-by-side of two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“This is unbelievable - Opus 5.5 vs Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · 20.2K views · 215 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/OmedVibeCodes/status/2130379187760615753">Post</a> · <a href="https://video.twimg.com/amplify_video/2130378701237833728/vid/avc1/1920x1080/SqVrErxxJj6vyGZu.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Maxq5xs/status/2130845751328780481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130807743506198528/img/LlinztwWTuwIPrNe.jpg" width="260" alt="3D frost sword, code size against polygon count"></a><br>
+<b><a href="https://x.com/Maxq5xs/status/2130845751328780481">3D frost sword, code size against polygon count</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“Opus 5.6 跟 GPT-6.3 Astra 灰测正面对比”</i></sub><br>
+<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 54.5K views · 210 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Maxq5xs/status/2130845751328780481">Post</a> · <a href="https://video.twimg.com/amplify_video/2130807743506198528/vid/avc1/1600x1080/vlRtgCoOT35uwMCx.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2127113254552113269"><img src="https://pbs.twimg.com/amplify_video_thumb/2127112822945439744/img/u_SB8XxSaLRDq1lS.jpg" width="260" alt="Tutankhamun's mask rebuilt in Blender"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2127113254552113269">Tutankhamun's mask rebuilt in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 rebuilt Tutankhamun's mask in Blender. Gemini 4 Neon made a f*cking Minion.”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 85.3K views · 201 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2127113254552113269">Post</a> · <a href="https://video.twimg.com/amplify_video/2127112822945439744/vid/avc1/1080x1350/8UJfoT1dtMmkyPbk.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2125161952263442564"><img src="https://pbs.twimg.com/amplify_video_thumb/2125161720335208448/img/4RZNtFV1pavfIhau.jpg" width="260" alt="Three.js scene, two model versions on xhigh"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125161952263442564">Three.js scene, two model versions on xhigh</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Three.js</sub><br>
+<sub><i>“Opus 5.6 (next) vs Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 15.5K views · 186 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2125161952263442564">Post</a> · <a href="https://video.twimg.com/amplify_video/2125161720335208448/vid/avc1/1920x960/JiCShQyMM0WBHj-9.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2125313222488252689"><img src="https://pbs.twimg.com/amplify_video_thumb/2125312834934358016/img/fPar8AfxDl2aCJ9e.jpg" width="260" alt="Abrams tank in Three.js, two model versions"></a><br>
+<b><a href="https://x.com/vib3coded/status/2125313222488252689">Abrams tank in Three.js, two model versions</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“Opus 5.6 is a cut above Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 13.3K views · 179 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2125313222488252689">Post</a> · <a href="https://video.twimg.com/amplify_video/2125312834934358016/vid/avc1/1280x1600/yl6HaTJRl3JcRZRQ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2125665412885200938"><img src="https://pbs.twimg.com/amplify_video_thumb/2125664426296549376/img/DaHpRys37afmpq-u.jpg" width="260" alt="Same scene by two model versions, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2125665412885200938">Same scene by two model versions, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Nobody's talking about it, but Opus 5.6 might already be in your Claude”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 29.7K views · 175 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2125665412885200938">Post</a> · <a href="https://video.twimg.com/amplify_video/2125664426296549376/vid/avc1/1440x1796/fjVNDonjcY6dPMCp.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129530007483515107"><img src="https://pbs.twimg.com/amplify_video_thumb/2129529832308420609/img/8I78LLWtLmtSqlvK.jpg" width="260" alt="Christmas tree carved from a block of ice"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129530007483515107">Christmas tree carved from a block of ice</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 26.6K views · 175 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2129530007483515107">Post</a> · <a href="https://video.twimg.com/amplify_video/2129529832308420609/vid/avc1/1080x1504/HgNEgdi72SL41GON.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2127766490543784392"><img src="https://pbs.twimg.com/amplify_video_thumb/2127766455802327040/img/_SqMieXHGg6G-wTS.jpg" width="260" alt="LEGO fighter pilot recreated in Blender"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2127766490543784392">LEGO fighter pilot recreated in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 25.2K views · 167 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2127766490543784392">Post</a> · <a href="https://video.twimg.com/amplify_video/2127766455802327040/vid/avc1/1080x1240/ZMLcVIYUMQNO_Xkx.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/devdivygoyal/status/2131476264276140538"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476168146857984/img/MYbc4RrQKs4e5ECY.jpg" width="260" alt="Side-by-side test of two models"></a><br>
+<b><a href="https://x.com/devdivygoyal/status/2131476264276140538">Side-by-side test of two models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Chatgpt 6.3 Astra vs Opus 5.6 (routed)”</i></sub><br>
+<sub><a href="https://x.com/devdivygoyal">@devdivygoyal</a> · 38K views · 164 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/devdivygoyal/status/2131476264276140538">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476168146857984/vid/avc1/1280x720/7Wpl1Z7DPr6_bLNw.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2128101809130770468"><img src="https://pbs.twimg.com/amplify_video_thumb/2128101256635834368/img/sk5Lxd-42sr7TvvV.jpg" width="260" alt="Spaceship built on the same prompt"></a><br>
+<b><a href="https://x.com/vib3coded/status/2128101809130770468">Spaceship built on the same prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“If this is Opus 5.6, give me back my Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 21.6K views · 163 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2128101809130770468">Post</a> · <a href="https://video.twimg.com/amplify_video/2128101256635834368/vid/avc1/1080x1216/0KDBpanbpHEbSbAe.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/zuvexxx/status/2129309864174211575"><img src="https://pbs.twimg.com/amplify_video_thumb/2129309656564609025/img/TBe-i9eJbLg4q-EM.jpg" width="260" alt="Crystal-quilled character from a reference"></a><br>
+<b><a href="https://x.com/zuvexxx/status/2129309864174211575">Crystal-quilled character from a reference</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“top: opus 5.6. crystal quills, energy arcs through the hands, eyes that ignite, fur on the chest”</i></sub><br>
+<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 29.6K views · 162 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/zuvexxx/status/2129309864174211575">Post</a> · <a href="https://video.twimg.com/amplify_video/2129309656564609025/vid/avc1/1080x1350/5RKyT52XzROPkDVY.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2126328315602452812"><img src="https://pbs.twimg.com/amplify_video_thumb/2126328118180782080/img/GczNr_TTJqjkudby.jpg" width="260" alt="One model against two others on the same task"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2126328315602452812">One model against two others on the same task</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 just destroyed two models at once”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 25.7K views · 161 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2126328315602452812">Post</a> · <a href="https://video.twimg.com/amplify_video/2126328118180782080/vid/avc1/1440x1796/VnZvvbTNpBLfmQ-i.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SPAC89/status/2125260198654644288"><img src="https://pbs.twimg.com/amplify_video_thumb/2125259834840731648/img/Md7Ba9Zgq8GIsnZD.jpg" width="260" alt="Side-by-side of two model versions"></a><br>
+<b><a href="https://x.com/SPAC89/status/2125260198654644288">Side-by-side of two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/SPAC89">@SPAC89</a> · 16K views · 158 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/SPAC89/status/2125260198654644288">Post</a> · <a href="https://video.twimg.com/amplify_video/2125259834840731648/vid/avc1/1080x1080/SPSzf9uU-ipcMWYv.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2127682865315942455"><img src="https://pbs.twimg.com/amplify_video_thumb/2127682245070630912/img/W2iwiis5Yw0mjGjh.jpg" width="260" alt="Hazmat diver from one reference, three methods"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2127682865315942455">Hazmat diver from one reference, three methods</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 and Astra 6.2 in Blender vs Tencent's new Hy3D 3.6”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 15.7K views · 158 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2127682865315942455">Post</a> · <a href="https://video.twimg.com/amplify_video/2127682245070630912/vid/avc1/1080x2032/Gs-K-mikAYWwzvgQ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2126011438485643591"><img src="https://pbs.twimg.com/amplify_video_thumb/2126010833960370176/img/SMozQ2Tz48QELJk3.jpg" width="260" alt="Meteor impact scene, two model versions"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2126011438485643591">Meteor impact scene, two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 just dropped a meteor on Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 20.8K views · 155 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2126011438485643591">Post</a> · <a href="https://video.twimg.com/amplify_video/2126010833960370176/vid/avc1/1440x1796/XaGH7Fd6gOJaleGN.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2128405477927051540"><img src="https://pbs.twimg.com/amplify_video_thumb/2128404979077562369/img/3L-DDqY5495g1XnT.jpg" width="260" alt="Samurai swinging a sword from one reference"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2128405477927051540">Samurai swinging a sword from one reference</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“还在内测的 MiniMax M4,已经把 Opus 5.6 打爆了。只要 $8”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 24.9K views · 154 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2128405477927051540">Post</a> · <a href="https://video.twimg.com/amplify_video/2128404979077562369/vid/avc1/1440x1608/Z7mCNLThg_4gNIqV.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2129907270561468486"><img src="https://pbs.twimg.com/amplify_video_thumb/2129906625301360640/img/xaggGYpmHCzwPuNl.jpg" width="260" alt="LEGO R2-D2 from one photo, four models"></a><br>
+<b><a href="https://x.com/noclipepe/status/2129907270561468486">LEGO R2-D2 from one photo, four models</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Three.js</sub><br>
+<sub><i>“Qwen4-35B built R2-D2 on my RTX 3060. Opus 5.6 called the lawyers 💀”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 21.2K views · 153 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2129907270561468486">Post</a> · <a href="https://video.twimg.com/amplify_video/2129906625301360640/vid/avc1/1200x1200/p6mOd00V74bxSis3.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2125069082093359527"><img src="https://pbs.twimg.com/amplify_video_thumb/2125069034756390912/img/Xd4l46Ntnl64wbi-.jpg" width="260" alt="Tokyo scene in one shot, two model versions"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125069082093359527">Tokyo scene in one shot, two model versions</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“Opus 5.6(next) vs Opus 5.5 Tokyo one shot generation”</i></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 20.6K views · 148 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2125069082093359527">Post</a> · <a href="https://video.twimg.com/amplify_video/2125069034756390912/vid/avc1/1920x960/x5qqPlq7CnsRJkSg.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xtobiet_/status/2130024548313510271"><img src="https://pbs.twimg.com/amplify_video_thumb/2129694314355646464/img/SMW9HLnSTgFfdhDx.jpg" width="260" alt="Side-by-side test of two models on one prompt"></a><br>
+<b><a href="https://x.com/0xtobiet_/status/2130024548313510271">Side-by-side test of two models on one prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“routed Opus 5.6 and Astra 6.3 test using the same prompt on XHigh”</i></sub><br>
+<sub><a href="https://x.com/0xtobiet_">@0xtobiet_</a> · 4.4K views · 148 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0xtobiet_/status/2130024548313510271">Post</a> · <a href="https://video.twimg.com/amplify_video/2129694314355646464/vid/avc1/1440x1796/lf06uYifDFp_jKmB.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2130689591766405136"><img src="https://pbs.twimg.com/amplify_video_thumb/2130686975866732544/img/X8abWj4dicuXOSJc.jpg" width="260" alt="Car driving a mountain route, same prompt"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2130689591766405136">Car driving a mountain route, same prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Sent Astra 6.3 and Opus 5.6 into the mountains”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 55.4K views · 145 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2130689591766405136">Post</a> · <a href="https://video.twimg.com/amplify_video/2130686975866732544/vid/avc1/1440x1796/hjB8Pk10Ono-_O5p.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2125548561890771349"><img src="https://pbs.twimg.com/amplify_video_thumb/2125548132440190976/img/S6WpwDf8dKdzyvZr.jpg" width="260" alt="Red-hot ball against eight objects in Three.js"></a><br>
+<b><a href="https://x.com/noclipepe/status/2125548561890771349">Red-hot ball against eight objects in Three.js</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Three.js</sub><br>
+<sub><i>“Opus 5.6 vs Opus 5.5: red hot ball vs 8 objects”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 59.5K views · 140 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2125548561890771349">Post</a> · <a href="https://video.twimg.com/amplify_video/2125548132440190976/vid/avc1/1200x1200/XU1AMiQIfTVoQdZ_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2130330895538147502"><img src="https://pbs.twimg.com/amplify_video_thumb/2130330393567952896/img/Osk4FydkYwpnbUBW.jpg" width="260" alt="Cursed sword, pure code against a large GLB"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2130330895538147502">Cursed sword, pure code against a large GLB</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“Did GPT-6.3 Astra just humble the hyped Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 13.1K views · 140 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2130330895538147502">Post</a> · <a href="https://video.twimg.com/amplify_video/2130330393567952896/vid/avc1/1600x1080/yYN9mBxNQzBh8tNW.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Marlenuii/status/2127096953678840159"><img src="https://pbs.twimg.com/amplify_video_thumb/2127096701366284288/img/2lm2DwXqLfQN1Ejw.jpg" width="260" alt="Plague doctor from one reference in Blender"></a><br>
+<b><a href="https://x.com/Marlenuii/status/2127096953678840159">Plague doctor from one reference in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Claude Opus 5.6 and Gemini 4 Neon approach 3D modeling like two completely different species 😭”</i></sub><br>
+<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 23.1K views · 139 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/Marlenuii/status/2127096953678840159">Post</a> · <a href="https://video.twimg.com/amplify_video/2127096701366284288/vid/avc1/1080x1156/nN0yIITMHekP-Uxl.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130098864833097917"><img src="https://pbs.twimg.com/amplify_video_thumb/2130098663464529920/img/Qg2Ac5rBBdRMUPOJ.jpg" width="260" alt="Same reference by two models, time and cost"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130098864833097917">Same reference by two models, time and cost</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“New GPT-6.3 Astra beats the hyped Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 51.4K views · 136 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130098864833097917">Post</a> · <a href="https://video.twimg.com/amplify_video/2130098663464529920/vid/avc1/1080x1416/6djNo9t9PlUFSYzv.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2126718485614964866"><img src="https://pbs.twimg.com/amplify_video_thumb/2126718098426171392/img/2i8R8NAlzAzXcRct.jpg" width="260" alt="Eiffel Tower in Blender on a $3 budget"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2126718485614964866">Eiffel Tower in Blender on a $3 budget</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 built 3x more Eiffel Tower than 5.5 for the same $3, and Anthropic still pretends it doesn't exist.”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 20.9K views · 135 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2126718485614964866">Post</a> · <a href="https://video.twimg.com/amplify_video/2126718098426171392/vid/avc1/1080x1350/DyUD9v8ADaUraLSv.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2127447181577900387"><img src="https://pbs.twimg.com/amplify_video_thumb/2127447047506628608/img/H8DKQA3Kr8BOUDpE.jpg" width="260" alt="Snow scene, two model versions"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2127447181577900387">Snow scene, two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 just buried Opus 5.5 in snow”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 15.8K views · 134 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2127447181577900387">Post</a> · <a href="https://video.twimg.com/amplify_video/2127447047506628608/vid/avc1/1440x1796/6B88U7KErSVfxDNS.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2128881765393821712"><img src="https://pbs.twimg.com/amplify_video_thumb/2128728471744421888/img/4Rt_u9SuBy_9oSQu.jpg" width="260" alt="Same task by two models, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2128881765393821712">Same task by two models, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Still think Opus 5.6 is fake?”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 21.1K views · 132 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2128881765393821712">Post</a> · <a href="https://video.twimg.com/amplify_video/2128728471744421888/vid/avc1/1440x1796/nkk9XE3X049pKqlv.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2127134354958668129"><img src="https://pbs.twimg.com/amplify_video_thumb/2127134292878708736/img/XvNuDNu5fAwB6gvY.jpg" width="260" alt="Helmet recreated in Blender from a reference"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2127134354958668129">Helmet recreated in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 spent 14 extra minutes on this helmet. Can you tell?”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 31.4K views · 126 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2127134354958668129">Post</a> · <a href="https://video.twimg.com/amplify_video/2127134292878708736/vid/avc1/1080x1240/bexH_EiljeJYt9xZ.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2131474505310577138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474418257756161/img/OL_Aw_PR4wp0a070.jpg" width="260" alt="Christmas train at night over a viaduct"></a><br>
+<b><a href="https://x.com/athensxbt/status/2131474505310577138">Christmas train at night over a viaduct</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“ChatGPT 6.3 Astra just made Claude Opus 5.6 look like a f*cking PS1 game”</i></sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 60.8K views · 125 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2131474505310577138">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474418257756161/vid/avc1/1080x1350/E1GXy4Pxd66qLzec.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2126981012001288440"><img src="https://pbs.twimg.com/amplify_video_thumb/2126980909433819136/img/-X0k1SF-kgmhVTE5.jpg" width="260" alt="Same task by two models, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2126981012001288440">Same task by two models, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 just cleaned up a potential competitor”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 22.4K views · 124 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2126981012001288440">Post</a> · <a href="https://video.twimg.com/amplify_video/2126980909433819136/vid/avc1/1440x1796/wpHO5vGMc8NHlpKQ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xCodder/status/2127789646042042791"><img src="https://pbs.twimg.com/amplify_video_thumb/2127789421042737152/img/bEdeoEfRph_3zEuh.jpg" width="260" alt="WALL-E recreated in Blender from a reference"></a><br>
+<b><a href="https://x.com/0xCodder/status/2127789646042042791">WALL-E recreated in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“opus 5.6 isn’t even out yet and astra 6.2 is already in trouble”</i></sub><br>
+<sub><a href="https://x.com/0xCodder">@0xCodder</a> · 22.4K views · 124 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/0xCodder/status/2127789646042042791">Post</a> · <a href="https://video.twimg.com/amplify_video/2127789421042737152/vid/avc1/1080x1156/UAqOQ-NGNI8jmhX8.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2128779652483145939"><img src="https://pbs.twimg.com/amplify_video_thumb/2128779545134137344/img/m9y2coN7FMsxYM5p.jpg" width="260" alt="Hatsune Miku in Blender from one reference"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2128779652483145939">Hatsune Miku in Blender from one reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 把初音做成了他妈的宜家家具。MiniMax M4 做出了演唱会版的她”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 19.9K views · 119 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2128779652483145939">Post</a> · <a href="https://video.twimg.com/amplify_video/2128779545134137344/vid/avc1/1080x1350/sB70gz_a8iI_dKgA.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130612518846681345"><img src="https://pbs.twimg.com/amplify_video_thumb/2130612099453685760/img/JXBqGG3wU60kFcxn.jpg" width="260" alt="Same reference by two models, time and cost"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130612518846681345">Same reference by two models, time and cost</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT-6.3 Astra and Opus 5.6 dropping soon?”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 16.5K views · 119 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130612518846681345">Post</a> · <a href="https://video.twimg.com/amplify_video/2130612099453685760/vid/avc1/1080x1408/MyC1319Bq4zLyfKZ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2126296482982543761"><img src="https://pbs.twimg.com/amplify_video_thumb/2126295435195158529/img/5uq6FFtC0olxF9nR.jpg" width="260" alt="One task by three models"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2126296482982543761">One task by three models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“What the f*ck, Claude Opus 5.6 just destroyed Claude Opus 5.5 and Gemini 4 Neon.”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 15K views · 114 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2126296482982543761">Post</a> · <a href="https://video.twimg.com/amplify_video/2126295435195158529/vid/avc1/1080x1350/Q7UHPD-h7lcoUwJF.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2130680651338637604"><img src="https://pbs.twimg.com/amplify_video_thumb/2130680619155800064/img/uQT8J5PgazLwWDxu.jpg" width="260" alt="Cat model by three models"></a><br>
+<b><a href="https://x.com/noclipepe/status/2130680651338637604">Cat model by three models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 cost 3x more than GPT-6.3 Astra and made the creepier cat”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 24K views · 113 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2130680651338637604">Post</a> · <a href="https://video.twimg.com/amplify_video/2130680619155800064/vid/avc1/1080x1920/RjfToo_H_Fi2eeTk.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/hnyonh/status/2130858108822114708"><img src="https://pbs.twimg.com/amplify_video_thumb/2130855955319672832/img/a9Am40xlJcjjUZVJ.jpg" width="260" alt="Otter cafe game map from the same prompt and props"></a><br>
+<b><a href="https://x.com/hnyonh/status/2130858108822114708">Otter cafe game map from the same prompt and props</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT 6.2 Astra vs Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/hnyonh">@hnyonh</a> · 6K views · 113 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/hnyonh/status/2130858108822114708">Post</a> · <a href="https://video.twimg.com/amplify_video/2130855955319672832/vid/avc1/1920x1080/gBFSZIP5UCD7a0HV.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2129942813420769523"><img src="https://pbs.twimg.com/amplify_video_thumb/2129941432769376257/img/UtIWQJxN9E5kb0HQ.jpg" width="260" alt="Viking fjord made of jelly"></a><br>
+<b><a href="https://x.com/vib3coded/status/2129942813420769523">Viking fjord made of jelly</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 - $9.22 and 27 minutes”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 6K views · 113 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2129942813420769523">Post</a> · <a href="https://video.twimg.com/amplify_video/2129941432769376257/vid/avc1/1080x1216/e5nQK-v9bKh4tfGP.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xCodder/status/2127024932995391777"><img src="https://pbs.twimg.com/amplify_video_thumb/2127024874887454720/img/BuIAIROaebyujRsd.jpg" width="260" alt="T-rex recreated in Blender from a reference"></a><br>
+<b><a href="https://x.com/0xCodder/status/2127024932995391777">T-rex recreated in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“got early access to opus 5.6 before anyone else”</i></sub><br>
+<sub><a href="https://x.com/0xCodder">@0xCodder</a> · 19.3K views · 107 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/0xCodder/status/2127024932995391777">Post</a> · <a href="https://video.twimg.com/amplify_video/2127024874887454720/vid/avc1/1080x1156/LLMhmMh0M8vqc-Oh.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2125910525284638881"><img src="https://pbs.twimg.com/amplify_video_thumb/2125910329863417856/img/l3CV-fvIZdWa7wYp.jpg" width="260" alt="12-stage domino chain reaction"></a><br>
+<b><a href="https://x.com/noclipepe/status/2125910525284638881">12-stage domino chain reaction</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“Opus Next (5.6) vs Opus 5.5: a 12-stage chain reaction”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 15.9K views · 107 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2125910525284638881">Post</a> · <a href="https://video.twimg.com/amplify_video/2125910329863417856/vid/avc1/1200x1200/xi4bEyXWNyMoPq1b.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2126381294569292123"><img src="https://pbs.twimg.com/amplify_video_thumb/2126378780633485313/img/Du1QAl5KyZN8QZjw.jpg" width="260" alt="DeLorean built in Blender with Python"></a><br>
+<b><a href="https://x.com/noclipepe/status/2126381294569292123">DeLorean built in Blender with Python</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Blender · Python</sub><br>
+<sub><i>“Opus 5.6 vs GPT-6.2 Astra built a DeLorean in Blender”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 15.9K views · 105 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2126381294569292123">Post</a> · <a href="https://video.twimg.com/amplify_video/2126378780633485313/vid/avc1/1200x1200/wpO_2kmJMzgk6_hH.mp4">▶ MP4</a> · <a href="https://github.com/noclipepe/blender-ai-autopilot">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/smartcoin69/status/2131063895494140111"><img src="https://pbs.twimg.com/amplify_video_thumb/2131053614953029632/img/UfRXWizb1IZ0p-eL.jpg" width="260" alt="Red supercar driving home on Christmas night"></a><br>
+<b><a href="https://x.com/smartcoin69/status/2131063895494140111">Red supercar driving home on Christmas night</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“I gave ChatGPT-6.3 Astra and Opus 5.6 the exact same prompt”</i></sub><br>
+<sub><a href="https://x.com/smartcoin69">@smartcoin69</a> · 4.2K views · 105 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/smartcoin69/status/2131063895494140111">Post</a> · <a href="https://video.twimg.com/amplify_video/2131053614953029632/vid/avc1/1080x1350/x6xh6xOA7KTL1W_9.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/theaidesk_/status/2126289355954426274"><img src="https://pbs.twimg.com/amplify_video_thumb/2126286979172028416/img/lVFiIVn7yMhDPMw9.jpg" width="260" alt="Same scene, two model versions"></a><br>
+<b><a href="https://x.com/theaidesk_/status/2126289355954426274">Same scene, two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.5 vs. 5.6 👀”</i></sub><br>
+<sub><a href="https://x.com/theaidesk_">@theaidesk_</a> · 9.8K views · 104 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/theaidesk_/status/2126289355954426274">Post</a> · <a href="https://video.twimg.com/amplify_video/2126286979172028416/vid/avc1/1516x1120/1_YdHYNBFXCppTjG.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2125430728305369324"><img src="https://pbs.twimg.com/amplify_video_thumb/2125430694075572225/img/a_Nm8XoFF-whlmTa.jpg" width="260" alt="China scene in one shot, three models"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125430728305369324">China scene in one shot, three models</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt · Devin</sub><br>
+<sub><i>“Opus 5.6 (next) vs Fable 5.2 vs Opus 5.5 in Devin: one shot China”</i></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 11.9K views · 97 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2125430728305369324">Post</a> · <a href="https://video.twimg.com/amplify_video/2125430694075572225/vid/avc1/1920x640/F7jvldm1wP0T_wih.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2127796654082572431"><img src="https://pbs.twimg.com/amplify_video_thumb/2127795226785763328/img/RrLmFV7jyMSb_zU_.jpg" width="260" alt="Same task by two model versions, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2127796654082572431">Same task by two model versions, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“And nobody's saying Opus 5.6 is out yet?”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 11.4K views · 96 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2127796654082572431">Post</a> · <a href="https://video.twimg.com/amplify_video/2127795226785763328/vid/avc1/1440x1796/5wVTMq-nqqPMwcf-.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Apexxxzz/status/2131127580824895787"><img src="https://pbs.twimg.com/amplify_video_thumb/2131127550889918465/img/msVxeDz2wph52Bfa.jpg" width="260" alt="Cat photo turned into a 3D model by three models"></a><br>
+<b><a href="https://x.com/Apexxxzz/status/2131127580824895787">Cat photo turned into a 3D model by three models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 y Neon 4 convierten una foto de gato en un modelo 3D hiperrealista, con buen movimiento…”</i></sub><br>
+<sub><a href="https://x.com/Apexxxzz">@Apexxxzz</a> · 85.6K views · 94 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Apexxxzz/status/2131127580824895787">Post</a> · <a href="https://video.twimg.com/amplify_video/2131127550889918465/vid/avc1/1080x1920/marv-FyUA8b71h5n.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2130749005462204886"><img src="https://pbs.twimg.com/amplify_video_thumb/2130748859865329664/img/WHlunoB4kwUFIuDZ.jpg" width="260" alt="Miniature water park inside a sliced lemon"></a><br>
+<b><a href="https://x.com/noclipepe/status/2130749005462204886">Miniature water park inside a sliced lemon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6: 1h 35m, routed”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 13.9K views · 94 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2130749005462204886">Post</a> · <a href="https://video.twimg.com/amplify_video/2130748859865329664/vid/avc1/1600x900/ESvu_ZHTSeSJsfPo.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129884509847814263"><img src="https://pbs.twimg.com/amplify_video_thumb/2129883469484335104/img/NnqPmoMuBuwgv73h.jpg" width="260" alt="Same reference by two models, time and cost"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129884509847814263">Same reference by two models, time and cost</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT-6.3 Astra is clearly pulling ahead of Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 17.3K views · 93 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2129884509847814263">Post</a> · <a href="https://video.twimg.com/amplify_video/2129883469484335104/vid/avc1/1080x1416/KaIpQgsS_i-vnKOv.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/andreysuperior/status/2127073670430445753"><img src="https://pbs.twimg.com/amplify_video_thumb/2127073490285002752/img/e4eirwbTvweeY-Pk.jpg" width="260" alt="Plane built from scratch in Blender"></a><br>
+<b><a href="https://x.com/andreysuperior/status/2127073670430445753">Plane built from scratch in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“i got early access to opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 5.8K views · 93 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/andreysuperior/status/2127073670430445753">Post</a> · <a href="https://video.twimg.com/amplify_video/2127073490285002752/vid/avc1/1920x1080/xFfXb6jbOtvG6Cle.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/karanC_12/status/2125855188133228916"><img src="https://pbs.twimg.com/amplify_video_thumb/2125847584677957633/img/7QOpQ1r6Kyf-_pzL.jpg" width="260" alt="Side-by-side test of two models"></a><br>
+<b><a href="https://x.com/karanC_12/status/2125855188133228916">Side-by-side test of two models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Gemini 4 Neon”</i></sub><br>
+<sub><a href="https://x.com/karanC_12">@karanC_12</a> · 7.6K views · 91 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/karanC_12/status/2125855188133228916">Post</a> · <a href="https://video.twimg.com/amplify_video/2125847584677957633/vid/avc1/1440x1440/rknGzh8dBRnDagKb.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2131097449972539864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131097378304208896/img/BWlPn_pzcSVeUhnr.jpg" width="260" alt="Same task by two models, time and cost"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2131097449972539864">Same task by two models, time and cost</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 (routed) - 1 hour 15 minutes and $33.75”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 7K views · 91 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2131097449972539864">Post</a> · <a href="https://video.twimg.com/amplify_video/2131097378304208896/vid/avc1/1996x670/OIjhpluzq_0RkuAp.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/zuvexxx/status/2130339384364876007"><img src="https://pbs.twimg.com/amplify_video_thumb/2130339271508635648/img/Qs7jRFBgtv28CY48.jpg" width="260" alt="R34 car from the same reference and prompt"></a><br>
+<b><a href="https://x.com/zuvexxx/status/2130339384364876007">R34 car from the same reference and prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“I GOT EARLY ACCESS TO GPT-6.3 ASTRA. SAME R34, SAME PROMPT AS OPUS 5.6. ONE OF THEM FORGOT THE F*CKING…”</i></sub><br>
+<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 6.4K views · 91 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/zuvexxx/status/2130339384364876007">Post</a> · <a href="https://video.twimg.com/amplify_video/2130339271508635648/vid/avc1/1080x1350/4hUj_oa4SZU0wmQf.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2128906056843632815"><img src="https://pbs.twimg.com/amplify_video_thumb/2128905101133701120/img/tOTueS_BRcHBRBtK.jpg" width="260" alt="Space station on the same task"></a><br>
+<b><a href="https://x.com/vib3coded/status/2128906056843632815">Space station on the same task</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“What’s up with my Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 6K views · 90 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2128906056843632815">Post</a> · <a href="https://video.twimg.com/amplify_video/2128905101133701120/vid/avc1/1280x1600/xsTWAWKunf_rl5RU.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xDeliriumm/status/2130068227870851440"><img src="https://pbs.twimg.com/amplify_video_thumb/2130068142302875649/img/9emttwonETwOVaWp.jpg" width="260" alt="Porsche from one reference image"></a><br>
+<b><a href="https://x.com/0xDeliriumm/status/2130068227870851440">Porsche from one reference image</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.2 - early access to both”</i></sub><br>
+<sub><a href="https://x.com/0xDeliriumm">@0xDeliriumm</a> · 95.4K views · 86 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0xDeliriumm/status/2130068227870851440">Post</a> · <a href="https://video.twimg.com/amplify_video/2130068142302875649/vid/avc1/1920x1080/TmxjgnfREl2S0MbQ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2127007209557045563"><img src="https://pbs.twimg.com/amplify_video_thumb/2127007177768312832/img/qWUk-B2fXGilYGwr.jpg" width="260" alt="Gladiator helmet in Blender from a reference"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2127007209557045563">Gladiator helmet in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.2 in Blender. Same gladiator helmet reference”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 7.2K views · 85 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2127007209557045563">Post</a> · <a href="https://video.twimg.com/amplify_video/2127007177768312832/vid/avc1/1080x1264/awyHkil8PxPc0MBk.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/andreysuperior/status/2127327527190351882"><img src="https://pbs.twimg.com/amplify_video_thumb/2127326869598912512/img/97U7Y9hvDEIdyEEQ.jpg" width="260" alt="Knight built from scratch in Blender"></a><br>
+<b><a href="https://x.com/andreysuperior/status/2127327527190351882">Knight built from scratch in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“i got early access to opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6.1K views · 83 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/andreysuperior/status/2127327527190351882">Post</a> · <a href="https://video.twimg.com/amplify_video/2127326869598912512/vid/avc1/1080x1156/NucH2Pc3ODKCPXLG.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2130421837179806111"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421691452968961/img/f_97M9raGCeFKbyI.jpg" width="260" alt="Same task by two models, cost and time"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2130421837179806111">Same task by two models, cost and time</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 and Astra 6.3 are still crushing the competition”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 9.1K views · 82 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2130421837179806111">Post</a> · <a href="https://video.twimg.com/amplify_video/2130421691452968961/vid/avc1/1440x1796/lU2tgFbG8-x0Hu-z.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/notjazii/status/2125298800646602976"><img src="https://pbs.twimg.com/amplify_video_thumb/2125296298610061313/img/BT0Vz1t7HOjlKat8.jpg" width="260" alt="Creative front-end developer website"></a><br>
+<b><a href="https://x.com/notjazii/status/2125298800646602976">Creative front-end developer website</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.5 vs Opus 5.6 (routed model)”</i></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · 4.9K views · 81 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/notjazii/status/2125298800646602976">Post</a> · <a href="https://video.twimg.com/amplify_video/2125296298610061313/vid/avc1/2520x1080/CprMsY2EzzbEPL5z.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2129962508345897105"><img src="https://pbs.twimg.com/amplify_video_thumb/2129961519651643392/img/VSJ4EmbJVcRxVrdL.jpg" width="260" alt="Same task by two models, cost and time"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2129962508345897105">Same task by two models, cost and time</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 (routed) - $9.66, 37 min”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 6.5K views · 80 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2129962508345897105">Post</a> · <a href="https://video.twimg.com/amplify_video/2129961519651643392/vid/avc1/1440x1796/2JHFHvaC5XaHw3da.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/andreysuperior/status/2126689636147765736"><img src="https://pbs.twimg.com/amplify_video_thumb/2126689550592270336/img/Y5hOrRuEMPbFnl9w.jpg" width="260" alt="Samurai built from scratch in Blender"></a><br>
+<b><a href="https://x.com/andreysuperior/status/2126689636147765736">Samurai built from scratch in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“opus 5.6 isn't even out yet”</i></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6.2K views · 80 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/andreysuperior/status/2126689636147765736">Post</a> · <a href="https://video.twimg.com/amplify_video/2126689550592270336/vid/avc1/1080x1920/JBfmZE0jly64N7RN.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dav338876/status/2126749118085427413"><img src="https://pbs.twimg.com/amplify_video_thumb/2126727167161647104/img/Ypp_c3QDotYHCwgz.jpg" width="260" alt="Same scene by two model versions, time compared"></a><br>
+<b><a href="https://x.com/Dav338876/status/2126749118085427413">Same scene by two model versions, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“🔥Claude Opus 5.6 泄露!!!”</i></sub><br>
+<sub><a href="https://x.com/Dav338876">@Dav338876</a> · 14.9K views · 79 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/Dav338876/status/2126749118085427413">Post</a> · <a href="https://video.twimg.com/amplify_video/2126727167161647104/vid/avc1/1876x1030/yL-cGuS7lIul9HVm.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2127334664214053093"><img src="https://pbs.twimg.com/amplify_video_thumb/2127333958534696960/img/XlPV009L625oNjd4.jpg" width="260" alt="Same task by two models, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2127334664214053093">Same task by two models, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 left Grok 4.7 no chance.”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 13.9K views · 77 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2127334664214053093">Post</a> · <a href="https://video.twimg.com/amplify_video/2127333958534696960/vid/avc1/1440x1796/xZDmyAF45A-6i8vT.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2127363486347051449"><img src="https://pbs.twimg.com/amplify_video_thumb/2127363458416943104/img/DVVYV9jqX33m5S3z.jpg" width="260" alt="Construction worker figurine in Blender"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2127363486347051449">Construction worker figurine in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 16.3K views · 76 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2127363486347051449">Post</a> · <a href="https://video.twimg.com/amplify_video/2127363458416943104/vid/avc1/1080x1240/5tNHn3WWghj98Xvp.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IryhaCodex/status/2129714482591207497"><img src="https://pbs.twimg.com/amplify_video_thumb/2129714173370040320/img/s6vaRXEmnjH1BWEZ.jpg" width="260" alt="Japanese garden in a bowl"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2129714482591207497">Japanese garden in a bowl</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 (XHigh) - 21 minutes and $7.54”</i></sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 5.2K views · 76 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/IryhaCodex/status/2129714482591207497">Post</a> · <a href="https://video.twimg.com/amplify_video/2129714173370040320/vid/avc1/1280x1440/c_7jXpyy1aQX00PV.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2127496218964087280"><img src="https://pbs.twimg.com/amplify_video_thumb/2127495308028280833/img/D1xRZIW2rPJzDxD-.jpg" width="260" alt="Michelangelo's David sculpted in Blender"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2127496218964087280">Michelangelo's David sculpted in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 sculpted Michelangelo's David in Blender. Gemini 4 Neon made a f*cking Mr. Potato Head.”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 16.1K views · 75 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2127496218964087280">Post</a> · <a href="https://video.twimg.com/amplify_video/2127495308028280833/vid/avc1/1080x1350/jtnrkD-NqO8-mf7D.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2128157692308938808"><img src="https://pbs.twimg.com/amplify_video_thumb/2128156205512048640/img/p2hAVWNQOesYdKPH.jpg" width="260" alt="Same task by two models, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2128157692308938808">Same task by two models, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Right now, Opus 5.6 is doing something unreal”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 15.7K views · 75 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2128157692308938808">Post</a> · <a href="https://video.twimg.com/amplify_video/2128156205512048640/vid/avc1/1440x1796/MqRAZi2eDBohcPYS.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/zuvexxx/status/2131117307048886656"><img src="https://pbs.twimg.com/amplify_video_thumb/2131117230066749440/img/d6hcSNTLHxda0XgF.jpg" width="260" alt="Excalibur sword, compact code against a large GLB"></a><br>
+<b><a href="https://x.com/zuvexxx/status/2131117307048886656">Excalibur sword, compact code against a large GLB</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ASTRA 6.3 SHIPPED 118 MB. OPUS 5.6 BUILT THE SAME EXCALIBUR IN 96 KB OF F*CKING CODE”</i></sub><br>
+<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 11.9K views · 75 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/zuvexxx/status/2131117307048886656">Post</a> · <a href="https://video.twimg.com/amplify_video/2131117230066749440/vid/avc1/1600x1080/XODuo8bw8dMv_1SX.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2130969508185862585"><img src="https://pbs.twimg.com/amplify_video_thumb/2130968733967405056/img/BXk_YlbAgPcUxgkb.jpg" width="260" alt="Same task by two models, cost and time"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2130969508185862585">Same task by two models, cost and time</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 (routed) - $13.32, 33 min”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4.9K views · 74 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2130969508185862585">Post</a> · <a href="https://video.twimg.com/amplify_video/2130968733967405056/vid/avc1/1440x1796/7kUSPfBWgN56n1oz.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/kinderlayer/status/2126635061927632959"><img src="https://pbs.twimg.com/amplify_video_thumb/2126634917190647808/img/e8YkDwa6YM4_VK-L.jpg" width="260" alt="Full chess game between two models, scored by Stockfish"></a><br>
+<b><a href="https://x.com/kinderlayer/status/2126635061927632959">Full chess game between two models, scored by Stockfish</a></b><br>
+<sub>⚖️ Side by side · Stockfish</sub><br>
+<sub><i>“…king fascinating - I made Claude fight itself again. Claude Opus 5.6 vs Claude Fable 5.2, a full game of…”</i></sub><br>
+<sub><a href="https://x.com/kinderlayer">@kinderlayer</a> · 3.8K views · 72 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/kinderlayer/status/2126635061927632959">Post</a> · <a href="https://video.twimg.com/amplify_video/2126634917190647808/vid/avc1/1280x720/GOegMMYHwNTd4qy6.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Leviwoyun/status/2130841884037890331"><img src="https://pbs.twimg.com/amplify_video_thumb/2130841695415857152/img/zeKrQcfiNL7gcHce.jpg" width="260" alt="Inception scene, three models on one prompt"></a><br>
+<b><a href="https://x.com/Leviwoyun/status/2130841884037890331">Inception scene, three models on one prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT 6.3sol vs Opus 5.6 vs Sonnet 5.6”</i></sub><br>
+<sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · 17.6K views · 70 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Leviwoyun/status/2130841884037890331">Post</a> · <a href="https://video.twimg.com/amplify_video/2130841695415857152/vid/avc1/1080x1920/kYzLXTW3ECCDQ5Kj.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IryhaCodex/status/2130045304561184906"><img src="https://pbs.twimg.com/amplify_video_thumb/2130043719638224898/img/7SqIXF2Gj-Pout11.jpg" width="260" alt="Same task by two models, cost and time"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2130045304561184906">Same task by two models, cost and time</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“New MiniMax M4 beats the hyped Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 5.5K views · 68 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/IryhaCodex/status/2130045304561184906">Post</a> · <a href="https://video.twimg.com/amplify_video/2130043719638224898/vid/avc1/1920x2160/2h3MKX_YoSAqX2OG.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2127159730241941645"><img src="https://pbs.twimg.com/amplify_video_thumb/2127159000542191616/img/ByyOvd12jCAYj1MH.jpg" width="260" alt="PzH 2000 howitzer built in Three.js"></a><br>
+<b><a href="https://x.com/vib3coded/status/2127159730241941645">PzH 2000 howitzer built in Three.js</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“Claude Opus 5.6 vs ChatGPT-6.2 Astra. Same task: build a PzH 2000 in Three.js”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3.6K views · 68 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2127159730241941645">Post</a> · <a href="https://video.twimg.com/amplify_video/2127159000542191616/vid/avc1/1440x1860/uu0cXE67cV170rmp.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Marlenuii/status/2128081477879369993"><img src="https://pbs.twimg.com/amplify_video_thumb/2128081436372508672/img/gkba9wLc3JILM3a2.jpg" width="260" alt="Ancient warrior helmet in Blender from a reference"></a><br>
+<b><a href="https://x.com/Marlenuii/status/2128081477879369993">Ancient warrior helmet in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“GPT-6.2 Astra finished 14 minutes before Claude Opus 5.6, but I think those extra minutes were actually…”</i></sub><br>
+<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 13.9K views · 65 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/Marlenuii/status/2128081477879369993">Post</a> · <a href="https://video.twimg.com/amplify_video/2128081436372508672/vid/avc1/1080x1264/qpRz05hQIZcmWFJg.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2127902271274922309"><img src="https://pbs.twimg.com/amplify_video_thumb/2127901567877586944/img/bmOry1-eVz2CN8-V.jpg" width="260" alt="Same task on low effort, two model versions"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2127902271274922309">Same task on low effort, two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 is still &quot;not released&quot;... sure”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4.2K views · 65 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2127902271274922309">Post</a> · <a href="https://video.twimg.com/amplify_video/2127901567877586944/vid/avc1/1440x1796/2l7rhqRy8HXuM_0e.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2126772668603277458"><img src="https://pbs.twimg.com/amplify_video_thumb/2126772561895714817/img/baq9VvEv9wmBXIl1.jpg" width="260" alt="Greek Corinthian helmet from 500 BC in Blender"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2126772668603277458">Greek Corinthian helmet from 500 BC in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking DESTROYED it again”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 20.4K views · 64 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2126772668603277458">Post</a> · <a href="https://video.twimg.com/amplify_video/2126772561895714817/vid/avc1/1080x1156/ALM53KISe53nj8c-.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2131469609093984621"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469573023027200/img/M2UpL6Op2vWkUUDU.jpg" width="260" alt="Christmas cake, same task for two models"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2131469609093984621">Christmas cake, same task for two models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 - $7.22 and 22 min”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 18.3K views · 64 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2131469609093984621">Post</a> · <a href="https://video.twimg.com/amplify_video/2131469573023027200/vid/avc1/1080x1408/3rTw8TTlcXMq2K_f.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2129353558512611505"><img src="https://pbs.twimg.com/amplify_video_thumb/2129352042313314304/img/MgPWdwiSEMA2Hduk.jpg" width="260" alt="Lamborghini Revuelto in Blender from a six-view sheet"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2129353558512611505">Lamborghini Revuelto in Blender from a six-view sheet</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Blender · Python</sub><br>
+<sub><i>“Claude Opus 5.6: 46 min”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 6.5K views · 64 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2129353558512611505">Post</a> · <a href="https://video.twimg.com/amplify_video/2129352042313314304/vid/avc1/1920x1080/9Q7d9AT-23iaVS9a.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130791988652114372"><img src="https://pbs.twimg.com/amplify_video_thumb/2130791885094494209/img/3loEG3lXeMNuZJK-.jpg" width="260" alt="Bronze knight cast from a reference"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130791988652114372">Bronze knight cast from a reference</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 5.6K views · 64 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130791988652114372">Post</a> · <a href="https://video.twimg.com/amplify_video/2130791885094494209/vid/avc1/1080x1408/HVYpGVE9Mvg0qtbL.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/zuvexxx/status/2129666151424938087"><img src="https://pbs.twimg.com/amplify_video_thumb/2129666034785214464/img/mf5Yf71kWljEeu-s.jpg" width="260" alt="Christmas stocking, same reference and prompt"></a><br>
+<b><a href="https://x.com/zuvexxx/status/2129666151424938087">Christmas stocking, same reference and prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“MINIMAX M4 VS OPUS 5.6. SAME CHRISTMAS STOCKING. ONE OF THEM LOST THE F*CKING PLAID”</i></sub><br>
+<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 2K views · 63 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/zuvexxx/status/2129666151424938087">Post</a> · <a href="https://video.twimg.com/amplify_video/2129666034785214464/vid/avc1/1080x1350/b9qx5I5_O3-edkqt.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2128835758303727913"><img src="https://pbs.twimg.com/amplify_video_thumb/2128835271009398784/img/mNkwNm3aN_5COLON.jpg" width="260" alt="Orange hazmat suit from one reference, three methods"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2128835758303727913">Orange hazmat suit from one reference, three methods</a></b><br>
+<sub>⚖️ Side by side · Blender · Tripo</sub><br>
+<sub><i>“I gave Opus 5.6 and Astra 6.2 the same orange hazmat reference to recreate in Blender, then uploaded that…”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 10.4K views · 62 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2128835758303727913">Post</a> · <a href="https://video.twimg.com/amplify_video/2128835271009398784/vid/avc1/1080x1854/mT6X3d9F-bMTpmVM.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Super_Nius/status/2125017830479515814"><img src="https://pbs.twimg.com/amplify_video_thumb/2125017799773024256/img/kBtbuRVYL6D1wsrf.jpg" width="260" alt="Pelican riding a bike, two models"></a><br>
+<b><a href="https://x.com/Super_Nius/status/2125017830479515814">Pelican riding a bike, two models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“🤯Claude Opus5.6 Vs Fable5.2 大提升”</i></sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 26.2K views · 61 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/Super_Nius/status/2125017830479515814">Post</a> · <a href="https://video.twimg.com/amplify_video/2125017799773024256/vid/avc1/1080x1240/Yko3GEXtFtwE5KSC.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2127516873264873570"><img src="https://pbs.twimg.com/amplify_video_thumb/2127516807732883456/img/NWkSlPYYxgx659n6.jpg" width="260" alt="Vintage diving suit in Blender from a reference"></a><br>
+<b><a href="https://x.com/vib3coded/status/2127516873264873570">Vintage diving suit in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3.4K views · 61 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2127516873264873570">Post</a> · <a href="https://video.twimg.com/amplify_video/2127516807732883456/vid/avc1/1080x1216/KSHT0FHvlZb7Mpkl.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/bobaaa_ai/status/2127726256707776756"><img src="https://pbs.twimg.com/amplify_video_thumb/2127723634466643968/img/zGXFtEsv2Uk2c6S_.jpg" width="260" alt="Astronaut sculpted in Blender from a reference"></a><br>
+<b><a href="https://x.com/bobaaa_ai/status/2127726256707776756">Astronaut sculpted in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt · Blender · MCP</sub><br>
+<sub><i>“Opus 5.6 sculpted an astronaut in Blender. Astra 6.2 made a f*cking Michelin Man”</i></sub><br>
+<sub><a href="https://x.com/bobaaa_ai">@bobaaa_ai</a> · 1.9K views · 61 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/bobaaa_ai/status/2127726256707776756">Post</a> · <a href="https://video.twimg.com/amplify_video/2127723634466643968/vid/avc1/1080x1920/jJ5OeiD2jXiO_8ex.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2127136624328769595"><img src="https://pbs.twimg.com/amplify_video_thumb/2127136181053792256/img/9d9mlCtZYsfPeBNf.jpg" width="260" alt="Samurai kabuto with face mask in Blender"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2127136624328769595">Samurai kabuto with face mask in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking HUMILIATED it”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 15.2K views · 60 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2127136624328769595">Post</a> · <a href="https://video.twimg.com/amplify_video/2127136181053792256/vid/avc1/1080x1350/ofD6zYlzTGwjDSMc.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2127002599262167092"><img src="https://pbs.twimg.com/amplify_video_thumb/2127000769597411328/img/mZ4NCYO5rydRdi-_.jpg" width="260" alt="Kitchen blender in Blender making a smoothie"></a><br>
+<b><a href="https://x.com/noclipepe/status/2127002599262167092">Kitchen blender in Blender making a smoothie</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“I asked Opus 5.6 and GPT-6.2 Astra to make a blender in Blender”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 7K views · 60 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2127002599262167092">Post</a> · <a href="https://video.twimg.com/amplify_video/2127000769597411328/vid/avc1/1200x1200/qyfLK_OqQPSDRnlu.mp4">▶ MP4</a> · <a href="https://github.com/noclipepe/blender-ai-autopilot">Code</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Marlenuii/status/2128440332631113861"><img src="https://pbs.twimg.com/amplify_video_thumb/2128440287580110848/img/MqcoVX-L4FjaqWQm.jpg" width="260" alt="Cinematic spaceship scene in orbit"></a><br>
+<b><a href="https://x.com/Marlenuii/status/2128440332631113861">Cinematic spaceship scene in orbit</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT-6.2 Astra finished a cinematic spaceship scene almost 11 minutes before Claude Opus 5.6.”</i></sub><br>
+<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 2.5K views · 60 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/Marlenuii/status/2128440332631113861">Post</a> · <a href="https://video.twimg.com/amplify_video/2128440287580110848/vid/avc1/1080x1216/HJllcLp1tmE0IIU6.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AKirtesh/status/2130510965703942215"><img src="https://pbs.twimg.com/amplify_video_thumb/2130510938281529344/img/O_5UdNvrdDfnRz14.jpg" width="260" alt="Side-by-side of two model versions"></a><br>
+<b><a href="https://x.com/AKirtesh/status/2130510965703942215">Side-by-side of two model versions</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Opus 5.5,”</i></sub><br>
+<sub><a href="https://x.com/AKirtesh">@AKirtesh</a> · 2.3K views · 60 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/AKirtesh/status/2130510965703942215">Post</a> · <a href="https://video.twimg.com/amplify_video/2130510938281529344/vid/avc1/720x724/DtQ0zc0DyPy-nIGd.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2126764014004793356"><img src="https://pbs.twimg.com/amplify_video_thumb/2126763936233988096/img/TcjWD4qNEbmTVSsO.jpg" width="260" alt="Gold pocket watch from 1900 in Blender"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2126764014004793356">Gold pocket watch from 1900 in Blender</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 made a gold pocket watch from 1900. Gemini 4 Neon made a f*cking kitchen clock.”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 10.2K views · 59 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2126764014004793356">Post</a> · <a href="https://video.twimg.com/amplify_video/2126763936233988096/vid/avc1/1080x1204/cnI1U66d4Gby_pQe.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130975859112890827"><img src="https://pbs.twimg.com/amplify_video_thumb/2130975799159193600/img/JwW2KKdPhQWLf3sO.jpg" width="260" alt="Ice carving from one reference"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130975859112890827">Ice carving from one reference</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Is the new GPT-6.3 Astra already beating the much-hyped Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6.2K views · 59 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130975859112890827">Post</a> · <a href="https://video.twimg.com/amplify_video/2130975799159193600/vid/avc1/1080x1408/NLD3j8kto9ultszR.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2132058194914505163"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052102255874048/img/nel59aBGBfM4rfl_.jpg" width="260" alt="Same task by two models, cost and time"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2132058194914505163">Same task by two models, cost and time</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 still ahead of GPT-6.3 Astra?”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.8K views · 59 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2132058194914505163">Post</a> · <a href="https://video.twimg.com/amplify_video/2132052102255874048/vid/avc1/1440x1796/1hpb2WTxH60j7_O1.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2129521973642580065"><img src="https://pbs.twimg.com/amplify_video_thumb/2129521851034370048/img/FhMDQSeHtkiIhQU9.jpg" width="260" alt="Figure sculpted and painted from one image"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2129521973642580065">Figure sculpted and painted from one image</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6,我一直站你这边的...”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 20.5K views · 58 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2129521973642580065">Post</a> · <a href="https://video.twimg.com/amplify_video/2129521851034370048/vid/avc1/1080x1350/mS0lWtP7mS9Mk7km.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2129323669235101932"><img src="https://pbs.twimg.com/amplify_video_thumb/2129322854239916032/img/FvwMDsymnz_TrBDy.jpg" width="260" alt="Frying a donut from one reference"></a><br>
+<b><a href="https://x.com/0chob/status/2129323669235101932">Frying a donut from one reference</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“HOLY F*CK. OPENAI'S SECRET GPT-6.3 ASTRA FRIED A REAL DONUT. OPUS 5.6 MADE A PINK TIRE”</i></sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 8.9K views · 58 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/0chob/status/2129323669235101932">Post</a> · <a href="https://video.twimg.com/amplify_video/2129322854239916032/vid/avc1/1080x1350/W_LfOGrmvuI9WwmJ.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Dorianxxbt/status/2130439754458230880"><img src="https://pbs.twimg.com/amplify_video_thumb/2130437629258682368/img/bpSUDnjy3zgo1PMF.jpg" width="260" alt="Crystal shadow character built in five stages"></a><br>
+<b><a href="https://x.com/Dorianxxbt/status/2130439754458230880">Crystal shadow character built in five stages</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“Claude Opus 5.6 vs GPT-6.2 Astra. same reference, same prompt, 21 seconds”</i></sub><br>
+<sub><a href="https://x.com/Dorianxxbt">@Dorianxxbt</a> · 6.8K views · 58 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/Dorianxxbt/status/2130439754458230880">Post</a> · <a href="https://video.twimg.com/amplify_video/2130437629258682368/vid/avc1/1080x1350/A_4a81_OaZOf5Od2.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2131694473990344740"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679345672380416/img/1tcGUFBiQrDIrQIy.jpg" width="260" alt="Same task by two models, cost and time"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2131694473990344740">Same task by two models, cost and time</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 (routed) - $49.63, 37 min”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3.6K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2131694473990344740">Post</a> · <a href="https://video.twimg.com/amplify_video/2131679345672380416/vid/avc1/1440x1796/DX59OPrw_UFmPA7Y.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2130984564638310755"><img src="https://pbs.twimg.com/amplify_video_thumb/2130982909477601280/img/J607eW-nzlDfFpon.jpg" width="260" alt="Snow globe with two snowmen from one photo"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2130984564638310755">Snow globe with two snowmen from one photo</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking fish tank”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 9.1K views · 57 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2130984564638310755">Post</a> · <a href="https://video.twimg.com/amplify_video/2130982909477601280/vid/avc1/1080x1350/f5LksOiDIH7k8ShR.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2130243180549300578"><img src="https://pbs.twimg.com/amplify_video_thumb/2130242995530207232/img/CRfKdFHzqsqgBbfV.jpg" width="260" alt="Hanging Gardens of Babylon on one prompt"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2130243180549300578">Hanging Gardens of Babylon on one prompt</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“I asked opus 5.6 to build babylon and it gave me f*cking broccoli”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 4.9K views · 57 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2130243180549300578">Post</a> · <a href="https://video.twimg.com/amplify_video/2130242995530207232/vid/avc1/1080x1350/clFEEkVLY8eoDhr8.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IryhaCodex/status/2130805957458342138"><img src="https://pbs.twimg.com/amplify_video_thumb/2130803844418359296/img/C97eQ7n5ra1cJLwR.jpg" width="260" alt="Same task by two models, cost and time"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2130805957458342138">Same task by two models, cost and time</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“MiniMax M4 beating Opus 5.6 now?”</i></sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 3.1K views · 57 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/IryhaCodex/status/2130805957458342138">Post</a> · <a href="https://video.twimg.com/amplify_video/2130803844418359296/vid/avc1/1080x1408/uSArsiWg43D3vnvL.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ambassador_grim/status/2130232248205275418"><img src="https://pbs.twimg.com/amplify_video_thumb/2130232224108941313/img/E9tlYKQCRBiMr_Ss.jpg" width="260" alt="One model against two others on the same task"></a><br>
+<b><a href="https://x.com/ambassador_grim/status/2130232248205275418">One model against two others on the same task</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 (0h 45 min)”</i></sub><br>
+<sub><a href="https://x.com/ambassador_grim">@ambassador_grim</a> · 1.5K views · 57 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/ambassador_grim/status/2130232248205275418">Post</a> · <a href="https://video.twimg.com/amplify_video/2130232224108941313/vid/avc1/720x720/pMmgPeTlLjn41lrn.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2129535772889956676"><img src="https://pbs.twimg.com/amplify_video_thumb/2129534046963154944/img/Vs3n0UHiWwl8gJgQ.jpg" width="260" alt="Gingerbread crew building a gingerbread house"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2129535772889956676">Gingerbread crew building a gingerbread house</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra built a gingerbread house with 8 gingerbread men and a crane. Claude Opus 5.6's crew made…”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6.4K views · 55 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2129535772889956676">Post</a> · <a href="https://video.twimg.com/amplify_video/2129534046963154944/vid/avc1/1080x1350/R0DfYQiTMBoHqaTZ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2128612686091243541"><img src="https://pbs.twimg.com/amplify_video_thumb/2128602962406563840/img/1Qf7M_iAqmUO1K8-.jpg" width="260" alt="Same task by two models, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2128612686091243541">Same task by two models, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 just paved over GPT-6.2 Astra”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4.9K views · 55 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2128612686091243541">Post</a> · <a href="https://video.twimg.com/amplify_video/2128602962406563840/vid/avc1/1440x1796/AoK-5hDE_VxfRouO.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2132165698474459270"><img src="https://pbs.twimg.com/amplify_video_thumb/2132165627435425792/img/mlCRK8sBNGBDGq95.jpg" width="260" alt="Tropical villa on a jelly island"></a><br>
+<b><a href="https://x.com/vib3coded/status/2132165698474459270">Tropical villa on a jelly island</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“New GPT-6.3 Astra outperforms the much-hyped Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 1.9K views · 55 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2132165698474459270">Post</a> · <a href="https://video.twimg.com/amplify_video/2132165627435425792/vid/avc1/1280x1440/CX08AEHqnz1T5dCu.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2130031460044165227"><img src="https://pbs.twimg.com/amplify_video_thumb/2130031062210289665/img/yB6ROLqZsI0DvWKL.jpg" width="260" alt="Red-haired heroine figure from one reference"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2130031460044165227">Red-haired heroine figure from one reference</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“再看看 Opus 5.6,它直接忘了给她做脸”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 11.9K views · 54 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2130031460044165227">Post</a> · <a href="https://video.twimg.com/amplify_video/2130031062210289665/vid/avc1/1080x1350/yfBfFfO7lslcffps.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2128245050060706296"><img src="https://pbs.twimg.com/amplify_video_thumb/2128244954182938624/img/8vtnzYqW_vwQyf3T.jpg" width="260" alt="Same task by two models, time compared"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2128245050060706296">Same task by two models, time compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 is doing something unreal again”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 7.8K views · 54 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2128245050060706296">Post</a> · <a href="https://video.twimg.com/amplify_video/2128244954182938624/vid/avc1/1440x1796/XTHihpPzDN7WxaJw.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2126018023827935395"><img src="https://pbs.twimg.com/amplify_video_thumb/2126017625599733760/img/ejjd8bJxgKsg1fm2.jpg" width="260" alt="Windows 98 rebuild that became Lumen 98"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2126018023827935395">Windows 98 rebuild that became Lumen 98</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 is finally here. Same f*cking Claude.”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6.5K views · 54 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2126018023827935395">Post</a> · <a href="https://video.twimg.com/amplify_video/2126017625599733760/vid/avc1/1080x1222/o-wDT2rEDnlQ5UM7.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2125637284049432578"><img src="https://pbs.twimg.com/amplify_video_thumb/2125606385731670016/img/vsLlCXCCeudk5Yng.jpg" width="260" alt="Japanese railway crossing by the sea in summer"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2125637284049432578">Japanese railway crossing by the sea in summer</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“One of these looks like a f*cking SNES game. The other is Claude Opus 5.6.”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 4.8K views · 53 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2125637284049432578">Post</a> · <a href="https://video.twimg.com/amplify_video/2125606385731670016/vid/avc1/1080x1226/qdtOIb3IX6srUZQ8.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeepStarts/status/2131726997147766919"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726969691938816/img/2vQzXhiJxtPIq3nU.jpg" width="260" alt="Cat built in 3D from one photo"></a><br>
+<b><a href="https://x.com/DeepStarts/status/2131726997147766919">Cat built in 3D from one photo</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra just made Opus 5.6 look like a Roblox cat”</i></sub><br>
+<sub><a href="https://x.com/DeepStarts">@DeepStarts</a> · 2.6K views · 53 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/DeepStarts/status/2131726997147766919">Post</a> · <a href="https://video.twimg.com/amplify_video/2131726969691938816/vid/avc1/1080x1276/yN1IvaxlMjlV5mp_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2130741506948337961"><img src="https://pbs.twimg.com/amplify_video_thumb/2130740448255778816/img/S9Ct1YaJBtAFJfVp.jpg" width="260" alt="Scene in pure Gaussian splats, no meshes"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2130741506948337961">Scene in pure Gaussian splats, no meshes</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 and Astra 6.3 just broke something”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5.4K views · 52 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2130741506948337961">Post</a> · <a href="https://video.twimg.com/amplify_video/2130740448255778816/vid/avc1/1080x1920/utHPblqdxelZU-64.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2125978916569436380"><img src="https://pbs.twimg.com/amplify_video_thumb/2125977557577142272/img/Xuvl6zHbJDThLGK-.jpg" width="260" alt="Red-hot ball against eight objects, four models"></a><br>
+<b><a href="https://x.com/noclipepe/status/2125978916569436380">Red-hot ball against eight objects, four models</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Three.js</sub><br>
+<sub><i>“Can Opus 5.6 (Next) hold up against the newest GPT-6.2?”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 4.9K views · 52 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2125978916569436380">Post</a> · <a href="https://video.twimg.com/amplify_video/2125977557577142272/vid/avc1/1920x1080/W3THBYuV7nbQiTVK.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2129908523702030669"><img src="https://pbs.twimg.com/amplify_video_thumb/2129908432203386880/img/-7Q7Ghqaw7SpcMJB.jpg" width="260" alt="Lathe-turned decorative piece from one reference"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2129908523702030669">Lathe-turned decorative piece from one reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“chatgpt-6.3 astra vs opus 5.6. 2026 vs 2003. look at the f*cking quality gap”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8.1K views · 51 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2129908523702030669">Post</a> · <a href="https://video.twimg.com/amplify_video/2129908432203386880/vid/avc1/1080x1350/DQe-3TH7u_ft4dN-.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Lumesssss/status/2130060387878084683"><img src="https://pbs.twimg.com/amplify_video_thumb/2130059994808700929/img/_WL5vqcncilvCWEa.jpg" width="260" alt="Same reference by two models, time and cost"></a><br>
+<b><a href="https://x.com/Lumesssss/status/2130060387878084683">Same reference by two models, time and cost</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs ChatGPT 6.3 Astra”</i></sub><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 7.9K views · 50 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/Lumesssss/status/2130060387878084683">Post</a> · <a href="https://video.twimg.com/amplify_video/2130059994808700929/vid/avc1/1920x1080/oy0eJ5V0EoCKq1l_.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/JamesMalsawm/status/2129765339265175809"><img src="https://pbs.twimg.com/amplify_video_thumb/2129611883317690368/img/xUVxmmplImOPgTJO.jpg" width="260" alt="Toy soldier model from a reference"></a><br>
+<b><a href="https://x.com/JamesMalsawm/status/2129765339265175809">Toy soldier model from a reference</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6???”</i></sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 7.2K views · 50 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/JamesMalsawm/status/2129765339265175809">Post</a> · <a href="https://video.twimg.com/amplify_video/2129611883317690368/vid/avc1/1080x1080/16wxk9AaxFOHiaqY.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2129573576575758528"><img src="https://pbs.twimg.com/amplify_video_thumb/2129571210727993344/img/tQimge58frozoQVL.jpg" width="260" alt="Red-hot ball against nine Christmas objects"></a><br>
+<b><a href="https://x.com/noclipepe/status/2129573576575758528">Red-hot ball against nine Christmas objects</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Three.js</sub><br>
+<sub><i>“GPT-6.3 Astra vs Opus 5.6: red hot ball vs 9 Christmas objects 🎄”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3.9K views · 50 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2129573576575758528">Post</a> · <a href="https://video.twimg.com/amplify_video/2129571210727993344/vid/avc1/1200x1200/PzaYYfve4waAYNWX.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xCodder/status/2129730665490821340"><img src="https://pbs.twimg.com/amplify_video_thumb/2129730628459384833/img/aks39jqm3jOdZUqb.jpg" width="260" alt="SpongeBob recreated in Blender from a reference"></a><br>
+<b><a href="https://x.com/0xCodder/status/2129730665490821340">SpongeBob recreated in Blender from a reference</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“i gave opus 5.6 the exact same reference in blender”</i></sub><br>
+<sub><a href="https://x.com/0xCodder">@0xCodder</a> · 19.3K views · 49 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0xCodder/status/2129730665490821340">Post</a> · <a href="https://video.twimg.com/amplify_video/2129730628459384833/vid/avc1/1080x1156/uZpz6O6Z_C2YmjWt.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2131048844913684670"><img src="https://pbs.twimg.com/amplify_video_thumb/2131048283745173504/img/M_PIGyjsAKmciJSO.jpg" width="260" alt="Crystal piece, code-built mesh against a large GLB"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2131048844913684670">Crystal piece, code-built mesh against a large GLB</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt · Python</sub><br>
+<sub><i>“Opus 5.6 (routed) High: 109K tris, 127 KB Python”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5.1K views · 49 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2131048844913684670">Post</a> · <a href="https://video.twimg.com/amplify_video/2131048283745173504/vid/avc1/1600x1080/CLOBHciyYuwBO9yR.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lingo24/status/2125840615384752141"><img src="https://pbs.twimg.com/amplify_video_thumb/2125836082243919872/img/TooYJzOvO-H2CAZH.jpg" width="260" alt="Side-by-side test of two models"></a><br>
+<b><a href="https://x.com/lingo24/status/2125840615384752141">Side-by-side test of two models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 VS GPT 6.2 Astra”</i></sub><br>
+<sub><a href="https://x.com/lingo24">@lingo24</a> · 33.2K views · 48 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/lingo24/status/2125840615384752141">Post</a> · <a href="https://video.twimg.com/amplify_video/2125836082243919872/vid/avc1/1280x1664/s65F3fEDY9dMye_l.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xiaosangawa/status/2129827302431142054"><img src="https://pbs.twimg.com/amplify_video_thumb/2129827246101721088/img/6r3jWuyB7pWbwrJK.jpg" width="260" alt="Side-by-side test of two models"></a><br>
+<b><a href="https://x.com/xiaosangawa/status/2129827302431142054">Side-by-side test of two models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“拜拜了Opus 5.6 ...🦑”</i></sub><br>
+<sub><a href="https://x.com/xiaosangawa">@xiaosangawa</a> · 10.6K views · 48 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/xiaosangawa/status/2129827302431142054">Post</a> · <a href="https://video.twimg.com/amplify_video/2129827246101721088/vid/avc1/1080x1350/ov8pUvSXBvn9n1Rf.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/notjazii/status/2125249887411614109"><img src="https://pbs.twimg.com/amplify_video_thumb/2125249651091832832/img/E7H94h3NGFy4sUcK.jpg" width="260" alt="Interactive 3D pirate ship scene, two versions"></a><br>
+<b><a href="https://x.com/notjazii/status/2125249887411614109">Interactive 3D pirate ship scene, two versions</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“opus 5.5 was good 2 months ago but now it looks so bad lmaoo. we need opus 5.6 now”</i></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · 7.1K views · 48 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/notjazii/status/2125249887411614109">Post</a> · <a href="https://video.twimg.com/amplify_video/2125249651091832832/vid/avc1/1920x1080/Zh_UC17rIzbgHXtc.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Marlenuii/status/2127409611061784891"><img src="https://pbs.twimg.com/amplify_video_thumb/2127409561053106177/img/ftlutX_MNaubYeDu.jpg" width="260" alt="Antique pocket watch with clockwork in Blender, vs Gemini"></a><br>
 <b><a href="https://x.com/Marlenuii/status/2127409611061784891">Antique pocket watch with clockwork in Blender, vs Gemini</a></b><br>
 <sub>⚖️ Side by side · Blender</sub><br>
@@ -101,6 +1333,8 @@
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · 1.9K views · 47 likes · Nov 25</sub><br>
 <sub><a href="https://x.com/Octoberry/status/2125388351494824265">Post</a> · <a href="https://video.twimg.com/amplify_video/2125387772701646848/vid/avc1/1356x1526/EfG1ALWVL8L_77jB.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shmopixbzn/status/2131152142832386259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131152006949502976/img/u0CFAIJPOYX8N8Kw.jpg" width="260" alt="Ornate weapon model with chains and rivets, vs Astra 6.3"></a><br>
 <b><a href="https://x.com/shmopixbzn/status/2131152142832386259">Ornate weapon model with chains and rivets, vs Astra 6.3</a></b><br>
@@ -109,8 +1343,6 @@
 <sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 3.6K views · 46 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/shmopixbzn/status/2131152142832386259">Post</a> · <a href="https://video.twimg.com/amplify_video/2131152006949502976/vid/avc1/1600x1080/OTx6Fe08F8K7-H07.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AbirOnAI/status/2125384278678933560"><img src="https://pbs.twimg.com/amplify_video_thumb/2125384248752472064/img/BDYPOXb1nCD9R6Wp.jpg" width="260" alt="Gas station at sunset, vs Opus 5.5"></a><br>
 <b><a href="https://x.com/AbirOnAI/status/2125384278678933560">Gas station at sunset, vs Opus 5.5</a></b><br>
@@ -127,6 +1359,8 @@
 <sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6.1K views · 44 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2130764580137619715">Post</a> · <a href="https://video.twimg.com/amplify_video/2130764400969539584/vid/avc1/1080x1350/-ilyNDhdmIgZAMQy.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/N1njaCodex/status/2128236569744089094"><img src="https://pbs.twimg.com/amplify_video_thumb/2128234884984369153/img/SosY6qmjW5goFgB5.jpg" width="260" alt="100-gun ship of the line, vs Fable 5.2"></a><br>
 <b><a href="https://x.com/N1njaCodex/status/2128236569744089094">100-gun ship of the line, vs Fable 5.2</a></b><br>
@@ -135,8 +1369,6 @@
 <sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3.6K views · 44 likes · Dec 2</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2128236569744089094">Post</a> · <a href="https://video.twimg.com/amplify_video/2128234884984369153/vid/avc1/1280x1600/TuabFcs-meBkzmkk.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Haruk9an/status/2128990969970213144"><img src="https://pbs.twimg.com/amplify_video_thumb/2128989522868191232/img/a95HcnrQU35IHecV.jpg" width="260" alt="Skyship scene, vs Fable 5.2 on time and cost"></a><br>
 <b><a href="https://x.com/Haruk9an/status/2128990969970213144">Skyship scene, vs Fable 5.2 on time and cost</a></b><br>
@@ -153,6 +1385,8 @@
 <sub><a href="https://x.com/quadcode_ai">@quadcode_ai</a> · 3.2K views · 43 likes · Nov 25</sub><br>
 <sub><a href="https://x.com/quadcode_ai/status/2125639394467963154">Post</a> · <a href="https://video.twimg.com/amplify_video/2125639195628609536/vid/avc1/1440x1796/fWtjg9dWDJn4YB8v.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shmopixbzn/status/2129175930903904460"><img src="https://pbs.twimg.com/amplify_video_thumb/2129175352802988032/img/FoGka-ZFCpmOY4nO.jpg" width="260" alt="3D robot with rust and scarf in Three.js, vs MiniMax M4"></a><br>
 <b><a href="https://x.com/shmopixbzn/status/2129175930903904460">3D robot with rust and scarf in Three.js, vs MiniMax M4</a></b><br>
@@ -161,8 +1395,6 @@
 <sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2.3K views · 41 likes · Dec 5</sub><br>
 <sub><a href="https://x.com/shmopixbzn/status/2129175930903904460">Post</a> · <a href="https://video.twimg.com/amplify_video/2129175352802988032/vid/avc1/1080x1920/WqGAiWtLsUdJtMnm.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/insomnia_vip/status/2128429126226710534"><img src="https://pbs.twimg.com/amplify_video_thumb/2128426978231402496/img/sBX4y7xAXWd68tGA.jpg" width="260" alt="Astronaut modeled from a reference in Blender, vs Astra 6.2"></a><br>
 <b><a href="https://x.com/insomnia_vip/status/2128429126226710534">Astronaut modeled from a reference in Blender, vs Astra 6.2</a></b><br>
@@ -179,6 +1411,8 @@
 <sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3.2K views · 40 likes · Nov 28</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2126609502170485147">Post</a> · <a href="https://video.twimg.com/amplify_video/2126609337938223104/vid/avc1/1200x1200/olrp3PMCiDSGqqlv.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/NFT_Chen/status/2125576191398871317"><img src="https://pbs.twimg.com/amplify_video_thumb/2125575397492629504/img/6RgqIj5kScmndS2c.jpg" width="260" alt="Library fox and cloud-sea bird animations, vs Opus 5.5"></a><br>
 <b><a href="https://x.com/NFT_Chen/status/2125576191398871317">Library fox and cloud-sea bird animations, vs Opus 5.5</a></b><br>
@@ -187,8 +1421,6 @@
 <sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 27.5K views · 39 likes · Nov 25</sub><br>
 <sub><a href="https://x.com/NFT_Chen/status/2125576191398871317">Post</a> · <a href="https://video.twimg.com/amplify_video/2125575397492629504/vid/avc1/720x720/QQSw_cFKXUzaLz2k.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AIMind_Ai/status/2131369549928767883"><img src="https://pbs.twimg.com/amplify_video_thumb/2131368980149334017/img/ER2LctidYHJk1TSc.jpg" width="260" alt="Santa toy factory with a launching sleigh, vs GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/AIMind_Ai/status/2131369549928767883">Santa toy factory with a launching sleigh, vs GPT-6.3 Astra</a></b><br>
@@ -205,6 +1437,8 @@
 <sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 3.1K views · 39 likes · Dec 1</sub><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2127591011463377100">Post</a> · <a href="https://video.twimg.com/amplify_video/2127438448542052352/vid/avc1/1920x1080/Eale2qAwVoBo3BTj.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/semichenkko/status/2128179024467783827"><img src="https://pbs.twimg.com/amplify_video_thumb/2128178995476807680/img/oKDo8mZwntfD6IrT.jpg" width="260" alt="Catgirl modeled from a reference in Blender, vs Astra 6.2"></a><br>
 <b><a href="https://x.com/semichenkko/status/2128179024467783827">Catgirl modeled from a reference in Blender, vs Astra 6.2</a></b><br>
@@ -213,8 +1447,6 @@
 <sub><a href="https://x.com/semichenkko">@semichenkko</a> · 9.5K views · 38 likes · Dec 2</sub><br>
 <sub><a href="https://x.com/semichenkko/status/2128179024467783827">Post</a> · <a href="https://video.twimg.com/amplify_video/2128178995476807680/vid/avc1/1080x1156/0Z9c_LZDxlbWIjbN.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/masamunecode/status/2127816340853432752"><img src="https://pbs.twimg.com/amplify_video_thumb/2127816260100526081/img/mVD1VzQp1YPaS5oU.jpg" width="260" alt="Nefertiti bust sculpted in Blender, vs Gemini 4 Neon"></a><br>
 <b><a href="https://x.com/masamunecode/status/2127816340853432752">Nefertiti bust sculpted in Blender, vs Gemini 4 Neon</a></b><br>
@@ -232,8 +1464,1154 @@
 <sub><a href="https://x.com/N1njaCodex/status/2130385069491548496">Post</a> · <a href="https://video.twimg.com/amplify_video/2130384919318736896/vid/avc1/1080x1416/UqERanB91MFk61kg.mp4">▶ MP4</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2127380585496621531"><img src="https://pbs.twimg.com/amplify_video_thumb/2127380098051366913/img/gE8crw3t5NjBMVPc.jpg" width="260" alt="Chameleon built in Blender, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2127380585496621531">Chameleon built in Blender, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“New Claude Opus 5.6 is 8x cheaper than Claude Fable 5.2 on max effort and built almost the same chameleon in…”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 3.5K views · 38 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2127380585496621531">Post</a> · <a href="https://video.twimg.com/amplify_video/2127380098051366913/vid/avc1/1080x1350/aFCSppwmUTgDpCzh.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129630992201658439"><img src="https://pbs.twimg.com/amplify_video_thumb/2129630941425369089/img/qcg6nqV46HgK2aGJ.jpg" width="260" alt="Same reference task, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129630992201658439">Same reference task, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT-6.3 Astra vs Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 4.4K views · 37 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2129630992201658439">Post</a> · <a href="https://video.twimg.com/amplify_video/2129630941425369089/vid/avc1/1080x1504/LhpjlmUBFG_R1iyb.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2128084579496173588"><img src="https://pbs.twimg.com/amplify_video_thumb/2128084467457708032/img/SsSceM3hklkEzQXY.jpg" width="260" alt="Polar explorer figurine in Blender, vs Astra 6.2"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2128084579496173588">Polar explorer figurine in Blender, vs Astra 6.2</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“I gave Opus 5.6 and Astra 6.2 the same reference and asked them to recreate a polar explorer figurine in…”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.2K views · 37 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2128084579496173588">Post</a> · <a href="https://video.twimg.com/amplify_video/2128084467457708032/vid/avc1/1080x1240/nqLtF5WOPvIuzkwf.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2125935427655729268"><img src="https://pbs.twimg.com/amplify_video_thumb/2125935358529404928/img/kb5OZzaflIxYBKKB.jpg" width="260" alt="A year of seasons in a glass jar, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2125935427655729268">A year of seasons in a glass jar, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“What the f*ck did Anthropic just build. Opus 5.6, their new model, grew a whole year of seasons in a glass…”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 2K views · 37 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2125935427655729268">Post</a> · <a href="https://video.twimg.com/amplify_video/2125935358529404928/vid/avc1/1080x1350/x2P283N3yB0OkKcx.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ovrin_official/status/2131103579930812495"><img src="https://pbs.twimg.com/amplify_video_thumb/2131103456807006208/img/BmcauyI7er30y17G.jpg" width="260" alt="3D robot scene in Three.js, vs MiniMax M4"></a><br>
+<b><a href="https://x.com/ovrin_official/status/2131103579930812495">3D robot scene in Three.js, vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“MiniMax just outperformed Claude Opus 5.6 on a fully code-generated 3D robot scene.”</i></sub><br>
+<sub><a href="https://x.com/ovrin_official">@ovrin_official</a> · 55.7K views · 36 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/ovrin_official/status/2131103579930812495">Post</a> · <a href="https://video.twimg.com/amplify_video/2131103456807006208/vid/avc1/1080x1920/v5wiFecJou3Ocshs.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2130387708866408827"><img src="https://pbs.twimg.com/amplify_video_thumb/2130386998070226944/img/JhSUIjOcv5_NZkK7.jpg" width="260" alt="Leaning Tower of Pisa, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2130387708866408827">Leaning Tower of Pisa, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“gpt-6.3 astra built 850 years of the leaning tower of pisa in 20 seconds. opus 5.6 put it on a f*cking…”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6.3K views · 36 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2130387708866408827">Post</a> · <a href="https://video.twimg.com/amplify_video/2130386998070226944/vid/avc1/1080x1350/kxrQCLMhCyY4hljg.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xpeepai/status/2126443069667234238"><img src="https://pbs.twimg.com/amplify_video_thumb/2126443034820624384/img/RvreQC3SI0sMHkFA.jpg" width="260" alt="Red-sailed junk in Ha Long Bay, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/0xpeepai/status/2126443069667234238">Red-sailed junk in Ha Long Bay, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.5 vs Opus 5.6. one built a boat. the other built a festival on the water”</i></sub><br>
+<sub><a href="https://x.com/0xpeepai">@0xpeepai</a> · 4.2K views · 36 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/0xpeepai/status/2126443069667234238">Post</a> · <a href="https://video.twimg.com/amplify_video/2126443034820624384/vid/avc1/720x882/-wJPTQlM4wuNZbmv.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/andreysuperior/status/2128619717061677384"><img src="https://pbs.twimg.com/amplify_video_thumb/2128619365570371584/img/T1wu9_NmHBb2pzMQ.jpg" width="260" alt="Sculpt from a reference in Blender, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/andreysuperior/status/2128619717061677384">Sculpt from a reference in Blender, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“opus 5.6 destroyed fable 5.2”</i></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 3.4K views · 36 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/andreysuperior/status/2128619717061677384">Post</a> · <a href="https://video.twimg.com/amplify_video/2128619365570371584/vid/avc1/1080x1156/o5-ZWwg-Sj5WfBy_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xCodder/status/2127542872052289914"><img src="https://pbs.twimg.com/amplify_video_thumb/2127542635141160960/img/1trt5SYCXiUR6III.jpg" width="260" alt="Baymax recreated in Blender, vs Astra 6.2"></a><br>
+<b><a href="https://x.com/0xCodder/status/2127542872052289914">Baymax recreated in Blender, vs Astra 6.2</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“i got early access to opus 5.6 and put it against astra 6.2”</i></sub><br>
+<sub><a href="https://x.com/0xCodder">@0xCodder</a> · 5.7K views · 35 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/0xCodder/status/2127542872052289914">Post</a> · <a href="https://video.twimg.com/amplify_video/2127542635141160960/vid/avc1/1080x1156/IDZ8k3hOPS3rNk-u.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xpeepai/status/2126277945207472564"><img src="https://pbs.twimg.com/amplify_video_thumb/2126277921316732929/img/9IJfqA1rGsuCubdd.jpg" width="260" alt="Cliffside castle with moving banners, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/0xpeepai/status/2126277945207472564">Cliffside castle with moving banners, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“the jump from Opus 5.5 to 5.6 is actually insane...”</i></sub><br>
+<sub><a href="https://x.com/0xpeepai">@0xpeepai</a> · 2.9K views · 35 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/0xpeepai/status/2126277945207472564">Post</a> · <a href="https://video.twimg.com/amplify_video/2126277921316732929/vid/avc1/974x720/Er7MkatlQbthHq-X.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2131006910203662646"><img src="https://pbs.twimg.com/amplify_video_thumb/2131006429137928192/img/UwmHR8LZYrnYZ43a.jpg" width="260" alt="Animated Krampus figurine in Blender, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2131006910203662646">Animated Krampus figurine in Blender, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Gave Claude Opus 5.6 and GPT-6.3 Astra a photo of a Krampus figurine and asked them to sculpt it in Blender…”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 6.2K views · 34 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2131006910203662646">Post</a> · <a href="https://video.twimg.com/amplify_video/2131006429137928192/vid/avc1/1080x1282/eZnW-zs5oYkr5jcN.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2126253248155705814"><img src="https://pbs.twimg.com/amplify_video_thumb/2126253200822894592/img/3WHh5_S8Yu593FPi.jpg" width="260" alt="Gas mask sculpted from a reference, vs GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/noclipepe/status/2126253248155705814">Gas mask sculpted from a reference, vs GPT-6.2 Astra</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“OPUS 5.6 STARTED AS A SHAPELESS BLOB AND STILL OUTSCULPTED GPT-6.2 ASTRA 🤯”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 5.7K views · 34 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2126253248155705814">Post</a> · <a href="https://video.twimg.com/amplify_video/2126253200822894592/vid/avc1/1200x1200/gG-6g6aTnTdrxLjN.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Marlenuii/status/2126742231646097581"><img src="https://pbs.twimg.com/amplify_video_thumb/2126742188658769920/img/hAFrMew7pFpwpQZj.jpg" width="260" alt="1940s diving helmet in Blender, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/Marlenuii/status/2126742231646097581">1940s diving helmet in Blender, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Claude Opus 5.6 just made Gemini 4 Neon look like it was sculpting with Play-Doh 😭”</i></sub><br>
+<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 4.9K views · 34 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/Marlenuii/status/2126742231646097581">Post</a> · <a href="https://video.twimg.com/amplify_video/2126742188658769920/vid/avc1/1080x1204/q9DAWSyIWNOTGceQ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2130374207041093877"><img src="https://pbs.twimg.com/amplify_video_thumb/2130373591417966592/img/hJlGXAYdWu6gIJSa.jpg" width="260" alt="Sword in the stone, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2130374207041093877">Sword in the stone, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“gpt-6.3 astra just f*cking destroyed opus 5.6 with excalibur”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 4K views · 34 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2130374207041093877">Post</a> · <a href="https://video.twimg.com/amplify_video/2130373591417966592/vid/avc1/1080x1350/Ku367pMqPoPwPGJv.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IryhaCodex/status/2131479522776416305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131479136573026304/img/9Woaf7iQwbAdmTUP.jpg" width="260" alt="3D monkey, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2131479522776416305">3D monkey, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 (XHigh) - 26 minutes and $12.86”</i></sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 4.7K views · 33 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">Post</a> · <a href="https://video.twimg.com/amplify_video/2131479136573026304/vid/avc1/1280x1440/2SYUjN4jhVy6ZD40.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/srikanthvaluri/status/2126921606903763443"><img src="https://pbs.twimg.com/amplify_video_thumb/2126919429816823808/img/ZUvWjfUfT3AXpPq6.jpg" width="260" alt="Airbus H160 helicopter in Three.js, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/srikanthvaluri/status/2126921606903763443">Airbus H160 helicopter in Three.js, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt · Three.js</sub><br>
+<sub><i>“Opus 5.6 (Next) vs Opus 5.5 on a single-shot Airbus H160 Helicopter in Three.js.”</i></sub><br>
+<sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · 3.3K views · 33 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/srikanthvaluri/status/2126921606903763443">Post</a> · <a href="https://video.twimg.com/amplify_video/2126919429816823808/vid/avc1/2160x3056/hZb_w0KEHaaAIvSd.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2131139109821317255"><img src="https://pbs.twimg.com/amplify_video_thumb/2131139071200157696/img/08vScHEBMbz0GF-f.jpg" width="260" alt="Reindeer carved from a block of ice, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0chob/status/2131139109821317255">Reindeer carved from a block of ice, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“asked ChatGPT-6.3 Astra and Opus 5.6 to carve a reindeer out of a block of ice”</i></sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 6.5K views · 32 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0chob/status/2131139109821317255">Post</a> · <a href="https://video.twimg.com/amplify_video/2131139071200157696/vid/avc1/1080x1350/dkZQo-j-6p4bDyJW.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2131372338541150558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131370172963262465/img/puDyrVtSJF3i45S7.jpg" width="260" alt="Build test on cost and time, vs Astra 6.3"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2131372338541150558">Build test on cost and time, vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Astra 6.3 leaves Opus 5.6 behind”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1.7K views · 32 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2131372338541150558">Post</a> · <a href="https://video.twimg.com/amplify_video/2131370172963262465/vid/avc1/1600x1080/eDSeNDURuRskdnH0.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Klonzu/status/2126724878908760221"><img src="https://pbs.twimg.com/amplify_video_thumb/2126724439047884800/img/5eKiznE_VfHuaLpm.jpg" width="260" alt="Rescue helicopter and lighthouse in the rain, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/Klonzu/status/2126724878908760221">Rescue helicopter and lighthouse in the rain, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“I ran Opus 5.6 against Opus 5.5 on the same task. 17 minutes vs 47.”</i></sub><br>
+<sub><a href="https://x.com/Klonzu">@Klonzu</a> · 990 views · 32 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/Klonzu/status/2126724878908760221">Post</a> · <a href="https://video.twimg.com/amplify_video/2126724439047884800/vid/avc1/1440x1796/lclatJAyBVg5rIQc.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2129918608184664316"><img src="https://pbs.twimg.com/amplify_video_thumb/2129917587152613376/img/PSfMdiFMVdwBMcWH.jpg" width="260" alt="Reindeer carved from a birch log in Blender, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2129918608184664316">Reindeer carved from a birch log in Blender, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Blender</sub><br>
+<sub><i>“Anthropic's new Claude Opus 5.6 just matched Fable 5.2 while costing 2.4x less”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 3K views · 31 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2129918608184664316">Post</a> · <a href="https://video.twimg.com/amplify_video/2129917587152613376/vid/avc1/1080x1350/1Ka8nJncoPn-DKiK.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2130341414584320481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130281503359741952/img/m7uytf3GguQsMSBX.jpg" width="260" alt="Colosseum built from a single photo, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0chob/status/2130341414584320481">Colosseum built from a single photo, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“ChatGPT-6.3 Astra built the Colosseum like a Roman engineer. Opus 5.6 built a f*cking birthday cake”</i></sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 2.7K views · 29 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0chob/status/2130341414584320481">Post</a> · <a href="https://video.twimg.com/amplify_video/2130281503359741952/vid/avc1/1080x1350/VCUxZ7XbXhVs-bzd.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2130052203305947239"><img src="https://pbs.twimg.com/amplify_video_thumb/2130051760303558656/img/GbQG1zRe3yI0zT1k.jpg" width="260" alt="Rainy ramen alley with day-to-night cycle, vs Astra 6.3"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2130052203305947239">Rainy ramen alley with day-to-night cycle, vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“Opus 5.6 (routed): $12.11”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2.6K views · 29 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2130052203305947239">Post</a> · <a href="https://video.twimg.com/amplify_video/2130051760303558656/vid/avc1/1080x1496/-HbYC2Hq2ubhMXbB.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2125709598048809075"><img src="https://pbs.twimg.com/amplify_video_thumb/2125709305286393856/img/3MB-ZPB8LqEBs1q8.jpg" width="260" alt="Same-prompt test against the Sonnet model"></a><br>
+<b><a href="https://x.com/noclipepe/status/2125709598048809075">Same-prompt test against the Sonnet model</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“SONNET 5.6 VS OPUS 5.6 ON THE SAME PROMPT 👀”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1.4K views · 29 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2125709598048809075">Post</a> · <a href="https://video.twimg.com/amplify_video/2125709305286393856/vid/avc1/1200x1200/9xeXYy6s09WWF-0L.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/make_claude/status/2125348185455448417"><img src="https://pbs.twimg.com/amplify_video_thumb/2125348018228445184/img/L3XEThVAoBKPO1LO.jpg" width="260" alt="Fully interactive 3D scene, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/make_claude/status/2125348185455448417">Fully interactive 3D scene, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“如果 Opus 5.6 发布时就是这个水平,Opus 5.5 已经算旧模型了”</i></sub><br>
+<sub><a href="https://x.com/make_claude">@make_claude</a> · 6.3K views · 28 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/make_claude/status/2125348185455448417">Post</a> · <a href="https://video.twimg.com/amplify_video/2125348018228445184/vid/avc1/1440x1796/KgfCc6vqihIV9ujC.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2131116492116869203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131116259731263488/img/cXLbmN1Aejje0vuH.jpg" width="260" alt="Santa's sleigh from one photo, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2131116492116869203">Santa's sleigh from one photo, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“Opus 5.6 拿到同一张照片,做了一个汤碗”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 3.9K views · 28 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2131116492116869203">Post</a> · <a href="https://video.twimg.com/amplify_video/2131116259731263488/vid/avc1/1080x1350/tGzNoKpa8x7YWRsD.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2125649842282066278"><img src="https://pbs.twimg.com/amplify_video_thumb/2125593008653385729/img/s922Tat7NZ9__eY5.jpg" width="260" alt="Lonely Japanese konbini at dusk, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2125649842282066278">Lonely Japanese konbini at dusk, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.5 made pixels. Opus 5.6 made a f*cking movie.”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 2.5K views · 28 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2125649842282066278">Post</a> · <a href="https://video.twimg.com/amplify_video/2125593008653385729/vid/avc1/1080x1350/ZmjOR5SKeL44-sAU.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2127848933023981843"><img src="https://pbs.twimg.com/amplify_video_thumb/2127848839428128768/img/1O1ONcYJ2zwNCLHG.jpg" width="260" alt="LEGO welder figure in Blender, vs Astra 6.2"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2127848933023981843">LEGO welder figure in Blender, vs Astra 6.2</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.2 in Blender”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.2K views · 28 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2127848933023981843">Post</a> · <a href="https://video.twimg.com/amplify_video/2127848839428128768/vid/avc1/1080x1240/3ALozVB7HHB7QJH9.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2131336778925985820"><img src="https://pbs.twimg.com/amplify_video_thumb/2131336666577092608/img/YKhzHviChiKIHswW.jpg" width="260" alt="Candy brick train from one photo, vs MiniMax M4"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2131336778925985820">Candy brick train from one photo, vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“MiniMax M4 built a whole train. Opus 5.6 f*cking forgot the driver”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1.3K views · 28 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2131336778925985820">Post</a> · <a href="https://video.twimg.com/amplify_video/2131336666577092608/vid/avc1/1080x1350/iKrIvme_E-lxSij1.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lateascent/status/2130022574847357055"><img src="https://pbs.twimg.com/amplify_video_thumb/2130022186240925696/img/vrkaz_m-SO6mentT.jpg" width="260" alt="LEGO Capitol train from Hunger Games, vs Astra and Neon"></a><br>
+<b><a href="https://x.com/lateascent/status/2130022574847357055">LEGO Capitol train from Hunger Games, vs Astra and Neon</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Three.js</sub><br>
+<sub><i>“opus 5.6 built the hunger games capitol train out of 1,612 LEGO parts.”</i></sub><br>
+<sub><a href="https://x.com/lateascent">@lateascent</a> · 489 views · 28 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/lateascent/status/2130022574847357055">Post</a> · <a href="https://video.twimg.com/amplify_video/2130022186240925696/vid/avc1/1920x1080/mY4DvI0dnTVmW-ln.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Haruk9an/status/2129162743655649618"><img src="https://pbs.twimg.com/amplify_video_thumb/2129162394190438400/img/xg1SrxIJfk0M8uFf.jpg" width="260" alt="Winter night blizzard scene, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2129162743655649618">Winter night blizzard scene, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Fable 5.2 vs Opus 5.6 on the exact same prompt”</i></sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 3.4K views · 27 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/Haruk9an/status/2129162743655649618">Post</a> · <a href="https://video.twimg.com/amplify_video/2129162394190438400/vid/avc1/1600x1920/sl7_bjped_FwIrRI.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/everygen/status/2126001285182713882"><img src="https://pbs.twimg.com/amplify_video_thumb/2125857529980731392/img/WT4-JENIEI7ccvc5.jpg" width="260" alt="90s diner on a rainy night, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/everygen/status/2126001285182713882">90s diner on a rainy night, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.5 and Opus 5.6 look generations apart 👀”</i></sub><br>
+<sub><a href="https://x.com/everygen">@everygen</a> · 2.7K views · 27 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/everygen/status/2126001285182713882">Post</a> · <a href="https://video.twimg.com/amplify_video/2125857529980731392/vid/avc1/2274x2116/mpRD4QiKnlhhvRBq.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2128263992120422880"><img src="https://pbs.twimg.com/amplify_video_thumb/2128259495117692928/img/xbO8QDIus6EkUI16.jpg" width="260" alt="Challenger 3 tank from one photo in Blender, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2128263992120422880">Challenger 3 tank from one photo in Blender, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Blender · Python</sub><br>
+<sub><i>“Fable 5.2 just destroyed Opus 5.6. It's not even close.”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 3.8K views · 26 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2128263992120422880">Post</a> · <a href="https://video.twimg.com/amplify_video/2128259495117692928/vid/avc1/1920x2160/Y2qpNzLPNi0Bx0Qi.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2130285942464520669"><img src="https://pbs.twimg.com/amplify_video_thumb/2130282516850298880/img/yMMk8Lp9x-8xR79A.jpg" width="260" alt="Parthenon from one reference, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2130285942464520669">Parthenon from one reference, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT-6.3 Astra 还原了公元前 432 年的帕特农神庙。Opus 5.6 盖了一栋他妈的海景房”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2.9K views · 25 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2130285942464520669">Post</a> · <a href="https://video.twimg.com/amplify_video/2130282516850298880/vid/avc1/1080x1350/LpgyTA4rtGXZTUcJ.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2131622577441317296"><img src="https://pbs.twimg.com/amplify_video_thumb/2131573949960265728/img/8deX3IphY1S-pdS9.jpg" width="260" alt="3D pelican cycling around an island, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/leo114119/status/2131622577441317296">3D pelican cycling around an island, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“巅峰对比:GPT 6.3 Astra VS Claude Opus 5.6 3D鹈鹕环岛骑车终极 PK:”</i></sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 2.6K views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/leo114119/status/2131622577441317296">Post</a> · <a href="https://video.twimg.com/amplify_video/2131573949960265728/vid/avc1/1854x1876/qFRhZXJ2A3AoJxV-.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2131473695461814564"><img src="https://pbs.twimg.com/amplify_video_thumb/2131473523142983680/img/rKOh3VscMbelLA6R.jpg" width="260" alt="Same prompt on High, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2131473695461814564">Same prompt on High, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Astra 6.3, same prompt, both on High”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2.4K views · 25 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2131473695461814564">Post</a> · <a href="https://video.twimg.com/amplify_video/2131473523142983680/vid/avc1/1600x1080/X17DdhVhy2dViKOA.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2132242394381000955"><img src="https://pbs.twimg.com/amplify_video_thumb/2132241745509224450/img/vCK_3MloERZzR7kF.jpg" width="260" alt="Recreating a reference, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2132242394381000955">Recreating a reference, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT-6.3 Astra just crush Opus 5.6 again?”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.1K views · 25 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2132242394381000955">Post</a> · <a href="https://video.twimg.com/amplify_video/2132241745509224450/vid/avc1/1080x1350/qHLL9Vou0ET1SCSr.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2127786136202309677"><img src="https://pbs.twimg.com/amplify_video_thumb/2127781069915131904/img/wfx8rXawmdxISsU2.jpg" width="260" alt="Ceremonial katana with dragon tsuba in Blender, vs Fable"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2127786136202309677">Ceremonial katana with dragon tsuba in Blender, vs Fable</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Python · Blender</sub><br>
+<sub><i>“Bottom: Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1.7K views · 25 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2127786136202309677">Post</a> · <a href="https://video.twimg.com/amplify_video/2127781069915131904/vid/avc1/1080x1920/Cj9samMeURXm5Bsl.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2129917173376471504"><img src="https://pbs.twimg.com/amplify_video_thumb/2129913248086474752/img/5jh0iwEqKJ_mLk0c.jpg" width="260" alt="Robot tending the last garden on Mars, vs MiniMax M4"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2129917173376471504">Robot tending the last garden on Mars, vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“MiniMax M4 is catching up with Opus 5.6 faster than I expected”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 3.2K views · 24 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2129917173376471504">Post</a> · <a href="https://video.twimg.com/amplify_video/2129913248086474752/vid/avc1/1080x1920/B_O9OiiYXlOvFVg2.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2132211112485716114"><img src="https://pbs.twimg.com/amplify_video_thumb/2132211058848702464/img/jHYxXOGRjUP0JhUj.jpg" width="260" alt="Pastel moon scythe with wings and orb, vs Astra 6.3"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2132211112485716114">Pastel moon scythe with wings and orb, vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 just got humbled by a model nobody's talking about”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2.2K views · 24 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2132211112485716114">Post</a> · <a href="https://video.twimg.com/amplify_video/2132211058848702464/vid/avc1/1600x1080/eTW3lOWHZ_TwhfXA.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2129566816808636796"><img src="https://pbs.twimg.com/amplify_video_thumb/2129565304883752960/img/mmL6xgGpWLf2eR55.jpg" width="260" alt="Christmas sweater from raw wool, vs Argon and Astra"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2129566816808636796">Christmas sweater from raw wool, vs Argon and Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Anthropic's new model Opus 5.6 just ripped apart OpenAI's strongest model. GPT-6.2 Astra knitted the…”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1.8K views · 24 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2129566816808636796">Post</a> · <a href="https://video.twimg.com/amplify_video/2129565304883752960/vid/avc1/1080x1920/TzoCToWav2TJ6X-L.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2129294220590518754"><img src="https://pbs.twimg.com/amplify_video_thumb/2129292765418618880/img/knnA7Ea21YLrwlQ5.jpg" width="260" alt="Candy cane made from scratch, vs GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2129294220590518754">Candy cane made from scratch, vs GPT-6.2 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Anthropic's new model Claude Opus 5.6 just destroyed GPT-6.2 Astra, OpenAI's strongest model”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1.7K views · 24 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2129294220590518754">Post</a> · <a href="https://video.twimg.com/amplify_video/2129292765418618880/vid/avc1/1080x1310/xU2Qwh_5PWRajKMS.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Marlenuii/status/2128185714374328823"><img src="https://pbs.twimg.com/amplify_video_thumb/2128185676751323136/img/2EFlbbjqS3BurKJs.jpg" width="260" alt="Medieval helmet from a reference, vs GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/Marlenuii/status/2128185714374328823">Medieval helmet from a reference, vs GPT-6.2 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 made GPT-6.2 Astra's helmet look like a plastic Halloween costume 😭”</i></sub><br>
+<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 3.6K views · 23 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/Marlenuii/status/2128185714374328823">Post</a> · <a href="https://video.twimg.com/amplify_video/2128185676751323136/vid/avc1/1080x1240/KJK8zSbVpg1p-GUI.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/semichenkko/status/2129728702745579921"><img src="https://pbs.twimg.com/amplify_video_thumb/2129728648198410240/img/CRns4QNr6RbrAlaA.jpg" width="260" alt="Baby Yoda modeled in Blender, vs Astra 6.2"></a><br>
+<b><a href="https://x.com/semichenkko/status/2129728702745579921">Baby Yoda modeled in Blender, vs Astra 6.2</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“i gave Opus 5.6 the exact same reference”</i></sub><br>
+<sub><a href="https://x.com/semichenkko">@semichenkko</a> · 2.9K views · 23 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/semichenkko/status/2129728702745579921">Post</a> · <a href="https://video.twimg.com/amplify_video/2129728648198410240/vid/avc1/1080x1156/_RSt6krZc_T5kcSN.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2131704275696787857"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704208151748608/img/ztqW8QUjXqWvpI5S.jpg" width="260" alt="Santa's sleigh over a city at night, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/athensxbt/status/2131704275696787857">Santa's sleigh over a city at night, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“ChatGPT 6.3 Astra just made Claude Opus 5.6 look like a f*cking PS1 game”</i></sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 2.7K views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2131704275696787857">Post</a> · <a href="https://video.twimg.com/amplify_video/2131704208151748608/vid/avc1/1080x1350/qKzftLwckqzxMvoX.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2130607754859417810"><img src="https://pbs.twimg.com/amplify_video_thumb/2130589414002696192/img/3Nk79vBn_GtIu9-w.jpg" width="260" alt="Santa cake cut in half in Blender, vs MiniMax M4"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2130607754859417810">Santa cake cut in half in Blender, vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“holy f*ck, minimax m4 is a better baker than me and opus 5.6 combined”</i></sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1.7K views · 23 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2130607754859417810">Post</a> · <a href="https://video.twimg.com/amplify_video/2130589414002696192/vid/avc1/1080x1350/zTh0iqjupzyAXy_z.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2128916039056445495"><img src="https://pbs.twimg.com/amplify_video_thumb/2128915697677807620/img/fCliX6GQJohiflPp.jpg" width="260" alt="Furry monster at three prompt lengths, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2128916039056445495">Furry monster at three prompt lengths, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“I paid Claude Opus 5.6 10x more than Gemini 4 Neon to build the same monster. Watch what the extra money…”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 1.1K views · 23 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2128916039056445495">Post</a> · <a href="https://video.twimg.com/amplify_video/2128915697677807620/vid/avc1/1080x1350/Usogf_CtQIPEwIRA.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2131733443222614406"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732617187758080/img/wDxpnFubAspJWash.jpg" width="260" alt="Scene in pure Gaussian splats, vs Astra 6.3"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2131733443222614406">Scene in pure Gaussian splats, vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 (routed) - $12.53”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1.1K views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2131733443222614406">Post</a> · <a href="https://video.twimg.com/amplify_video/2131732617187758080/vid/avc1/1600x1080/xhG-srooTxO_xr3B.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2130744517254840757"><img src="https://pbs.twimg.com/amplify_video_thumb/2130744319212490752/img/5beoSyp8LCRp3RbH.jpg" width="260" alt="Crystal ball in Three.js with no images, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2130744517254840757">Crystal ball in Three.js with no images, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt · Three.js</sub><br>
+<sub><i>“ChatGPT-6.3 Astra 刚刚他妈的把 Opus 5.6 按在地上了。没想到我会说这句话”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 4K views · 22 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2130744517254840757">Post</a> · <a href="https://video.twimg.com/amplify_video/2130744319212490752/vid/avc1/1080x1348/-0jQhaiaTjzFBuaT.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/BilalGreyrat/status/2126231864524337319"><img src="https://pbs.twimg.com/amplify_video_thumb/2126071275143430144/img/HVqaXtslf3pkz7_g.jpg" width="260" alt="Same prompt, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/BilalGreyrat/status/2126231864524337319">Same prompt, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Gemini 4 Neon”</i></sub><br>
+<sub><a href="https://x.com/BilalGreyrat">@BilalGreyrat</a> · 1.9K views · 22 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/BilalGreyrat/status/2126231864524337319">Post</a> · <a href="https://video.twimg.com/amplify_video/2126071275143430144/vid/avc1/1440x1440/kMxgCo8XIoSIMrce.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2127824271380459699"><img src="https://pbs.twimg.com/amplify_video_thumb/2127823647889117184/img/WS8jDeOXcACo-cIn.jpg" width="260" alt="Statue of Liberty in Blender, copper to green, vs Astra"></a><br>
+<b><a href="https://x.com/noclipepe/status/2127824271380459699">Statue of Liberty in Blender, copper to green, vs Astra</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“OPUS 5.6 vs GPT-6.2 ASTRA BUILT THE STATUE OF LIBERTY IN BLENDER. ONLY ONE KNEW IT WAS COPPER FIRST 🗽”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1.3K views · 22 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2127824271380459699">Post</a> · <a href="https://video.twimg.com/amplify_video/2127823647889117184/vid/avc1/1200x1200/7GYMDMlLTg5yUgh0.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Marlenuii/status/2129158480011370744"><img src="https://pbs.twimg.com/amplify_video_thumb/2129158380535042048/img/kPmqot_-pLpfOmKa.jpg" width="260" alt="Medieval castle on cliffs at sunset, vs GPT Astra"></a><br>
+<b><a href="https://x.com/Marlenuii/status/2129158480011370744">Medieval castle on cliffs at sunset, vs GPT Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 made a medieval castle look like a scene from Game of Thrones, while GPT-6 Astra made it…”</i></sub><br>
+<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 1.3K views · 22 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/Marlenuii/status/2129158480011370744">Post</a> · <a href="https://video.twimg.com/amplify_video/2129158380535042048/vid/avc1/1516x1120/2GgAdnk5wQTN_o6o.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2128667604093165931"><img src="https://pbs.twimg.com/amplify_video_thumb/2128643992095236096/img/ZQ2K1yMwLS3_7qlO.jpg" width="260" alt="3D spaceship in pure code, vs MiniMax M4"></a><br>
+<b><a href="https://x.com/leo114119/status/2128667604093165931">3D spaceship in pure code, vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“MiniMax M4 vs Claude Opus 5.6,同一提示词纯代码手搓 3D 太空飞船。”</i></sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 2.8K views · 21 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/leo114119/status/2128667604093165931">Post</a> · <a href="https://video.twimg.com/amplify_video/2128643992095236096/vid/avc1/1920x1600/NSnREwBhyOwtCN3l.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BreezeOg1/status/2130620402808266977"><img src="https://pbs.twimg.com/media/HZF79OxW0AAGZe7.jpg" width="260" alt="Glacier Heart, a playable game, vs MiniMax M4"></a><br>
+<b><a href="https://x.com/BreezeOg1/status/2130620402808266977">Glacier Heart, a playable game, vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“Opus Next (5.6) vs MiniMax M4”</i></sub><br>
+<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 995 views · 21 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/BreezeOg1/status/2130620402808266977">Post</a> · <a href="https://video.twimg.com/amplify_video/2130620126412050432/vid/avc1/720x720/AQN_i72amYzGe-As.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IryhaCodex/status/2132190491059908903"><img src="https://pbs.twimg.com/amplify_video_thumb/2132188049815601152/img/vULYyZBDqEO4NyHf.jpg" width="260" alt="Same prompt on XHigh, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2132190491059908903">Same prompt on XHigh, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT-6.3 Astra just made Opus 5.6 look expensive 👀”</i></sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 746 views · 21 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/IryhaCodex/status/2132190491059908903">Post</a> · <a href="https://video.twimg.com/amplify_video/2132188049815601152/vid/avc1/2160x2700/uQ4bd_p8GZ3ZDDv9.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AmsterFlow/status/2132081241570873577"><img src="https://pbs.twimg.com/amplify_video_thumb/2132081163682631680/img/kOWA9imyV6BnSAbU.jpg" width="260" alt="Same-prompt render, vs Astra 6.3"></a><br>
+<b><a href="https://x.com/AmsterFlow/status/2132081241570873577">Same-prompt render, vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“Opus 5.6: ⏱ 1 hour 💰 $30.15”</i></sub><br>
+<sub><a href="https://x.com/AmsterFlow">@AmsterFlow</a> · 592 views · 21 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/AmsterFlow/status/2132081241570873577">Post</a> · <a href="https://video.twimg.com/amplify_video/2132081163682631680/vid/avc1/720x1280/jmQjT0ioyJCMnIeb.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/NoirConseil/status/2130765307757330760"><img src="https://pbs.twimg.com/amplify_video_thumb/2130765185585422336/img/vcgtXanW8WWJzjfr.jpg" width="260" alt="Fighter jet through a night city in 5 scenes, vs Astra"></a><br>
+<b><a href="https://x.com/NoirConseil/status/2130765307757330760">Fighter jet through a night city in 5 scenes, vs Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 finished 9 minutes faster. And somehow looks better.”</i></sub><br>
+<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 9.2K views · 20 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/NoirConseil/status/2130765307757330760">Post</a> · <a href="https://video.twimg.com/amplify_video/2130765185585422336/vid/avc1/1080x1920/ocH8oBLZ27DE8-TU.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2129290302032658918"><img src="https://pbs.twimg.com/amplify_video_thumb/2129290151314542592/img/4sXmAZ9piwZ4tWYK.jpg" width="260" alt="Paper lion dance in Blender, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2129290302032658918">Paper lion dance in Blender, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“上:Opus 5.6。打印、裁剪、折叠、粘好,头顶的「吉」、舌头上的「福」、一片片鳞,跟着鼓点低头张嘴”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2.4K views · 20 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2129290302032658918">Post</a> · <a href="https://video.twimg.com/amplify_video/2129290151314542592/vid/avc1/1080x1350/jvjQ06sWxHTdUlaN.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Flandermaxx/status/2131109752667005041"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109606222905345/img/ZmeY8VwKm6WHX7Ux.jpg" width="260" alt="Mount Fuji at sunrise with a pagoda, vs Astra 6.3"></a><br>
+<b><a href="https://x.com/Flandermaxx/status/2131109752667005041">Mount Fuji at sunrise with a pagoda, vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6 vs astra 6.3 and it isn't even close”</i></sub><br>
+<sub><a href="https://x.com/Flandermaxx">@Flandermaxx</a> · 5.1K views · 19 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Flandermaxx/status/2131109752667005041">Post</a> · <a href="https://video.twimg.com/amplify_video/2131109606222905345/vid/avc1/1080x1390/RmMYL1c_fIMjObe_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/masamunecode/status/2128094713160847613"><img src="https://pbs.twimg.com/amplify_video_thumb/2128094488807534592/img/hnrgNvOPVaeuvS_o.jpg" width="260" alt="Character from a reference in Blender, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/masamunecode/status/2128094713160847613">Character from a reference in Blender, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side · Blender · bpy</sub><br>
+<sub><i>“opus 5.6 copied the reference. fable 5.2 improved it. fight me”</i></sub><br>
+<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 4.8K views · 17 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/masamunecode/status/2128094713160847613">Post</a> · <a href="https://video.twimg.com/amplify_video/2128094488807534592/vid/avc1/1080x1350/qvxW4__XS_pKj-YO.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/infernoxbt/status/2131402298869928068"><img src="https://pbs.twimg.com/amplify_video_thumb/2131402119924072448/img/V3L4F05lD3tZBbqW.jpg" width="260" alt="Helicopter from a reference, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/infernoxbt/status/2131402298869928068">Helicopter from a reference, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“GPT 6.3 Astra vs Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/infernoxbt">@infernoxbt</a> · 1.6K views · 17 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/infernoxbt/status/2131402298869928068">Post</a> · <a href="https://video.twimg.com/amplify_video/2131402119924072448/vid/avc1/1920x1080/BP7FgXTnzzqRApjh.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TopviewAIhq/status/2126155485179158777"><img src="https://pbs.twimg.com/amplify_video_thumb/2126154973511876609/img/PILBfEQ7QgSHJH_S.jpg" width="260" alt="Code-drawn animation head-to-head, vs Gemini"></a><br>
+<b><a href="https://x.com/TopviewAIhq/status/2126155485179158777">Code-drawn animation head-to-head, vs Gemini</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“#Opus56 #creativecoding #generativeart #AIart #Gemini”</i></sub><br>
+<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 1.2K views · 17 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/TopviewAIhq/status/2126155485179158777">Post</a> · <a href="https://video.twimg.com/amplify_video/2126154973511876609/vid/avc1/1440x1440/KJgyLjQ1lEyHNCNt.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ditherxyz/status/2131142950973268472"><img src="https://pbs.twimg.com/amplify_video_thumb/2131142769301176320/img/xFBXCph5go2xjvED.jpg" width="260" alt="Sitting cat from a reference, three models compared"></a><br>
+<b><a href="https://x.com/ditherxyz/status/2131142950973268472">Sitting cat from a reference, three models compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6: 83 min, $13.60”</i></sub><br>
+<sub><a href="https://x.com/ditherxyz">@ditherxyz</a> · 1.1K views · 17 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/ditherxyz/status/2131142950973268472">Post</a> · <a href="https://video.twimg.com/amplify_video/2131142769301176320/vid/avc1/1080x1920/CZrmn2G279WU4WRh.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sammy_capital/status/2131711359154893152"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710255012712448/img/lNlmfmWZ7ikQS0H_.jpg" width="260" alt="3D snow globe flythrough into a village, three models"></a><br>
+<b><a href="https://x.com/sammy_capital/status/2131711359154893152">3D snow globe flythrough into a village, three models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Astra 6.3 just made Opus 5.6 look like a f*cking ripoff”</i></sub><br>
+<sub><a href="https://x.com/sammy_capital">@sammy_capital</a> · 715 views · 17 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/sammy_capital/status/2131711359154893152">Post</a> · <a href="https://video.twimg.com/amplify_video/2131710255012712448/vid/avc1/1920x1080/Xwny23x4qDedXZe8.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2132109729816043586"><img src="https://pbs.twimg.com/amplify_video_thumb/2132108841194049537/img/dZg4rq-pjdRnjZNr.jpg" width="260" alt="300 gingerbread men form a giant in Blender, vs Astra"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2132109729816043586">300 gingerbread men form a giant in Blender, vs Astra</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Holy sh*t. I'm shocked by the gap between two brand new models: Anthropic's Claude Opus 5.6 and OpenAI's…”</i></sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 648 views · 17 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2132109729816043586">Post</a> · <a href="https://video.twimg.com/amplify_video/2132108841194049537/vid/avc1/1080x1920/DwgyuYq9YYFuqoNB.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ignattoo/status/2131177889722990948"><img src="https://pbs.twimg.com/amplify_video_thumb/2131176110909976577/img/y4UQop9KwklsPYjU.jpg" width="260" alt="Ski boot as Blender code, vs Tripo"></a><br>
+<b><a href="https://x.com/ignattoo/status/2131177889722990948">Ski boot as Blender code, vs Tripo</a></b><br>
+<sub>⚖️ Side by side · Blender · Tripo</sub><br>
+<sub><i>“being a lucky mf to get my hands on claude's opus 5.6 early release, here is what happened”</i></sub><br>
+<sub><a href="https://x.com/ignattoo">@ignattoo</a> · 611 views · 17 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ignattoo/status/2131177889722990948">Post</a> · <a href="https://video.twimg.com/amplify_video/2131176110909976577/vid/avc1/1080x1350/5NIU0or24RN4oAfd.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2128630758348582990"><img src="https://pbs.twimg.com/amplify_video_thumb/2128630334593933312/img/ipZFaPIAlYjkqfQD.jpg" width="260" alt="Rolls-Royce Phantom in Blender, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2128630758348582990">Rolls-Royce Phantom in Blender, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 High: also a Phantom. Then it kept going and recreated what the Phantom looks like after a very bad…”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 1.3K views · 16 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2128630758348582990">Post</a> · <a href="https://video.twimg.com/amplify_video/2128630334593933312/vid/avc1/1920x1080/TXyxrA6IJtsZpc1l.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2128502091274416292"><img src="https://pbs.twimg.com/amplify_video_thumb/2128500048384114689/img/0jv9qnnxzOWg5vBc.jpg" width="260" alt="Leclerc XLR tank in Blender Python, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2128502091274416292">Leclerc XLR tank in Blender Python, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Blender · Python</sub><br>
+<sub><i>“Opus 5.6: ~43 min”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 893 views · 16 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2128502091274416292">Post</a> · <a href="https://video.twimg.com/amplify_video/2128500048384114689/vid/avc1/1920x2160/jbm0ePB0S-CRaW1X.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sorennxbt/status/2131091083878715748"><img src="https://pbs.twimg.com/amplify_video_thumb/2131090831255744513/img/5FrjLcUa-R52YjJR.jpg" width="260" alt="Leaning Tower of Pisa build, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/sorennxbt/status/2131091083878715748">Leaning Tower of Pisa build, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“…BUILT THE LEANING TOWER OF PISA LIKE A 12TH CENTURY MASON. Opus 5.6 got the same prompt and built a f*cking…”</i></sub><br>
+<sub><a href="https://x.com/sorennxbt">@sorennxbt</a> · 837 views · 16 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/sorennxbt/status/2131091083878715748">Post</a> · <a href="https://video.twimg.com/amplify_video/2131090831255744513/vid/avc1/1080x1350/_CE8lUJS6M17bRw8.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkumaa/status/2129531752007782576"><img src="https://pbs.twimg.com/amplify_video_thumb/2129531660441952258/img/FjYaUvGS-d46Nbu9.jpg" width="260" alt="LEGO dragon with 721 bricks, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xkumaa/status/2129531752007782576">LEGO dragon with 721 bricks, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6 vs gemini 4 neon, same lego dragon. gemini built a f*cking chicken nugget with wings”</i></sub><br>
+<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1.3K views · 15 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/0xkumaa/status/2129531752007782576">Post</a> · <a href="https://video.twimg.com/amplify_video/2129531660441952258/vid/avc1/1080x1350/Mma6M9mIX_Cw2BWp.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkumaa/status/2129288805756629184"><img src="https://pbs.twimg.com/amplify_video_thumb/2129288344701956096/img/JW3LJp8dx5bOqcM3.jpg" width="260" alt="Brick gingerbread house in the snow, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xkumaa/status/2129288805756629184">Brick gingerbread house in the snow, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6 vs gemini 4 neon, same gingerbread house. gemini's looks like santa drove into it drunk as f*ck”</i></sub><br>
+<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1.2K views · 15 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/0xkumaa/status/2129288805756629184">Post</a> · <a href="https://video.twimg.com/amplify_video/2129288344701956096/vid/avc1/1080x1350/_ieeFqFmepf_SAXK.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2132134013490114680"><img src="https://pbs.twimg.com/amplify_video_thumb/2132129413001003008/img/35Wl7JAE3ZhrInJ7.jpg" width="260" alt="Night street race with drift lines, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2132134013490114680">Night street race with drift lines, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Gave GPT-6.3 Astra and Opus 5.6 the exact same night street race to build”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 617 views · 15 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2132134013490114680">Post</a> · <a href="https://video.twimg.com/amplify_video/2132129413001003008/vid/avc1/1080x1452/lZ73K3kmEZtBiwAB.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Haruk9an/status/2131887577078620317"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883708885929984/img/5G9htkn-pcy4qtxL.jpg" width="260" alt="Same build on cost and time, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2131887577078620317">Same build on cost and time, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Who even needs Opus 5.6 now if Astra 6.3 exists?”</i></sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 2.2K views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Haruk9an/status/2131887577078620317">Post</a> · <a href="https://video.twimg.com/amplify_video/2131883708885929984/vid/avc1/1368x1900/Z9S75exOz1n3KxhC.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/masamunecode/status/2129584631917707459"><img src="https://pbs.twimg.com/amplify_video_thumb/2129584497607704576/img/ua-_BG09NRxgn8Vf.jpg" width="260" alt="Pinocchio carved from a log, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/masamunecode/status/2129584631917707459">Pinocchio carved from a log, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6 stopped when it said it did”</i></sub><br>
+<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 1.7K views · 14 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/masamunecode/status/2129584631917707459">Post</a> · <a href="https://video.twimg.com/amplify_video/2129584497607704576/vid/avc1/1080x1350/UUFeRlZQPC58VGSA.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RJasonHA/status/2125476206615351408"><img src="https://pbs.twimg.com/amplify_video_thumb/2125476064667590656/img/XkPlsA9sbsLc0b8Q.jpg" width="260" alt="T. rex making pour-over coffee, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/RJasonHA/status/2125476206615351408">T. rex making pour-over coffee, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.5 vs Opus 5.6 对比测试!!💥💥”</i></sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 1.7K views · 14 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/RJasonHA/status/2125476206615351408">Post</a> · <a href="https://video.twimg.com/amplify_video/2125476064667590656/vid/avc1/1080x1920/i1HYjSYECPphKzkK.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Flinzu/status/2129743630818775150"><img src="https://pbs.twimg.com/amplify_video_thumb/2129743458055172096/img/rf9ODfyIjESgcQfT.jpg" width="260" alt="Rally car through an autumn forest stage, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/Flinzu/status/2129743630818775150">Rally car through an autumn forest stage, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“bottom: Claude Opus 5.6, 35 minutes”</i></sub><br>
+<sub><a href="https://x.com/Flinzu">@Flinzu</a> · 1.2K views · 14 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/Flinzu/status/2129743630818775150">Post</a> · <a href="https://video.twimg.com/amplify_video/2129743458055172096/vid/avc1/1440x1796/34735FAiRD5nzqTT.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkumaa/status/2128887568980713625"><img src="https://pbs.twimg.com/amplify_video_thumb/2128887108697763840/img/ey7hIfPqj5rvQaON.jpg" width="260" alt="Stomping Trump clay figure, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xkumaa/status/2128887568980713625">Stomping Trump clay figure, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“gave gemini 4 neon and opus 5.6 the same prompt: &quot;make trump a little 3d figure, stomping and pointing at…”</i></sub><br>
+<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1.1K views · 14 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/0xkumaa/status/2128887568980713625">Post</a> · <a href="https://video.twimg.com/amplify_video/2128887108697763840/vid/avc1/1080x1350/puUOUbqD-pVRw3YH.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2131109558651359404"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109460923867137/img/UwdUuMx_L3sct1GZ.jpg" width="260" alt="Ocean Drive at sunset with a pink car, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/athensxbt/status/2131109558651359404">Ocean Drive at sunset with a pink car, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“ChatGPT 6.3 Astra just made Claude Opus 5.6 look like a f*cking PS1 game”</i></sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 845 views · 14 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2131109558651359404">Post</a> · <a href="https://video.twimg.com/amplify_video/2131109460923867137/vid/avc1/1080x1350/k1mSszDxylgEShUQ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xDxtrX/status/2129315823563026471"><img src="https://pbs.twimg.com/amplify_video_thumb/2129306130413240320/img/k704p2Y-MLysurff.jpg" width="260" alt="Papier-mache Santa from a reference, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xDxtrX/status/2129315823563026471">Papier-mache Santa from a reference, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“卧槽,我刚拿到 chatgpt 6.3 astra 的内测资格,第一件事就是拿它跟 opus 5.6 比。差距他妈的太大了”</i></sub><br>
+<sub><a href="https://x.com/0xDxtrX">@0xDxtrX</a> · 8.6K views · 13 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/0xDxtrX/status/2129315823563026471">Post</a> · <a href="https://video.twimg.com/amplify_video/2129306130413240320/vid/avc1/1080x1350/_s7ATW64n8EJrqe7.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Marlenuii/status/2128876303990268214"><img src="https://pbs.twimg.com/amplify_video_thumb/2128876247962750976/img/x3t95L97D1WxOQ3f.jpg" width="260" alt="3D Grinch from a reference, vs GPT Astra"></a><br>
+<b><a href="https://x.com/Marlenuii/status/2128876303990268214">3D Grinch from a reference, vs GPT Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.6 made a convincing 3D Grinch in 20 minutes, while GPT-6 Astra spent 30 minutes turning him…”</i></sub><br>
+<sub><a href="https://x.com/Marlenuii">@Marlenuii</a> · 1.9K views · 13 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/Marlenuii/status/2128876303990268214">Post</a> · <a href="https://video.twimg.com/amplify_video/2128876247962750976/vid/avc1/1080x1350/W3QuiDs9wyzxarjq.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aifindr/status/2129711431218053448"><img src="https://pbs.twimg.com/amplify_video_thumb/2129711115911217152/img/06Axzw653z9ZdhHI.jpg" width="260" alt="Flying Santa illustrated, four models compared"></a><br>
+<b><a href="https://x.com/aifindr/status/2129711431218053448">Flying Santa illustrated, four models compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“minimax 4 vs opus 5.6, same f*cking flying santa. one of them did it for $1.90 less.”</i></sub><br>
+<sub><a href="https://x.com/aifindr">@aifindr</a> · 1.6K views · 13 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/aifindr/status/2129711431218053448">Post</a> · <a href="https://video.twimg.com/amplify_video/2129711115911217152/vid/avc1/1080x1920/isKnskKgNDiQGRp4.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BKSLXM/status/2125605893064765607"><img src="https://pbs.twimg.com/amplify_video_thumb/2125604236134432769/img/LdjCx-QT1lNYxLc8.jpg" width="260" alt="Animation written in code, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/BKSLXM/status/2125605893064765607">Animation written in code, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus5.6来了,这次的提升非常明显!”</i></sub><br>
+<sub><a href="https://x.com/BKSLXM">@BKSLXM</a> · 1.2K views · 13 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/BKSLXM/status/2125605893064765607">Post</a> · <a href="https://video.twimg.com/amplify_video/2125604236134432769/vid/avc1/1440x1440/OnwowDZvPBcLg3EO.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/artificialgent/status/2130412858563498358"><img src="https://pbs.twimg.com/amplify_video_thumb/2130412262166769664/img/9AvvyoqNkWSydJdO.jpg" width="260" alt="Playable 3D drive-and-scrub game, vs Astra 6.2"></a><br>
+<b><a href="https://x.com/artificialgent/status/2130412858563498358">Playable 3D drive-and-scrub game, vs Astra 6.2</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“OPUS 5.6 vs ASTRA 6.2. Which AI would you hire?”</i></sub><br>
+<sub><a href="https://x.com/artificialgent">@artificialgent</a> · 786 views · 13 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/artificialgent/status/2130412858563498358">Post</a> · <a href="https://video.twimg.com/amplify_video/2130412262166769664/vid/avc1/1080x1350/Qn_1gPHfUZBSYgUn.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fluid_ai_/status/2126722184097775870"><img src="https://pbs.twimg.com/amplify_video_thumb/2126722075255586816/img/RCJxW5sVkMl8_tJK.jpg" width="260" alt="Same task, vs Fable 5.2 and GPT-6.2 Astra together"></a><br>
+<b><a href="https://x.com/fluid_ai_/status/2126722184097775870">Same task, vs Fable 5.2 and GPT-6.2 Astra together</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Holy crap. Just look at this. Opus 5.6 competed against two models at once and still took first place.”</i></sub><br>
+<sub><a href="https://x.com/fluid_ai_">@fluid_ai_</a> · 607 views · 13 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/fluid_ai_/status/2126722184097775870">Post</a> · <a href="https://video.twimg.com/amplify_video/2126722075255586816/vid/avc1/1440x1796/kVYZUtQ-Tr4NaYoC.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SamgreyAi/status/2129283911385538883"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268254610747393/img/HyG9DsPCGw4IvWtx.jpg" width="260" alt="Foil-wrapped chocolate Santa from a photo, vs MiniMax M4"></a><br>
+<b><a href="https://x.com/SamgreyAi/status/2129283911385538883">Foil-wrapped chocolate Santa from a photo, vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“MiniMax M4 vs Opus 5.6, both building the same chocolate santa from one picture. every step is code you can…”</i></sub><br>
+<sub><a href="https://x.com/SamgreyAi">@SamgreyAi</a> · 561 views · 13 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/SamgreyAi/status/2129283911385538883">Post</a> · <a href="https://video.twimg.com/amplify_video/2129268254610747393/vid/avc1/1080x1350/r-Zx6ka4EP4wMooc.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2129294230535430518"><img src="https://pbs.twimg.com/amplify_video_thumb/2129294111085568000/img/HPgb5vYLJ4X7WCa1.jpg" width="260" alt="Samurai helmet in 3D, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/athensxbt/status/2129294230535430518">Samurai helmet in 3D, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 forged a samurai helmet in 3D. Gemini 4 Neon made a f*cking salad bowl with horns”</i></sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 537 views · 13 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2129294230535430518">Post</a> · <a href="https://video.twimg.com/amplify_video/2129294111085568000/vid/avc1/1080x1350/j5HpE37KxceiwEom.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Emberxbt/status/2128207878364279102"><img src="https://pbs.twimg.com/amplify_video_thumb/2128205178868260864/img/mQSSDmOI2Q-sZOBK.jpg" width="260" alt="Porsche 911 sculpted from clay in Blender, vs Gemini"></a><br>
+<b><a href="https://x.com/Emberxbt/status/2128207878364279102">Porsche 911 sculpted from clay in Blender, vs Gemini</a></b><br>
+<sub>⚖️ Side by side · Blender · Claude Code</sub><br>
+<sub><i>“GEMINI NEON 4 BUILT A PORSCHE 911 2.6x FASTER THAN OPUS 5.6”</i></sub><br>
+<sub><a href="https://x.com/Emberxbt">@Emberxbt</a> · 4.2K views · 12 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/Emberxbt/status/2128207878364279102">Post</a> · <a href="https://video.twimg.com/amplify_video/2128205178868260864/vid/avc1/1080x1216/xZPshhQJqCmYOhyD.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BreezeOg1/status/2126068924290945138"><img src="https://pbs.twimg.com/amplify_video_thumb/2126068750424141824/img/8uDAinGuEy2DCQUs.jpg" width="260" alt="Oddly satisfying physics loop, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/BreezeOg1/status/2126068924290945138">Oddly satisfying physics loop, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Surprisingly, both Opus 5.6 and Gemini 4 neon nailed it although I thought gemini 4 neon had an edge because…”</i></sub><br>
+<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 1.2K views · 12 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/BreezeOg1/status/2126068924290945138">Post</a> · <a href="https://video.twimg.com/amplify_video/2126068750424141824/vid/avc1/1080x1080/wcwemF6N6ADGLKn3.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2131338578370199689"><img src="https://pbs.twimg.com/amplify_video_thumb/2131338395968212992/img/-lVn-K1yw3vtxHQu.jpg" width="260" alt="GTA 6-style airboat swamp, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/noclipepe/status/2131338578370199689">GTA 6-style airboat swamp, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Fable 5.2: the GTA 6 airboat swamp”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 902 views · 12 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2131338578370199689">Post</a> · <a href="https://video.twimg.com/amplify_video/2131338395968212992/vid/avc1/1920x960/d_ywqZ7XJ0-uSzHP.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Flinzu/status/2131896767830458634"><img src="https://pbs.twimg.com/amplify_video_thumb/2131896476057890816/img/ysFVpLDqBWXG5zOa.jpg" width="260" alt="Jet canyon run over river rapids, vs Astra 6.3"></a><br>
+<b><a href="https://x.com/Flinzu/status/2131896767830458634">Jet canyon run over river rapids, vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 took 47 minutes and 13.22 dollars and came back with a smooth clay canyon and a flat blue river”</i></sub><br>
+<sub><a href="https://x.com/Flinzu">@Flinzu</a> · 850 views · 12 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Flinzu/status/2131896767830458634">Post</a> · <a href="https://video.twimg.com/amplify_video/2131896476057890816/vid/avc1/1440x1796/Jp55t_W3twlx-X9J.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/masamunecode/status/2131104884250247234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131104257575108608/img/FdwFUYisyrPHWonf.jpg" width="260" alt="Ship in a bottle built in Blender, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/masamunecode/status/2131104884250247234">Ship in a bottle built in Blender, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Blender</sub><br>
+<sub><i>“claude fable 5.2 vs claude opus 5.6. one photo of a ship in a bottle, same prompt. each one built the whole…”</i></sub><br>
+<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 801 views · 12 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/masamunecode/status/2131104884250247234">Post</a> · <a href="https://video.twimg.com/amplify_video/2131104257575108608/vid/avc1/1080x1350/EbDO9_LE_jUoCDmX.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sorennxbt/status/2131320791727825177"><img src="https://pbs.twimg.com/amplify_video_thumb/2131320653554823168/img/lPAjt5x95H2mvP7p.jpg" width="260" alt="Colosseum through 2,000 years, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/sorennxbt/status/2131320791727825177">Colosseum through 2,000 years, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“…south wall, the iron clamps people pried out of the stone. Opus 5.6 built a beige cylinder”</i></sub><br>
+<sub><a href="https://x.com/sorennxbt">@sorennxbt</a> · 656 views · 12 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/sorennxbt/status/2131320791727825177">Post</a> · <a href="https://video.twimg.com/amplify_video/2131320653554823168/vid/avc1/1080x1350/qtHuTYGjYf_zy7yq.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Phavorable/status/2126575206349377603"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2126575139894824961/pu/img/1Fearb75jKlrTFyk.jpg" width="260" alt="Baby dragon waking in an ice temple, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/Phavorable/status/2126575206349377603">Baby dragon waking in an ice temple, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“Same prompt, Opus 5.6 vs Opus 5.5, a baby dragon wakes in an ice temple and flies off into the sunrise”</i></sub><br>
+<sub><a href="https://x.com/Phavorable">@Phavorable</a> · 353 views · 12 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/Phavorable/status/2126575206349377603">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2126575139894824961/pu/vid/avc1/846x720/IoQkDben4IGX777b.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xDxtrX/status/2129543314827518278"><img src="https://pbs.twimg.com/amplify_video_thumb/2129542135082872832/img/La3az7VIcK4ADFCc.jpg" width="260" alt="Gummy bear from a reference, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xDxtrX/status/2129543314827518278">Gummy bear from a reference, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“下:opus 5.6。一串粘在一起的葡萄”</i></sub><br>
+<sub><a href="https://x.com/0xDxtrX">@0xDxtrX</a> · 3.2K views · 11 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/0xDxtrX/status/2129543314827518278">Post</a> · <a href="https://video.twimg.com/amplify_video/2129542135082872832/vid/avc1/1080x1350/vC3Ljr83Tj0G-Ic2.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/bbfu0382/status/2130483719698014616"><img src="https://pbs.twimg.com/amplify_video_thumb/2130483343364124672/img/JV3U_hnbs37SW7wp.jpg" width="260" alt="Favorite cat from four words, three models compared"></a><br>
+<b><a href="https://x.com/bbfu0382/status/2130483719698014616">Favorite cat from four words, three models compared</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 — real Agent bill, zero prompt engineering.”</i></sub><br>
+<sub><a href="https://x.com/bbfu0382">@bbfu0382</a> · 3K views · 11 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/bbfu0382/status/2130483719698014616">Post</a> · <a href="https://video.twimg.com/amplify_video/2130483343364124672/vid/avc1/1080x1920/ZOSc5ydEwKJplSpZ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dav338876/status/2125934892244754856"><img src="https://pbs.twimg.com/amplify_video_thumb/2125933660901642240/img/ixlU3YTvHqDDbeF7.jpg" width="260" alt="Side by side, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/Dav338876/status/2125934892244754856">Side by side, vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“🔥Claude Opus 5.6 Vs Claude Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/Dav338876">@Dav338876</a> · 1.2K views · 11 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/Dav338876/status/2125934892244754856">Post</a> · <a href="https://video.twimg.com/amplify_video/2125933660901642240/vid/avc1/1080x1350/M0Mm9NbVApbGPhs3.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/iskunzhenbai/status/2129789259393745096"><img src="https://pbs.twimg.com/amplify_video_thumb/2129789147397431296/img/hjnH-vtV7r28M8WK.jpg" width="260" alt="Gray-test side by side, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/iskunzhenbai/status/2129789259393745096">Gray-test side by side, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“6.3 Astra 灰测和 Opus 5.6灰测对比”</i></sub><br>
+<sub><a href="https://x.com/iskunzhenbai">@iskunzhenbai</a> · 1.1K views · 11 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/iskunzhenbai/status/2129789259393745096">Post</a> · <a href="https://video.twimg.com/amplify_video/2129789147397431296/vid/avc1/2226x2160/OHEqLD13BUMnPzMN.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ignattoo/status/2128118628457275529"><img src="https://pbs.twimg.com/amplify_video_thumb/2128118563617546240/img/RR5JsV2TODufX9Nq.jpg" width="260" alt="Walking gingerbread man in Blender, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/ignattoo/status/2128118628457275529">Walking gingerbread man in Blender, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“claude opus 5.6 rolled 240 clay balls, smoothed them into one cookie, piped the icing, then bui…”</i></sub><br>
+<sub><a href="https://x.com/ignattoo">@ignattoo</a> · 877 views · 11 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/ignattoo/status/2128118628457275529">Post</a> · <a href="https://video.twimg.com/amplify_video/2128118563617546240/vid/avc1/1080x1350/KGpZWY5ZHvrgjjeB.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2126033985226805250"><img src="https://pbs.twimg.com/amplify_video_thumb/2126033874798907392/img/dS8kMT5uDU0_A7S5.jpg" width="260" alt="Bedroom on a 2006 snow day, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2126033985226805250">Bedroom on a 2006 snow day, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 is finally a f*cking real candidate for Gemini 4 Neon. Nothing from Claude came close until now.”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 824 views · 11 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2126033985226805250">Post</a> · <a href="https://video.twimg.com/amplify_video/2126033874798907392/vid/avc1/1080x1226/sonA9WDdUBC7kSWl.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dredd0x/status/2130324953262391608"><img src="https://pbs.twimg.com/amplify_video_thumb/2130324808491843584/img/lTFiG39g6C4ip_ml.jpg" width="260" alt="Matryoshka dolls carved from one log, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/Dredd0x/status/2130324953262391608">Matryoshka dolls carved from one log, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Early access test #3: Opus 5.6 vs GPT-6.3 Astra.”</i></sub><br>
+<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 798 views · 11 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/Dredd0x/status/2130324953262391608">Post</a> · <a href="https://video.twimg.com/amplify_video/2130324808491843584/vid/avc1/1080x1350/baKgowPDItU1QfLC.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ZeroOneCodes/status/2126254700840485325"><img src="https://pbs.twimg.com/amplify_video_thumb/2126253572249853952/img/5KdHbXVD4x9UuFBg.jpg" width="260" alt="Pure-code looping short film, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/ZeroOneCodes/status/2126254700840485325">Pure-code looping short film, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code</sub><br>
+<sub><i>“Opus 5.6 vs. Gemini 4 Neon — Pure Code Short Film Battle.”</i></sub><br>
+<sub><a href="https://x.com/ZeroOneCodes">@ZeroOneCodes</a> · 10.8K views · 10 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/ZeroOneCodes/status/2126254700840485325">Post</a> · <a href="https://video.twimg.com/amplify_video/2126253572249853952/vid/avc1/1440x1440/G8TM974oJt7yR4zt.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/maindrovex/status/2129612401385304323"><img src="https://pbs.twimg.com/amplify_video_thumb/2129612378492776448/img/8ZYzjmeCDHu0a3t4.jpg" width="260" alt="Toy soldier from a reference, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/maindrovex/status/2129612401385304323">Toy soldier from a reference, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“🚨 GPT-6.3 ASTRA VS CLAUDE OPUS 5.6”</i></sub><br>
+<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 2K views · 10 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/maindrovex/status/2129612401385304323">Post</a> · <a href="https://video.twimg.com/amplify_video/2129612378492776448/vid/avc1/1080x1504/ubBC_wv5GX6PGS9m.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/guochen622/status/2130429212138050031"><img src="https://pbs.twimg.com/amplify_video_thumb/2130176692933255168/img/6kZrTxG1c7Sn2yeU.jpg" width="260" alt="Same-prompt scene, vs Astra and Gemini Krypton"></a><br>
+<b><a href="https://x.com/guochen622/status/2130429212138050031">Same-prompt scene, vs Astra and Gemini Krypton</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“🟠 Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/guochen622">@guochen622</a> · 1.8K views · 10 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/guochen622/status/2130429212138050031">Post</a> · <a href="https://video.twimg.com/amplify_video/2130176692933255168/vid/avc1/1920x2160/z-pFIPtjA01i4Umz.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Shohank9n1/status/2127014030737080669"><img src="https://pbs.twimg.com/amplify_video_thumb/2127013958460841985/img/ooahnTpxRytUfBUh.jpg" width="260" alt="Three.js scene, vs GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/Shohank9n1/status/2127014030737080669">Three.js scene, vs GPT-6.2 Astra</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“Opus 5.6 keeps doing incredible things!”</i></sub><br>
+<sub><a href="https://x.com/Shohank9n1">@Shohank9n1</a> · 1.3K views · 10 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/Shohank9n1/status/2127014030737080669">Post</a> · <a href="https://video.twimg.com/amplify_video/2127013958460841985/vid/avc1/1440x1796/dUfCYZbM8iruM7ZG.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ArchimedesLore/status/2130447319300489661"><img src="https://pbs.twimg.com/amplify_video_thumb/2130447114857484288/img/FPY6zaiH2N1P0BTi.jpg" width="260" alt="Statue of Liberty and the harbor, vs Astra"></a><br>
+<b><a href="https://x.com/ArchimedesLore/status/2130447319300489661">Statue of Liberty and the harbor, vs Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6 vs astra, the statue of liberty”</i></sub><br>
+<sub><a href="https://x.com/ArchimedesLore">@ArchimedesLore</a> · 855 views · 10 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/ArchimedesLore/status/2130447319300489661">Post</a> · <a href="https://video.twimg.com/amplify_video/2130447114857484288/vid/avc1/1080x1390/2W6dZO8GsyoY9R8G.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2130742302758891809"><img src="https://pbs.twimg.com/amplify_video_thumb/2130741865905377280/img/nP3Q_TFH1PWpytJG.jpg" width="260" alt="Bronze lion sculpted from one photo, three models"></a><br>
+<b><a href="https://x.com/athensxbt/status/2130742302758891809">Bronze lion sculpted from one photo, three models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“ChatGPT 6.3 Astra vs Claude Opus 5.6 vs Neon 4”</i></sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 442 views · 10 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2130742302758891809">Post</a> · <a href="https://video.twimg.com/amplify_video/2130741865905377280/vid/avc1/1080x1350/fEKnhJ1_L1apdwsi.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xDeliriumm/status/2130828073759125507"><img src="https://pbs.twimg.com/amplify_video_thumb/2130827920029466626/img/3RzGPrSW3zDECC10.jpg" width="260" alt="Penguin carved from solid ice, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/0xDeliriumm/status/2130828073759125507">Penguin carved from solid ice, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“Astra 6.3 and Opus 5.6 carved a penguin out of solid ice”</i></sub><br>
+<sub><a href="https://x.com/0xDeliriumm">@0xDeliriumm</a> · 3.6K views · 9 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xDeliriumm/status/2130828073759125507">Post</a> · <a href="https://video.twimg.com/amplify_video/2130827920029466626/vid/avc1/1080x1416/7foiDfGmdMcKjUFr.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Haruk9an/status/2130983011491418367"><img src="https://pbs.twimg.com/amplify_video_thumb/2130980988557590528/img/J4IklY4JWcTlxYWY.jpg" width="260" alt="Ship in a bottle in a storm, vs Fable 5.2"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2130983011491418367">Ship in a bottle in a storm, vs Fable 5.2</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Is Fable 5.2 worth paying 50% more than Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 1.4K views · 9 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Haruk9an/status/2130983011491418367">Post</a> · <a href="https://video.twimg.com/amplify_video/2130980988557590528/vid/avc1/1920x1080/oL5bx-9e1XogJ7y_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkumaa/status/2127777989907636610"><img src="https://pbs.twimg.com/amplify_video_thumb/2127777392630411264/img/WTTCVXQFchfHEPiO.jpg" width="260" alt="Candy-green vintage car from a reference, vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xkumaa/status/2127777989907636610">Candy-green vintage car from a reference, vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“how it feels giving opus 5.6 and gemini 4 neon the same 3D car reference”</i></sub><br>
+<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1.3K views · 9 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/0xkumaa/status/2127777989907636610">Post</a> · <a href="https://video.twimg.com/amplify_video/2127777392630411264/vid/avc1/1080x1350/2UmDiQpNFxCSDpWG.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkumaa/status/2128465245345661074"><img src="https://pbs.twimg.com/amplify_video_thumb/2128465216358752256/img/wjekzbKqZSlS0DyM.jpg" width="260" alt="Tiny Tokyo street in clay vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xkumaa/status/2128465245345661074">Tiny Tokyo street in clay vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“gave gemini 4 neon and opus 5.6 the exact same prompt: &quot;build me a tiny tokyo street&quot;”</i></sub><br>
+<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1.2K views · 9 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/0xkumaa/status/2128465245345661074">Post</a> · <a href="https://video.twimg.com/amplify_video/2128465216358752256/vid/avc1/1080x1350/7w7c_E1IqHmfnut4.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2128554145644675221"><img src="https://pbs.twimg.com/amplify_video_thumb/2128554095141101568/img/cPVaY5T9vba_ka3V.jpg" width="260" alt="3D gingerbread man, vs MiniMax M4"></a><br>
+<b><a href="https://x.com/noclipepe/status/2128554145644675221">3D gingerbread man, vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“MiniMax M4 made an actual cookie. Opus 5.6 made a stack of balls”</i></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1.1K views · 9 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2128554145644675221">Post</a> · <a href="https://video.twimg.com/amplify_video/2128554095141101568/vid/avc1/1080x1350/HUkDJB5gkzZhJ4Bz.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MDsaifcg/status/2126304638999867528"><img src="https://pbs.twimg.com/amplify_video_thumb/2126304617843802112/img/9IbGnU_UsRlHpiqC.jpg" width="260" alt="Rocky landscape scene vs Opus 5.5"></a><br>
+<b><a href="https://x.com/MDsaifcg/status/2126304638999867528">Rocky landscape scene vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Claude Opus 5.5 vs. 5.6 is a huge leap 😱”</i></sub><br>
+<sub><a href="https://x.com/MDsaifcg">@MDsaifcg</a> · 1K views · 9 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/MDsaifcg/status/2126304638999867528">Post</a> · <a href="https://video.twimg.com/amplify_video/2126304617843802112/vid/avc1/1280x946/rIYawZz_zrPhcOap.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lumenxbt/status/2130857209626288251"><img src="https://pbs.twimg.com/amplify_video_thumb/2130856960371130368/img/wJYa_xt0Nk0w7MwI.jpg" width="260" alt="Saturn V rocket launch vs Astra 6.3"></a><br>
+<b><a href="https://x.com/lumenxbt/status/2130857209626288251">Saturn V rocket launch vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6 is going to make astra's rockets look like a science fair project”</i></sub><br>
+<sub><a href="https://x.com/lumenxbt">@lumenxbt</a> · 959 views · 9 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/lumenxbt/status/2130857209626288251">Post</a> · <a href="https://video.twimg.com/amplify_video/2130856960371130368/vid/avc1/1080x1350/V3-foBzwcpOWu5I9.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/m1lad_az/status/2125516747054694677"><img src="https://pbs.twimg.com/amplify_video_thumb/2125516682995081216/img/i9DKiqnRfvf89sf7.jpg" width="260" alt="Abrams tank in Three.js vs Opus 5.5"></a><br>
+<b><a href="https://x.com/m1lad_az/status/2125516747054694677">Abrams tank in Three.js vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“Opus 5.6 is a cut above Opus 5.5 🤯”</i></sub><br>
+<sub><a href="https://x.com/m1lad_az">@m1lad_az</a> · 711 views · 9 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/m1lad_az/status/2125516747054694677">Post</a> · <a href="https://video.twimg.com/amplify_video/2125516682995081216/vid/avc1/720x900/8Zb2r-VGLxJsTTfw.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/low_perplexity/status/2130320366807531602"><img src="https://pbs.twimg.com/amplify_video_thumb/2130320314533883904/img/85ne4wQwr9ngjH4d.jpg" width="260" alt="Snow globe vs GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/low_perplexity/status/2130320366807531602">Snow globe vs GPT-6.2 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“astra 6.2 cooked opus 5.6 💀”</i></sub><br>
+<sub><a href="https://x.com/low_perplexity">@low_perplexity</a> · 676 views · 9 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/low_perplexity/status/2130320366807531602">Post</a> · <a href="https://video.twimg.com/amplify_video/2130320314533883904/vid/avc1/1080x1350/4o53toRdImxT5Reb.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xVarian/status/2130841050335895677"><img src="https://pbs.twimg.com/amplify_video_thumb/2130840508314329088/img/BVy0-ZIP_CJrAESi.jpg" width="260" alt="Big Ben and Westminster at dusk vs Astra"></a><br>
+<b><a href="https://x.com/0xVarian/status/2130841050335895677">Big Ben and Westminster at dusk vs Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6 hype, explained in one render”</i></sub><br>
+<sub><a href="https://x.com/0xVarian">@0xVarian</a> · 518 views · 9 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xVarian/status/2130841050335895677">Post</a> · <a href="https://video.twimg.com/amplify_video/2130840508314329088/vid/avc1/1080x1390/MfFfdtGgl7zquUji.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2132106393951846475"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106288167333889/img/FE_Q2WSQcCmEIamZ.jpg" width="260" alt="Snowboarder outrunning an avalanche, vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/athensxbt/status/2132106393951846475">Snowboarder outrunning an avalanche, vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · Three.js</sub><br>
+<sub><i>“ChatGPT-6.3 Astra just made Claude Opus 5.6 look like a f*cking PS4 game”</i></sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 478 views · 9 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2132106393951846475">Post</a> · <a href="https://video.twimg.com/amplify_video/2132106288167333889/vid/avc1/1080x1350/cdGQutQMYhv3CRru.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_Vasilievich_/status/2131362110689206546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131352347829846016/img/1YGTI5tmRn8Zq6aa.jpg" width="260" alt="Ferrari 458 paint and studio lighting vs Astra and Neon"></a><br>
+<b><a href="https://x.com/_Vasilievich_/status/2131362110689206546">Ferrari 458 paint and studio lighting vs Astra and Neon</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“6.3 Astra vs Neon 4 vs Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/_Vasilievich_">@_Vasilievich_</a> · 464 views · 9 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/_Vasilievich_/status/2131362110689206546">Post</a> · <a href="https://video.twimg.com/amplify_video/2131352347829846016/vid/avc1/1080x1560/2VvKy4IEBmTylTnQ.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xGatiti/status/2131209855968960844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131206701420269568/img/Jy8Eky-ScU2lv5f-.jpg" width="260" alt="Car in a tunnel vs Nano Banana 3"></a><br>
+<b><a href="https://x.com/0xGatiti/status/2131209855968960844">Car in a tunnel vs Nano Banana 3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Nano Banana 3 just embarrassed Opus 5.6 on the same prompt”</i></sub><br>
+<sub><a href="https://x.com/0xGatiti">@0xGatiti</a> · 4.7K views · 8 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xGatiti/status/2131209855968960844">Post</a> · <a href="https://video.twimg.com/amplify_video/2131206701420269568/vid/avc1/720x900/V87p5eGuoG-yyiPt.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Emberxbt/status/2128633104474526087"><img src="https://pbs.twimg.com/amplify_video_thumb/2128633071234592768/img/vNMNjoT-r3U8lqM8.jpg" width="260" alt="Clay cartoon reindeer with run cycle vs Gemini Neon 4"></a><br>
+<b><a href="https://x.com/Emberxbt/status/2128633104474526087">Clay cartoon reindeer with run cycle vs Gemini Neon 4</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Blender · Claude Code</sub><br>
+<sub><i>“CLAUDE OPUS 5.6 BURNED $14 IN BLENDER. GEMINI NEON 4 BEAT IT FOR 91 CENTS”</i></sub><br>
+<sub><a href="https://x.com/Emberxbt">@Emberxbt</a> · 3.2K views · 8 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/Emberxbt/status/2128633104474526087">Post</a> · <a href="https://video.twimg.com/amplify_video/2128633071234592768/vid/avc1/1080x1350/w4sZDRdswh3LfH41.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/venmilxbt/status/2129574470918525401"><img src="https://pbs.twimg.com/amplify_video_thumb/2129571692884152320/img/nyTJfZ4uc61tsrzV.jpg" width="260" alt="LEGO Doctor Strange in Blender vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/venmilxbt/status/2129574470918525401">LEGO Doctor Strange in Blender vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · Blender · Claude Code</sub><br>
+<sub><i>“I PAID CLAUDE OPUS 5.6 $31 TO BUILD A LEGO DOCTOR STRANGE. GPT-6.3 ASTRA DID IT FOR $2”</i></sub><br>
+<sub><a href="https://x.com/venmilxbt">@venmilxbt</a> · 2.5K views · 8 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/venmilxbt/status/2129574470918525401">Post</a> · <a href="https://video.twimg.com/amplify_video/2129571692884152320/vid/avc1/1080x1216/Vbdo6hFVFzxj7Abg.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AI_Video_Arena/status/2128478651884929050"><img src="https://pbs.twimg.com/amplify_video_thumb/2128478299722752000/img/ETh_jSrzQ3aOSgIZ.jpg" width="260" alt="LEGO Santa animation in Blender vs GPT-6 Astra"></a><br>
+<b><a href="https://x.com/AI_Video_Arena/status/2128478651884929050">LEGO Santa animation in Blender vs GPT-6 Astra</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“I gave Claude Opus 5.6 and GPT-6 Astra the same LEGO Santa reference and asked each one to build a 3D…”</i></sub><br>
+<sub><a href="https://x.com/AI_Video_Arena">@AI_Video_Arena</a> · 1.1K views · 8 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/AI_Video_Arena/status/2128478651884929050">Post</a> · <a href="https://video.twimg.com/amplify_video/2128478299722752000/vid/avc1/1080x1920/Mf8-iFh_ye439xuj.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/oopssunnyy/status/2127710813742150110"><img src="https://pbs.twimg.com/amplify_video_thumb/2127710787351535616/img/3CTLf4XGx0qsNv1r.jpg" width="260" alt="Hazmat diver 3D model vs Astra and Hy3D 3.6"></a><br>
+<b><a href="https://x.com/oopssunnyy/status/2127710813742150110">Hazmat diver 3D model vs Astra and Hy3D 3.6</a></b><br>
+<sub>⚖️ Side by side · Blender</sub><br>
+<sub><i>“Opus 5.6 vs GPT-6.2 Astra vs Tencent Hy3D 3.6 in 3D generation. 👀”</i></sub><br>
+<sub><a href="https://x.com/oopssunnyy">@oopssunnyy</a> · 1.1K views · 8 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/oopssunnyy/status/2127710813742150110">Post</a> · <a href="https://video.twimg.com/amplify_video/2127710787351535616/vid/avc1/1080x2032/uIbtChiBIYPs_1sH.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xkumaa/status/2129210049893486605"><img src="https://pbs.twimg.com/amplify_video_thumb/2129209984411938816/img/Hl5PtG30CC5CYI5m.jpg" width="260" alt="Steampunk camera vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xkumaa/status/2129210049893486605">Steampunk camera vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“my friend bet me $100 that gemini 4 neon would beat opus 5.6 at 3d. easiest money i ever made”</i></sub><br>
+<sub><a href="https://x.com/0xkumaa">@0xkumaa</a> · 1.1K views · 8 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/0xkumaa/status/2129210049893486605">Post</a> · <a href="https://video.twimg.com/amplify_video/2129209984411938816/vid/avc1/1080x1350/xUD6gB4knuHLOG5q.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xDeniAi/status/2128472192929128639"><img src="https://pbs.twimg.com/amplify_video_thumb/2128471988960194560/img/xsvF0qndpCQEGZlk.jpg" width="260" alt="Victorian corset on a mannequin vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/0xDeniAi/status/2128472192929128639">Victorian corset on a mannequin vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“gave gemini 4 neon and opus 5.6 the exact same prompt: &quot;build me a victorian corset on a mannequin&quot;”</i></sub><br>
+<sub><a href="https://x.com/0xDeniAi">@0xDeniAi</a> · 910 views · 8 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/0xDeniAi/status/2128472192929128639">Post</a> · <a href="https://video.twimg.com/amplify_video/2128471988960194560/vid/avc1/1080x1350/Tus9gRPnMiEH9EUL.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/make_claude/status/2131118528208011569"><img src="https://pbs.twimg.com/amplify_video_thumb/2131117768342683648/img/q6xvduayvzTPS9PP.jpg" width="260" alt="Pinocchio 3D build vs MiniMax M4"></a><br>
+<b><a href="https://x.com/make_claude/status/2131118528208011569">Pinocchio 3D build vs MiniMax M4</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“minimax m4 直接把 opus 5.6 衬得像你手滑点到的垃圾模型。”</i></sub><br>
+<sub><a href="https://x.com/make_claude">@make_claude</a> · 901 views · 8 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/make_claude/status/2131118528208011569">Post</a> · <a href="https://video.twimg.com/amplify_video/2131117768342683648/vid/avc1/1080x1350/Z7U-hgOFlTpHw2S1.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xVarian/status/2131109881549631503"><img src="https://pbs.twimg.com/amplify_video_thumb/2131108946962161664/img/OhpMKkli3SNSWuIt.jpg" width="260" alt="Machu Picchu at dawn above the clouds vs Astra 6.3"></a><br>
+<b><a href="https://x.com/0xVarian/status/2131109881549631503">Machu Picchu at dawn above the clouds vs Astra 6.3</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“opus 5.6 vs astra 6.3. one of these is getting cooked”</i></sub><br>
+<sub><a href="https://x.com/0xVarian">@0xVarian</a> · 874 views · 8 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xVarian/status/2131109881549631503">Post</a> · <a href="https://video.twimg.com/amplify_video/2131108946962161664/vid/avc1/1080x1390/AV7A-nuuU3W9l9MJ.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aifindr/status/2127890668701859873"><img src="https://pbs.twimg.com/amplify_video_thumb/2127890607137837057/img/qI_9ROG7iqHjpFiA.jpg" width="260" alt="Same-prompt test vs Opus 5.5"></a><br>
+<b><a href="https://x.com/aifindr/status/2127890668701859873">Same-prompt test vs Opus 5.5</a></b><br>
+<sub>⚖️ Side by side · ⚡ One prompt</sub><br>
+<sub><i>“Anthropic quietly dropped Opus 5.6.”</i></sub><br>
+<sub><a href="https://x.com/aifindr">@aifindr</a> · 723 views · 8 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/aifindr/status/2127890668701859873">Post</a> · <a href="https://video.twimg.com/amplify_video/2127890607137837057/vid/avc1/1080x1350/KIZcwxbiL3FBWZ20.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/riffydays/status/2125975765338689845"><img src="https://pbs.twimg.com/amplify_video_thumb/2125975275054010368/img/iLhuCjfB_yCmj0Vs.jpg" width="260" alt="LEGO border collie test of two models"></a><br>
+<b><a href="https://x.com/riffydays/status/2125975765338689845">LEGO border collie test of two models</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Looks like everyone's having fun with Opus 5.6 routing, so I tried it too.”</i></sub><br>
+<sub><a href="https://x.com/riffydays">@riffydays</a> · 607 views · 8 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/riffydays/status/2125975765338689845">Post</a> · <a href="https://video.twimg.com/amplify_video/2125975275054010368/vid/avc1/1920x1080/BNux2Ruucafj4wQJ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dredd0x/status/2129953873376997501"><img src="https://pbs.twimg.com/amplify_video_thumb/2129953665608007681/img/8KdtJJmPCliZxv05.jpg" width="260" alt="Paper ballerina for the tin soldier vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/Dredd0x/status/2129953873376997501">Paper ballerina for the tin soldier vs GPT-6.3 Astra</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Same setup: early access to Opus 5.6 and GPT-6.3 Astra. I sent both the paper ballerina illustration from…”</i></sub><br>
+<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 598 views · 8 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/Dredd0x/status/2129953873376997501">Post</a> · <a href="https://video.twimg.com/amplify_video/2129953665608007681/vid/avc1/1080x1350/vFxtQO5b4tU9TqWi.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/qingzhoucloud/status/2125889400806740146"><img src="https://pbs.twimg.com/amplify_video_thumb/2125887505367203841/img/5W4EwlQ7PcS3AIXx.jpg" width="260" alt="Pelican riding a bike, basic test vs Sonnet 5.6"></a><br>
+<b><a href="https://x.com/qingzhoucloud/status/2125889400806740146">Pelican riding a bike, basic test vs Sonnet 5.6</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 vs Sonnet 5.6 鹈鹕骑车基本版测试对比”</i></sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 580 views · 8 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2125889400806740146">Post</a> · <a href="https://video.twimg.com/amplify_video/2125887505367203841/vid/avc1/1120x1280/bIzZfJ0A0ShvtE4o.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2130000113757995421"><img src="https://pbs.twimg.com/amplify_video_thumb/2129998790891356160/img/-w1fk6Jc-OGM7uNg.jpg" width="260" alt="Golden Oscar statuette cast in 3D vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/athensxbt/status/2130000113757995421">Golden Oscar statuette cast in 3D vs Gemini 4 Neon</a></b><br>
+<sub>⚖️ Side by side</sub><br>
+<sub><i>“Opus 5.6 cast a golden oscar in 3D. Gemini 4 Neon made a f*cking gold bowling pin”</i></sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 527 views · 8 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2130000113757995421">Post</a> · <a href="https://video.twimg.com/amplify_video/2129998790891356160/vid/avc1/1080x1350/gduYgCyqjU1I2wpa.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/NoirConseil/status/2129378638110101571"><img src="https://pbs.twimg.com/amplify_video_thumb/2129378553112240128/img/rmDLVUWVQrQpv63v.jpg" width="260" alt="Christmas tree with fairy lights in code vs Gemini"></a><br>
+<b><a href="https://x.com/NoirConseil/status/2129378638110101571">Christmas tree with fairy lights in code vs Gemini</a></b><br>
+<sub>⚖️ Side by side · 🧩 Pure code · JavaScript</sub><br>
+<sub><i>“opus 5.6 was 30% cheaper than gemini on the same task. and it still built the better tree”</i></sub><br>
+<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 496 views · 8 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/NoirConseil/status/2129378638110101571">Post</a> · <a href="https://video.twimg.com/amplify_video/2129378553112240128/vid/avc1/1080x1080/R8UR2MC5YVr0YTMw.mp4">▶ MP4</a></sub>
+</td>
+</tr>
 </table>
 
+
+**1** · [2](compare-2.md)
 
 Almost everything here is code: films rendered from code, Three.js and Blender scenes, browser games. On **[Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=cat-compare)**, Claude Code runs on a Mac in the cloud of its own, with a terminal, a browser and Blender, and there is nothing to install. Give it a brief: it writes the code, renders the MP4 or the Blender scene, checks the result and puts it on your canvas.
 

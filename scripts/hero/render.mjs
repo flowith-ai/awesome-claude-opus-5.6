@@ -19,7 +19,7 @@ for (const [lang, v] of Object.entries(fill)) {
   const png = path.join(dir, 'hero.png');
   const out = path.join(root, 'assets', lang === 'en' ? 'hero.webp' : `hero.${lang}.webp`);
   execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', `--user-data-dir=${path.join(dir, 'profile')}`, '--default-background-color=00000000',
-    '--force-device-scale-factor=2', '--window-size=1280,600', `--screenshot=${png}`, `file://${file}`], { stdio: 'ignore' });
+    '--force-device-scale-factor=2', '--window-size=1280,500', `--screenshot=${png}`, `file://${file}`], { stdio: 'ignore' });
   execFileSync(process.env.CWEBP || 'cwebp', ['-quiet', '-q', '90', '-alpha_q', '100', png, '-o', out]);
   fs.rmSync(dir, { recursive: true, force: true });
   console.log('wrote', path.relative(root, out));

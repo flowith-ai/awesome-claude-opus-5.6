@@ -30,7 +30,7 @@ for (const p of data.projects) {
   // Plain words in what we write.
   if (!p.title?.en || !p.title?.zh) err('title needs en and zh');
   if (HYPE.test(`${p.title?.en} ${p.title?.zh}`)) err(`hype word in title: ${p.title.en} / ${p.title.zh}`);
-  if (p.verdict !== 'compare' && /opus/i.test(p.title?.en || '')) err('title names the model; the card already does');
+  if (p.verdict !== 'compare' && /\bopus[\s-]*5[.\-]?6\b/i.test(p.title?.en || '')) err('title repeats “Opus 5.6”; the card already says it');
 }
 if (errs.length) { console.error(errs.join('\n')); console.error(`${errs.length} problems`); process.exit(1); }
 console.log(`lint ok: ${data.projects.length} entries`);

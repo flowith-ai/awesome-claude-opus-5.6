@@ -3,7 +3,7 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](more.md)
 
-<sub>7 件 · 按点赞排序</sub>
+<sub>40 件 · 按点赞排序</sub>
 
 <table>
 <tr>
@@ -24,14 +24,171 @@
 <sub><a href="https://x.com/Octoberry/status/2130303642154549535">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130299822414385153/vid/avc1/1920x1080/RMv1ayYmi_4qs2KY.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/notjazii/status/2125235869716287677"><img src="https://pbs.twimg.com/amplify_video_thumb/2125235207796391936/img/Zo5usF7ti_qp43G7.jpg" width="260" alt="骑自行车的鹈鹕"></a><br>
+<b><a href="https://x.com/notjazii/status/2125235869716287677">骑自行车的鹈鹕</a></b><br>
+<sub><i>“opus 5.6: pelican riding bike”</i></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · 12 万 播放 · 711 赞 · 11 月 24 日</sub><br>
+<sub><a href="https://x.com/notjazii/status/2125235869716287677">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125235207796391936/vid/avc1/3840x2160/0nnMs2DSLw1Lvl_W.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Pulkit_Kudiwal/status/2127290730796441686"><img src="https://pbs.twimg.com/amplify_video_thumb/2127032879431766017/img/X2B41NRk7MsU79-K.jpg" width="260" alt="单个提示做出的作品"></a><br>
+<b><a href="https://x.com/Pulkit_Kudiwal/status/2127290730796441686">单个提示做出的作品</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“Made this with one prompt on Claude Opus 5.6 btw:”</i></sub><br>
+<sub><a href="https://x.com/Pulkit_Kudiwal">@Pulkit_Kudiwal</a> · 1.6 万 播放 · 378 赞 · 11 月 30 日</sub><br>
+<sub><a href="https://x.com/Pulkit_Kudiwal/status/2127290730796441686">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127032879431766017/vid/avc1/1920x1080/BimTVq00-x16iaBU.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="https://pbs.twimg.com/amplify_video_thumb/2125284651417645056/img/euIEhADK6eB7hk2z.jpg" width="260" alt="手表里的微缩世界"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2125285225769164985">手表里的微缩世界</a></b><br>
+<sub><i>“Opus 5.6 makes a world within a watch”</i></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 2.7 万 播放 · 356 赞 · 11 月 24 日</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2125285225769164985">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125284651417645056/vid/avc1/1920x1080/CptKCtvYwaCabajc.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/dummerspast39/status/2129319575279771999"><img src="https://pbs.twimg.com/amplify_video_thumb/2129314516265472000/img/kbeNWobxl-3auCWO.jpg" width="260" alt="讲解两家 AI 公司的突破与 NSA"></a><br>
+<b><a href="https://x.com/dummerspast39/status/2129319575279771999">讲解两家 AI 公司的突破与 NSA</a></b><br>
+<sub><i>“Made entirely by Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · 3.5 万 播放 · 265 赞 · 12 月 5 日</sub><br>
+<sub><a href="https://x.com/dummerspast39/status/2129319575279771999">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129314516265472000/vid/avc1/1080x1920/hzDEJymECXDe9jsA.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/GKev1n/status/2125114694113567093"><img src="https://pbs.twimg.com/amplify_video_thumb/2125105087085486080/img/nU7FweEbYOtfFz49.jpg" width="260" alt="一句提示词生成的鹈鹕骑车动画"></a><br>
+<b><a href="https://x.com/GKev1n/status/2125114694113567093">一句提示词生成的鹈鹕骑车动画</a></b><br>
+<sub>⚡ 一句提示 · Claude Desktop</sub><br>
+<sub><i>“恭迎 Claude Opus 5.6 真神归位,这绝对是我这么多年以来见过的最牛逼的鹈鹕骑单车动画!!”</i></sub><br>
+<sub><a href="https://x.com/GKev1n">@GKev1n</a> · 14 万 播放 · 263 赞 · 11 月 24 日</sub><br>
+<sub><a href="https://x.com/GKev1n/status/2125114694113567093">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125105087085486080/vid/avc1/1920x1080/Cj4e3EnqXbLKQx1Y.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AndrewOnXYZ/status/2128340293288104163"><img src="https://pbs.twimg.com/amplify_video_thumb/2128339984855797760/img/YX-EL-wRlVr8Cjkp.jpg" width="260" alt="对 Aura farm 提示的搞笑作品"></a><br>
+<b><a href="https://x.com/AndrewOnXYZ/status/2128340293288104163">对 Aura farm 提示的搞笑作品</a></b><br>
+<sub><i>“Asked Opus 5.6 to &quot;Aura farm&quot;, this is one of the goofiest things I have ever seen LMAO (kinda cooked tho)”</i></sub><br>
+<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 1.1 万 播放 · 144 赞 · 12 月 3 日</sub><br>
+<sub><a href="https://x.com/AndrewOnXYZ/status/2128340293288104163">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128339984855797760/vid/avc1/2560x1440/lkLJTRQ8ngiCxXQX.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Pulkit_Kudiwal/status/2125496783216447849"><img src="https://pbs.twimg.com/amplify_video_thumb/2125496698688737281/img/1kbhhxTQ-Cl5Ozct.jpg" width="260" alt="一次生成的作品"></a><br>
+<b><a href="https://x.com/Pulkit_Kudiwal/status/2125496783216447849">一次生成的作品</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“F*ck, Opus 5.6 one shotted this!💀”</i></sub><br>
+<sub><a href="https://x.com/Pulkit_Kudiwal">@Pulkit_Kudiwal</a> · 6,186 播放 · 140 赞 · 11 月 25 日</sub><br>
+<sub><a href="https://x.com/Pulkit_Kudiwal/status/2125496783216447849">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125496698688737281/vid/avc1/1920x1080/vxOoEBDm6nYDDxz5.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/vikktorrrre/status/2125306147838284205"><img src="https://pbs.twimg.com/amplify_video_thumb/2125306069287055360/img/ylnSENVo2Sw0kLZe.jpg" width="260" alt="鹈鹕骑自行车动画"></a><br>
+<b><a href="https://x.com/vikktorrrre/status/2125306147838284205">鹈鹕骑自行车动画</a></b><br>
+<sub><i>“Holy shit, Anthropic might have just attained AGI with Opus 5.6.”</i></sub><br>
+<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · 7,388 播放 · 135 赞 · 11 月 24 日</sub><br>
+<sub><a href="https://x.com/vikktorrrre/status/2125306147838284205">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125306069287055360/vid/avc1/1280x788/cWORu4u3ccqp5jqc.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2126017487758094450"><img src="https://pbs.twimg.com/amplify_video_thumb/2126017431583834112/img/_k1PKPCo__5DaZJh.jpg" width="260" alt="根据手绘草图做的毛绒鲨鱼"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2126017487758094450">根据手绘草图做的毛绒鲨鱼</a></b><br>
+<sub><i>“Why learn to draw when I’ve got Opus 5.6? 👀”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.9 万 播放 · 133 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2126017487758094450">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126017431583834112/vid/avc1/1080x1920/Ac3dSSptCmCch8FU.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2126267217696493967"><img src="https://pbs.twimg.com/amplify_video_thumb/2126267121537593344/img/DGfw0rId6BlIg21-.jpg" width="260" alt="根据儿童画做的毛绒松鼠"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2126267217696493967">根据儿童画做的毛绒松鼠</a></b><br>
+<sub><i>“Opus 5.6, how did you pull this off? 👀”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6,495 播放 · 120 赞 · 11 月 27 日</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2126267217696493967">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126267121537593344/vid/avc1/1080x1920/XPk0buBH7I85uN9F.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/kaizennpro/status/2130014486459293847"><img src="https://pbs.twimg.com/amplify_video_thumb/2129984588583731200/img/iL6zTi_93OoB4a1s.jpg" width="260" alt="未说明内容的代码作品"></a><br>
+<b><a href="https://x.com/kaizennpro/status/2130014486459293847">未说明内容的代码作品</a></b><br>
+<sub><i>“Opus 5.6 is actually insane”</i></sub><br>
+<sub><a href="https://x.com/kaizennpro">@kaizennpro</a> · 4,617 播放 · 120 赞 · 12 月 7 日</sub><br>
+<sub><a href="https://x.com/kaizennpro/status/2130014486459293847">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129984588583731200/vid/avc1/1280x720/j42_hG-lXHQWPnbO.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2127839045715923159"><img src="https://pbs.twimg.com/amplify_video_thumb/2127837371529871360/img/Oadfs1HyyuFT1Cur.jpg" width="260" alt="动漫剑士：首个与最终提示对比"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2127839045715923159">动漫剑士：首个与最终提示对比</a></b><br>
+<sub><i>“Opus 5.6,第一个提示词:脸是平的,眼睛像娃娃,就是个盗版手办”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 4.4 万 播放 · 118 赞 · 12 月 1 日</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2127839045715923159">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127837371529871360/vid/avc1/1440x1608/4hXi7ZH_6ht6kWbx.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/exploraX_/status/2125867231816896663"><img src="https://pbs.twimg.com/amplify_video_thumb/2125866238970650624/img/Y72x_gVQfZzi3o43.jpg" width="260" alt="三个时段的日本梯田"></a><br>
+<b><a href="https://x.com/exploraX_/status/2125867231816896663">三个时段的日本梯田</a></b><br>
+<sub><i>“🚨 Opus 5.6 is routing through 5.5, so i decided to test it out.”</i></sub><br>
+<sub><a href="https://x.com/exploraX_">@exploraX_</a> · 6,062 播放 · 114 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/exploraX_/status/2125867231816896663">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125866238970650624/vid/avc1/1920x1080/qRwEEKYCOVSZ95D7.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2125927343336087688"><img src="https://pbs.twimg.com/amplify_video_thumb/2125926029189435392/img/XILJIc_sS1pXEZSk.jpg" width="260" alt="37 分钟搭建的自然灾害场景"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2125927343336087688">37 分钟搭建的自然灾害场景</a></b><br>
+<sub><i>“Day 3 of Opus 5.6 secretly living in my Claude”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4,643 播放 · 113 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2125927343336087688">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125926029189435392/vid/avc1/2560x1536/Wv0siH-sGWajNngJ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AndrewOnXYZ/status/2131628696201216344"><img src="https://pbs.twimg.com/amplify_video_thumb/2131627709151256576/img/vnNQ_OGNHY-hvEQl.jpg" width="260" alt="用代码做出的画面"></a><br>
+<b><a href="https://x.com/AndrewOnXYZ/status/2131628696201216344">用代码做出的画面</a></b><br>
+<sub><i>“Another Opus 5.6 banger... who needs image gen when you have code”</i></sub><br>
+<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 4,192 播放 · 95 赞 · 12 月 12 日</sub><br>
+<sub><a href="https://x.com/AndrewOnXYZ/status/2131628696201216344">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131627709151256576/vid/avc1/2560x1440/P6c-z0NpDufmCfV7.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2129608510254264390"><img src="https://pbs.twimg.com/amplify_video_thumb/2129606279261732864/img/s3xl343SMAb7NUMc.jpg" width="260" alt="37 分钟搭建的作品"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2129608510254264390">37 分钟搭建的作品</a></b><br>
+<sub><i>“Opus 5.6 isn't out. So why did it just show up on my PC?”</i></sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 4,201 播放 · 83 赞 · 12 月 6 日</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2129608510254264390">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129606279261732864/vid/avc1/1440x866/gu7aY2sKwdiQnBzt.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Mr_Salio/status/2125346704253755846"><img src="https://pbs.twimg.com/amplify_video_thumb/2125346669583589376/img/OUEuoXxmdQsvj4gp.jpg" width="260" alt="从零搭建特斯拉 Roadster"></a><br>
+<b><a href="https://x.com/Mr_Salio/status/2125346704253755846">从零搭建特斯拉 Roadster</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“Opus 5.6 built Tesla Roadster from scratch”</i></sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 4,253 播放 · 66 赞 · 11 月 24 日</sub><br>
+<sub><a href="https://x.com/Mr_Salio/status/2125346704253755846">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125346669583589376/vid/avc1/1280x720/MhcW1JxkRnLlHkNa.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/laxmanacharyaa/status/2126409051680723448"><img src="https://pbs.twimg.com/amplify_video_thumb/2063288078639448064/img/eduSb9OJs4_n8Q3U.jpg" width="260" alt="1 分 15 秒完成的作品"></a><br>
+<b><a href="https://x.com/laxmanacharyaa/status/2126409051680723448">1 分 15 秒完成的作品</a></b><br>
+<sub><i>“Opus 5.6 did this in 1 min 15s”</i></sub><br>
+<sub><a href="https://x.com/laxmanacharyaa">@laxmanacharyaa</a> · 3,069 播放 · 66 赞 · 11 月 27 日</sub><br>
+<sub><a href="https://x.com/laxmanacharyaa/status/2126409051680723448">原帖</a> · <a href="https://video.twimg.com/amplify_video/2063288078639448064/vid/avc1/3840x2160/b7s6-aQHt0hj1zNk.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/yanhua1010/status/2125783855860973585"><img src="https://pbs.twimg.com/amplify_video_thumb/2125783223481606144/img/O0vjQXY3lcOu-cFw.jpg" width="260" alt="一句提示词直接做出的作品"></a><br>
+<b><a href="https://x.com/yanhua1010/status/2125783855860973585">一句提示词直接做出的作品</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“Opus 5.6 一句提示词直接做出来的,真是要杀死比赛了。”</i></sub><br>
+<sub><a href="https://x.com/yanhua1010">@yanhua1010</a> · 1.9 万 播放 · 51 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/yanhua1010/status/2125783855860973585">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125783223481606144/vid/avc1/1920x1080/0ELGmfXYZV2hVmaT.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2126477464712904994"><img src="https://pbs.twimg.com/amplify_video_thumb/2126477397755109376/img/TABvi2KDwF0r8WBN.jpg" width="260" alt="根据儿童画做的跳跳毛绒鼠"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2126477464712904994">根据儿童画做的跳跳毛绒鼠</a></b><br>
+<sub><i>“Opus 5.6 made an absolute meme of a plush toy”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,563 播放 · 51 赞 · 11 月 28 日</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2126477464712904994">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126477397755109376/vid/avc1/1080x1920/PXJR6J_hbYllEjyS.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/mylesBaiM/status/2125561660157145187"><img src="https://pbs.twimg.com/amplify_video_thumb/2125558386750291968/img/Kz21MS4MjZNFAmPL.jpg" width="260" alt="复刻《天气之子》天空之上的云海"></a><br>
 <b><a href="https://x.com/mylesBaiM/status/2125561660157145187">复刻《天气之子》天空之上的云海</a></b><br>
 <sub><i>“我宣布Opus5.6直接杀死比赛 !!”</i></sub><br>
 <sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 1.2 万 播放 · 45 赞 · 11 月 25 日</sub><br>
 <sub><a href="https://x.com/mylesBaiM/status/2125561660157145187">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125558386750291968/vid/avc1/1920x976/ZyiuBW4vah90iFhH.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2127173005914911107"><img src="https://pbs.twimg.com/amplify_video_thumb/2127127302509387776/img/8n68im93pmaY_ZTj.jpg" width="260" alt="代码构建的一张图像"></a><br>
 <b><a href="https://x.com/SadAlbert10/status/2127173005914911107">代码构建的一张图像</a></b><br>
@@ -39,6 +196,8 @@
 <sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 2,953 播放 · 43 赞 · 11 月 29 日</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2127173005914911107">原帖</a> · <a href="https://video.twimg.com/amplify_video/2127127302509387776/vid/avc1/1918x1078/9KV9nNrpaiZ4fvgz.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AbirOnAI/status/2131726175714369976"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726062967201792/img/Nbl9DRu_88Ya9Jmc.jpg" width="260" alt="两小时从零搭建的整个世界，全代码"></a><br>
 <b><a href="https://x.com/AbirOnAI/status/2131726175714369976">两小时从零搭建的整个世界，全代码</a></b><br>
@@ -54,14 +213,116 @@
 <sub><a href="https://x.com/yangleiocx3">@yangleiocx3</a> · 7,007 播放 · 41 赞 · 11 月 26 日</sub><br>
 <sub><a href="https://x.com/yangleiocx3/status/2125820021129494759">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125819619038375936/vid/avc1/1920x1080/vaqNieBBGFpjLcPX.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mylesBaiM/status/2125499403402412059"><img src="https://pbs.twimg.com/amplify_video_thumb/2125498736570970112/img/ACORi4HMkOBVR8YO.jpg" width="260" alt="复刻《铃芽之旅》废墟中的神秘之门"></a><br>
 <b><a href="https://x.com/mylesBaiM/status/2125499403402412059">复刻《铃芽之旅》废墟中的神秘之门</a></b><br>
 <sub><i>“Opus 5.6 花了22分钟复刻的”</i></sub><br>
 <sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 3,855 播放 · 41 赞 · 11 月 25 日</sub><br>
 <sub><a href="https://x.com/mylesBaiM/status/2125499403402412059">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125498736570970112/vid/avc1/1920x1080/qCnT76S4Qbuo6TKT.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2126658066963927525"><img src="https://pbs.twimg.com/amplify_video_thumb/2126658021883293696/img/UzNgeR2p9ZOZxNUT.jpg" width="260" alt="把孩子画的狮子做成毛绒玩偶"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2126658066963927525">把孩子画的狮子做成毛绒玩偶</a></b><br>
+<sub><i>“Would you buy this little lion if Opus 5.6 made it into a real plushie? 👀”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1,866 播放 · 36 赞 · 11 月 28 日</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2126658066963927525">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126658021883293696/vid/avc1/900x1506/aYg06FUltUVCE-pO.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AndrewOnXYZ/status/2129415799828082892"><img src="https://pbs.twimg.com/amplify_video_thumb/2129414676001820673/img/nLWmixbj7cEQdTqg.jpg" width="260" alt="作品《I have arrived》"></a><br>
+<b><a href="https://x.com/AndrewOnXYZ/status/2129415799828082892">作品《I have arrived》</a></b><br>
+<sub><i>“Opus 5.6 “I have arrived” Did this two days ago, no longer routing :(”</i></sub><br>
+<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 2,201 播放 · 29 赞 · 12 月 6 日</sub><br>
+<sub><a href="https://x.com/AndrewOnXYZ/status/2129415799828082892">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129414676001820673/vid/avc1/1920x1080/CdM38LY4uMj7rlDl.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BreezeOg1/status/2125878482026500149"><img src="https://pbs.twimg.com/media/HYCjM3yXQAAi7Xt.jpg" width="260" alt="20 分钟完成的作品"></a><br>
+<b><a href="https://x.com/BreezeOg1/status/2125878482026500149">20 分钟完成的作品</a></b><br>
+<sub><i>“Claude Opus 5.6 made this which is insane in my opinion”</i></sub><br>
+<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 2,312 播放 · 26 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/BreezeOg1/status/2125878482026500149">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125869381414494208/vid/avc1/1080x1080/hDB02X-iX11AzDFI.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/mylesBaiM/status/2125585540573720832"><img src="https://pbs.twimg.com/amplify_video_thumb/2125584287349239808/img/ZnE8r6bHdd-hBTQT.jpg" width="260" alt="复刻《铃芽之旅》废弃游乐园"></a><br>
+<b><a href="https://x.com/mylesBaiM/status/2125585540573720832">复刻《铃芽之旅》废弃游乐园</a></b><br>
+<sub><i>“Opus5.6太好玩了 ! !”</i></sub><br>
+<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 2,338 播放 · 25 赞 · 11 月 25 日</sub><br>
+<sub><a href="https://x.com/mylesBaiM/status/2125585540573720832">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125584287349239808/vid/avc1/1920x1080/H0JePWmYX9Be1dP2.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AndrewOnXYZ/status/2131874822229721211"><img src="https://pbs.twimg.com/amplify_video_thumb/2131873958081204226/img/UyVxLfn-SF0tjAQc.jpg" width="260" alt="作品《Singularitas》"></a><br>
+<b><a href="https://x.com/AndrewOnXYZ/status/2131874822229721211">作品《Singularitas》</a></b><br>
+<sub><i>“Opus 5.6 presents &quot;Singularitas&quot;”</i></sub><br>
+<sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · 1,076 播放 · 24 赞 · 12 月 12 日</sub><br>
+<sub><a href="https://x.com/AndrewOnXYZ/status/2131874822229721211">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131873958081204226/vid/avc1/2560x1440/EgjNMgTnZcba0A1u.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RJasonHA/status/2125214401343128023"><img src="https://pbs.twimg.com/amplify_video_thumb/2125213767311187968/img/M24nOMUOT005_Jb1.jpg" width="260" alt="细节丰富的章鱼演示"></a><br>
+<b><a href="https://x.com/RJasonHA/status/2125214401343128023">细节丰富的章鱼演示</a></b><br>
+<sub><i>“Opus 5.6 灰度实测!!😋😋”</i></sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 4,259 播放 · 23 赞 · 11 月 24 日</sub><br>
+<sub><a href="https://x.com/RJasonHA/status/2125214401343128023">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125213767311187968/vid/avc1/1920x1080/JEheoMLkprABvhAd.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Leviwoyun/status/2131218188482294265"><img src="https://pbs.twimg.com/amplify_video_thumb/2131217493083512832/img/Vfwgt3f1ojDBkAOb.jpg" width="260" alt="当温度逐渐升高，会发生什么"></a><br>
+<b><a href="https://x.com/Leviwoyun/status/2131218188482294265">当温度逐渐升高，会发生什么</a></b><br>
+<sub><i>“Claude Opus 5.6 灰度测试 —— 当温度逐渐升高,会发什么”</i></sub><br>
+<sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · 1,422 播放 · 23 赞 · 12 月 11 日</sub><br>
+<sub><a href="https://x.com/Leviwoyun/status/2131218188482294265">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131217493083512832/vid/avc1/1920x1080/T0qnCK2jZsoNihcm.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/PromptRumble/status/2125630439910162523"><img src="https://pbs.twimg.com/amplify_video_thumb/2125628597880684544/img/aKw5AHxOQWrGtu_q.jpg" width="260" alt="20 秒做出的作品"></a><br>
+<b><a href="https://x.com/PromptRumble/status/2125630439910162523">20 秒做出的作品</a></b><br>
+<sub><i>“My Claude randomly switched to Opus 5.6 for a couple of minutes and I didn't even notice”</i></sub><br>
+<sub><a href="https://x.com/PromptRumble">@PromptRumble</a> · 357 播放 · 16 赞 · 11 月 25 日</sub><br>
+<sub><a href="https://x.com/PromptRumble/status/2125630439910162523">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125628597880684544/vid/avc1/2560x1440/QFfxTxg8MIu0v-pg.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Spectromachina/status/2126011952795394274"><img src="https://pbs.twimg.com/amplify_video_thumb/2126011843806162944/img/pCdsCZB2c1oziHdu.jpg" width="260" alt="49 秒做出的作品"></a><br>
+<b><a href="https://x.com/Spectromachina/status/2126011952795394274">49 秒做出的作品</a></b><br>
+<sub><i>“Opus 5.6 made this in 49 seconds, impressive”</i></sub><br>
+<sub><a href="https://x.com/Spectromachina">@Spectromachina</a> · 803 播放 · 12 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/Spectromachina/status/2126011952795394274">原帖</a> · <a href="https://video.twimg.com/amplify_video/2126011843806162944/vid/avc1/1920x1080/bYJKMrNOCBLxCxXf.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lomdaso/status/2129617969818882101"><img src="https://pbs.twimg.com/amplify_video_thumb/2129616880436391936/img/yTbx9AS2XC2adPiC.jpg" width="260" alt="路由会话中的作品"></a><br>
+<b><a href="https://x.com/lomdaso/status/2129617969818882101">路由会话中的作品</a></b><br>
+<sub><i>“Opus 5.6 isn't out. So why did it just show up on my PC?”</i></sub><br>
+<sub><a href="https://x.com/lomdaso">@lomdaso</a> · 781 播放 · 8 赞 · 12 月 6 日</sub><br>
+<sub><a href="https://x.com/lomdaso/status/2129617969818882101">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129616880436391936/vid/avc1/1440x866/sODxeZsAuO94hcPJ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shashin_bhaskar/status/2125313451505725907"><img src="https://pbs.twimg.com/amplify_video_thumb/2125313355456159744/img/dIldsRJvzYCsGy0A.jpg" width="260" alt="一次生成的作品"></a><br>
+<b><a href="https://x.com/shashin_bhaskar/status/2125313451505725907">一次生成的作品</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“opus 5.6 one shot”</i></sub><br>
+<sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · 227 播放 · 6 赞 · 11 月 24 日</sub><br>
+<sub><a href="https://x.com/shashin_bhaskar/status/2125313451505725907">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125313355456159744/vid/avc1/2376x1432/iKEZY-JKSlTBeIHZ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aliarifsoydas/status/2125861030878204104"><img src="https://pbs.twimg.com/amplify_video_thumb/2125858699092598784/img/DLowvdZiihpKlynL.jpg" width="260" alt="为 istworkshops 一次生成的作品"></a><br>
+<b><a href="https://x.com/aliarifsoydas/status/2125861030878204104">为 istworkshops 一次生成的作品</a></b><br>
+<sub>⚡ 一句提示</sub><br>
+<sub><i>“one shot prompt #opus56”</i></sub><br>
+<sub><a href="https://x.com/aliarifsoydas">@aliarifsoydas</a> · 209 播放 · 5 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/aliarifsoydas/status/2125861030878204104">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125858699092598784/vid/avc1/720x1280/lYECJSme7HXCXHHj.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/leo_xiaolei/status/2125783681843528052"><img src="https://pbs.twimg.com/amplify_video_thumb/2125776480869498881/img/e-3oT9i4jkIiXIfe.jpg" width="260" alt="纯代码作品"></a><br>
+<b><a href="https://x.com/leo_xiaolei/status/2125783681843528052">纯代码作品</a></b><br>
+<sub>🧩 纯代码</sub><br>
+<sub><i>“你敢相信吗?这是 opus5.6 通过纯代码做出来的。”</i></sub><br>
+<sub><a href="https://x.com/leo_xiaolei">@leo_xiaolei</a> · 832 播放 · 0 赞 · 11 月 26 日</sub><br>
+<sub><a href="https://x.com/leo_xiaolei/status/2125783681843528052">原帖</a> · <a href="https://video.twimg.com/amplify_video/2125776480869498881/vid/avc1/3446x1832/3KomDgt3pyyRP22w.mp4">▶ MP4</a></sub>
 </td>
 </tr>
 </table>

@@ -3,7 +3,7 @@
 
 [← All categories](../README.md#categories) · [简体中文](unconfirmed.zh-CN.md)
 
-In these posts the author says only “Opus Next” or “routed Opus”, or isn’t sure whether it is 5.6 or 6. They may well be the same model, but the author did not name Opus 5.6, so they are kept here and **not counted** in the main list of 61.
+In these posts the author says only “Opus Next” or “routed Opus”, or isn’t sure whether it is 5.6 or 6. They may well be the same model, but the author did not name Opus 5.6, so they are kept here and **not counted** in the main list of 629.
 
 <table>
 <tr>
@@ -40,12 +40,268 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <sub><a href="https://x.com/jrpj2010/status/2126095508787884140">Post</a> · <a href="https://video.twimg.com/amplify_video/2126095288502988800/vid/avc1/1920x1080/W2lK4U1dWOOYPIiK.mp4">▶ MP4</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2125533613907382396"><img src="https://pbs.twimg.com/media/HX9pWa5bAAAA_aS.jpg" width="260" alt="Dragon Ball animation with song, all in code"></a><br>
+<b><a href="https://x.com/chetaslua/status/2125533613907382396">Dragon Ball animation with song, all in code</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“Dragon Ball by what I'm calling Opus Next”</i></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · 119K views · 692 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/chetaslua/status/2125533613907382396">Post</a> · <a href="https://video.twimg.com/amplify_video/2125533382704762880/vid/avc1/1920x1080/43u6M-JkztVyqXBj.mp4">▶ MP4</a> · <a href="https://github.com/ChetasLua/go-satori">Code</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2125295449896550813"><img src="https://pbs.twimg.com/media/HX6QvDjakAEJB6W.jpg" width="260" alt="A film made today, model not stated"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2125295449896550813">A film made today, model not stated</a></b><br>
+<sub><i>“Claude Opus 5.6 is going to be a video generation model”</i></sub><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · 23.5K views · 582 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/devteamdrew/status/2125295449896550813">Post</a> · <a href="https://video.twimg.com/amplify_video/2125294742434959360/vid/avc1/1080x1080/XnqQmQxZs_ReyNl1.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/teortaxesTex/status/2129981384408076372"><img src="https://pbs.twimg.com/amplify_video_thumb/2129981213825744896/img/2jBS__nTUqk9YqP1.jpg" width="260" alt="Slice of a golden-age sci-fi game concept"></a><br>
+<b><a href="https://x.com/teortaxesTex/status/2129981384408076372">Slice of a golden-age sci-fi game concept</a></b><br>
+<sub><i>“Opus-Next is boasting of its little toy slice of my game concept inspired by golden age sci-fi. This is…”</i></sub><br>
+<sub><a href="https://x.com/teortaxesTex">@teortaxesTex</a> · 24K views · 521 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/teortaxesTex/status/2129981384408076372">Post</a> · <a href="https://video.twimg.com/amplify_video/2129981213825744896/vid/avc1/1920x1080/AT06dGBiAas0DPOM.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DiegoGarey_jpg/status/2128417414308122937"><img src="https://pbs.twimg.com/amplify_video_thumb/2128417359450742785/img/oOUjhMeCaNi1sF_x.jpg" width="260" alt="More 3D tests"></a><br>
+<b><a href="https://x.com/DiegoGarey_jpg/status/2128417414308122937">More 3D tests</a></b><br>
+<sub><i>“More 3D testing on Opus Next”</i></sub><br>
+<sub><a href="https://x.com/DiegoGarey_jpg">@DiegoGarey_jpg</a> · 34.9K views · 452 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/DiegoGarey_jpg/status/2128417414308122937">Post</a> · <a href="https://video.twimg.com/amplify_video/2128417359450742785/vid/avc1/1440x1080/PdgtwHFA2xZMSpI3.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gosrum/status/2125982268414136472"><img src="https://pbs.twimg.com/amplify_video_thumb/2125980938706505729/img/Nn-csazO9tIylgQT.jpg" width="260" alt="A hard playable web game"></a><br>
+<b><a href="https://x.com/gosrum/status/2125982268414136472">A hard playable web game</a></b><br>
+<sub><i>“Opus 5.6 と思しきモデルが作ったゲーム”</i></sub><br>
+<sub><a href="https://x.com/gosrum">@gosrum</a> · 150K views · 451 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/gosrum/status/2125982268414136472">Post</a> · <a href="https://video.twimg.com/amplify_video/2125980938706505729/vid/avc1/3740x1760/4cxZSVsHo38jBxQD.mp4">▶ MP4</a> · <a href="https://periapsis.robustonian.com/">Demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/shneural/status/2125609960952242194"><img src="https://pbs.twimg.com/amplify_video_thumb/2125609542104858624/img/-0DxPvlk5yJVDngL.jpg" width="260" alt="Stylish showreel from a short prompt"></a><br>
+<b><a href="https://x.com/shneural/status/2125609960952242194">Stylish showreel from a short prompt</a></b><br>
+<sub><i>“oh my god. look what Anthropic's Opus Next (5.6/6) just made, this is insane”</i></sub><br>
+<sub><a href="https://x.com/shneural">@shneural</a> · 23.4K views · 436 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/shneural/status/2125609960952242194">Post</a> · <a href="https://video.twimg.com/amplify_video/2125609542104858624/vid/avc1/1280x720/N_Yl7IOH2E4WkNGf.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/legit_api/status/2128821872603111881"><img src="https://pbs.twimg.com/amplify_video_thumb/2128821577672171520/img/envkKPPSTvWAnVQb.jpg" width="260" alt="Voxel pagoda garden on a giant sky turtle"></a><br>
+<b><a href="https://x.com/legit_api/status/2128821872603111881">Voxel pagoda garden on a giant sky turtle</a></b><br>
+<sub><i>“Opus Next (dec 02) has great creative direction”</i></sub><br>
+<sub><a href="https://x.com/legit_api">@legit_api</a> · 47.6K views · 428 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/legit_api/status/2128821872603111881">Post</a> · <a href="https://video.twimg.com/amplify_video/2128821577672171520/vid/avc1/1920x1080/5QNNMo3V8nRHIoRe.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ailker/status/2128287911657247095"><img src="https://pbs.twimg.com/amplify_video_thumb/2128284596752007168/img/7j-4S7qVM3wk1tCU.jpg" width="260" alt="Short film made with Blender and fal via MCP"></a><br>
+<b><a href="https://x.com/ailker/status/2128287911657247095">Short film made with Blender and fal via MCP</a></b><br>
+<sub>Blender · MCP · fal</sub><br>
+<sub><i>“a film made with blender MCP + opus 5.5 (maybe opus next) + fal MCP”</i></sub><br>
+<sub><a href="https://x.com/ailker">@ailker</a> · 2.1K views · 401 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/ailker/status/2128287911657247095">Post</a> · <a href="https://video.twimg.com/amplify_video/2128284596752007168/vid/avc1/1280x720/dPfKaPUagLjT6wYO.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/maxt3chno/status/2130057795966038367"><img src="https://pbs.twimg.com/amplify_video_thumb/2130056187773100032/img/SiVoNdLvyIhavVym.jpg" width="260" alt="Playable Breaking Bad scene in Three.js from two photos"></a><br>
+<b><a href="https://x.com/maxt3chno/status/2130057795966038367">Playable Breaking Bad scene in Three.js from two photos</a></b><br>
+<sub>🧩 Pure code · Three.js</sub><br>
+<sub><i>“I was skeptical about the Opus 5.6 routing rumors, BUT...”</i></sub><br>
+<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · 16.1K views · 347 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/maxt3chno/status/2130057795966038367">Post</a> · <a href="https://video.twimg.com/amplify_video/2130056187773100032/vid/avc1/1920x1080/t7Iq-ruXnFmNBBOA.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SPAC89/status/2129984429963751838"><img src="https://pbs.twimg.com/amplify_video_thumb/2129983562212372480/img/nO8r01sALZRG12XS.jpg" width="260" alt="Photorealistic footage from a game in development"></a><br>
+<b><a href="https://x.com/SPAC89/status/2129984429963751838">Photorealistic footage from a game in development</a></b><br>
+<sub>Blender · Claude Code</sub><br>
+<sub><i>“🚨Sonnet 5.6 and Opus 5.6 (Next) in Ultracode mode really do feel unlimited! I've been using them all…”</i></sub><br>
+<sub><a href="https://x.com/SPAC89">@SPAC89</a> · 13.1K views · 292 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/SPAC89/status/2129984429963751838">Post</a> · <a href="https://video.twimg.com/amplify_video/2129983562212372480/vid/avc1/1920x1080/-DQRReAm6HXvVDeA.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/legit_api/status/2125596756737929535"><img src="https://pbs.twimg.com/media/HX-i-6OXkAABQ-p.jpg" width="260" alt="30-second stickman fight animation"></a><br>
+<b><a href="https://x.com/legit_api/status/2125596756737929535">30-second stickman fight animation</a></b><br>
+<sub><i>“Made by Opus-next”</i></sub><br>
+<sub><a href="https://x.com/legit_api">@legit_api</a> · 22.6K views · 264 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/legit_api/status/2125596756737929535">Post</a> · <a href="https://video.twimg.com/amplify_video/2125596601888473088/vid/avc1/1920x1080/ocsb-Gd6kBSME8DK.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ChrisGPT/status/2126074296279699733"><img src="https://pbs.twimg.com/amplify_video_thumb/2126073516554334208/img/SRQxtkbRlYaMHRN4.jpg" width="260" alt="Blender output test"></a><br>
+<b><a href="https://x.com/ChrisGPT/status/2126074296279699733">Blender output test</a></b><br>
+<sub>Blender</sub><br>
+<sub><i>“Opus 5.6 (next) / Sonnet (next) blender output test. The reason I think this could b…”</i></sub><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · 21.8K views · 246 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/ChrisGPT/status/2126074296279699733">Post</a> · <a href="https://video.twimg.com/amplify_video/2126073516554334208/vid/avc1/1920x1080/OeZY7MzJCUTlaiSA.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2126053444452757556"><img src="https://pbs.twimg.com/amplify_video_thumb/2126052332521811968/img/iPL1E-rJdlq_9C1i.jpg" width="260" alt="Pixel-art game demo with music and sound effects"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2126053444452757556">Pixel-art game demo with music and sound effects</a></b><br>
+<sub>Claude Code · gpt-image-2.6</sub><br>
+<sub><i>“opus 5.6 で作ったゲームのデモ”</i></sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 12.3K views · 185 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/gamemangaanime/status/2126053444452757556">Post</a> · <a href="https://video.twimg.com/amplify_video/2126052332521811968/vid/avc1/1280x1120/9sxoYbb1fcJzvnZg.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/maxt3chno/status/2125206569671397703"><img src="https://pbs.twimg.com/amplify_video_thumb/2125206011254296576/img/Z9ofyuLrRbUvDLoU.jpg" width="260" alt="3D hammer in Blender, rerun three days apart"></a><br>
+<b><a href="https://x.com/maxt3chno/status/2125206569671397703">3D hammer in Blender, rerun three days apart</a></b><br>
+<sub>Blender · MCP</sub><br>
+<sub><i>“If this is Opus 5.6, I want my Opus 5.5 back”</i></sub><br>
+<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · 43.8K views · 160 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/maxt3chno/status/2125206569671397703">Post</a> · <a href="https://video.twimg.com/amplify_video/2125206011254296576/vid/avc1/1568x1080/qRf-5tZ4usUe5-jx.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/legit_api/status/2125613576396104034"><img src="https://pbs.twimg.com/media/HX-yRYxXoAAfxS5.jpg" width="260" alt="2D stick figure martial arts animation"></a><br>
+<b><a href="https://x.com/legit_api/status/2125613576396104034">2D stick figure martial arts animation</a></b><br>
+<sub><i>“Made by Opus-next”</i></sub><br>
+<sub><a href="https://x.com/legit_api">@legit_api</a> · 32K views · 143 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/legit_api/status/2125613576396104034">Post</a> · <a href="https://video.twimg.com/amplify_video/2125613314390523904/vid/avc1/1920x1080/hnrIijOif3Pe7Zo_.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2125766986344862095"><img src="https://pbs.twimg.com/amplify_video_thumb/2125766882103799808/img/Z32OPFNEpefRHVQB.jpg" width="260" alt="Japanese floating fortress ship, two model versions"></a><br>
+<b><a href="https://x.com/vib3coded/status/2125766986344862095">Japanese floating fortress ship, two model versions</a></b><br>
+<sub><i>“What if you’re already using Opus 5.6 and haven’t even noticed?”</i></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 11.4K views · 128 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2125766986344862095">Post</a> · <a href="https://video.twimg.com/amplify_video/2125766882103799808/vid/avc1/1280x1572/Jg4_8aDQvy3BQsXU.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lemomo_ai/status/2125250592243155013"><img src="https://pbs.twimg.com/amplify_video_thumb/2125247132798242816/img/XovoCdPDFXuocPoT.jpg" width="260" alt="Video of a calligraphy machine"></a><br>
+<b><a href="https://x.com/lemomo_ai/status/2125250592243155013">Video of a calligraphy machine</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“Claude Opus 5.6 one-shot 灰度测试”</i></sub><br>
+<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 17.4K views · 126 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/lemomo_ai/status/2125250592243155013">Post</a> · <a href="https://video.twimg.com/amplify_video/2125247132798242816/vid/avc1/1280x720/a3RMLuOkzi8ZaCE2.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Mr_Salio/status/2125323512185536658"><img src="https://pbs.twimg.com/amplify_video_thumb/2125323455830589440/img/McOX5OOk804nIT7u.jpg" width="260" alt="Scene built purely in code, sound included"></a><br>
+<b><a href="https://x.com/Mr_Salio/status/2125323512185536658">Scene built purely in code, sound included</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“🚨 Opus-next model”</i></sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 4K views · 113 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/Mr_Salio/status/2125323512185536658">Post</a> · <a href="https://video.twimg.com/amplify_video/2125323455830589440/vid/avc1/1280x720/ccbQeQRQxCa3eSC5.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/legit_api/status/2125582535971192895"><img src="https://pbs.twimg.com/amplify_video_thumb/2125582438499844096/img/WWwdCp85qXd4wjyI.jpg" width="260" alt="One-minute animated GTA 6 parody in SVG"></a><br>
+<b><a href="https://x.com/legit_api/status/2125582535971192895">One-minute animated GTA 6 parody in SVG</a></b><br>
+<sub>SVG</sub><br>
+<sub><i>“Made by opus-next”</i></sub><br>
+<sub><a href="https://x.com/legit_api">@legit_api</a> · 5.1K views · 111 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/legit_api/status/2125582535971192895">Post</a> · <a href="https://video.twimg.com/amplify_video/2125582438499844096/vid/avc1/1920x1080/MXz6_4y4FOU6H29w.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/teortaxesTex/status/2130097217319174288"><img src="https://pbs.twimg.com/amplify_video_thumb/2130096960237436929/img/4Y7rr05hcHI3q8N1.jpg" width="260" alt="Two Worlds, a piece inspired by Last Exile"></a><br>
+<b><a href="https://x.com/teortaxesTex/status/2130097217319174288">Two Worlds, a piece inspired by Last Exile</a></b><br>
+<sub><i>“Two Worlds. Another part of my soul, casually inferred by Opus-Next as an ablation study.”</i></sub><br>
+<sub><a href="https://x.com/teortaxesTex">@teortaxesTex</a> · 16.4K views · 108 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/teortaxesTex/status/2130097217319174288">Post</a> · <a href="https://video.twimg.com/amplify_video/2130096960237436929/vid/avc1/1920x1080/OsEfH1KG3hmQYJEZ.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Haleeeemahh/status/2129920506887573634"><img src="https://pbs.twimg.com/amplify_video_thumb/2129918122568114176/img/ghI7y4MJrwyk3NdX.jpg" width="260" alt="Outputs from a new round of routed tests"></a><br>
+<b><a href="https://x.com/Haleeeemahh/status/2129920506887573634">Outputs from a new round of routed tests</a></b><br>
+<sub><i>“Opus 5.6 and Sonnet 5.6 are routing again (3rd time)”</i></sub><br>
+<sub><a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · 4.1K views · 107 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/Haleeeemahh/status/2129920506887573634">Post</a> · <a href="https://video.twimg.com/amplify_video/2129918122568114176/vid/avc1/3840x2160/0Cl-B4V8Mtt9Qdpf.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DiegoGarey_jpg/status/2128316560083485119"><img src="https://pbs.twimg.com/amplify_video_thumb/2128316453631754241/img/wonWcLfWUFOxcANI.jpg" width="260" alt="Intro for an animated project"></a><br>
+<b><a href="https://x.com/DiegoGarey_jpg/status/2128316560083485119">Intro for an animated project</a></b><br>
+<sub><i>“Opus Next is a beast of a model. Sota in 2D and 3D animation. It did this intro for an animated project I’m…”</i></sub><br>
+<sub><a href="https://x.com/DiegoGarey_jpg">@DiegoGarey_jpg</a> · 6.1K views · 105 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/DiegoGarey_jpg/status/2128316560083485119">Post</a> · <a href="https://video.twimg.com/amplify_video/2128316453631754241/vid/avc1/960x540/HT1CdEbQmJsZKW8j.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/scottstts/status/2125996773999292544"><img src="https://pbs.twimg.com/amplify_video_thumb/2125995476797231104/img/VM1TXAzsxxBLv-21.jpg" width="260" alt="Three.js render with baked lighting"></a><br>
+<b><a href="https://x.com/scottstts/status/2125996773999292544">Three.js render with baked lighting</a></b><br>
+<sub>Three.js</sub><br>
+<sub><i>“I'm working on another @⁠threejs render and this turned out to be pretty awesome, entirely made with opus…”</i></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · 2.9K views · 87 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/scottstts/status/2125996773999292544">Post</a> · <a href="https://video.twimg.com/amplify_video/2125995476797231104/vid/avc1/3442x2160/OjUhg0_DBraQwZW9.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Mr_Salio/status/2125960431483150377"><img src="https://pbs.twimg.com/amplify_video_thumb/2125960250347933696/img/Gt5wZFL38uRDE5TK.jpg" width="260" alt="Same prompt on two model versions, pure code"></a><br>
+<b><a href="https://x.com/Mr_Salio/status/2125960431483150377">Same prompt on two model versions, pure code</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“Opus-next Vs Opus 5.5”</i></sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 6.7K views · 84 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/Mr_Salio/status/2125960431483150377">Post</a> · <a href="https://video.twimg.com/amplify_video/2125960250347933696/vid/avc1/1280x1088/qB-4kxHOj-hyBvJv.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/zahT3zuo/status/2127988198144127098"><img src="https://pbs.twimg.com/media/HYgh8tsaYAAR1VR.jpg" width="260" alt="China-themed film modeled on earlier launch films"></a><br>
+<b><a href="https://x.com/zahT3zuo/status/2127988198144127098">China-themed film modeled on earlier launch films</a></b><br>
+<sub><i>“😳太震撼了,让灰测到的Claude5.6参考之前Opus5.5和Fable5.2的发布片,为我做一支以中国为主题的片子,成片实在是出乎我的意料,A/的审美太对我的胃口了!”</i></sub><br>
+<sub><a href="https://x.com/zahT3zuo">@zahT3zuo</a> · 17.2K views · 79 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/zahT3zuo/status/2127988198144127098">Post</a> · <a href="https://video.twimg.com/amplify_video/2127988150899441664/vid/avc1/1920x1080/1NNLVzEIUUuCP9Gf.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xArvan/status/2126407893914398880"><img src="https://pbs.twimg.com/amplify_video_thumb/2126406084671754240/img/7ZOKda1HVB_stFFm.jpg" width="260" alt="One-shot generation suspected to be a new model"></a><br>
+<b><a href="https://x.com/0xArvan/status/2126407893914398880">One-shot generation suspected to be a new model</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“OPUS 5.6 IS LEAKING 👀”</i></sub><br>
+<sub><a href="https://x.com/0xArvan">@0xArvan</a> · 4.1K views · 70 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/0xArvan/status/2126407893914398880">Post</a> · <a href="https://video.twimg.com/amplify_video/2126406084671754240/vid/avc1/2560x1440/aLdc4DM81A1vItHu.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/omni1896837/status/2128558133530509611"><img src="https://pbs.twimg.com/amplify_video_thumb/2128558023379415040/img/Hwbite3ATT2yMfUO.jpg" width="260" alt="One-shot piece from a three-line prompt"></a><br>
+<b><a href="https://x.com/omni1896837/status/2128558133530509611">One-shot piece from a three-line prompt</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“Another one shot by opus next.”</i></sub><br>
+<sub><a href="https://x.com/omni1896837">@omni1896837</a> · 3K views · 59 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/omni1896837/status/2128558133530509611">Post</a> · <a href="https://video.twimg.com/amplify_video/2128558023379415040/vid/avc1/1920x1080/W3g3efl7QfI1JdDN.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/maxt3chno/status/2129918807745654863"><img src="https://pbs.twimg.com/amplify_video_thumb/2129918192734601216/img/aWwKnz7jmXVx_30d.jpg" width="260" alt="Same 3D prompt in Blender MCP against another model"></a><br>
+<b><a href="https://x.com/maxt3chno/status/2129918807745654863">Same 3D prompt in Blender MCP against another model</a></b><br>
+<sub>Blender · MCP</sub><br>
+<sub><i>“Was I finally routed to Opus 5.6 too??”</i></sub><br>
+<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · 5.9K views · 53 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/maxt3chno/status/2129918807745654863">Post</a> · <a href="https://video.twimg.com/amplify_video/2129918192734601216/vid/avc1/1564x1080/n5mBtnZBbyheDxx6.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gavinpurcell/status/2126007427355263324"><img src="https://pbs.twimg.com/amplify_video_thumb/2126006696619438080/img/Am8H79DvASNlmoQY.jpg" width="260" alt="Video visiting every generation of video games"></a><br>
+<b><a href="https://x.com/gavinpurcell/status/2126007427355263324">Video visiting every generation of video games</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“wanted to see if i was getting routed to opus 5.6 so i gave a big task to fig...”</i></sub><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · 3.5K views · 49 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/gavinpurcell/status/2126007427355263324">Post</a> · <a href="https://video.twimg.com/amplify_video/2126006696619438080/vid/avc1/1920x1080/zIL0fPGb2Q6Bg2y9.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/wholyv/status/2125631306168226045"><img src="https://pbs.twimg.com/amplify_video_thumb/2125630516569493504/img/B0VxeHDrJGmFBldu.jpg" width="260" alt="Evolution of humans"></a><br>
+<b><a href="https://x.com/wholyv/status/2125631306168226045">Evolution of humans</a></b><br>
+<sub><i>“evolution of humans built using Opus 5.6 (maybe).”</i></sub><br>
+<sub><a href="https://x.com/wholyv">@wholyv</a> · 4K views · 48 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/wholyv/status/2125631306168226045">Post</a> · <a href="https://video.twimg.com/amplify_video/2125630516569493504/vid/avc1/1920x1080/Sjg3b_0f6_58aGX9.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/maxt3chno/status/2130398591084839152"><img src="https://pbs.twimg.com/amplify_video_thumb/2130398469470724096/img/0zOrK6NLV8uxkm-9.jpg" width="260" alt="Playable Mad Max car scene in Three.js from two photos"></a><br>
+<b><a href="https://x.com/maxt3chno/status/2130398591084839152">Playable Mad Max car scene in Three.js from two photos</a></b><br>
+<sub>Three.js</sub><br>
+<sub><i>“I don't know if this is routed Opus 5.6 or not, BUT”</i></sub><br>
+<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · 2.7K views · 48 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/maxt3chno/status/2130398591084839152">Post</a> · <a href="https://video.twimg.com/amplify_video/2130398469470724096/vid/avc1/1920x1080/sCcwEtEicVsXIULi.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/ItsmeAjayKV/status/2129794595303428281"><img src="https://pbs.twimg.com/amplify_video_thumb/2129753684892348416/img/hYTG2bO6h4o7BrU2.jpg" width="260" alt="A generated video credited to another creator"></a><br>
 <b><a href="https://x.com/ItsmeAjayKV/status/2129794595303428281">A generated video credited to another creator</a></b><br>
 <sub><i>“This is generated by either Sonnet 5.6 or Opus 5.6 !”</i></sub><br>
 <sub><a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a> · 2.2K views · 44 likes · Dec 7</sub><br>
 <sub><a href="https://x.com/ItsmeAjayKV/status/2129794595303428281">Post</a> · <a href="https://video.twimg.com/amplify_video/2129753684892348416/vid/avc1/1920x1080/cUTGzq8yw2Or8iXr.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/andreysuperior/status/2127878014646231128"><img src="https://pbs.twimg.com/amplify_video_thumb/2127877851307290624/img/8H_wEqftFiRa991T.jpg" width="260" alt="3D characters from one image, four models compared"></a><br>
 <b><a href="https://x.com/andreysuperior/status/2127878014646231128">3D characters from one image, four models compared</a></b><br>
@@ -53,8 +309,6 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 3.7K views · 43 likes · Dec 1</sub><br>
 <sub><a href="https://x.com/andreysuperior/status/2127878014646231128">Post</a> · <a href="https://video.twimg.com/amplify_video/2127877851307290624/vid/avc1/1920x1080/N8XfnhcWbfSHHqos.mp4">▶ MP4</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nemumusitocha/status/2125364684241191341"><img src="https://pbs.twimg.com/amplify_video_thumb/2125363877835943936/img/m62FUP0y74BjkoeM.jpg" width="260" alt="Self-intro, castle benchmark and landing page tests"></a><br>
 <b><a href="https://x.com/nemumusitocha/status/2125364684241191341">Self-intro, castle benchmark and landing page tests</a></b><br>
@@ -69,6 +323,385 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <sub><i>“Made by Opus next(new), used Blender for the space craft and the car. Modeled from Scratch WITHOUT image or…”</i></sub><br>
 <sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1.7K views · 40 likes · Dec 3</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2128504548952351056">Post</a> · <a href="https://video.twimg.com/amplify_video/2128496238408638464/vid/avc1/1080x1920/kdkbKlRlpe2JC_M9.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hakmgpt/status/2127852896288923917"><img src="https://pbs.twimg.com/amplify_video_thumb/2127852692382851072/img/fFqtVVRchzM1Jaab.jpg" width="260" alt="Voxel pagoda"></a><br>
+<b><a href="https://x.com/hakmgpt/status/2127852896288923917">Voxel pagoda</a></b><br>
+<sub><i>“voxel pagoda built using Claude opus-next”</i></sub><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 1.5K views · 36 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/hakmgpt/status/2127852896288923917">Post</a> · <a href="https://video.twimg.com/amplify_video/2127852692382851072/vid/avc1/1940x2036/VW7IQnTQOdAMvUum.mp4">▶ MP4</a> · <a href="https://claude.ai/artifact/Kgup3UTsgoAREDFAqGt7R9#island-golden">Demo</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RileyRalmuto/status/2127586819520999555"><img src="https://pbs.twimg.com/amplify_video_thumb/2127586347711922177/img/quz4wc6oP_GPZVS2.jpg" width="260" alt="The Loom, a lighthouse film in code (teaser)"></a><br>
+<b><a href="https://x.com/RileyRalmuto/status/2127586819520999555">The Loom, a lighthouse film in code (teaser)</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“this is magic. Opus 5.6(?) is writing and directing a second film called The Loom.”</i></sub><br>
+<sub><a href="https://x.com/RileyRalmuto">@RileyRalmuto</a> · 1.5K views · 34 likes · Dec 1</sub><br>
+<sub><a href="https://x.com/RileyRalmuto/status/2127586819520999555">Post</a> · <a href="https://video.twimg.com/amplify_video/2127586347711922177/vid/avc1/960x402/lsRitNDh4fl7tgzd.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xmurasame/status/2128996705718743089"><img src="https://pbs.twimg.com/amplify_video_thumb/2128885819427495936/img/B_RqbjoH6OeWb0sK.jpg" width="260" alt="Rocket launch in a thunderstorm, vs GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/0xmurasame/status/2128996705718743089">Rocket launch in a thunderstorm, vs GPT-6.2 Astra</a></b><br>
+<sub><i>“This is f*cking insane. Opus-Next vs GPT-6.2 Astra:”</i></sub><br>
+<sub><a href="https://x.com/0xmurasame">@0xmurasame</a> · 2.4K views · 33 likes · Dec 4</sub><br>
+<sub><a href="https://x.com/0xmurasame/status/2128996705718743089">Post</a> · <a href="https://video.twimg.com/amplify_video/2128885819427495936/vid/avc1/1080x1080/Y9wFvS4VB1v03WuH.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Ainthropos/status/2127159028333854824"><img src="https://pbs.twimg.com/amplify_video_thumb/2127158795612651520/img/NRqhf7hIHz-MSd25.jpg" width="260" alt="Nacre, a game chapter in one 700 KB HTML file"></a><br>
+<b><a href="https://x.com/Ainthropos/status/2127159028333854824">Nacre, a game chapter in one 700 KB HTML file</a></b><br>
+<sub>WebGL2 · HTML · Magnific MCP</sub><br>
+<sub><i>“Opus 5.5 (apparently 5.6 checkpoint) built its own WebGl2 engine.”</i></sub><br>
+<sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · 13.5K views · 31 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/Ainthropos/status/2127159028333854824">Post</a> · <a href="https://video.twimg.com/amplify_video/2127158795612651520/vid/avc1/1920x1080/JiGvbWgNAdkw7NvO.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DiegoGarey_jpg/status/2128630909326790774"><img src="https://pbs.twimg.com/amplify_video_thumb/2128630802191691776/img/hu_vssLiIxphDymz.jpg" width="260" alt="A video edited by the model"></a><br>
+<b><a href="https://x.com/DiegoGarey_jpg/status/2128630909326790774">A video edited by the model</a></b><br>
+<sub><i>“Here it is! Edited by Opus Next. Hope you enjoy it!”</i></sub><br>
+<sub><a href="https://x.com/DiegoGarey_jpg">@DiegoGarey_jpg</a> · 1.8K views · 30 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/DiegoGarey_jpg/status/2128630909326790774">Post</a> · <a href="https://video.twimg.com/amplify_video/2128630802191691776/vid/avc1/1080x1920/lNBrd0RVvTbSvg6n.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2130425115158655402"><img src="https://pbs.twimg.com/amplify_video_thumb/2130424488390950912/img/Pz-iwyLCiP5xxI70.jpg" width="260" alt="5-chapter story racing game in one HTML file, vs Astra"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2130425115158655402">5-chapter story racing game in one HTML file, vs Astra</a></b><br>
+<sub>HTML</sub><br>
+<sub><i>“Is GPT-6.3 Astra really worth $4 more than Claude 5.6?”</i></sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5.5K views · 29 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2130425115158655402">Post</a> · <a href="https://video.twimg.com/amplify_video/2130424488390950912/vid/avc1/1920x2160/ltUDhZm6kbc1BBSF.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2125895306352955562"><img src="https://pbs.twimg.com/amplify_video_thumb/2125895088505077760/img/BojEFrx-Lrz9v_J6.jpg" width="260" alt="Spanish galleon caught in a storm in Three.js"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2125895306352955562">Spanish galleon caught in a storm in Three.js</a></b><br>
+<sub>Qoder · Three.js</sub><br>
+<sub><i>“All built in Three.js. Seriously, who’s behind this model? Maybe it’s Opus 5.6 haha 👀”</i></sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.3K views · 29 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2125895306352955562">Post</a> · <a href="https://video.twimg.com/amplify_video/2125895088505077760/vid/avc1/1920x1150/5zc2QJ6Lk_0Ib6Fd.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LynnAlice75401/status/2128056539261096262"><img src="https://pbs.twimg.com/media/HYhgEtSbkAAXmqn.jpg" width="260" alt="Promo film modeled on another model's trailer"></a><br>
+<b><a href="https://x.com/LynnAlice75401/status/2128056539261096262">Promo film modeled on another model's trailer</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“疑似被灰度到了opus5.6,我让他参考fable5.2的宣传片,一口气生成了一个宣传片,效果还不错”</i></sub><br>
+<sub><a href="https://x.com/LynnAlice75401">@LynnAlice75401</a> · 12.2K views · 28 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/LynnAlice75401/status/2128056539261096262">Post</a> · <a href="https://video.twimg.com/amplify_video/2128056352904036352/vid/avc1/1280x720/dKLG2pGv9jkB9XCS.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xClodex/status/2128569235160908117"><img src="https://pbs.twimg.com/amplify_video_thumb/2128565839154548736/img/Ay1ttHgxOfECmojj.jpg" width="260" alt="Rainy city street with tire smoke in Three.js, vs Sonnet"></a><br>
+<b><a href="https://x.com/0xClodex/status/2128569235160908117">Rainy city street with tire smoke in Three.js, vs Sonnet</a></b><br>
+<sub>🧩 Pure code · ⚡ One prompt · Three.js</sub><br>
+<sub><i>“holy sh*t... i think i got routed to Opus-Next(5.6)”</i></sub><br>
+<sub><a href="https://x.com/0xClodex">@0xClodex</a> · 2.8K views · 26 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/0xClodex/status/2128569235160908117">Post</a> · <a href="https://video.twimg.com/amplify_video/2128565839154548736/vid/avc1/1080x1350/kc-YuTY8Q9uQF_AG.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2126047670154482091"><img src="https://pbs.twimg.com/amplify_video_thumb/2126047020108718080/img/C-WGsG3O6WH1fqC4.jpg" width="260" alt="Game demo with its own music and sound effects"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2126047670154482091">Game demo with its own music and sound effects</a></b><br>
+<sub>Claude Code</sub><br>
+<sub><i>“opus 5.6 (多分)が13分で作ったゲーム”</i></sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 14.1K views · 23 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/gamemangaanime/status/2126047670154482091">Post</a> · <a href="https://video.twimg.com/amplify_video/2126047020108718080/vid/avc1/1280x1120/abtGy-BSROUJ1FQM.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/GaoYipeng/status/2126160816378626533"><img src="https://pbs.twimg.com/amplify_video_thumb/2126159143228854272/img/_na0wuq02T2024Kz.jpg" width="260" alt="A code-made piece from an unnamed model"></a><br>
+<b><a href="https://x.com/GaoYipeng/status/2126160816378626533">A code-made piece from an unnamed model</a></b><br>
+<sub><i>“Is it made by Opus 5.6 or Gemini 4 Neon via code? 🤔”</i></sub><br>
+<sub><a href="https://x.com/GaoYipeng">@GaoYipeng</a> · 6.4K views · 21 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/GaoYipeng/status/2126160816378626533">Post</a> · <a href="https://video.twimg.com/amplify_video/2126159143228854272/vid/avc1/1920x1080/lrM5ttmWANAWDItD.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sai0xgen/status/2126602409598398887"><img src="https://pbs.twimg.com/amplify_video_thumb/2126600223674011648/img/PdiFbE7nXdQnAZlY.jpg" width="260" alt="A possibly routed output"></a><br>
+<b><a href="https://x.com/sai0xgen/status/2126602409598398887">A possibly routed output</a></b><br>
+<sub><i>“did i get routed to Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/sai0xgen">@sai0xgen</a> · 1.5K views · 20 likes · Nov 28</sub><br>
+<sub><a href="https://x.com/sai0xgen/status/2126602409598398887">Post</a> · <a href="https://video.twimg.com/amplify_video/2126600223674011648/vid/avc1/1920x1080/i6h6jdNqAz44xGJ8.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2125328845502832860"><img src="https://pbs.twimg.com/amplify_video_thumb/2125326752213856256/img/1E5sC_5XAMlUCa-H.jpg" width="260" alt="Gas station at sunset, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2125328845502832860">Gas station at sunset, vs Opus 5.5</a></b><br>
+<sub><i>“If this is Opus 5.6, Anthropic is about to f*cking end everyone.”</i></sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 8.3K views · 19 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2125328845502832860">Post</a> · <a href="https://video.twimg.com/amplify_video/2125326752213856256/vid/avc1/1080x1920/vdvLnJCbjhhSyB2h.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RileyRalmuto/status/2126372464515056108"><img src="https://pbs.twimg.com/amplify_video_thumb/2126371873780867072/img/WE5ONr3zNzxdqpJ2.jpg" width="260" alt="Cuts from a film made entirely in code"></a><br>
+<b><a href="https://x.com/RileyRalmuto/status/2126372464515056108">Cuts from a film made entirely in code</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“holy sh*t well at least Opus 5.5 (or perhaps Opus 5.6?) made an *unbelievable* amount of progress over night…”</i></sub><br>
+<sub><a href="https://x.com/RileyRalmuto">@RileyRalmuto</a> · 1.6K views · 19 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/RileyRalmuto/status/2126372464515056108">Post</a> · <a href="https://video.twimg.com/amplify_video/2126371873780867072/vid/avc1/1478x884/kWXVXSj1l6mUIHsb.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DanielZambrini/status/2125596086299513007"><img src="https://pbs.twimg.com/amplify_video_thumb/2125594149512507392/img/AWNUpK7jEqsYBJq6.jpg" width="260" alt="Spinning stickman depth test, new vs old checkpoint"></a><br>
+<b><a href="https://x.com/DanielZambrini/status/2125596086299513007">Spinning stickman depth test, new vs old checkpoint</a></b><br>
+<sub><i>“Opus 5.6 Vs Opus 5.5?”</i></sub><br>
+<sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · 3.2K views · 17 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/DanielZambrini/status/2125596086299513007">Post</a> · <a href="https://video.twimg.com/amplify_video/2125594149512507392/vid/avc1/1152x1296/ID2tT-1DJjpdUDlC.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aapakari/status/2125492384637051045"><img src="https://pbs.twimg.com/amplify_video_thumb/2125492217489862656/img/dj1zN-I75Ji-SObj.jpg" width="260" alt="SVG pelican from an A/B test"></a><br>
+<b><a href="https://x.com/aapakari/status/2125492384637051045">SVG pelican from an A/B test</a></b><br>
+<sub>SVG · Claude Code</sub><br>
+<sub><i>“Testers say Anthropic is A/B testing an unannounced model, likely Claude Opus 5.6, inside Claude Code and…”</i></sub><br>
+<sub><a href="https://x.com/aapakari">@aapakari</a> · 788 views · 16 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/aapakari/status/2125492384637051045">Post</a> · <a href="https://video.twimg.com/amplify_video/2125492217489862656/vid/avc1/1280x720/sgfOm_8SyRqcbG2Y.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sohmehta/status/2126030413806366797"><img src="https://pbs.twimg.com/amplify_video_thumb/2126030275721482240/img/EJYlCbE_FbzZWFp5.jpg" width="260" alt="Launch film for a fictional Claude Pelican 1 model"></a><br>
+<b><a href="https://x.com/sohmehta/status/2126030413806366797">Launch film for a fictional Claude Pelican 1 model</a></b><br>
+<sub><i>“i gave Claude Opus Next a few of Anthropic's actual launch videos as references and asked it to create a…”</i></sub><br>
+<sub><a href="https://x.com/sohmehta">@sohmehta</a> · 1.3K views · 14 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/sohmehta/status/2126030413806366797">Post</a> · <a href="https://video.twimg.com/amplify_video/2126030275721482240/vid/avc1/1138x640/d4OXnmZeZWfJCm-w.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/wholyv/status/2126024240046760322"><img src="https://pbs.twimg.com/amplify_video_thumb/2126016022725763072/img/-gZ8_jqdXo_d2RPU.jpg" width="260" alt="Famous memes recreated as choreography"></a><br>
+<b><a href="https://x.com/wholyv/status/2126024240046760322">Famous memes recreated as choreography</a></b><br>
+<sub><i>“recreated all the famous memes using Opus 5.6 (possibly).”</i></sub><br>
+<sub><a href="https://x.com/wholyv">@wholyv</a> · 1.3K views · 14 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/wholyv/status/2126024240046760322">Post</a> · <a href="https://video.twimg.com/amplify_video/2126016022725763072/vid/avc1/1920x1080/0l3idaFVJv6mnvA5.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/alexandrebobeda/status/2130709260304613645"><img src="https://pbs.twimg.com/amplify_video_thumb/2130709040657313792/img/JSuIRa4ce2sew6dW.jpg" width="260" alt="Dark Deco, a noir night drive through an art deco city"></a><br>
+<b><a href="https://x.com/alexandrebobeda/status/2130709260304613645">Dark Deco, a noir night drive through an art deco city</a></b><br>
+<sub>Three.js · WebGL</sub><br>
+<sub><i>“Built with Three.js, custom WebGL shaders and Claude Opus 5.5 (5.6?). Driving sim. Pre-alpha cinematic…”</i></sub><br>
+<sub><a href="https://x.com/alexandrebobeda">@alexandrebobeda</a> · 640 views · 13 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/alexandrebobeda/status/2130709260304613645">Post</a> · <a href="https://video.twimg.com/amplify_video/2130709040657313792/vid/avc1/1280x720/owx9vkVvzC2UPMeD.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/afguWKXi8oxKR7h/status/2125826832155246609"><img src="https://pbs.twimg.com/amplify_video_thumb/2125825524278935552/img/aP_nIiPyIOcTJXBp.jpg" width="260" alt="Beat-synced video from a go-all-out prompt"></a><br>
+<b><a href="https://x.com/afguWKXi8oxKR7h/status/2125826832155246609">Beat-synced video from a go-all-out prompt</a></b><br>
+<sub><i>“おそらくopus5.6と思しきモデルに『本気の動画を出せ!』で出てきたのがこれ。”</i></sub><br>
+<sub><a href="https://x.com/afguWKXi8oxKR7h">@afguWKXi8oxKR7h</a> · 1.1K views · 12 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/afguWKXi8oxKR7h/status/2125826832155246609">Post</a> · <a href="https://video.twimg.com/amplify_video/2125825524278935552/vid/avc1/1080x1920/ajg6WxBXgg3tI30B.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/qingzhoucloud/status/2125531218611675568"><img src="https://pbs.twimg.com/amplify_video_thumb/2125530000422277120/img/yQ8G2gxSi16WWPOB.jpg" width="260" alt="Black hole with a 30-second auto camera move"></a><br>
+<b><a href="https://x.com/qingzhoucloud/status/2125531218611675568">Black hole with a 30-second auto camera move</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“Opus 5.6(?) 黑洞实测!”</i></sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 618 views · 12 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2125531218611675568">Post</a> · <a href="https://video.twimg.com/amplify_video/2125530000422277120/vid/avc1/2016x1438/ytZDq9bKU44cur_S.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/SadAlbert10/status/2128527180128800911"><img src="https://pbs.twimg.com/amplify_video_thumb/2128516447458697216/img/IZcGcCTjaQ-sJxES.jpg" width="260" alt="Timelapse comparing two checkpoints"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2128527180128800911">Timelapse comparing two checkpoints</a></b><br>
+<sub><i>“Opus next newest checkpoint on the left VS OPUS next older checkpoint on the right”</i></sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1.4K views · 11 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/SadAlbert10/status/2128527180128800911">Post</a> · <a href="https://video.twimg.com/amplify_video/2128516447458697216/vid/avc1/1920x1080/6Yz2q3cV0Y74O53G.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/maindrovex/status/2128092595905863701"><img src="https://pbs.twimg.com/amplify_video_thumb/2128092565459136512/img/y71W903q0cjk0mEW.jpg" width="260" alt="24-second Chinese-themed short with seamless transitions"></a><br>
+<b><a href="https://x.com/maindrovex/status/2128092595905863701">24-second Chinese-themed short with seamless transitions</a></b><br>
+<sub><i>“I asked Claude 5.6 for a 24-second Chinese-themed short film.”</i></sub><br>
+<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 1.3K views · 11 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/maindrovex/status/2128092595905863701">Post</a> · <a href="https://video.twimg.com/amplify_video/2128092565459136512/vid/avc1/1920x1080/35eY9s21jCT723V3.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OmedVibeCodes/status/2126062114217296312"><img src="https://pbs.twimg.com/amplify_video_thumb/2126061872944209920/img/LZVefi3IJI02IP7m.jpg" width="260" alt="An output from a routed model"></a><br>
+<b><a href="https://x.com/OmedVibeCodes/status/2126062114217296312">An output from a routed model</a></b><br>
+<sub><i>“Opus 5.6 or Sonnet 5.6 is actually AGI”</i></sub><br>
+<sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · 810 views · 11 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/OmedVibeCodes/status/2126062114217296312">Post</a> · <a href="https://video.twimg.com/amplify_video/2126061872944209920/vid/avc1/1920x1080/9KngFDm3iRunmyfW.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2126041144706617559"><img src="https://pbs.twimg.com/amplify_video_thumb/2126040955220635648/img/lRsmFilYblpD-SEF.jpg" width="260" alt="Non-playable game demo made in 8 minutes"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2126041144706617559">Non-playable game demo made in 8 minutes</a></b><br>
+<sub><i>“opus 5.6 と思しきモデルが8分で作って来たゲーム(操作不能のデモ)”</i></sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 5.7K views · 10 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/gamemangaanime/status/2126041144706617559">Post</a> · <a href="https://video.twimg.com/amplify_video/2126040955220635648/vid/avc1/1056x972/n9-qigLcZ3u8Ujj8.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/notjazii/status/2125590817356288372"><img src="https://pbs.twimg.com/amplify_video_thumb/2125590299489742848/img/tVWvfpQcHr62fHr7.jpg" width="260" alt="Cozy first-person meadow world, vs Opus 5.5"></a><br>
+<b><a href="https://x.com/notjazii/status/2125590817356288372">Cozy first-person meadow world, vs Opus 5.5</a></b><br>
+<sub><i>“here's opus 5.5 comparison with same prompt and same reasoning”</i></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · 1.6K views · 10 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/notjazii/status/2125590817356288372">Post</a> · <a href="https://video.twimg.com/amplify_video/2125590299489742848/vid/avc1/3840x2160/JuEWqG6Y0aCNfh9V.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Motion_Viz/status/2125372025149731101"><img src="https://pbs.twimg.com/amplify_video_thumb/2125371532046450689/img/ijXEJ0AUbz4QytyU.jpg" width="260" alt="1200 DPI optical scanner effect on video clips"></a><br>
+<b><a href="https://x.com/Motion_Viz/status/2125372025149731101">1200 DPI optical scanner effect on video clips</a></b><br>
+<sub>Python</sub><br>
+<sub><i>“Opus 5.6 is actually good”</i></sub><br>
+<sub><a href="https://x.com/Motion_Viz">@Motion_Viz</a> · 1.2K views · 10 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/Motion_Viz/status/2125372025149731101">Post</a> · <a href="https://video.twimg.com/amplify_video/2125371532046450689/vid/avc1/1920x1080/9RRAB78jGffPrTJW.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/SadAlbert10/status/2126922120441799107"><img src="https://pbs.twimg.com/amplify_video_thumb/2126916312450691072/img/vIcJ9GstJiwyUzhb.jpg" width="260" alt="Car model and blueprint built from code"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2126922120441799107">Car model and blueprint built from code</a></b><br>
+<sub>🧩 Pure code</sub><br>
+<sub><i>“I GOT routed to Sonnet/Opus 5.6 (next) AGAIN🚨 and it made a CAR MODEL I PROMPTED IT TO NOT use Blender and…”</i></sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1.1K views · 8 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/SadAlbert10/status/2126922120441799107">Post</a> · <a href="https://video.twimg.com/amplify_video/2126916312450691072/vid/avc1/1542x886/yM6jmCH1yvIp7f3M.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DiegoGarey_jpg/status/2128410421875126395"><img src="https://pbs.twimg.com/amplify_video_thumb/2128410360499580928/img/xErkDRkMpbSUS4Tq.jpg" width="260" alt="An animation"></a><br>
+<b><a href="https://x.com/DiegoGarey_jpg/status/2128410421875126395">An animation</a></b><br>
+<sub><i>“Other Opus Next animation”</i></sub><br>
+<sub><a href="https://x.com/DiegoGarey_jpg">@DiegoGarey_jpg</a> · 501 views · 8 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/DiegoGarey_jpg/status/2128410421875126395">Post</a> · <a href="https://video.twimg.com/amplify_video/2128410360499580928/vid/avc1/3840x2160/EX53VL20NlKv_anc.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/qingzhoucloud/status/2125488639601967233"><img src="https://pbs.twimg.com/amplify_video_thumb/2125486929542344705/img/ghADcRYIma7s81nQ.jpg" width="260" alt="Peacock riding a bike animation"></a><br>
+<b><a href="https://x.com/qingzhoucloud/status/2125488639601967233">Peacock riding a bike animation</a></b><br>
+<sub><i>“opus5.6的第一个测试,生成一个孔雀骑车动画。”</i></sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 335 views · 7 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2125488639601967233">Post</a> · <a href="https://video.twimg.com/amplify_video/2125486929542344705/vid/avc1/1210x924/OvKHV72C5U9tq2HM.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ToneSkit/status/2128350205649011030"><img src="https://pbs.twimg.com/amplify_video_thumb/2128349857895038976/img/qiTZAgYp2y3F1ea7.jpg" width="260" alt="Fast-paced stickman fight, Sith vs Jedi"></a><br>
+<b><a href="https://x.com/ToneSkit/status/2128350205649011030">Fast-paced stickman fight, Sith vs Jedi</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“This animation was fully generated by Opus-Next.”</i></sub><br>
+<sub><a href="https://x.com/ToneSkit">@ToneSkit</a> · 303 views · 7 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/ToneSkit/status/2128350205649011030">Post</a> · <a href="https://video.twimg.com/amplify_video/2128349857895038976/vid/avc1/1920x1080/JOncadEWYJYDWDlO.mp4">▶ MP4</a> · <a href="https://claude.ai/code/cshk_01PDb2rAuvt9Lbxci7qRJCRBPu3MFq7CLt9YhsKCVRRaS3">Demo</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Godpapa_tech/status/2127061869869564361"><img src="https://pbs.twimg.com/amplify_video_thumb/2127060318115479552/img/KXWUJ7q7iAH1AJcF.jpg" width="260" alt="3D model made from an image and a prompt"></a><br>
+<b><a href="https://x.com/Godpapa_tech/status/2127061869869564361">3D model made from an image and a prompt</a></b><br>
+<sub><i>“Opus5.6()きたっぽい”</i></sub><br>
+<sub><a href="https://x.com/Godpapa_tech">@Godpapa_tech</a> · 337 views · 6 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/Godpapa_tech/status/2127061869869564361">Post</a> · <a href="https://video.twimg.com/amplify_video/2127060318115479552/vid/avc1/1280x720/wu6LhOUmcJ8MVuWD.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/qingzhoucloud/status/2125546638815236244"><img src="https://pbs.twimg.com/amplify_video_thumb/2125545642395320321/img/oPgE3CnkB3cEh7Fu.jpg" width="260" alt="Giraffe riding a bike"></a><br>
+<b><a href="https://x.com/qingzhoucloud/status/2125546638815236244">Giraffe riding a bike</a></b><br>
+<sub><i>“Opus 5.6(?)生成的长颈鹿骑车...”</i></sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 598 views · 5 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2125546638815236244">Post</a> · <a href="https://video.twimg.com/amplify_video/2125545642395320321/vid/avc1/1694x1012/QFt7FtpoYwwm0n0Z.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/zhouuohzz/status/2128414080985628869"><img src="https://pbs.twimg.com/amplify_video_thumb/2128403540037238784/img/VJ_9xFSWoRfRdFXz.jpg" width="260" alt="24-second China-themed short in one continuous arc"></a><br>
+<b><a href="https://x.com/zhouuohzz/status/2128414080985628869">24-second China-themed short in one continuous arc</a></b><br>
+<sub><i>“Claude 5.6 灰测版做了支 24 秒的中国主题短片,参考的是 Anthropic 自家的发布片。”</i></sub><br>
+<sub><a href="https://x.com/zhouuohzz">@zhouuohzz</a> · 459 views · 5 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/zhouuohzz/status/2128414080985628869">Post</a> · <a href="https://video.twimg.com/amplify_video/2128403540037238784/vid/avc1/1920x1080/q0b1robo-dTsQUmq.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LeoEverFlow/status/2125750633479229636"><img src="https://pbs.twimg.com/amplify_video_thumb/2125661471023775744/img/HfVy7YZULAhW156L.jpg" width="260" alt="An animation"></a><br>
+<b><a href="https://x.com/LeoEverFlow/status/2125750633479229636">An animation</a></b><br>
+<sub><i>“疑似 Opus 5.6 灰度版做的动画”</i></sub><br>
+<sub><a href="https://x.com/LeoEverFlow">@LeoEverFlow</a> · 385 views · 5 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/LeoEverFlow/status/2125750633479229636">Post</a> · <a href="https://video.twimg.com/amplify_video/2125661471023775744/vid/avc1/1280x720/84Z-ynCPVVxxXa4u.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/mikeluan123/status/2125494569295069507"><img src="https://pbs.twimg.com/amplify_video_thumb/2125493814404284416/img/Rhs3ou4WTNT3K4UN.jpg" width="260" alt="Infinite LLM-driven dungeon game"></a><br>
+<b><a href="https://x.com/mikeluan123/status/2125494569295069507">Infinite LLM-driven dungeon game</a></b><br>
+<sub><i>“A magical mix 🧪 ...... Strongest (opus5.6?) + Fastest (DS-Flash) = ..”</i></sub><br>
+<sub><a href="https://x.com/mikeluan123">@mikeluan123</a> · 378 views · 5 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/mikeluan123/status/2125494569295069507">Post</a> · <a href="https://video.twimg.com/amplify_video/2125493814404284416/vid/avc1/2656x1558/XDlgvv65DNqhrOXN.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/SadAlbert10/status/2125968002143449150"><img src="https://pbs.twimg.com/amplify_video_thumb/2125967848468275201/img/W7Soex-eZg78IhaN.jpg" width="260" alt="Meme edit of Dario reacting to an ASI announcement"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2125968002143449150">Meme edit of Dario reacting to an ASI announcement</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“(video edited by opus next in one prompt)”</i></sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 766 views · 4 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/SadAlbert10/status/2125968002143449150">Post</a> · <a href="https://video.twimg.com/amplify_video/2125967848468275201/vid/avc1/1080x1920/nKMEYDHvbPzO9SAZ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/qingzhoucloud/status/2125573583351267759"><img src="https://pbs.twimg.com/amplify_video_thumb/2125571957374713856/img/1B4Lves_xZdSYNY5.jpg" width="260" alt="3D pirate ship at sea"></a><br>
+<b><a href="https://x.com/qingzhoucloud/status/2125573583351267759">3D pirate ship at sea</a></b><br>
+<sub><i>“Opus 5.6(?)生成的3D海盗船...”</i></sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 665 views · 4 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2125573583351267759">Post</a> · <a href="https://video.twimg.com/amplify_video/2125571957374713856/vid/avc1/1890x1314/kSKnE7nSUx6HQjzw.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/catsoup66/status/2129179584289714630"><img src="https://pbs.twimg.com/amplify_video_thumb/2129178830325653504/img/rzR_Tuw85x9hCys8.jpg" width="260" alt="The Secret Garden, a paper puppet stop-motion film"></a><br>
+<b><a href="https://x.com/catsoup66/status/2129179584289714630">The Secret Garden, a paper puppet stop-motion film</a></b><br>
+<sub><i>“我和 Opus (疑似5.6)做了一部纸偶定格动画《秘密花园》”</i></sub><br>
+<sub><a href="https://x.com/catsoup66">@catsoup66</a> · 319 views · 4 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/catsoup66/status/2129179584289714630">Post</a> · <a href="https://video.twimg.com/amplify_video/2129178830325653504/vid/avc1/1920x1080/GL7ZrIKiPfOI08e1.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MisaDev4/status/2125676168196276731"><img src="https://pbs.twimg.com/amplify_video_thumb/2125676023178027008/img/NUU5mqEd2UHzeOa1.jpg" width="260" alt="An animation"></a><br>
+<b><a href="https://x.com/MisaDev4/status/2125676168196276731">An animation</a></b><br>
+<sub><i>“animation made by supposedly opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/MisaDev4">@MisaDev4</a> · 213 views · 4 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/MisaDev4/status/2125676168196276731">Post</a> · <a href="https://video.twimg.com/amplify_video/2125676023178027008/vid/avc1/960x720/2LM2h_mkSiFdARjK.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Jiulinghou92/status/2128404588562886812"><img src="https://pbs.twimg.com/amplify_video_thumb/2128404235931045888/img/xiNDoDh8RjMP7ACA.jpg" width="260" alt="China-themed film modeled on two launch films"></a><br>
+<b><a href="https://x.com/Jiulinghou92/status/2128404588562886812">China-themed film modeled on two launch films</a></b><br>
+<sub><i>“让Claude参考Opus5.5、Fable5.2的两个发布片”</i></sub><br>
+<sub><a href="https://x.com/Jiulinghou92">@Jiulinghou92</a> · 656 views · 3 likes · Dec 3</sub><br>
+<sub><a href="https://x.com/Jiulinghou92/status/2128404588562886812">Post</a> · <a href="https://video.twimg.com/amplify_video/2128404235931045888/vid/avc1/1920x1080/9H3seu3_S_yVn9NV.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/CoderRw11326/status/2125334493200577003"><img src="https://pbs.twimg.com/amplify_video_thumb/2125334111204282368/img/2kR3xDM-MgvFXu7A.jpg" width="260" alt="Two animations from one prompt, chat vs Claude Code"></a><br>
+<b><a href="https://x.com/CoderRw11326/status/2125334493200577003">Two animations from one prompt, chat vs Claude Code</a></b><br>
+<sub>🧩 Pure code · Claude Code · SVG</sub><br>
+<sub><i>“Some routed to opus 5.6 for testing, so tried if I am lucky too. Got the two animation from the SAM…”</i></sub><br>
+<sub><a href="https://x.com/CoderRw11326">@CoderRw11326</a> · 470 views · 3 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/CoderRw11326/status/2125334493200577003">Post</a> · <a href="https://video.twimg.com/amplify_video/2125334111204282368/vid/avc1/1206x2074/31kd52ymyunW8xoQ.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Cayden970207/status/2130307072961241338"><img src="https://pbs.twimg.com/amplify_video_thumb/2130306963225604096/img/ygVBC-6CLxb7VNR1.jpg" width="260" alt="A code-made piece shared as a Claude artifact"></a><br>
+<b><a href="https://x.com/Cayden970207/status/2130307072961241338">A code-made piece shared as a Claude artifact</a></b><br>
+<sub><i>“你相信这个可能是 Opus 5.6 用代码做的吗?”</i></sub><br>
+<sub><a href="https://x.com/Cayden970207">@Cayden970207</a> · 472 views · 1 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/Cayden970207/status/2130307072961241338">Post</a> · <a href="https://video.twimg.com/amplify_video/2130306963225604096/vid/avc1/790x1218/3vj66q4Y7BXZ-VfD.mp4">▶ MP4</a> · <a href="https://claude.ai/artifact/79fh9S1RhGt8suQSuPWtsQ">Demo</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/catsoup66/status/2129211573931536750"><img src="https://pbs.twimg.com/amplify_video_thumb/2129211278589571072/img/5rl7rzvKfHJ2Ab2V.jpg" width="260" alt="Ocean generated in code"></a><br>
+<b><a href="https://x.com/catsoup66/status/2129211573931536750">Ocean generated in code</a></b><br>
+<sub><i>“这是我*疑似* 灰测到的......Opus5.6 用代码生成的海。”</i></sub><br>
+<sub><a href="https://x.com/catsoup66">@catsoup66</a> · 272 views · 1 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/catsoup66/status/2129211573931536750">Post</a> · <a href="https://video.twimg.com/amplify_video/2129211278589571072/vid/avc1/1920x1080/6qFWXOCuq154QdyQ.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/adhirajranjann/status/2125885609508220949"><img src="https://pbs.twimg.com/amplify_video_thumb/2125885567066116096/img/d2wupXBWMkvuY5Jc.jpg" width="260" alt="Anthropic-style launch ad for a fake pelican model"></a><br>
+<b><a href="https://x.com/adhirajranjann/status/2125885609508220949">Anthropic-style launch ad for a fake pelican model</a></b><br>
+<sub><i>“I fed Opus Next (5.6/6) real Anthropic launch videos and told it to make an official ad for &quot;Cl…”</i></sub><br>
+<sub><a href="https://x.com/adhirajranjann">@adhirajranjann</a> · 235 views · 1 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/adhirajranjann/status/2125885609508220949">Post</a> · <a href="https://video.twimg.com/amplify_video/2125885567066116096/vid/avc1/1280x720/77WeA-qMLYX7r0Rt.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TheDigitalRep/status/2127050076195324051"><img src="https://pbs.twimg.com/amplify_video_thumb/2127049919760375809/img/ChTBRzQzEvcqGfMq.jpg" width="260" alt="NASCAR race animation in a single WebGL2 HTML file"></a><br>
+<b><a href="https://x.com/TheDigitalRep/status/2127050076195324051">NASCAR race animation in a single WebGL2 HTML file</a></b><br>
+<sub>WebGL · HTML</sub><br>
+<sub><i>“NASCAR Race animation | Single HTML Web GL2 file all code generated | Is this Opus 5.6?”</i></sub><br>
+<sub><a href="https://x.com/TheDigitalRep">@TheDigitalRep</a> · 218 views · 1 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/TheDigitalRep/status/2127050076195324051">Post</a> · <a href="https://video.twimg.com/amplify_video/2127049919760375809/vid/avc1/1920x1080/dqreg7c3uCDPJgLw.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xulijian1994/status/2125256208701612207"><img src="https://pbs.twimg.com/amplify_video_thumb/2125249464550191105/img/zxw_QvTZmvio6wCa.jpg" width="260" alt="Pelican on a bicycle on a 3D island in Three.js"></a><br>
+<b><a href="https://x.com/xulijian1994/status/2125256208701612207">Pelican on a bicycle on a 3D island in Three.js</a></b><br>
+<sub>🧩 Pure code · Three.js</sub><br>
+<sub><i>“疑似正在灰度测试的 Claude Opus 5.6,这次的鹈鹕骑自行车是真的牛逼”</i></sub><br>
+<sub><a href="https://x.com/xulijian1994">@xulijian1994</a> · 649 views · 0 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/xulijian1994/status/2125256208701612207">Post</a> · <a href="https://video.twimg.com/amplify_video/2125249464550191105/vid/avc1/2552x1274/6t0bK_xK2XLi5Wwj.mp4">▶ MP4</a></sub>
 </td>
 </tr>
 </table>

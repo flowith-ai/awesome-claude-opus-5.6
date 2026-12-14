@@ -55,12 +55,14 @@ const L = {
     hero: 'assets/hero.webp',
     heroAlt: (n) => `Awesome Claude Opus 5.6: ${n} things people made with it, from X`,
     lead: (n) => `**${n} things people made with Claude Opus 5.6 and posted on X**, every one checked against the original post.`,
-    lead2: 'Films and animation written as code, 3D worlds, games, web pages and side-by-side tests. Each card has the cover, the MP4, the author’s own words and X’s numbers.',
+    lead2: 'Films written as code, 3D worlds, games, web pages and side-by-side tests, each with its cover, MP4, the author’s own words and X’s numbers.',
     star: '⭐ <b>Star</b> to see new works first',
     nav: '[🔥 Hottest](#top) · [🗂 Categories](#categories) · [🧰 Make your own](#make) · [🤖 For agents](#agents) · [✅ Rules](#rules)',
-    asOf: (n) => `${n} works · most liked first · numbers read from X ${day(readFrom, 'en')}, ${hm(readFrom)} – ${day(readTo, 'en')}, ${hm(readTo)} UTC`,
-    noteTitle: 'Not announced yet.',
-    note: (since, apartN) => `Anthropic has not announced a model called Claude Opus 5.6 (checked ${day(data.model.checkedAt, 'en')}); the newest Opus it lists is Opus 5.5. Since ${day(since, 'en')}, people have posted work they say came from a newer Claude model they call Opus 5.6. Every work in this list is one whose author named Opus 5.6 in the post or their own thread; we can't confirm which model made it. ${apartN} posts that only say “Opus Next” or hedge (“5.6 or 6”) are kept apart on [their own page](cases/unconfirmed.md) and not counted.`,
+    asOf: (n) => `${n} works · most liked first · numbers read from X ${day(readFrom, 'en')}, ${hm(readFrom)}${day(readFrom, 'en') === day(readTo, 'en') ? `–${hm(readTo)}` : ` – ${day(readTo, 'en')}, ${hm(readTo)}`} UTC`,
+    noteShort: 'Opus 5.6 isn’t officially out yet. Every work here is one whose author says Opus 5.6 made it.',
+    ctaLine: (u) => `🧰 <b>Make one yourself:</b> Claude Code on a cloud Mac with Blender, nothing to install → <a href="${u.cc}"><b>Open it on Flowith</b></a>`,
+    noteTitle: 'Not out yet.',
+    note: (since, apartN) => `Anthropic hasn’t announced Claude Opus 5.6 (checked ${day(data.model.checkedAt, 'en')}). Since ${day(since, 'en')}, people have posted work they say a newer Claude model made, and they call it Opus 5.6. We list a work only when its author names Opus 5.6 in the post or their own thread, and we can’t confirm the model ourselves. ${apartN} posts that say only “Opus Next”, or “5.6 or 6”, are on [their own page](cases/unconfirmed.md) and not counted.`,
     hottest: `🔥 The ${TOP} most liked`,
     makeTitle: '🧰 Make your own',
     makeShort: (u) => `Almost everything here is code: films rendered from code, Three.js and Blender scenes, browser games. On **[Flowith](${u.home})**, Claude Code runs on a Mac in the cloud of its own, with a terminal, a browser and Blender, and there is nothing to install. Give it a brief: it writes the code, renders the MP4 or the Blender scene, checks the result and puts it on your canvas.`,
@@ -84,12 +86,14 @@ const L = {
     hero: 'assets/hero.zh-CN.webp',
     heroAlt: (n) => `Awesome Claude Opus 5.6：大家用它做的 ${n} 件作品，来自 X`,
     lead: (n) => `**大家用 Claude Opus 5.6 做出来、发在 X 上的 ${n} 件作品**，每一条都回原帖核过。`,
-    lead2: '用代码写出来的短片和动画、3D 场景、游戏、网页，还有同题对比。每张卡片都有封面、MP4、作者原话和 X 上的数据。',
+    lead2: '代码写出来的短片、3D 场景、游戏、网页和同题对比，每张卡片都有封面、MP4、作者原话和 X 上的数据。',
     star: '⭐ <b>点 Star</b>，新作品第一时间看到',
     nav: '[🔥 最热](#top) · [🗂 分类](#categories) · [🧰 自己做一个](#make) · [🤖 给 Agent 用](#agents) · [✅ 收录规则](#rules)',
-    asOf: (n) => `${n} 件作品 · 按点赞排序 · 数据读自 X，${day(readFrom, 'zh')} ${hm(readFrom)} 至 ${day(readTo, 'zh')} ${hm(readTo)}（UTC）`,
-    noteTitle: '还没有正式发布。',
-    note: (since, apartN) => `Anthropic 还没有发布叫 Claude Opus 5.6 的模型（${day(data.model.checkedAt, 'zh')}查过），官方列出的最新 Opus 是 Opus 5.5。从 ${day(since, 'zh')}起，陆续有人在 X 上发作品，说是一个更新的 Claude 模型做的，大家叫它 Opus 5.6。这里收的每一件，作者都在帖子或自己的串里写明了 Opus 5.6；到底是哪个模型做的，我们没法确认。只写「Opus Next」或说不准（「5.6 还是 6」）的 ${apartN} 条，单独放在[另一页](cases/unconfirmed.zh-CN.md)，不计入总数。`,
+    asOf: (n) => `${n} 件作品 · 按点赞排序 · 数据读自 X，${day(readFrom, 'zh')} ${hm(readFrom)}${day(readFrom, 'zh') === day(readTo, 'zh') ? `–${hm(readTo)}` : ` 至 ${day(readTo, 'zh')} ${hm(readTo)}`}（UTC）`,
+    noteShort: 'Opus 5.6 还没正式发布。这里每一件，作者都明说是 Opus 5.6 做的。',
+    ctaLine: (u) => `🧰 <b>自己做一个：</b>云端 Mac 上的 Claude Code，带 Blender，什么都不用装 → <a href="${u.cc}"><b>在 Flowith 打开</b></a>`,
+    noteTitle: '还没正式发布。',
+    note: (since, apartN) => `Anthropic 还没发布 Claude Opus 5.6（${day(data.model.checkedAt, 'zh')}查过）。从 ${day(since, 'zh')}起，有人在 X 上发作品，说是一个更新的 Claude 模型做的，大家叫它 Opus 5.6。作者在帖子或自己的串里写明 Opus 5.6 的，我们才收；模型本身我们没法确认。只写「Opus Next」或「5.6 还是 6」的 ${apartN} 条放在[另一页](cases/unconfirmed.zh-CN.md)，不计数。`,
     hottest: `🔥 点赞最多的 ${TOP} 件`,
     makeTitle: '🧰 自己做一个',
     makeShort: (u) => `这里几乎全是代码做的：代码渲染的短片、Three.js 和 Blender 场景、网页游戏。在 **[Flowith](${u.home})** 上，Claude Code 跑在一台它自己的云端 Mac 上，有终端、浏览器和 Blender，什么都不用装。给它一段需求：它写代码，渲染出 MP4 或 Blender 场景，自己检查，再把结果放到你的画布上。`,
@@ -129,7 +133,7 @@ function card(p, lang, { prefix = '' } = {}) {
   if (p.oneShot) tags.push(t.oneShot);
   const tools = (p.tools || []).slice(0, 4);
   const how = [...tags, ...tools].join(' · ');
-  const quote = excerpt(p.proof, 110);
+  const quote = excerpt(p.proof, 110).replace(/@(?=\w)/g, '@\u2060');
   const where = p.namedIn && p.namedIn !== 'post' ? ` <i>(${t.named[p.namedIn]})</i>` : '';
   const links = [`<a href="${esc(p.x.url)}">${t.post}</a>`];
   if (p.media?.mp4) links.push(`<a href="${esc(p.media.mp4)}">${t.watch}</a>`);
@@ -150,7 +154,9 @@ function grid(list, lang, opts) {
 
 // ---------- categories ----------
 const catList = (c) => byLikes.filter((p) => p.category === c.id);
-const used = () => data.categories.filter((c) => catList(c).length).sort((a, b) => catList(b).length - catList(a).length);
+// Fixed order: the kinds of work first (films, 3D, games), side-by-side tests after them, the rest by size.
+const ORDER = ['av', '3d', 'games', 'compare', 'ui', 'visuals', 'education', 'agents', 'engineering', 'more'];
+const used = () => data.categories.filter((c) => catList(c).length).sort((a, b) => (ORDER.indexOf(a.id) + 1 || 99) - (ORDER.indexOf(b.id) + 1 || 99));
 const catFile = (c, lang, page = 1) => `cases/${c.id}${page > 1 ? `-${page}` : ''}${L[lang].suffix}.md`;
 const pagesOf = (n) => Math.max(1, Math.ceil(n / PER_PAGE));
 const pageOf = (p) => { const c = categoryOf(data, p.category); return catFile(c, 'en', Math.floor(catList(c).indexOf(p) / PER_PAGE) + 1); };
@@ -182,19 +188,13 @@ ${t.lead2}
 
 ${t.star} · ${t.other}
 
-${t.nav}
-
 <sub>${catChips(lang)}</sub>
 
+<sub>${t.noteShort} <a href="#about">${lang === 'zh' ? '说明' : 'About'}</a> · <a href="#rules">${lang === 'zh' ? '怎么核的' : 'How we check'}</a></sub>
+
+${t.ctaLine(u)}
+
 </div>
-
-> [!NOTE]
-> **${t.noteTitle}** ${t.note(firstSeen, apart.length)}
-
-<a id="make-top"></a>
-${t.makeShort(u)}
-
-${t.makeLinks(u)}
 
 <a id="top"></a>
 ## ${t.hottest}
@@ -207,6 +207,12 @@ ${grid(byLikes.slice(0, TOP), lang)}
 ## ${t.categories}
 
 ${categoryTable(lang)}
+
+<a id="about"></a>
+## ${lang === 'zh' ? '❔ 关于 Opus 5.6' : '❔ About Opus 5.6'}
+
+> [!NOTE]
+> **${t.noteTitle}** ${t.note(firstSeen, apart.length)}
 
 <a id="make"></a>
 ## ${t.makeTitle}

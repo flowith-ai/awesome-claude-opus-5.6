@@ -3,10 +3,25 @@
 
 [← All categories](../README.md#categories) · [简体中文](visuals.zh-CN.md)
 
-<sub>2 works · most liked first</sub>
+<sub>10 works · most liked first</sub>
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Leviwoyun/status/2130858856880443535"><img src="https://pbs.twimg.com/amplify_video_thumb/2130858062697357312/img/ba33WuFpgAAaXiH2.jpg" width="260" alt="Chinese ink painting effect made in code"></a><br>
+<b><a href="https://x.com/Leviwoyun/status/2130858856880443535">Chinese ink painting effect made in code</a></b><br>
+<sub><i>“🤯Opus 5.6 你是国画大师吗,这种效果都能用代码做出来”</i></sub><br>
+<sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · 11.1K views · 102 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Leviwoyun/status/2130858856880443535">Post</a> · <a href="https://video.twimg.com/amplify_video/2130858062697357312/vid/avc1/1920x1080/5BSVzsUxhM3Hxg6o.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/j4kcdq/status/2125461482678944166"><img src="https://pbs.twimg.com/amplify_video_thumb/2125439116620001280/img/79_eNcWckKWWeTsq.jpg" width="260" alt="WebGL 2 and GLSL shader piece in one HTML file"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2125461482678944166">WebGL 2 and GLSL shader piece in one HTML file</a></b><br>
+<sub>🧩 Pure code · WebGL · GLSL · HTML</sub><br>
+<sub><i>“Opus 5.6制作”</i></sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 3.7K views · 50 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/j4kcdq/status/2125461482678944166">Post</a> · <a href="https://video.twimg.com/amplify_video/2125439116620001280/vid/avc1/3840x2160/JgqSOPLRmm2KiW_k.mp4">▶ MP4</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/Motion_Viz/status/2125493187133555158"><img src="https://pbs.twimg.com/amplify_video_thumb/2125402287443202048/img/RpTUbN12TuneIaFF.jpg" width="260" alt="Raw video turned into a flatbed scanner film effect"></a><br>
 <b><a href="https://x.com/Motion_Viz/status/2125493187133555158">Raw video turned into a flatbed scanner film effect</a></b><br>
@@ -15,12 +30,64 @@
 <sub><a href="https://x.com/Motion_Viz">@Motion_Viz</a> · 2.8K views · 46 likes · Nov 25</sub><br>
 <sub><a href="https://x.com/Motion_Viz/status/2125493187133555158">Post</a> · <a href="https://video.twimg.com/amplify_video/2125402287443202048/vid/avc1/1920x1080/HhRNDuA8eoJTZKML.mp4">▶ MP4</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aura_uniiiii/status/2125183206580514894"><img src="https://pbs.twimg.com/amplify_video_thumb/2125182641280589824/img/DSL7VCbWwqXOfjIM.jpg" width="260" alt="Animated pelican test"></a><br>
 <b><a href="https://x.com/aura_uniiiii/status/2125183206580514894">Animated pelican test</a></b><br>
 <sub><i>“Opus 5.6 已经向部分 Claude 用户开始灰测,我已经灰测到Opus 5.6 并跑了个鹈鹕测试。。。”</i></sub><br>
 <sub><a href="https://x.com/aura_uniiiii">@aura_uniiiii</a> · 13K views · 45 likes · Nov 24</sub><br>
 <sub><a href="https://x.com/aura_uniiiii/status/2125183206580514894">Post</a> · <a href="https://video.twimg.com/amplify_video/2125182641280589824/vid/avc1/1920x1080/qCTUZlPCJgyshGjI.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RJasonHA/status/2125386093797478565"><img src="https://pbs.twimg.com/amplify_video_thumb/2125385738829340672/img/2Tmh7s1GYLPTrJFi.jpg" width="260" alt="Black hole with an Interstellar look"></a><br>
+<b><a href="https://x.com/RJasonHA/status/2125386093797478565">Black hole with an Interstellar look</a></b><br>
+<sub><i>“Opus 5.6 黑洞实测!!😁😁”</i></sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 1.2K views · 23 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/RJasonHA/status/2125386093797478565">Post</a> · <a href="https://video.twimg.com/amplify_video/2125385738829340672/vid/avc1/2556x1264/eDXYDx8uJgD761es.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/maindrovex/status/2127385432237199528"><img src="https://pbs.twimg.com/amplify_video_thumb/2127385392416489472/img/NxGRF3xtIeZF53EI.jpg" width="260" alt="Pixel art animation"></a><br>
+<b><a href="https://x.com/maindrovex/status/2127385432237199528">Pixel art animation</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“Claude Opus 5.6 insanely good!!”</i></sub><br>
+<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 1.9K views · 15 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/maindrovex/status/2127385432237199528">Post</a> · <a href="https://video.twimg.com/amplify_video/2127385392416489472/vid/avc1/1080x1078/3Gqv6e0yQB9EKXv4.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/GKev1n/status/2125159991808061883"><img src="https://pbs.twimg.com/amplify_video_thumb/2125141229705052160/img/No1-jUsTibX5oIQi.jpg" width="260" alt="Running cow animation with a storyline"></a><br>
+<b><a href="https://x.com/GKev1n/status/2125159991808061883">Running cow animation with a storyline</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“一句提示词,Opus 5.6 能给我们带来多少惊喜呢?”</i></sub><br>
+<sub><a href="https://x.com/GKev1n">@GKev1n</a> · 12.7K views · 14 likes · Nov 24</sub><br>
+<sub><a href="https://x.com/GKev1n/status/2125159991808061883">Post</a> · <a href="https://video.twimg.com/amplify_video/2125141229705052160/vid/avc1/1920x1080/2PRzZ_tKWs7lbadb.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RJasonHA/status/2125418361261846689"><img src="https://pbs.twimg.com/amplify_video_thumb/2125417860512325632/img/kHAPUKGI_NiSIx-q.jpg" width="260" alt="Pelican riding a bicycle test"></a><br>
+<b><a href="https://x.com/RJasonHA/status/2125418361261846689">Pelican riding a bicycle test</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“Opus 5.6 鹈鹕骑单车测试一次直出!!💥💥”</i></sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 899 views · 10 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/RJasonHA/status/2125418361261846689">Post</a> · <a href="https://video.twimg.com/amplify_video/2125417860512325632/vid/avc1/2560x1440/hrw0J6yOXhXFX_L5.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ertanlabs/status/2127358817176273389"><img src="https://pbs.twimg.com/amplify_video_thumb/2127358665602531328/img/lpye3u2jAQVlvuVD.jpg" width="260" alt="ASCII 3D octopus playing drums in one HTML file"></a><br>
+<b><a href="https://x.com/ertanlabs/status/2127358817176273389">ASCII 3D octopus playing drums in one HTML file</a></b><br>
+<sub>🧩 Pure code · Claude Code · HTML</sub><br>
+<sub><i>“- Model: Claude Opus 5.6 (inside Claude Code)”</i></sub><br>
+<sub><a href="https://x.com/ertanlabs">@ertanlabs</a> · 491 views · 5 likes · Nov 30</sub><br>
+<sub><a href="https://x.com/ertanlabs/status/2127358817176273389">Post</a> · <a href="https://video.twimg.com/amplify_video/2127358665602531328/vid/avc1/1920x1080/UoAswPjkTVFqj1nT.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2130469225626013871"><img src="https://pbs.twimg.com/amplify_video_thumb/2130351711319412736/img/j846mgsbNRfgTbUb.jpg" width="260" alt="Mona Lisa painted stroke by stroke beside the reference"></a><br>
+<b><a href="https://x.com/athensxbt/status/2130469225626013871">Mona Lisa painted stroke by stroke beside the reference</a></b><br>
+<sub><i>“Opus 5.6 is painting the Mona Lisa one brushstroke at a time, and it's f*cking insane”</i></sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 274 views · 4 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2130469225626013871">Post</a> · <a href="https://video.twimg.com/amplify_video/2130351711319412736/vid/avc1/1080x1350/5NZ37KRs2nnu_8cu.mp4">▶ MP4</a></sub>
 </td>
 </tr>
 </table>

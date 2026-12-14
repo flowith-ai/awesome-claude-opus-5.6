@@ -3,7 +3,7 @@
 
 [← All categories](../README.md#categories) · [简体中文](education.zh-CN.md)
 
-<sub>2 works · most liked first</sub>
+<sub>10 works · most liked first</sub>
 
 <table>
 <tr>
@@ -20,6 +20,71 @@
 <sub><i>“f*ck, i just solved &quot;Robotics Engineering&quot; education with Opus 5.6 forever..”</i></sub><br>
 <sub><a href="https://x.com/0xMovez">@0xMovez</a> · 118K views · 2.1K likes · Dec 6</sub><br>
 <sub><a href="https://x.com/0xMovez/status/2129628888464851003">Post</a> · <a href="https://video.twimg.com/amplify_video/2129628055593209857/vid/avc1/1864x1080/G0kQFff2nGyiPVSl.mp4">▶ MP4</a> · <a href="http://robotics-lab-app.vercel.app">Demo</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lemomo_ai/status/2125560147820921199"><img src="https://pbs.twimg.com/amplify_video_thumb/2125543313596092416/img/_sCxj1jpsz3hG4qA.jpg" width="260" alt="Letter from the Sky, a snowflake falling 5,000 m"></a><br>
+<b><a href="https://x.com/lemomo_ai/status/2125560147820921199">Letter from the Sky, a snowflake falling 5,000 m</a></b><br>
+<sub><i>“Claude Opus 5.6 灰度测试 - 科普类视频”</i></sub><br>
+<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 8K views · 91 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/lemomo_ai/status/2125560147820921199">Post</a> · <a href="https://video.twimg.com/amplify_video/2125543313596092416/vid/avc1/1920x1080/4YMvyJQiYd6e8KAp.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/dummerspast39/status/2130326032196444434"><img src="https://pbs.twimg.com/amplify_video_thumb/2130144987857715200/img/UewP7KJL3_hXFDHP.jpg" width="260" alt="Explainer on the abc conjecture"></a><br>
+<b><a href="https://x.com/dummerspast39/status/2130326032196444434">Explainer on the abc conjecture</a></b><br>
+<sub><i>“Asked Opus 5.6 to explains it”</i></sub><br>
+<sub><a href="https://x.com/dummerspast39">@dummerspast39</a> · 10.3K views · 77 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/dummerspast39/status/2130326032196444434">Post</a> · <a href="https://video.twimg.com/amplify_video/2130144987857715200/vid/avc1/1080x1920/QEYy0HXU2Am5qBn3.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pbs.twimg.com/amplify_video_thumb/2128151355692834816/img/b3oFmZITMt_S3Ndh.jpg" width="260" alt="3D explainer of the WWII B-25 bomber engine"></a><br>
+<b><a href="https://x.com/exploraX_/status/2128152511726891075">3D explainer of the WWII B-25 bomber engine</a></b><br>
+<sub>🧩 Pure code · Three.js</sub><br>
+<sub><i>“Opus 5.6 (routing) built this 3D explainer video of the WWII B-25 bomber engine.”</i></sub><br>
+<sub><a href="https://x.com/exploraX_">@exploraX_</a> · 4K views · 61 likes · Dec 2</sub><br>
+<sub><a href="https://x.com/exploraX_/status/2128152511726891075">Post</a> · <a href="https://video.twimg.com/amplify_video/2128151355692834816/vid/avc1/1920x1080/2ej79GqqdPVATeYb.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shashin_bhaskar/status/2125829222874898917"><img src="https://pbs.twimg.com/amplify_video_thumb/2125828886554664960/img/O4lJA5bWvMaUfEcO.jpg" width="260" alt="Video explainer on the Riemann hypothesis"></a><br>
+<b><a href="https://x.com/shashin_bhaskar/status/2125829222874898917">Video explainer on the Riemann hypothesis</a></b><br>
+<sub><i>“Claude Opus 5.6 makes a video on Riemann hypothesis:”</i></sub><br>
+<sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · 3.7K views · 25 likes · Nov 26</sub><br>
+<sub><a href="https://x.com/shashin_bhaskar/status/2125829222874898917">Post</a> · <a href="https://video.twimg.com/amplify_video/2125828886554664960/vid/avc1/1280x720/U7X2DKjIs-Rk7KcM.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/anstapnever/status/2125697347749589023"><img src="https://pbs.twimg.com/amplify_video_thumb/2125692854924410880/img/vutxLyPfPsrBkq7G.jpg" width="260" alt="Vox-style map explainer: Manhattan traded for nutmeg"></a><br>
+<b><a href="https://x.com/anstapnever/status/2125697347749589023">Vox-style map explainer: Manhattan traded for nutmeg</a></b><br>
+<sub>⚡ One prompt · Python · numpy · OpenCV · Pillow</sub><br>
+<sub><i>“vox style map animations are stupidly easy to make with opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · 1.7K views · 22 likes · Nov 25</sub><br>
+<sub><a href="https://x.com/anstapnever/status/2125697347749589023">Post</a> · <a href="https://video.twimg.com/amplify_video/2125692854924410880/vid/avc1/1080x1920/TfnjoIHEwHin6h11.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FinanceYF5/status/2126118682870894674"><img src="https://pbs.twimg.com/amplify_video_thumb/2126118204237869056/img/mHtcV3ryfqoyeCY2.jpg" width="260" alt="Video on recursive self-improvement"></a><br>
+<b><a href="https://x.com/FinanceYF5/status/2126118682870894674">Video on recursive self-improvement</a></b><br>
+<sub><i>“Claude Opus 5.6 制作了一段关于递归自我改进(RSI)的视频:”</i></sub><br>
+<sub><a href="https://x.com/FinanceYF5">@FinanceYF5</a> · 6.9K views · 11 likes · Nov 27</sub><br>
+<sub><a href="https://x.com/FinanceYF5/status/2126118682870894674">Post</a> · <a href="https://video.twimg.com/amplify_video/2126118204237869056/vid/avc1/1920x1080/HZPVov7s5X1xzM18.mp4">▶ MP4</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dorianxxbt/status/2130658981920010386"><img src="https://pbs.twimg.com/amplify_video_thumb/2130658873669304320/img/7za3Zzel7UtqW9cL.jpg" width="260" alt="Pistol firing simulator with X-ray view of internals"></a><br>
+<b><a href="https://x.com/Dorianxxbt/status/2130658981920010386">Pistol firing simulator with X-ray view of internals</a></b><br>
+<sub>⚡ One prompt</sub><br>
+<sub><i>“Claude Opus 5.6 just built a fully working pistol firing simulator with X-ray internals from one prompt. 1…”</i></sub><br>
+<sub><a href="https://x.com/Dorianxxbt">@Dorianxxbt</a> · 1.1K views · 9 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/Dorianxxbt/status/2130658981920010386">Post</a> · <a href="https://video.twimg.com/amplify_video/2130658873669304320/vid/avc1/1920x1080/mzpxDwzdwQw9DoRD.mp4">▶ MP4</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/thinkszyg/status/2126977647221875024"><img src="https://pbs.twimg.com/amplify_video_thumb/2126977393504169984/img/wUrUuazc3xR6A3Fm.jpg" width="260" alt="Explainer on wire delay in stacked chips and Chinese EDA"></a><br>
+<b><a href="https://x.com/thinkszyg/status/2126977647221875024">Explainer on wire delay in stacked chips and Chinese EDA</a></b><br>
+<sub><i>“by Claude Opus 5.6”</i></sub><br>
+<sub><a href="https://x.com/thinkszyg">@thinkszyg</a> · 215 views · 1 likes · Nov 29</sub><br>
+<sub><a href="https://x.com/thinkszyg/status/2126977647221875024">Post</a> · <a href="https://video.twimg.com/amplify_video/2126977393504169984/vid/avc1/1920x1080/5Tv9yGUnbQ--kuKD.mp4">▶ MP4</a></sub>
 </td>
 </tr>
 </table>
