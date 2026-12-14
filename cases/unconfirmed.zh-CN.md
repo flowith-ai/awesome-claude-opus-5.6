@@ -368,8 +368,8 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/gamemangaanime-617559.md"><img src="../assets/covers/gamemangaanime-617559.webp" width="400" alt="8分钟做出的像素RPG演示"></a><br>
-<b><a href="../works/gamemangaanime-617559.md">8分钟做出的像素RPG演示</a></b><br>
+<a href="../works/gamemangaanime-617559.md"><img src="../assets/covers/gamemangaanime-617559.webp" width="400" alt="8分钟做出的像素RPG"></a><br>
+<b><a href="../works/gamemangaanime-617559.md">8分钟做出的像素RPG</a></b><br>
 <sub>@⁠gamemangaanime · ▶ 5,708 · ♥ 10</sub>
 </td>
 <td width="50%" valign="top">

@@ -421,9 +421,9 @@
 <sub>@⁠N1njaCodex · ▶ 6.9万 · ♥ 530</sub>
 </td>
 <td width="50%" valign="top">
-<a href="works/andreysuperior-358853.md"><img src="assets/covers/andreysuperior-358853.webp" width="400" alt="Astra对比Opus：海崖直升机"></a><br>
-<b><a href="works/andreysuperior-358853.md">Astra对比Opus：海崖直升机</a></b><br>
-<sub>@⁠andreysuperior · ▶ 6.2万 · ♥ 298</sub>
+<a href="works/rezait00-359527.md"><img src="assets/covers/rezait00-359527.webp" width="400" alt="5.6对比5.5：漂浮岛上的东京"></a><br>
+<b><a href="works/rezait00-359527.md">5.6对比5.5：漂浮岛上的东京</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 2.1万 · ♥ 148</sub>
 </td>
 </tr>
 <tr>

@@ -3,7 +3,7 @@
 
 # Pixel RPG built in 8 minutes flat
 
-**8分钟做出的像素RPG演示**
+**8分钟做出的像素RPG**
 
 > [!NOTE]
 > **Unconfirmed · 未确认.** The author says only “Opus Next”, or isn’t sure it is 5.6, so this post is not counted in the list. 作者只写了「Opus Next」或说不准是不是 5.6，所以不计入主列表。

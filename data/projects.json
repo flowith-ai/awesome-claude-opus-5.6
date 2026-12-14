@@ -21227,7 +21227,7 @@
       "proof": "opus 5.6 と思しきモデルが8分で作って来たゲーム(操作不能のデモ)",
       "title": {
         "en": "Pixel RPG built in 8 minutes flat",
-        "zh": "8分钟做出的像素RPG演示"
+        "zh": "8分钟做出的像素RPG"
       },
       "tools": [],
       "pureCode": false,
@@ -34515,7 +34515,7 @@
       "haruk9an-035526",
       "jamesmalsawm-986927",
       "n1njacodex-597154",
-      "andreysuperior-358853",
+      "rezait00-359527",
       "maxq5xs-780481",
       "lucian-03-111807",
       "marcthecreatorr-175477",
@@ -34525,7 +34525,7 @@
       "n1njacodex-615488",
       "pr0mptcat-170740"
     ],
-    "why": "Picked by eye from the 36 most liked side-by-side tests on 2026-12-14: both sides visible, the subject reads at card size, varied (Opus 5.5, Fable 5.2, Gemini 4 Neon, GPT-6.2/6.3 Astra)."
+    "why": "Picked by eye from the 72 most liked side-by-side tests on 2026-12-14; andreysuperior-358853 (Opus 5.6 side much weaker) swapped for rezait00-359527: both sides visible, the subject reads at card size, varied (Opus 5.5, Fable 5.2, Gemini 4 Neon, GPT-6.2/6.3 Astra)."
   },
   "changelog": [
     {

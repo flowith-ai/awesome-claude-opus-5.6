@@ -421,9 +421,9 @@ The same prompt given to Opus 5.6 and to another model, or to Opus 5.5 and 5.6. 
 <sub>@⁠N1njaCodex · ▶ 69K · ♥ 530</sub>
 </td>
 <td width="50%" valign="top">
-<a href="works/andreysuperior-358853.md"><img src="assets/covers/andreysuperior-358853.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: helicopter by cliffs"></a><br>
-<b><a href="works/andreysuperior-358853.md">GPT-6.3 Astra vs Opus 5.6: helicopter by cliffs</a></b><br>
-<sub>@⁠andreysuperior · ▶ 62K · ♥ 298</sub>
+<a href="works/rezait00-359527.md"><img src="assets/covers/rezait00-359527.webp" width="400" alt="Opus 5.6 vs 5.5: Tokyo on a floating island"></a><br>
+<b><a href="works/rezait00-359527.md">Opus 5.6 vs 5.5: Tokyo on a floating island</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 20.6K · ♥ 148</sub>
 </td>
 </tr>
 <tr>
