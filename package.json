@@ -1,0 +1,14 @@
+{
+  "name": "awesome-claude-opus-5.6",
+  "private": true,
+  "type": "module",
+  "description": "Things people made with Claude Opus 5.6 and posted on X, each checked against the original post. Generated from data/projects.json.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "build": "node scripts/build.mjs",
+    "hero": "node scripts/build.mjs --hero",
+    "lint": "node scripts/lint.mjs",
+    "check": "node scripts/lint.mjs && node scripts/build.mjs --check"
+  }
+}

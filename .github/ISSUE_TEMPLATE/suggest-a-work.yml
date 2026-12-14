@@ -1,0 +1,21 @@
+name: Suggest a work
+description: Something made with Claude Opus 5.6 that should be on the list.
+title: "[work] "
+labels: [suggestion]
+body:
+  - type: input
+    id: post
+    attributes:
+      label: Link to the X post
+      placeholder: https://x.com/<user>/status/<id>
+    validations: { required: true }
+  - type: textarea
+    id: proof
+    attributes:
+      label: Where does the author say Opus 5.6 made it?
+      description: Quote the words from the post or the author's own reply.
+    validations: { required: true }
+  - type: input
+    id: links
+    attributes:
+      label: Code or demo link (optional)
