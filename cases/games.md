@@ -3,43 +3,79 @@
 
 [← All categories](../README.md#categories) · [简体中文](games.zh-CN.md)
 
-<sub>29 works · most liked first</sub>
+<sub>37 works · most liked first</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/intheworldofai-284196.md"><img src="../assets/covers/intheworldofai-284196.webp" width="400" alt="Flower meadow in a ray-traced Minecraft clone"></a><br>
-<b><a href="../works/intheworldofai-284196.md">Flower meadow in a ray-traced Minecraft clone</a></b><br>
-<sub>@⁠intheworldofai · ▶ 26K · ♥ 502</sub>
+<a href="../works/theo-366451.md"><img src="../assets/covers/theo-366451.webp" width="400" alt="Slopwater: a dark drowned town you can play"></a><br>
+<b><a href="../works/theo-366451.md">Slopwater: a dark drowned town you can play</a></b><br>
+<sub>@⁠theo · ▶ 241K · ♥ 3.4K</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/rezait00-924390.md"><img src="../assets/covers/rezait00-924390.webp" width="400" alt="Rainy FPS firefight against a mech, in Three.js"></a><br>
-<b><a href="../works/rezait00-924390.md">Rainy FPS firefight against a mech, in Three.js</a></b><br>
-<sub>@⁠RezAIT00 · ▶ 36.2K · ♥ 424</sub>
+<a href="../works/higgsfield-ai-689371.md"><img src="../assets/covers/higgsfield-ai-689371.webp" width="400" alt="Desert open world with 779 NPCs, Unreal Engine"></a><br>
+<b><a href="../works/higgsfield-ai-689371.md">Desert open world with 779 NPCs, Unreal Engine</a></b><br>
+<sub>@⁠higgsfield_ai · ▶ 133K · ♥ 2.1K</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/felixrieseberg-211159.md"><img src="../assets/covers/felixrieseberg-211159.webp" width="400" alt="A German hometown as an open-world sandbox"></a><br>
+<b><a href="../works/felixrieseberg-211159.md">A German hometown as an open-world sandbox</a></b><br>
+<sub>@⁠felixrieseberg · ▶ 115K · ♥ 2K</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/maxleiter-628677.md"><img src="../assets/covers/maxleiter-628677.webp" width="400" alt="Snowboarding game you steer with your body"></a><br>
+<b><a href="../works/maxleiter-628677.md">Snowboarding game you steer with your body</a></b><br>
+<sub>@⁠maxleiter · ▶ 56.2K · ♥ 770</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/dummerspast39-065743.md"><img src="../assets/covers/dummerspast39-065743.webp" width="400" alt="Neon street shooter in one 42 MB HTML file"></a><br>
+<b><a href="../works/dummerspast39-065743.md">Neon street shooter in one 42 MB HTML file</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 62.3K · ♥ 732</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/intheworldofai-284196.md"><img src="../assets/covers/intheworldofai-284196.webp" width="400" alt="Flower meadow in a ray-traced Minecraft clone"></a><br>
+<b><a href="../works/intheworldofai-284196.md">Flower meadow in a ray-traced Minecraft clone</a></b><br>
+<sub>@⁠intheworldofai · ▶ 26.2K · ♥ 499</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/rezait00-924390.md"><img src="../assets/covers/rezait00-924390.webp" width="400" alt="Rainy FPS firefight against a mech, in Three.js"></a><br>
+<b><a href="../works/rezait00-924390.md">Rainy FPS firefight against a mech, in Three.js</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 36.4K · ♥ 425</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/octoberry-295031.md"><img src="../assets/covers/octoberry-295031.webp" width="400" alt="Warships clash above a planet, one-prompt game"></a><br>
 <b><a href="../works/octoberry-295031.md">Warships clash above a planet, one-prompt game</a></b><br>
-<sub>@⁠Octoberry · ▶ 21K · ♥ 415</sub>
+<sub>@⁠Octoberry · ▶ 21.2K · ♥ 418</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/rinaorc-430130.md"><img src="../assets/covers/rinaorc-430130.webp" width="400" alt="ZombieZ: gun in hand at a Minecraft castle gate"></a><br>
 <b><a href="../works/rinaorc-430130.md">ZombieZ: gun in hand at a Minecraft castle gate</a></b><br>
-<sub>@⁠Rinaorc · ▶ 26.6K · ♥ 346</sub>
+<sub>@⁠Rinaorc · ▶ 26.8K · ♥ 346</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/raredropstudio-576519.md"><img src="../assets/covers/raredropstudio-576519.webp" width="400" alt="A burning sun and moon over a farm in Roblox"></a><br>
+<b><a href="../works/raredropstudio-576519.md">A burning sun and moon over a farm in Roblox</a></b><br>
+<sub>@⁠raredropstudio · ▶ 21.2K · ♥ 252</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/agim-asf-491955.md"><img src="../assets/covers/agim-asf-491955.webp" width="400" alt="Dead Load: harbor demolition game, one prompt"></a><br>
 <b><a href="../works/agim-asf-491955.md">Dead Load: harbor demolition game, one prompt</a></b><br>
-<sub>@⁠aGim_asf · ▶ 7.3K · ♥ 178</sub>
+<sub>@⁠aGim_asf · ▶ 7.4K · ♥ 177</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/haleeeemahh-683126.md"><img src="../assets/covers/haleeeemahh-683126.webp" width="400" alt="Minecraft clone: cherry blossoms over a lake"></a><br>
 <b><a href="../works/haleeeemahh-683126.md">Minecraft clone: cherry blossoms over a lake</a></b><br>
-<sub>@⁠Haleeeemahh · ▶ 4.8K · ♥ 153</sub>
+<sub>@⁠Haleeeemahh · ▶ 4.9K · ♥ 154</sub>
 </td>
 </tr>
 <tr>
@@ -58,48 +94,60 @@
 <td width="50%" valign="top">
 <a href="../works/nolarth-243681.md"><img src="../assets/covers/nolarth-243681.webp" width="400" alt="Endless sunset drive over the Bosphorus Bridge"></a><br>
 <b><a href="../works/nolarth-243681.md">Endless sunset drive over the Bosphorus Bridge</a></b><br>
-<sub>@⁠nolarth · ▶ 14.4K · ♥ 129</sub>
+<sub>@⁠nolarth · ▶ 14.5K · ♥ 129</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/vib3coded-228928.md"><img src="../assets/covers/vib3coded-228928.webp" width="400" alt="Anti-gravity racers on the Kitewake start grid"></a><br>
-<b><a href="../works/vib3coded-228928.md">Anti-gravity racers on the Kitewake start grid</a></b><br>
-<sub>@⁠vib3coded · ▶ 6.2K · ♥ 116</sub>
+<a href="../works/forwardeditor-549796.md"><img src="../assets/covers/forwardeditor-549796.webp" width="400" alt="Chess where the animal pieces really fight"></a><br>
+<b><a href="../works/forwardeditor-549796.md">Chess where the animal pieces really fight</a></b><br>
+<sub>@⁠ForwardEditor · ▶ 11.4K · ♥ 120</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/vib3coded-228928.md"><img src="../assets/covers/vib3coded-228928.webp" width="400" alt="Anti-gravity racers on the Kitewake start grid"></a><br>
+<b><a href="../works/vib3coded-228928.md">Anti-gravity racers on the Kitewake start grid</a></b><br>
+<sub>@⁠vib3coded · ▶ 6.4K · ♥ 116</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/andrewonxyz-617470.md"><img src="../assets/covers/andrewonxyz-617470.webp" width="400" alt="GTA-style clone with a sunny old-town street"></a><br>
 <b><a href="../works/andrewonxyz-617470.md">GTA-style clone with a sunny old-town street</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 8.4K · ♥ 89</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 8.8K · ♥ 92</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/genkifine-hero-568961.md"><img src="../assets/covers/genkifine-hero-568961.webp" width="400" alt="Amekiri: pixel duel with a giant pink octopus"></a><br>
 <b><a href="../works/genkifine-hero-568961.md">Amekiri: pixel duel with a giant pink octopus</a></b><br>
-<sub>@⁠genkifine_hero · ▶ 14.8K · ♥ 85</sub>
+<sub>@⁠genkifine_hero · ▶ 15.2K · ♥ 87</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/forwardeditor-891679.md"><img src="../assets/covers/forwardeditor-891679.webp" width="400" alt="New story chapter for a tactics RPG, cutscenes too"></a><br>
+<b><a href="../works/forwardeditor-891679.md">New story chapter for a tactics RPG, cutscenes too</a></b><br>
+<sub>@⁠ForwardEditor · ▶ 6.6K · ♥ 58</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-017747.md"><img src="../assets/covers/andrewonxyz-017747.webp" width="400" alt="Playable COD Zombies clone in a retro bar"></a><br>
 <b><a href="../works/andrewonxyz-017747.md">Playable COD Zombies clone in a retro bar</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 2.6K · ♥ 39</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 2.8K · ♥ 40</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/masamunecode-217039.md"><img src="../assets/covers/masamunecode-217039.webp" width="400" alt="Drive a snowcat down a night piste in-browser"></a><br>
 <b><a href="../works/masamunecode-217039.md">Drive a snowcat down a night piste in-browser</a></b><br>
-<sub>@⁠masamunecode · ▶ 645 · ♥ 16</sub>
+<sub>@⁠masamunecode · ▶ 655 · ♥ 16</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/nazimadakli-889733.md"><img src="../assets/covers/nazimadakli-889733.webp" width="400" alt="Blue alien biome under giant fungal canopies"></a><br>
 <b><a href="../works/nazimadakli-889733.md">Blue alien biome under giant fungal canopies</a></b><br>
-<sub>@⁠nazimadakli · ▶ 821 · ♥ 12</sub>
+<sub>@⁠nazimadakli · ▶ 827 · ♥ 12</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/shashin-bhaskar-415515.md"><img src="../assets/covers/shashin-bhaskar-415515.webp" width="400" alt="Jensen game: isometric walk through NVIDIA HQ"></a><br>
 <b><a href="../works/shashin-bhaskar-415515.md">Jensen game: isometric walk through NVIDIA HQ</a></b><br>
-<sub>@⁠shashin_bhaskar · ▶ 337 · ♥ 10</sub>
+<sub>@⁠shashin_bhaskar · ▶ 340 · ♥ 10</sub>
 </td>
 </tr>
 <tr>
@@ -109,57 +157,57 @@
 <sub>@⁠sshayahmet · ▶ 1.6K · ♥ 5</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/mvqsiim-263869.md"><img src="../assets/covers/mvqsiim-263869.webp" width="400" alt="Roblox boxers in a clinch, coded overnight"></a><br>
-<b><a href="../works/mvqsiim-263869.md">Roblox boxers in a clinch, coded overnight</a></b><br>
-<sub>@⁠mvqsiim · ▶ 1.5K · ♥ 5</sub>
+<a href="../works/adocomplete-246021.md"><img src="../assets/covers/adocomplete-246021.webp" width="400" alt="Tallow: a card game where you are the candle"></a><br>
+<b><a href="../works/adocomplete-246021.md">Tallow: a card game where you are the candle</a></b><br>
+<sub>@⁠adocomplete · ▶ 616 · ♥ 3</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/meoh-game-003512.md"><img src="../assets/covers/meoh-game-003512.webp" width="400" alt="Wipe the fogged glass in a browser shower game"></a><br>
-<b><a href="../works/meoh-game-003512.md">Wipe the fogged glass in a browser shower game</a></b><br>
-<sub>@⁠MeOH_GAME · ▶ 833 · ♥ 5</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/autoken0-745934.md"><img src="../assets/covers/autoken0-745934.webp" width="400" alt="GTA 6-style beach couple, splatted in Three.js"></a><br>
-<b><a href="../works/autoken0-745934.md">GTA 6-style beach couple, splatted in Three.js</a></b><br>
-<sub>@⁠AuToken0 · ▶ 172 · ♥ 2</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/jannispkz-837029.md"><img src="../assets/covers/jannispkz-837029.webp" width="400" alt="Minecraft map: snowy sky village and The Giant"></a><br>
-<b><a href="../works/jannispkz-837029.md">Minecraft map: snowy sky village and The Giant</a></b><br>
-<sub>@⁠jannispkz · ▶ 340 · ♥ 1</sub>
+<a href="../works/photonstorm-254455.md"><img src="../assets/covers/photonstorm-254455.webp" width="400" alt="Daylight Saving: Pong that travels through time"></a><br>
+<b><a href="../works/photonstorm-254455.md">Daylight Saving: Pong that travels through time</a></b><br>
+<sub>@⁠photonstorm · ▶ 261 · ♥ 3</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pikocosmicpanda-849889.md"><img src="../assets/covers/pikocosmicpanda-849889.webp" width="400" alt="Nila: Indian myth game, she drank the poison"></a><br>
 <b><a href="../works/pikocosmicpanda-849889.md">Nila: Indian myth game, she drank the poison</a></b><br>
-<sub>@⁠PikoCosmicPanda · ▶ 250 · ♥ 1</sub>
+<sub>@⁠PikoCosmicPanda · ▶ 268 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/autoken0-745934.md"><img src="../assets/covers/autoken0-745934.webp" width="400" alt="GTA 6-style beach couple, splatted in Three.js"></a><br>
+<b><a href="../works/autoken0-745934.md">GTA 6-style beach couple, splatted in Three.js</a></b><br>
+<sub>@⁠AuToken0 · ▶ 176 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jannispkz-837029.md"><img src="../assets/covers/jannispkz-837029.webp" width="400" alt="Minecraft map: snowy sky village and The Giant"></a><br>
+<b><a href="../works/jannispkz-837029.md">Minecraft map: snowy sky village and The Giant</a></b><br>
+<sub>@⁠jannispkz · ▶ 379 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/robertiuoras-931644.md"><img src="../assets/covers/robertiuoras-931644.webp" width="400" alt="3D volleyball broadcast in 46.5 KB of canvas"></a><br>
+<b><a href="../works/robertiuoras-931644.md">3D volleyball broadcast in 46.5 KB of canvas</a></b><br>
+<sub>@⁠robertiuoras · ▶ 169 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/swelmchannel-508838.md"><img src="../assets/covers/swelmchannel-508838.webp" width="400" alt="ZEME: the whole planet as a driving game"></a><br>
 <b><a href="../works/swelmchannel-508838.md">ZEME: the whole planet as a driving game</a></b><br>
 <sub>@⁠SwelmChannel · ▶ 146 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/arya-006-241843.md"><img src="../assets/covers/arya-006-241843.webp" width="400" alt="Playable supercar run down a palm highway"></a><br>
-<b><a href="../works/arya-006-241843.md">Playable supercar run down a palm highway</a></b><br>
-<sub>@⁠Arya_006_ · ▶ 80 · ♥ 1</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/jarvis-uni-296687.md"><img src="../assets/covers/jarvis-uni-296687.webp" width="400" alt="Lab shooter guarding a glowing green core"></a><br>
 <b><a href="../works/jarvis-uni-296687.md">Lab shooter guarding a glowing green core</a></b><br>
-<sub>@⁠Jarvis_uni · ▶ 317 · ♥ 0</sub>
+<sub>@⁠Jarvis_uni · ▶ 320 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/starexgames2026-378598.md"><img src="../assets/covers/starexgames2026-378598.webp" width="400" alt="A whole game in Rust, one shot, bound for Steam"></a><br>
 <b><a href="../works/starexgames2026-378598.md">A whole game in Rust, one shot, bound for Steam</a></b><br>
-<sub>@⁠Starexgames2026 · ▶ 173 · ♥ 0</sub>
+<sub>@⁠Starexgames2026 · ▶ 180 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
@@ -178,7 +226,7 @@
 <td width="50%" valign="top">
 <a href="../works/ivanxai-526928.md"><img src="../assets/covers/ivanxai-526928.webp" width="400" alt="The Womb: lantern-lit pit game in one HTML file"></a><br>
 <b><a href="../works/ivanxai-526928.md">The Womb: lantern-lit pit game in one HTML file</a></b><br>
-<sub>@⁠ivanxAI · ▶ 54 · ♥ 0</sub>
+<sub>@⁠ivanxAI · ▶ 57 · ♥ 0</sub>
 </td>
 </tr>
 </table>

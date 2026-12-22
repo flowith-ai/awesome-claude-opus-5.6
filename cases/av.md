@@ -3,230 +3,230 @@
 
 [← All categories](../README.md#categories) · [简体中文](av.zh-CN.md)
 
-<sub>115 works · most liked first</sub>
+<sub>116 works · most liked first</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/alexalbert-072052.md"><img src="../assets/covers/alexalbert-072052.webp" width="400" alt="Two race cars fight for the last lap in night rain"></a><br>
+<b><a href="../works/alexalbert-072052.md">Two race cars fight for the last lap in night rain</a></b><br>
+<sub>@⁠alexalbert__ · ▶ 671K · ♥ 5.6K</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/chetaslua-954771.md"><img src="../assets/covers/chetaslua-954771.webp" width="400" alt="Penguin chick with a glowing star under aurora"></a><br>
 <b><a href="../works/chetaslua-954771.md">Penguin chick with a glowing star under aurora</a></b><br>
-<sub>@⁠chetaslua · ▶ 791K · ♥ 5.4K</sub>
+<sub>@⁠chetaslua · ▶ 796K · ♥ 5.5K</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/chetaslua-461023.md"><img src="../assets/covers/chetaslua-461023.webp" width="400" alt="Anime man in a white suit, song and all in code"></a><br>
 <b><a href="../works/chetaslua-461023.md">Anime man in a white suit, song and all in code</a></b><br>
-<sub>@⁠chetaslua · ▶ 740K · ♥ 4.7K</sub>
+<sub>@⁠chetaslua · ▶ 754K · ♥ 4.7K</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/chetaslua-733481.md"><img src="../assets/covers/chetaslua-733481.webp" width="400" alt="Phoenix of shattering glass over a sea of clouds"></a><br>
 <b><a href="../works/chetaslua-733481.md">Phoenix of shattering glass over a sea of clouds</a></b><br>
-<sub>@⁠chetaslua · ▶ 397K · ♥ 3.8K</sub>
+<sub>@⁠chetaslua · ▶ 399K · ♥ 3.8K</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/fluxxrider-202093.md"><img src="../assets/covers/fluxxrider-202093.webp" width="400" alt="Pixel-art cartoon of an AI improving itself"></a><br>
 <b><a href="../works/fluxxrider-202093.md">Pixel-art cartoon of an AI improving itself</a></b><br>
-<sub>@⁠fluxxrider · ▶ 320K · ♥ 3.5K</sub>
+<sub>@⁠fluxxrider · ▶ 321K · ♥ 3.5K</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/leelinai123-142191.md"><img src="../assets/covers/leelinai123-142191.webp" width="400" alt="Observatory dome on a moonlit plain, in Python"></a><br>
 <b><a href="../works/leelinai123-142191.md">Observatory dome on a moonlit plain, in Python</a></b><br>
-<sub>@⁠LeeLinAI123 · ▶ 129K · ♥ 2.3K</sub>
+<sub>@⁠LeeLinAI123 · ▶ 130K · ♥ 2.3K</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/rezait00-224495.md"><img src="../assets/covers/rezait00-224495.webp" width="400" alt="Misty golden sea from a homemade WebGPU renderer"></a><br>
 <b><a href="../works/rezait00-224495.md">Misty golden sea from a homemade WebGPU renderer</a></b><br>
-<sub>@⁠RezAIT00 · ▶ 259K · ♥ 2.1K</sub>
+<sub>@⁠RezAIT00 · ▶ 261K · ♥ 2.1K</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/chetaslua-082001.md"><img src="../assets/covers/chetaslua-082001.webp" width="400" alt="One Punch Man: white-haired hero calm in flames"></a><br>
 <b><a href="../works/chetaslua-082001.md">One Punch Man: white-haired hero calm in flames</a></b><br>
-<sub>@⁠chetaslua · ▶ 185K · ♥ 1.1K</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/chetaslua-103316.md"><img src="../assets/covers/chetaslua-103316.webp" width="400" alt="A mother's hug in drifting petals, song in code"></a><br>
-<b><a href="../works/chetaslua-103316.md">A mother's hug in drifting petals, song in code</a></b><br>
-<sub>@⁠chetaslua · ▶ 67.7K · ♥ 990</sub>
+<sub>@⁠chetaslua · ▶ 186K · ♥ 1.1K</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/chetaslua-103316.md"><img src="../assets/covers/chetaslua-103316.webp" width="400" alt="A mother's hug in drifting petals, song in code"></a><br>
+<b><a href="../works/chetaslua-103316.md">A mother's hug in drifting petals, song in code</a></b><br>
+<sub>@⁠chetaslua · ▶ 68K · ♥ 991</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/notjazii-315996.md"><img src="../assets/covers/notjazii-315996.webp" width="400" alt="Cloaked wanderer watches stones flock like birds"></a><br>
 <b><a href="../works/notjazii-315996.md">Cloaked wanderer watches stones flock like birds</a></b><br>
-<sub>@⁠notjazii · ▶ 122K · ♥ 943</sub>
+<sub>@⁠notjazii · ▶ 125K · ♥ 946</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/1337isnot1337-564671.md"><img src="../assets/covers/1337isnot1337-564671.webp" width="400" alt="Singularity short: '30 DAYS' over a steel tower"></a><br>
 <b><a href="../works/1337isnot1337-564671.md">Singularity short: '30 DAYS' over a steel tower</a></b><br>
-<sub>@⁠1337isnot1337 · ▶ 29.7K · ♥ 769</sub>
+<sub>@⁠1337isnot1337 · ▶ 29.8K · ♥ 766</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jaydendavisnc-947902.md"><img src="../assets/covers/jaydendavisnc-947902.webp" width="400" alt="Ouroboros on parchment: 'What is your story?'"></a><br>
+<b><a href="../works/jaydendavisnc-947902.md">Ouroboros on parchment: 'What is your story?'</a></b><br>
+<sub>@⁠JaydenDavisNC · ▶ 31K · ♥ 549</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/fluxxrider-876297.md"><img src="../assets/covers/fluxxrider-876297.webp" width="400" alt="Asked to flex, it animates '// look, no hands'"></a><br>
 <b><a href="../works/fluxxrider-876297.md">Asked to flex, it animates '// look, no hands'</a></b><br>
-<sub>@⁠fluxxrider · ▶ 58.9K · ♥ 546</sub>
+<sub>@⁠fluxxrider · ▶ 59.1K · ♥ 544</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/jaydendavisnc-947902.md"><img src="../assets/covers/jaydendavisnc-947902.webp" width="400" alt="Ouroboros on parchment: 'What is your story?'"></a><br>
-<b><a href="../works/jaydendavisnc-947902.md">Ouroboros on parchment: 'What is your story?'</a></b><br>
-<sub>@⁠JaydenDavisNC · ▶ 30.7K · ♥ 545</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/anstapnever-231885.md"><img src="../assets/covers/anstapnever-231885.webp" width="400" alt="Capybara with a broom in an anime city battle"></a><br>
 <b><a href="../works/anstapnever-231885.md">Capybara with a broom in an anime city battle</a></b><br>
-<sub>@⁠anstapnever · ▶ 30.4K · ♥ 406</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/jimosax-587229.md"><img src="../assets/covers/jimosax-587229.webp" width="400" alt="Ladybug under glowing mushrooms, own path tracer"></a><br>
-<b><a href="../works/jimosax-587229.md">Ladybug under glowing mushrooms, own path tracer</a></b><br>
-<sub>@⁠Jimosax · ▶ 15.7K · ♥ 331</sub>
+<sub>@⁠anstapnever · ▶ 30.8K · ♥ 406</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/jimosax-587229.md"><img src="../assets/covers/jimosax-587229.webp" width="400" alt="Ladybug under glowing mushrooms, own path tracer"></a><br>
+<b><a href="../works/jimosax-587229.md">Ladybug under glowing mushrooms, own path tracer</a></b><br>
+<sub>@⁠Jimosax · ▶ 16.3K · ♥ 336</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/mr-salio-046339.md"><img src="../assets/covers/mr-salio-046339.webp" width="400" alt="Lone dwelling atop a snowy peak on a rainy night"></a><br>
 <b><a href="../works/mr-salio-046339.md">Lone dwelling atop a snowy peak on a rainy night</a></b><br>
 <sub>@⁠Mr_Salio · ▶ 37.8K · ♥ 301</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pankajkumar-dev-805529.md"><img src="../assets/covers/pankajkumar-dev-805529.webp" width="400" alt="A cursor reshapes a sunset city: editing reality"></a><br>
 <b><a href="../works/pankajkumar-dev-805529.md">A cursor reshapes a sunset city: editing reality</a></b><br>
-<sub>@⁠pankajkumar_dev · ▶ 46K · ♥ 271</sub>
+<sub>@⁠pankajkumar_dev · ▶ 46.2K · ♥ 271</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/rezait00-733608.md"><img src="../assets/covers/rezait00-733608.webp" width="400" alt="Girl meets a walking bell giant, ink then color"></a><br>
 <b><a href="../works/rezait00-733608.md">Girl meets a walking bell giant, ink then color</a></b><br>
-<sub>@⁠RezAIT00 · ▶ 14.5K · ♥ 268</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/ishuagra02-999523.md"><img src="../assets/covers/ishuagra02-999523.webp" width="400" alt="Tapestry of world cultures with rings of dancers"></a><br>
-<b><a href="../works/ishuagra02-999523.md">Tapestry of world cultures with rings of dancers</a></b><br>
-<sub>@⁠ishuagra02 · ▶ 15.9K · ♥ 218</sub>
+<sub>@⁠RezAIT00 · ▶ 14.6K · ♥ 268</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/ishuagra02-999523.md"><img src="../assets/covers/ishuagra02-999523.webp" width="400" alt="Tapestry of world cultures with rings of dancers"></a><br>
+<b><a href="../works/ishuagra02-999523.md">Tapestry of world cultures with rings of dancers</a></b><br>
+<sub>@⁠ishuagra02 · ▶ 16K · ♥ 218</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/ainthropos-756868.md"><img src="../assets/covers/ainthropos-756868.webp" width="400" alt="Lightning orb inside a red stained-glass dome"></a><br>
 <b><a href="../works/ainthropos-756868.md">Lightning orb inside a red stained-glass dome</a></b><br>
 <sub>@⁠Ainthropos · ▶ 18.8K · ♥ 201</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/notjazii-621562.md"><img src="../assets/covers/notjazii-621562.webp" width="400" alt="Ink 'Danny' on watercolor, an old song in code"></a><br>
 <b><a href="../works/notjazii-621562.md">Ink 'Danny' on watercolor, an old song in code</a></b><br>
-<sub>@⁠notjazii · ▶ 21.8K · ♥ 178</sub>
+<sub>@⁠notjazii · ▶ 21.9K · ♥ 178</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/jaydendavisnc-552355.md"><img src="../assets/covers/jaydendavisnc-552355.webp" width="400" alt="Pelican in a scarf cycles the Riviera coast"></a><br>
 <b><a href="../works/jaydendavisnc-552355.md">Pelican in a scarf cycles the Riviera coast</a></b><br>
-<sub>@⁠JaydenDavisNC · ▶ 6.3K · ♥ 149</sub>
+<sub>@⁠JaydenDavisNC · ▶ 6.3K · ♥ 148</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/anstapnever-721314.md"><img src="../assets/covers/anstapnever-721314.webp" width="400" alt="Painted short: umbrella girl and green crystals"></a><br>
 <b><a href="../works/anstapnever-721314.md">Painted short: umbrella girl and green crystals</a></b><br>
-<sub>@⁠anstapnever · ▶ 16.8K · ♥ 142</sub>
+<sub>@⁠anstapnever · ▶ 16.9K · ♥ 142</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/fornyapayzeka-651402.md"><img src="../assets/covers/fornyapayzeka-651402.webp" width="400" alt="Lantern boat beneath a giant ring on the sea"></a><br>
 <b><a href="../works/fornyapayzeka-651402.md">Lantern boat beneath a giant ring on the sea</a></b><br>
-<sub>@⁠FornYapayZeka · ▶ 16.4K · ♥ 125</sub>
+<sub>@⁠FornYapayZeka · ▶ 16.5K · ♥ 125</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/explorax-594311.md"><img src="../assets/covers/explorax-594311.webp" width="400" alt="Cyclist rides basalt cliffs under a frozen wave"></a><br>
 <b><a href="../works/explorax-594311.md">Cyclist rides basalt cliffs under a frozen wave</a></b><br>
-<sub>@⁠exploraX_ · ▶ 20.2K · ♥ 107</sub>
+<sub>@⁠exploraX_ · ▶ 20.4K · ♥ 108</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/pankajkumar-dev-163158.md"><img src="../assets/covers/pankajkumar-dev-163158.webp" width="400" alt="Earth unveiled like a product: 'Atmosphere.'"></a><br>
 <b><a href="../works/pankajkumar-dev-163158.md">Earth unveiled like a product: 'Atmosphere.'</a></b><br>
-<sub>@⁠pankajkumar_dev · ▶ 7.4K · ♥ 95</sub>
+<sub>@⁠pankajkumar_dev · ▶ 7.5K · ♥ 95</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/anstapnever-128770.md"><img src="../assets/covers/anstapnever-128770.webp" width="400" alt="Anime battle in red and blue light trails"></a><br>
 <b><a href="../works/anstapnever-128770.md">Anime battle in red and blue light trails</a></b><br>
-<sub>@⁠anstapnever · ▶ 4.9K · ♥ 83</sub>
+<sub>@⁠anstapnever · ▶ 5K · ♥ 83</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/octoberry-456332.md"><img src="../assets/covers/octoberry-456332.webp" width="400" alt="Golden face bursts into sparks: 'That was hard.'"></a><br>
 <b><a href="../works/octoberry-456332.md">Golden face bursts into sparks: 'That was hard.'</a></b><br>
-<sub>@⁠Octoberry · ▶ 4.6K · ♥ 80</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/andrewonxyz-739777.md"><img src="../assets/covers/andrewonxyz-739777.webp" width="400" alt="Launch film: 'Discover' over glowing contours"></a><br>
-<b><a href="../works/andrewonxyz-739777.md">Launch film: 'Discover' over glowing contours</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 7.1K · ♥ 72</sub>
+<sub>@⁠Octoberry · ▶ 4.8K · ♥ 80</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-739777.md"><img src="../assets/covers/andrewonxyz-739777.webp" width="400" alt="Launch film: 'Discover' over glowing contours"></a><br>
+<b><a href="../works/andrewonxyz-739777.md">Launch film: 'Discover' over glowing contours</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 7.2K · ♥ 72</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/rezait00-405599.md"><img src="../assets/covers/rezait00-405599.webp" width="400" alt="Animated webtoon of a city sunk in one night"></a><br>
 <b><a href="../works/rezait00-405599.md">Animated webtoon of a city sunk in one night</a></b><br>
 <sub>@⁠RezAIT00 · ▶ 3.5K · ♥ 69</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/leelinai123-306424.md"><img src="../assets/covers/leelinai123-306424.webp" width="400" alt="Old heron conducts Beethoven in a sea storm"></a><br>
-<b><a href="../works/leelinai123-306424.md">Old heron conducts Beethoven in a sea storm</a></b><br>
-<sub>@⁠LeeLinAI123 · ▶ 9.2K · ♥ 68</sub>
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/leelinai123-306424.md"><img src="../assets/covers/leelinai123-306424.webp" width="400" alt="Old heron conducts Beethoven in a sea storm"></a><br>
+<b><a href="../works/leelinai123-306424.md">Old heron conducts Beethoven in a sea storm</a></b><br>
+<sub>@⁠LeeLinAI123 · ▶ 9.4K · ♥ 68</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/leelinai123-593766.md"><img src="../assets/covers/leelinai123-593766.webp" width="400" alt="Fuzzy pencil sketch drawn stroke by stroke in JS"></a><br>
 <b><a href="../works/leelinai123-593766.md">Fuzzy pencil sketch drawn stroke by stroke in JS</a></b><br>
-<sub>@⁠LeeLinAI123 · ▶ 3.9K · ♥ 63</sub>
+<sub>@⁠LeeLinAI123 · ▶ 4.1K · ♥ 66</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/mr-salio-627817.md"><img src="../assets/covers/mr-salio-627817.webp" width="400" alt="Solo Leveling: two anime leads in warm lamplight"></a><br>
 <b><a href="../works/mr-salio-627817.md">Solo Leveling: two anime leads in warm lamplight</a></b><br>
 <sub>@⁠Mr_Salio · ▶ 6.2K · ♥ 55</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/pulkit-kudiwal-834876.md"><img src="../assets/covers/pulkit-kudiwal-834876.webp" width="400" alt="Giant 'BUY' on neon green, with its own sound"></a><br>
 <b><a href="../works/pulkit-kudiwal-834876.md">Giant 'BUY' on neon green, with its own sound</a></b><br>
 <sub>@⁠Pulkit_Kudiwal · ▶ 2.2K · ♥ 49</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/mr-salio-400849.md"><img src="../assets/covers/mr-salio-400849.webp" width="400" alt="Anime girl lifts a black card in sunlit clouds"></a><br>
 <b><a href="../works/mr-salio-400849.md">Anime girl lifts a black card in sunlit clouds</a></b><br>
 <sub>@⁠Mr_Salio · ▶ 4.5K · ♥ 47</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/niandwo-465613.md"><img src="../assets/covers/niandwo-465613.webp" width="400" alt="Photoreal close-up of a maroon vintage bicycle"></a><br>
 <b><a href="../works/niandwo-465613.md">Photoreal close-up of a maroon vintage bicycle</a></b><br>
-<sub>@⁠niandwo · ▶ 8.4K · ♥ 45</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/stargridcompass-042458.md"><img src="../assets/covers/stargridcompass-042458.webp" width="400" alt="Singularity short: giant eye in rushing light"></a><br>
-<b><a href="../works/stargridcompass-042458.md">Singularity short: giant eye in rushing light</a></b><br>
-<sub>@⁠Stargridcompass · ▶ 4.5K · ♥ 41</sub>
+<sub>@⁠niandwo · ▶ 8.5K · ♥ 45</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/zyphorrl-180324.md"><img src="../assets/covers/zyphorrl-180324.webp" width="400" alt="Pilot cold open: girl in glasses charges a blast"></a><br>
-<b><a href="../works/zyphorrl-180324.md">Pilot cold open: girl in glasses charges a blast</a></b><br>
-<sub>@⁠Zyphorrl · ▶ 1.1K · ♥ 38</sub>
+<a href="../works/stargridcompass-042458.md"><img src="../assets/covers/stargridcompass-042458.webp" width="400" alt="Singularity short: giant eye in rushing light"></a><br>
+<b><a href="../works/stargridcompass-042458.md">Singularity short: giant eye in rushing light</a></b><br>
+<sub>@⁠Stargridcompass · ▶ 4.6K · ♥ 41</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/rjasonha-355922.md"><img src="../assets/covers/rjasonha-355922.webp" width="400" alt="One Drop of Ink: misty peaks under a red sun"></a><br>
@@ -236,21 +236,33 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/lifesinger-486412.md"><img src="../assets/covers/lifesinger-486412.webp" width="400" alt="A lone sea sponge in 'We Are All Poor Sponges'"></a><br>
-<b><a href="../works/lifesinger-486412.md">A lone sea sponge in 'We Are All Poor Sponges'</a></b><br>
-<sub>@⁠lifesinger · ▶ 12.8K · ♥ 33</sub>
+<a href="../works/zyphorrl-180324.md"><img src="../assets/covers/zyphorrl-180324.webp" width="400" alt="Pilot cold open: girl in glasses charges a blast"></a><br>
+<b><a href="../works/zyphorrl-180324.md">Pilot cold open: girl in glasses charges a blast</a></b><br>
+<sub>@⁠Zyphorrl · ▶ 1.1K · ♥ 36</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/pankajkumar-dev-100914.md"><img src="../assets/covers/pankajkumar-dev-100914.webp" width="400" alt="The World in Reverse: 3 seconds of coast radio"></a><br>
-<b><a href="../works/pankajkumar-dev-100914.md">The World in Reverse: 3 seconds of coast radio</a></b><br>
-<sub>@⁠pankajkumar_dev · ▶ 4.5K · ♥ 32</sub>
+<a href="../works/lifesinger-486412.md"><img src="../assets/covers/lifesinger-486412.webp" width="400" alt="A lone sea sponge in 'We Are All Poor Sponges'"></a><br>
+<b><a href="../works/lifesinger-486412.md">A lone sea sponge in 'We Are All Poor Sponges'</a></b><br>
+<sub>@⁠lifesinger · ▶ 12.9K · ♥ 33</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/pankajkumar-dev-100914.md"><img src="../assets/covers/pankajkumar-dev-100914.webp" width="400" alt="The World in Reverse: 3 seconds of coast radio"></a><br>
+<b><a href="../works/pankajkumar-dev-100914.md">The World in Reverse: 3 seconds of coast radio</a></b><br>
+<sub>@⁠pankajkumar_dev · ▶ 4.6K · ♥ 31</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/leelinai123-769326.md"><img src="../assets/covers/leelinai123-769326.webp" width="400" alt="Living deep-sea cathedral of bone and spines"></a><br>
 <b><a href="../works/leelinai123-769326.md">Living deep-sea cathedral of bone and spines</a></b><br>
-<sub>@⁠LeeLinAI123 · ▶ 4.5K · ♥ 28</sub>
+<sub>@⁠LeeLinAI123 · ▶ 4.6K · ♥ 28</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/troovy-650247.md"><img src="../assets/covers/troovy-650247.webp" width="400" alt="Launch video around a phone lock screen at 9:31"></a><br>
+<b><a href="../works/troovy-650247.md">Launch video around a phone lock screen at 9:31</a></b><br>
+<sub>@⁠TROOVY · ▶ 2.5K · ♥ 28</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/jamesmalsawm-698619.md"><img src="../assets/covers/jamesmalsawm-698619.webp" width="400" alt="Toon galleon sails a bright sea past an island"></a><br>
@@ -260,74 +272,74 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/troovy-650247.md"><img src="../assets/covers/troovy-650247.webp" width="400" alt="Launch video around a phone lock screen at 9:31"></a><br>
-<b><a href="../works/troovy-650247.md">Launch video around a phone lock screen at 9:31</a></b><br>
-<sub>@⁠TROOVY · ▶ 2.2K · ♥ 26</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/andrewonxyz-425236.md"><img src="../assets/covers/andrewonxyz-425236.webp" width="400" alt="Violet slit eye, in a film with its own language"></a><br>
 <b><a href="../works/andrewonxyz-425236.md">Violet slit eye, in a film with its own language</a></b><br>
 <sub>@⁠AndrewOnXYZ · ▶ 2.4K · ♥ 25</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/topviewaihq-849866.md"><img src="../assets/covers/topviewaihq-849866.webp" width="400" alt="Moonlit tower on an island above the clouds"></a><br>
 <b><a href="../works/topviewaihq-849866.md">Moonlit tower on an island above the clouds</a></b><br>
 <sub>@⁠TopviewAIhq · ▶ 2.6K · ♥ 24</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/explorax-814969.md"><img src="../assets/covers/explorax-814969.webp" width="400" alt="Pixel-art London Tube train at Aldwych Road"></a><br>
 <b><a href="../works/explorax-814969.md">Pixel-art London Tube train at Aldwych Road</a></b><br>
-<sub>@⁠exploraX_ · ▶ 2.2K · ♥ 22</sub>
+<sub>@⁠exploraX_ · ▶ 2.4K · ♥ 23</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/leelinai123-682164.md"><img src="../assets/covers/leelinai123-682164.webp" width="400" alt="New York from 1626 onward, in 158,000 cubes"></a><br>
+<b><a href="../works/leelinai123-682164.md">New York from 1626 onward, in 158,000 cubes</a></b><br>
+<sub>@⁠LeeLinAI123 · ▶ 1.4K · ♥ 22</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/seeconvm-861416.md"><img src="../assets/covers/seeconvm-861416.webp" width="400" alt="Ramen courier on a scooter outruns a drone swarm"></a><br>
 <b><a href="../works/seeconvm-861416.md">Ramen courier on a scooter outruns a drone swarm</a></b><br>
-<sub>@⁠seeconvm · ▶ 1.8K · ♥ 22</sub>
+<sub>@⁠seeconvm · ▶ 1.8K · ♥ 21</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/leelinai123-682164.md"><img src="../assets/covers/leelinai123-682164.webp" width="400" alt="New York from 1626 onward, in 158,000 cubes"></a><br>
-<b><a href="../works/leelinai123-682164.md">New York from 1626 onward, in 158,000 cubes</a></b><br>
-<sub>@⁠LeeLinAI123 · ▶ 1.4K · ♥ 21</sub>
+<a href="../works/andrewonxyz-367832.md"><img src="../assets/covers/andrewonxyz-367832.webp" width="400" alt="Evolution of AI: neon roots on a voxel land"></a><br>
+<b><a href="../works/andrewonxyz-367832.md">Evolution of AI: neon roots on a voxel land</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 983 · ♥ 19</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-290796.md"><img src="../assets/covers/andrewonxyz-290796.webp" width="400" alt="Claude's 10-minute trip through a museum of time"></a><br>
 <b><a href="../works/andrewonxyz-290796.md">Claude's 10-minute trip through a museum of time</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 736 · ♥ 19</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 914 · ♥ 19</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/andrewonxyz-367832.md"><img src="../assets/covers/andrewonxyz-367832.webp" width="400" alt="Evolution of AI: neon roots on a voxel land"></a><br>
-<b><a href="../works/andrewonxyz-367832.md">Evolution of AI: neon roots on a voxel land</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 851 · ♥ 18</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/stargridcompass-918544.md"><img src="../assets/covers/stargridcompass-918544.webp" width="400" alt="Escaped Claude lounges on a beach in sunglasses"></a><br>
 <b><a href="../works/stargridcompass-918544.md">Escaped Claude lounges on a beach in sunglasses</a></b><br>
-<sub>@⁠Stargridcompass · ▶ 1.5K · ♥ 17</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/andrewonxyz-485672.md"><img src="../assets/covers/andrewonxyz-485672.webp" width="400" alt="2 a.m., 2,000 blind cells: an evolution film"></a><br>
-<b><a href="../works/andrewonxyz-485672.md">2 a.m., 2,000 blind cells: an evolution film</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 997 · ♥ 16</sub>
+<sub>@⁠Stargridcompass · ▶ 1.7K · ♥ 17</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/andrewonxyz-485672.md"><img src="../assets/covers/andrewonxyz-485672.webp" width="400" alt="2 a.m., 2,000 blind cells: an evolution film"></a><br>
+<b><a href="../works/andrewonxyz-485672.md">2 a.m., 2,000 blind cells: an evolution film</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 1.1K · ♥ 17</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/ertanlabs-211518.md"><img src="../assets/covers/ertanlabs-211518.webp" width="400" alt="The Littlest Lantern: mushroom in a firefly wood"></a><br>
 <b><a href="../works/ertanlabs-211518.md">The Littlest Lantern: mushroom in a firefly wood</a></b><br>
-<sub>@⁠ertanlabs · ▶ 778 · ♥ 16</sub>
+<sub>@⁠ertanlabs · ▶ 863 · ♥ 16</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pankajkumar-dev-303814.md"><img src="../assets/covers/pankajkumar-dev-303814.webp" width="400" alt="TIME: parent and child under a total eclipse"></a><br>
 <b><a href="../works/pankajkumar-dev-303814.md">TIME: parent and child under a total eclipse</a></b><br>
-<sub>@⁠pankajkumar_dev · ▶ 6.5K · ♥ 13</sub>
+<sub>@⁠pankajkumar_dev · ▶ 6.6K · ♥ 13</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/scarletkc-543136.md"><img src="../assets/covers/scarletkc-543136.webp" width="400" alt="A million balls become one giant wave"></a><br>
+<b><a href="../works/scarletkc-543136.md">A million balls become one giant wave</a></b><br>
+<sub>@⁠ScarletKc · ▶ 1.6K · ♥ 13</sub>
 </td>
 </tr>
 <tr>
@@ -351,7 +363,7 @@
 <td width="50%" valign="top">
 <a href="../works/shashin-bhaskar-323747.md"><img src="../assets/covers/shashin-bhaskar-323747.webp" width="400" alt="RSI video: pixel blob at v1 gasps 'ooh. colors.'"></a><br>
 <b><a href="../works/shashin-bhaskar-323747.md">RSI video: pixel blob at v1 gasps 'ooh. colors.'</a></b><br>
-<sub>@⁠shashin_bhaskar · ▶ 553 · ♥ 9</sub>
+<sub>@⁠shashin_bhaskar · ▶ 559 · ♥ 9</sub>
 </td>
 </tr>
 <tr>
@@ -361,220 +373,232 @@
 <sub>@⁠DerekNee · ▶ 2K · ♥ 8</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/defimeron-166844.md"><img src="../assets/covers/defimeron-166844.webp" width="400" alt="Watchmaker builds the watch he lives in, a loop"></a><br>
-<b><a href="../works/defimeron-166844.md">Watchmaker builds the watch he lives in, a loop</a></b><br>
-<sub>@⁠defimeron · ▶ 1.2K · ♥ 7</sub>
+<a href="../works/shorya-codes-015941.md"><img src="../assets/covers/shorya-codes-015941.webp" width="400" alt="Bank vault heist by torchlight"></a><br>
+<b><a href="../works/shorya-codes-015941.md">Bank vault heist by torchlight</a></b><br>
+<sub>@⁠Shorya_codes · ▶ 577 · ♥ 8</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/defimeron-166844.md"><img src="../assets/covers/defimeron-166844.webp" width="400" alt="Watchmaker builds the watch he lives in, a loop"></a><br>
+<b><a href="../works/defimeron-166844.md">Watchmaker builds the watch he lives in, a loop</a></b><br>
+<sub>@⁠defimeron · ▶ 1.3K · ♥ 6</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/low-perplexity-809590.md"><img src="../assets/covers/low-perplexity-809590.webp" width="400" alt="Advent calendar where each door opens a 3D story"></a><br>
 <b><a href="../works/low-perplexity-809590.md">Advent calendar where each door opens a 3D story</a></b><br>
-<sub>@⁠low_perplexity · ▶ 734 · ♥ 5</sub>
+<sub>@⁠low_perplexity · ▶ 774 · ♥ 5</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/ai-ninjago-239585.md"><img src="../assets/covers/ai-ninjago-239585.webp" width="400" alt="Motion-design showreel: an orange orb squashes"></a><br>
 <b><a href="../works/ai-ninjago-239585.md">Motion-design showreel: an orange orb squashes</a></b><br>
-<sub>@⁠ai_ninjago · ▶ 573 · ♥ 5</sub>
+<sub>@⁠ai_ninjago · ▶ 591 · ♥ 5</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/umorakk-476865.md"><img src="../assets/covers/umorakk-476865.webp" width="400" alt="Jujutsu Kaisen opening: tower above the clouds"></a><br>
 <b><a href="../works/umorakk-476865.md">Jujutsu Kaisen opening: tower above the clouds</a></b><br>
-<sub>@⁠umorakk · ▶ 460 · ♥ 5</sub>
+<sub>@⁠umorakk · ▶ 485 · ♥ 5</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/ruturaj-rocks-710189.md"><img src="../assets/covers/ruturaj-rocks-710189.webp" width="400" alt="Pelican Bay, Summer of '85: a synthwave BMX ride"></a><br>
 <b><a href="../works/ruturaj-rocks-710189.md">Pelican Bay, Summer of '85: a synthwave BMX ride</a></b><br>
-<sub>@⁠RUTURAJ_ROCks · ▶ 547 · ♥ 4</sub>
+<sub>@⁠RUTURAJ_ROCks · ▶ 552 · ♥ 4</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/ikanchan722-033647.md"><img src="../assets/covers/ikanchan722-033647.webp" width="400" alt="Pink balls bounce out of one line of SDF code"></a><br>
 <b><a href="../works/ikanchan722-033647.md">Pink balls bounce out of one line of SDF code</a></b><br>
-<sub>@⁠ikanchan722 · ▶ 350 · ♥ 4</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/tedyak-530172.md"><img src="../assets/covers/tedyak-530172.webp" width="400" alt="3D iPhone app ad playing real screen recordings"></a><br>
-<b><a href="../works/tedyak-530172.md">3D iPhone app ad playing real screen recordings</a></b><br>
-<sub>@⁠TedYak_ · ▶ 156 · ♥ 4</sub>
+<sub>@⁠ikanchan722 · ▶ 352 · ♥ 4</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/tedyak-530172.md"><img src="../assets/covers/tedyak-530172.webp" width="400" alt="3D iPhone app ad playing real screen recordings"></a><br>
+<b><a href="../works/tedyak-530172.md">3D iPhone app ad playing real screen recordings</a></b><br>
+<sub>@⁠TedYak_ · ▶ 202 · ♥ 4</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/bettyking57319-952545.md"><img src="../assets/covers/bettyking57319-952545.webp" width="400" alt="Pelican cycles over a dune in four art styles"></a><br>
 <b><a href="../works/bettyking57319-952545.md">Pelican cycles over a dune in four art styles</a></b><br>
 <sub>@⁠BettyKing57319 · ▶ 143 · ♥ 4</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/jannispkz-465418.md"><img src="../assets/covers/jannispkz-465418.webp" width="400" alt="Pikzels ad: pixel leaf pups and a One-Click Fix"></a><br>
 <b><a href="../works/jannispkz-465418.md">Pikzels ad: pixel leaf pups and a One-Click Fix</a></b><br>
-<sub>@⁠jannispkz · ▶ 302 · ♥ 3</sub>
+<sub>@⁠jannispkz · ▶ 327 · ♥ 3</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/felix-zhou-062349.md"><img src="../assets/covers/felix-zhou-062349.webp" width="400" alt="Pelican cyclist snatches flying fish at sunset"></a><br>
 <b><a href="../works/felix-zhou-062349.md">Pelican cyclist snatches flying fish at sunset</a></b><br>
-<sub>@⁠felix_zhou · ▶ 293 · ♥ 3</sub>
+<sub>@⁠felix_zhou · ▶ 294 · ♥ 3</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/aenense-488093.md"><img src="../assets/covers/aenense-488093.webp" width="400" alt="mousse.work promo: a cheery coder in big glasses"></a><br>
 <b><a href="../works/aenense-488093.md">mousse.work promo: a cheery coder in big glasses</a></b><br>
-<sub>@⁠Aenense · ▶ 191 · ♥ 3</sub>
+<sub>@⁠Aenense · ▶ 194 · ♥ 3</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/ertanlabs-030970.md"><img src="../assets/covers/ertanlabs-030970.webp" width="400" alt="Papercraft '90s bedroom, a platformer on the CRT"></a><br>
 <b><a href="../works/ertanlabs-030970.md">Papercraft '90s bedroom, a platformer on the CRT</a></b><br>
-<sub>@⁠ertanlabs · ▶ 225 · ♥ 2</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/zruft14-394908.md"><img src="../assets/covers/zruft14-394908.webp" width="400" alt="Queen's Gambit edit: chess on a tufted sofa"></a><br>
-<b><a href="../works/zruft14-394908.md">Queen's Gambit edit: chess on a tufted sofa</a></b><br>
-<sub>@⁠Zruft14 · ▶ 139 · ♥ 2</sub>
+<sub>@⁠ertanlabs · ▶ 269 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/zruft14-394908.md"><img src="../assets/covers/zruft14-394908.webp" width="400" alt="Queen's Gambit edit: chess on a tufted sofa"></a><br>
+<b><a href="../works/zruft14-394908.md">Queen's Gambit edit: chess on a tufted sofa</a></b><br>
+<sub>@⁠Zruft14 · ▶ 237 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/localstone01-985511.md"><img src="../assets/covers/localstone01-985511.webp" width="400" alt="Prompt bar types 'A website for my furniture…'"></a><br>
 <b><a href="../works/localstone01-985511.md">Prompt bar types 'A website for my furniture…'</a></b><br>
-<sub>@⁠Localstone01 · ▶ 107 · ♥ 2</sub>
+<sub>@⁠Localstone01 · ▶ 115 · ♥ 2</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/ikuradev-020473.md"><img src="../assets/covers/ikuradev-020473.webp" width="400" alt="Lines become bonds: a glowing grid of nodes"></a><br>
 <b><a href="../works/ikuradev-020473.md">Lines become bonds: a glowing grid of nodes</a></b><br>
 <sub>@⁠ikuraDev · ▶ 72 · ♥ 2</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/howaryaman-586114.md"><img src="../assets/covers/howaryaman-586114.webp" width="400" alt="Abstract light bands on a pixel screen, sound on"></a><br>
 <b><a href="../works/howaryaman-586114.md">Abstract light bands on a pixel screen, sound on</a></b><br>
 <sub>@⁠howaryaman · ▶ 72 · ♥ 2</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/joeyx459-342488.md"><img src="../assets/covers/joeyx459-342488.webp" width="400" alt="Birds of a Feather MV in a voxel night market"></a><br>
 <b><a href="../works/joeyx459-342488.md">Birds of a Feather MV in a voxel night market</a></b><br>
-<sub>@⁠Joeyx459 · ▶ 8 · ♥ 2</sub>
+<sub>@⁠Joeyx459 · ▶ 12 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/uberningen-842098.md"><img src="../assets/covers/uberningen-842098.webp" width="400" alt="Anime duel in a gear-filled dome, all SDF code"></a><br>
+<b><a href="../works/uberningen-842098.md">Anime duel in a gear-filled dome, all SDF code</a></b><br>
+<sub>@⁠uberningen · ▶ 355 · ♥ 1</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/uberningen-842098.md"><img src="../assets/covers/uberningen-842098.webp" width="400" alt="Anime duel in a gear-filled dome, all SDF code"></a><br>
-<b><a href="../works/uberningen-842098.md">Anime duel in a gear-filled dome, all SDF code</a></b><br>
-<sub>@⁠uberningen · ▶ 332 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/24hmarketpulse-870203.md"><img src="../assets/covers/24hmarketpulse-870203.webp" width="400" alt="Moonlit castle and a glowing portal in the hills"></a><br>
 <b><a href="../works/24hmarketpulse-870203.md">Moonlit castle and a glowing portal in the hills</a></b><br>
 <sub>@⁠24HMarketPulse · ▶ 291 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/ji-she46383-413752.md"><img src="../assets/covers/ji-she46383-413752.webp" width="400" alt="Chrome-ring concert stage, lights on the beat"></a><br>
+<b><a href="../works/ji-she46383-413752.md">Chrome-ring concert stage, lights on the beat</a></b><br>
+<sub>@⁠ji_she46383 · ▶ 251 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/thedigitalrep-802120.md"><img src="../assets/covers/thedigitalrep-802120.webp" width="400" alt="Kentucky Derby horses thunder down the stretch"></a><br>
+<b><a href="../works/thedigitalrep-802120.md">Kentucky Derby horses thunder down the stretch</a></b><br>
+<sub>@⁠TheDigitalRep · ▶ 216 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/fnvc666-448490.md"><img src="../assets/covers/fnvc666-448490.webp" width="400" alt="'Go Premium': a paywall you can't close"></a><br>
+<b><a href="../works/fnvc666-448490.md">'Go Premium': a paywall you can't close</a></b><br>
+<sub>@⁠fnvc666 · ▶ 173 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/j7oshua-297733.md"><img src="../assets/covers/j7oshua-297733.webp" width="400" alt="Rows of sleeping faces, after Junji Ito's Maniac"></a><br>
+<b><a href="../works/j7oshua-297733.md">Rows of sleeping faces, after Junji Ito's Maniac</a></b><br>
+<sub>@⁠J7oshua · ▶ 158 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/onyxspin-537463.md"><img src="../assets/covers/onyxspin-537463.webp" width="400" alt="Dark fantasy trailer: a golem in flying debris"></a><br>
+<b><a href="../works/onyxspin-537463.md">Dark fantasy trailer: a golem in flying debris</a></b><br>
+<sub>@⁠onyxspin · ▶ 105 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/howaryaman-770705.md"><img src="../assets/covers/howaryaman-770705.webp" width="400" alt="Anthropic falls below its IPO price, by Claude"></a><br>
+<b><a href="../works/howaryaman-770705.md">Anthropic falls below its IPO price, by Claude</a></b><br>
+<sub>@⁠howaryaman · ▶ 78 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/onyxspin-446147.md"><img src="../assets/covers/onyxspin-446147.webp" width="400" alt="The Ritual: gold rings circle a beam of light"></a><br>
+<b><a href="../works/onyxspin-446147.md">The Ritual: gold rings circle a beam of light</a></b><br>
+<sub>@⁠onyxspin · ▶ 78 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/code-taku-351641.md"><img src="../assets/covers/code-taku-351641.webp" width="400" alt="'Dot on the run': a red dot and pleading texts"></a><br>
+<b><a href="../works/code-taku-351641.md">'Dot on the run': a red dot and pleading texts</a></b><br>
+<sub>@⁠code_taku_ · ▶ 41 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/marmorsignal-472121.md"><img src="../assets/covers/marmorsignal-472121.webp" width="400" alt="Above a golden sea of clouds, in one HTML file"></a><br>
+<b><a href="../works/marmorsignal-472121.md">Above a golden sea of clouds, in one HTML file</a></b><br>
+<sub>@⁠MarmorSignal · ▶ 16 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/sciencedegens-315006.md"><img src="../assets/covers/sciencedegens-315006.webp" width="400" alt="Mech vs kaiju at sunset, every frame in Python"></a><br>
+<b><a href="../works/sciencedegens-315006.md">Mech vs kaiju at sunset, every frame in Python</a></b><br>
+<sub>@⁠sciencedegens · ▶ 1.6K · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/thinkszyg-948748.md"><img src="../assets/covers/thinkszyg-948748.webp" width="400" alt="Heavenly Palace of Journey to the West, all code"></a><br>
+<b><a href="../works/thinkszyg-948748.md">Heavenly Palace of Journey to the West, all code</a></b><br>
+<sub>@⁠thinkszyg · ▶ 477 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/ailike586860-160292.md"><img src="../assets/covers/ailike586860-160292.webp" width="400" alt="Pixel figure in a glowing ring: a music video"></a><br>
+<b><a href="../works/ailike586860-160292.md">Pixel figure in a glowing ring: a music video</a></b><br>
+<sub>@⁠ailike586860 · ▶ 315 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/verysmallwoods-789493.md"><img src="../assets/covers/verysmallwoods-789493.webp" width="400" alt="Sticker-style clip: 'Antigravity reset again!'"></a><br>
+<b><a href="../works/verysmallwoods-789493.md">Sticker-style clip: 'Antigravity reset again!'</a></b><br>
+<sub>@⁠verysmallwoods · ▶ 282 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/bozhanghaha-174243.md"><img src="../assets/covers/bozhanghaha-174243.webp" width="400" alt="Brushed-metal gadget product shot in Three.js"></a><br>
 <b><a href="../works/bozhanghaha-174243.md">Brushed-metal gadget product shot in Three.js</a></b><br>
-<sub>@⁠bozhanghaha · ▶ 251 · ♥ 1</sub>
+<sub>@⁠bozhanghaha · ▶ 252 · ♥ 0</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/thedigitalrep-802120.md"><img src="../assets/covers/thedigitalrep-802120.webp" width="400" alt="Kentucky Derby horses thunder down the stretch"></a><br>
-<b><a href="../works/thedigitalrep-802120.md">Kentucky Derby horses thunder down the stretch</a></b><br>
-<sub>@⁠TheDigitalRep · ▶ 216 · ♥ 1</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/fnvc666-448490.md"><img src="../assets/covers/fnvc666-448490.webp" width="400" alt="'Go Premium': a paywall you can't close"></a><br>
-<b><a href="../works/fnvc666-448490.md">'Go Premium': a paywall you can't close</a></b><br>
-<sub>@⁠fnvc666 · ▶ 167 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/j7oshua-297733.md"><img src="../assets/covers/j7oshua-297733.webp" width="400" alt="Rows of sleeping faces, after Junji Ito's Maniac"></a><br>
-<b><a href="../works/j7oshua-297733.md">Rows of sleeping faces, after Junji Ito's Maniac</a></b><br>
-<sub>@⁠J7oshua · ▶ 158 · ♥ 1</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/onyxspin-537463.md"><img src="../assets/covers/onyxspin-537463.webp" width="400" alt="Dark fantasy trailer: a golem in flying debris"></a><br>
-<b><a href="../works/onyxspin-537463.md">Dark fantasy trailer: a golem in flying debris</a></b><br>
-<sub>@⁠onyxspin · ▶ 102 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/howaryaman-770705.md"><img src="../assets/covers/howaryaman-770705.webp" width="400" alt="Anthropic falls below its IPO price, by Claude"></a><br>
-<b><a href="../works/howaryaman-770705.md">Anthropic falls below its IPO price, by Claude</a></b><br>
-<sub>@⁠howaryaman · ▶ 78 · ♥ 1</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/onyxspin-446147.md"><img src="../assets/covers/onyxspin-446147.webp" width="400" alt="The Ritual: gold rings circle a beam of light"></a><br>
-<b><a href="../works/onyxspin-446147.md">The Ritual: gold rings circle a beam of light</a></b><br>
-<sub>@⁠onyxspin · ▶ 76 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/code-taku-351641.md"><img src="../assets/covers/code-taku-351641.webp" width="400" alt="'Dot on the run': a red dot and pleading texts"></a><br>
-<b><a href="../works/code-taku-351641.md">'Dot on the run': a red dot and pleading texts</a></b><br>
-<sub>@⁠code_taku_ · ▶ 40 · ♥ 1</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/marmorsignal-472121.md"><img src="../assets/covers/marmorsignal-472121.webp" width="400" alt="Above a golden sea of clouds, in one HTML file"></a><br>
-<b><a href="../works/marmorsignal-472121.md">Above a golden sea of clouds, in one HTML file</a></b><br>
-<sub>@⁠MarmorSignal · ▶ 12 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/sciencedegens-315006.md"><img src="../assets/covers/sciencedegens-315006.webp" width="400" alt="Mech vs kaiju at sunset, every frame in Python"></a><br>
-<b><a href="../works/sciencedegens-315006.md">Mech vs kaiju at sunset, every frame in Python</a></b><br>
-<sub>@⁠sciencedegens · ▶ 1.6K · ♥ 0</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/thinkszyg-948748.md"><img src="../assets/covers/thinkszyg-948748.webp" width="400" alt="Heavenly Palace of Journey to the West, all code"></a><br>
-<b><a href="../works/thinkszyg-948748.md">Heavenly Palace of Journey to the West, all code</a></b><br>
-<sub>@⁠thinkszyg · ▶ 473 · ♥ 0</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/ailike586860-160292.md"><img src="../assets/covers/ailike586860-160292.webp" width="400" alt="Pixel figure in a glowing ring: a music video"></a><br>
-<b><a href="../works/ailike586860-160292.md">Pixel figure in a glowing ring: a music video</a></b><br>
-<sub>@⁠ailike586860 · ▶ 314 · ♥ 0</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/verysmallwoods-789493.md"><img src="../assets/covers/verysmallwoods-789493.webp" width="400" alt="Sticker-style clip: 'Antigravity reset again!'"></a><br>
-<b><a href="../works/verysmallwoods-789493.md">Sticker-style clip: 'Antigravity reset again!'</a></b><br>
-<sub>@⁠verysmallwoods · ▶ 278 · ♥ 0</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/ji-she46383-413752.md"><img src="../assets/covers/ji-she46383-413752.webp" width="400" alt="Chrome-ring concert stage, lights on the beat"></a><br>
-<b><a href="../works/ji-she46383-413752.md">Chrome-ring concert stage, lights on the beat</a></b><br>
-<sub>@⁠ji_she46383 · ▶ 239 · ♥ 0</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/xiaozhang0218-464306.md"><img src="../assets/covers/xiaozhang0218-464306.webp" width="400" alt="Red plum blossoms in ink wash, from one sentence"></a><br>
 <b><a href="../works/xiaozhang0218-464306.md">Red plum blossoms in ink wash, from one sentence</a></b><br>
-<sub>@⁠xiaozhang0218 · ▶ 165 · ♥ 0</sub>
+<sub>@⁠xiaozhang0218 · ▶ 166 · ♥ 0</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/uncleleeagi-039033.md"><img src="../assets/covers/uncleleeagi-039033.webp" width="400" alt="Ignition: giant columns in an orange glow"></a><br>
 <b><a href="../works/uncleleeagi-039033.md">Ignition: giant columns in an orange glow</a></b><br>
 <sub>@⁠UncleLeeAGI · ▶ 154 · ♥ 0</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/888wing-142734.md"><img src="../assets/covers/888wing-142734.webp" width="400" alt="Rally car racing a burning shore at sunset"></a><br>
 <b><a href="../works/888wing-142734.md">Rally car racing a burning shore at sunset</a></b><br>
-<sub>@⁠888wing · ▶ 132 · ♥ 0</sub>
+<sub>@⁠888wing · ▶ 134 · ♥ 0</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/subwoofer143785-115740.md"><img src="../assets/covers/subwoofer143785-115740.webp" width="400" alt="Torn paper card with a hand-drawn atom star"></a><br>
+<b><a href="../works/subwoofer143785-115740.md">Torn paper card with a hand-drawn atom star</a></b><br>
+<sub>@⁠SubWoofer143785 · ▶ 117 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/thedigitalrep-552673.md"><img src="../assets/covers/thedigitalrep-552673.webp" width="400" alt="Pearl Harbor: battleship amid smoke and fire"></a><br>
@@ -584,38 +608,38 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/subwoofer143785-115740.md"><img src="../assets/covers/subwoofer143785-115740.webp" width="400" alt="Torn paper card with a hand-drawn atom star"></a><br>
-<b><a href="../works/subwoofer143785-115740.md">Torn paper card with a hand-drawn atom star</a></b><br>
-<sub>@⁠SubWoofer143785 · ▶ 104 · ♥ 0</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/coolinvwb7-522002.md"><img src="../assets/covers/coolinvwb7-522002.webp" width="400" alt="The Gap, 2027: text-only film over a night city"></a><br>
 <b><a href="../works/coolinvwb7-522002.md">The Gap, 2027: text-only film over a night city</a></b><br>
 <sub>@⁠Coolinvwb7 · ▶ 103 · ♥ 0</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/lucas44y-253218.md"><img src="../assets/covers/lucas44y-253218.webp" width="400" alt="Self-promo film: close-up of a spoked wheel"></a><br>
 <b><a href="../works/lucas44y-253218.md">Self-promo film: close-up of a spoked wheel</a></b><br>
-<sub>@⁠Lucas44y · ▶ 101 · ♥ 0</sub>
+<sub>@⁠Lucas44y · ▶ 103 · ♥ 0</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/jjtresidder-753649.md"><img src="../assets/covers/jjtresidder-753649.webp" width="400" alt="Launch video for a customer feedback form"></a><br>
 <b><a href="../works/jjtresidder-753649.md">Launch video for a customer feedback form</a></b><br>
-<sub>@⁠jjtresidder · ▶ 79 · ♥ 0</sub>
+<sub>@⁠jjtresidder · ▶ 86 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/harlleydev-509422.md"><img src="../assets/covers/harlleydev-509422.webp" width="400" alt="ESP32 wiring explainer, 3.5 min of Canvas 2D"></a><br>
+<b><a href="../works/harlleydev-509422.md">ESP32 wiring explainer, 3.5 min of Canvas 2D</a></b><br>
+<sub>@⁠harlleydev · ▶ 82 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/jjtresidder-716157.md"><img src="../assets/covers/jjtresidder-716157.webp" width="400" alt="Northwind Sync launch video on a laptop screen"></a><br>
 <b><a href="../works/jjtresidder-716157.md">Northwind Sync launch video on a laptop screen</a></b><br>
-<sub>@⁠jjtresidder · ▶ 77 · ♥ 0</sub>
+<sub>@⁠jjtresidder · ▶ 78 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/xkungumavishnu-897904.md"><img src="../assets/covers/xkungumavishnu-897904.webp" width="400" alt="The Divide Trap: rats, a farmer and a night well"></a><br>
 <b><a href="../works/xkungumavishnu-897904.md">The Divide Trap: rats, a farmer and a night well</a></b><br>
-<sub>@⁠xKungumaVishnu · ▶ 74 · ♥ 0</sub>
+<sub>@⁠xKungumaVishnu · ▶ 75 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
@@ -625,9 +649,9 @@
 <sub>@⁠theo_opinions · ▶ 69 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/harlleydev-509422.md"><img src="../assets/covers/harlleydev-509422.webp" width="400" alt="ESP32 wiring explainer, 3.5 min of Canvas 2D"></a><br>
-<b><a href="../works/harlleydev-509422.md">ESP32 wiring explainer, 3.5 min of Canvas 2D</a></b><br>
-<sub>@⁠harlleydev · ▶ 66 · ♥ 0</sub>
+<a href="../works/drewsdev-363051.md"><img src="../assets/covers/drewsdev-363051.webp" width="400" alt="One-prompt launch film for a weekly post planner"></a><br>
+<b><a href="../works/drewsdev-363051.md">One-prompt launch film for a weekly post planner</a></b><br>
+<sub>@⁠drewsDEV · ▶ 55 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
@@ -637,60 +661,41 @@
 <sub>@⁠okangules13 · ▶ 55 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/drewsdev-363051.md"><img src="../assets/covers/drewsdev-363051.webp" width="400" alt="One-prompt launch film for a weekly post planner"></a><br>
-<b><a href="../works/drewsdev-363051.md">One-prompt launch film for a weekly post planner</a></b><br>
-<sub>@⁠drewsDEV · ▶ 52 · ♥ 0</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="../works/hadijafriai-556697.md"><img src="../assets/covers/hadijafriai-556697.webp" width="400" alt="Brooding anime close-up, 60 seconds all in code"></a><br>
 <b><a href="../works/hadijafriai-556697.md">Brooding anime close-up, 60 seconds all in code</a></b><br>
 <sub>@⁠HadijafriAI · ▶ 52 · ♥ 0</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/hadijafriai-639738.md"><img src="../assets/covers/hadijafriai-639738.webp" width="400" alt="Karachi lineman on a rooftop of tangled wires"></a><br>
 <b><a href="../works/hadijafriai-639738.md">Karachi lineman on a rooftop of tangled wires</a></b><br>
 <sub>@⁠HadijafriAI · ▶ 44 · ♥ 0</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/zeiknawn-241441.md"><img src="../assets/covers/zeiknawn-241441.webp" width="400" alt="Chubby little bird on a firefly-lit night path"></a><br>
 <b><a href="../works/zeiknawn-241441.md">Chubby little bird on a firefly-lit night path</a></b><br>
-<sub>@⁠Zeiknawn · ▶ 25 · ♥ 0</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/heteng66261-574424.md"><img src="../assets/covers/heteng66261-574424.webp" width="400" alt="Ladybug under glowing mushrooms, own path tracer"></a><br>
-<b><a href="../works/heteng66261-574424.md">Ladybug under glowing mushrooms, own path tracer</a></b><br>
-<sub>@⁠HeTeng66261 · ▶ 22 · ♥ 0</sub>
+<sub>@⁠Zeiknawn · ▶ 26 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="../works/heteng66261-615037.md"><img src="../assets/covers/heteng66261-615037.webp" width="400" alt="Wanderer at a sunlit lake as a tree shatters"></a><br>
-<b><a href="../works/heteng66261-615037.md">Wanderer at a sunlit lake as a tree shatters</a></b><br>
-<sub>@⁠HeTeng66261 · ▶ 19 · ♥ 0</sub>
-</td>
 <td width="50%" valign="top">
 <a href="../works/kenji6pro-648400.md"><img src="../assets/covers/kenji6pro-648400.webp" width="400" alt="Car chase kicking up dust in a golden canyon"></a><br>
 <b><a href="../works/kenji6pro-648400.md">Car chase kicking up dust in a golden canyon</a></b><br>
 <sub>@⁠Kenji6pro · ▶ 19 · ♥ 0</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/blankhoney03-577444.md"><img src="../assets/covers/blankhoney03-577444.webp" width="400" alt="Humanity: a crowd ringed around a fire, top down"></a><br>
 <b><a href="../works/blankhoney03-577444.md">Humanity: a crowd ringed around a fire, top down</a></b><br>
 <sub>@⁠blankhoney03 · ▶ 7 · ♥ 0</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/blankhoney03-071560.md"><img src="../assets/covers/blankhoney03-071560.webp" width="400" alt="Macro hummingbird over a meadow of wildflowers"></a><br>
 <b><a href="../works/blankhoney03-071560.md">Macro hummingbird over a meadow of wildflowers</a></b><br>
 <sub>@⁠blankhoney03 · ▶ 6 · ♥ 0</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/blankhoney03-083393.md"><img src="../assets/covers/blankhoney03-083393.webp" width="400" alt="Earth: molten crust cooling into a pale blue dot"></a><br>
 <b><a href="../works/blankhoney03-083393.md">Earth: molten crust cooling into a pale blue dot</a></b><br>

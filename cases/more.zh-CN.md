@@ -10,24 +10,24 @@
 <td width="50%" valign="top">
 <a href="../works/ainthropos-063206.md"><img src="../assets/covers/ainthropos-063206.webp" width="400" alt="两小时搭出的琥珀玻璃与钢桥世界"></a><br>
 <b><a href="../works/ainthropos-063206.md">两小时搭出的琥珀玻璃与钢桥世界</a></b><br>
-<sub>@⁠Ainthropos · ▶ 17.6万 · ♥ 1,534</sub>
+<sub>@⁠Ainthropos · ▶ 17.6万 · ♥ 1,536</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/octoberry-549535.md"><img src="../assets/covers/octoberry-549535.webp" width="400" alt="传送门：紫色触须中的发光之眼"></a><br>
 <b><a href="../works/octoberry-549535.md">传送门：紫色触须中的发光之眼</a></b><br>
-<sub>@⁠Octoberry · ▶ 7.1万 · ♥ 815</sub>
+<sub>@⁠Octoberry · ▶ 7.2万 · ♥ 815</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/notjazii-287677.md"><img src="../assets/covers/notjazii-287677.webp" width="400" alt="鹈鹕骑车载着早餐沿海回家"></a><br>
 <b><a href="../works/notjazii-287677.md">鹈鹕骑车载着早餐沿海回家</a></b><br>
-<sub>@⁠notjazii · ▶ 12万 · ♥ 711</sub>
+<sub>@⁠notjazii · ▶ 12.1万 · ♥ 711</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pulkit-kudiwal-441686.md"><img src="../assets/covers/pulkit-kudiwal-441686.webp" width="400" alt="白色空间里漂浮的手机、铃铛与收益表"></a><br>
 <b><a href="../works/pulkit-kudiwal-441686.md">白色空间里漂浮的手机、铃铛与收益表</a></b><br>
-<sub>@⁠Pulkit_Kudiwal · ▶ 1.6万 · ♥ 378</sub>
+<sub>@⁠Pulkit_Kudiwal · ▶ 1.6万 · ♥ 379</sub>
 </td>
 </tr>
 <tr>
@@ -37,16 +37,16 @@
 <sub>@⁠RezAIT00 · ▶ 2.7万 · ♥ 356</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/dummerspast39-771999.md"><img src="../assets/covers/dummerspast39-771999.webp" width="400" alt="AI 攻破了什么，让 NSA 慌了？"></a><br>
-<b><a href="../works/dummerspast39-771999.md">AI 攻破了什么，让 NSA 慌了？</a></b><br>
-<sub>@⁠dummerspast39 · ▶ 3.5万 · ♥ 265</sub>
+<a href="../works/gkev1n-567093.md"><img src="../assets/covers/gkev1n-567093.webp" width="400" alt="鹈鹕骑士：夕阳海堤上的单车"></a><br>
+<b><a href="../works/gkev1n-567093.md">鹈鹕骑士：夕阳海堤上的单车</a></b><br>
+<sub>@⁠GKev1n · ▶ 14万 · ♥ 263</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/gkev1n-567093.md"><img src="../assets/covers/gkev1n-567093.webp" width="400" alt="鹈鹕骑士：夕阳海堤上的单车"></a><br>
-<b><a href="../works/gkev1n-567093.md">鹈鹕骑士：夕阳海堤上的单车</a></b><br>
-<sub>@⁠GKev1n · ▶ 14万 · ♥ 263</sub>
+<a href="../works/dummerspast39-771999.md"><img src="../assets/covers/dummerspast39-771999.webp" width="400" alt="AI 攻破了什么，让 NSA 慌了？"></a><br>
+<b><a href="../works/dummerspast39-771999.md">AI 攻破了什么，让 NSA 慌了？</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 3.5万 · ♥ 263</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-104163.md"><img src="../assets/covers/andrewonxyz-104163.webp" width="400" alt="燕尾服男子星芒罩头，狂刷气场"></a><br>
@@ -58,12 +58,12 @@
 <td width="50%" valign="top">
 <a href="../works/pulkit-kudiwal-447849.md"><img src="../assets/covers/pulkit-kudiwal-447849.webp" width="400" alt="玻璃兑换卡：250 换 134 万"></a><br>
 <b><a href="../works/pulkit-kudiwal-447849.md">玻璃兑换卡：250 换 134 万</a></b><br>
-<sub>@⁠Pulkit_Kudiwal · ▶ 6,186 · ♥ 140</sub>
+<sub>@⁠Pulkit_Kudiwal · ▶ 6,223 · ♥ 140</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/vikktorrrre-284205.md"><img src="../assets/covers/vikktorrrre-284205.webp" width="400" alt="鹈鹕骑红色单车驶过海边灯塔"></a><br>
 <b><a href="../works/vikktorrrre-284205.md">鹈鹕骑红色单车驶过海边灯塔</a></b><br>
-<sub>@⁠vikktorrrre · ▶ 7,388 · ♥ 135</sub>
+<sub>@⁠vikktorrrre · ▶ 7,421 · ♥ 135</sub>
 </td>
 </tr>
 <tr>
@@ -75,43 +75,43 @@
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-493967.md"><img src="../assets/covers/n1njacodex-493967.webp" width="400" alt="儿童画松鼠变成蹦跳的毛绒玩偶"></a><br>
 <b><a href="../works/n1njacodex-493967.md">儿童画松鼠变成蹦跳的毛绒玩偶</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 6,495 · ♥ 120</sub>
+<sub>@⁠N1njaCodex · ▶ 6,521 · ♥ 120</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/explorax-896663.md"><img src="../assets/covers/explorax-896663.webp" width="400" alt="晨雾日本梯田与路边贩卖机"></a><br>
 <b><a href="../works/explorax-896663.md">晨雾日本梯田与路边贩卖机</a></b><br>
-<sub>@⁠exploraX_ · ▶ 6,062 · ♥ 114</sub>
+<sub>@⁠exploraX_ · ▶ 6,096 · ♥ 114</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-087688.md"><img src="../assets/covers/pr0mptcat-087688.webp" width="400" alt="火山喷发下的夜航蒸汽船"></a><br>
 <b><a href="../works/pr0mptcat-087688.md">火山喷发下的夜航蒸汽船</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 4,643 · ♥ 113</sub>
+<sub>@⁠pr0mptcat · ▶ 4,647 · ♥ 113</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-216344.md"><img src="../assets/covers/andrewonxyz-216344.webp" width="400" alt="代码绣出的中世纪骑士挂毯"></a><br>
 <b><a href="../works/andrewonxyz-216344.md">代码绣出的中世纪骑士挂毯</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 4,192 · ♥ 95</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 4,895 · ♥ 100</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-264390.md"><img src="../assets/covers/pr0mptcat-264390.webp" width="400" alt="绿色超跑飞驰在棕榈海岸公路"></a><br>
 <b><a href="../works/pr0mptcat-264390.md">绿色超跑飞驰在棕榈海岸公路</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 4,201 · ♥ 83</sub>
+<sub>@⁠pr0mptcat · ▶ 4,265 · ♥ 83</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/mr-salio-755846.md"><img src="../assets/covers/mr-salio-755846.webp" width="400" alt="特斯拉 Roadster 的棕色座舱"></a><br>
 <b><a href="../works/mr-salio-755846.md">特斯拉 Roadster 的棕色座舱</a></b><br>
-<sub>@⁠Mr_Salio · ▶ 4,253 · ♥ 66</sub>
+<sub>@⁠Mr_Salio · ▶ 4,260 · ♥ 66</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/laxmanacharyaa-723448.md"><img src="../assets/covers/laxmanacharyaa-723448.webp" width="400" alt="75 秒做出的火箭发射宣传片"></a><br>
 <b><a href="../works/laxmanacharyaa-723448.md">75 秒做出的火箭发射宣传片</a></b><br>
-<sub>@⁠laxmanacharyaa · ▶ 3,069 · ♥ 66</sub>
+<sub>@⁠laxmanacharyaa · ▶ 3,080 · ♥ 65</sub>
 </td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-904994.md"><img src="../assets/covers/n1njacodex-904994.webp" width="400" alt="一只眼超大的涂鸦毛绒鼠"></a><br>
 <b><a href="../works/n1njacodex-904994.md">一只眼超大的涂鸦毛绒鼠</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2,563 · ♥ 51</sub>
+<sub>@⁠N1njaCodex · ▶ 2,597 · ♥ 51</sub>
 </td>
 </tr>
 <tr>
@@ -135,31 +135,31 @@
 <td width="50%" valign="top">
 <a href="../works/sadalbert10-911107.md"><img src="../assets/covers/sadalbert10-911107.webp" width="400" alt="紫色雪峰下的松林山坡"></a><br>
 <b><a href="../works/sadalbert10-911107.md">紫色雪峰下的松林山坡</a></b><br>
-<sub>@⁠SadAlbert10 · ▶ 2,953 · ♥ 43</sub>
+<sub>@⁠SadAlbert10 · ▶ 2,956 · ♥ 43</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/yangleiocx3-494759.md"><img src="../assets/covers/yangleiocx3-494759.webp" width="400" alt="日全食下，围巾白鸟骑车过海"></a><br>
 <b><a href="../works/yangleiocx3-494759.md">日全食下，围巾白鸟骑车过海</a></b><br>
-<sub>@⁠yangleiocx3 · ▶ 7,007 · ♥ 41</sub>
+<sub>@⁠yangleiocx3 · ▶ 7,030 · ♥ 41</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/mylesbaim-412059.md"><img src="../assets/covers/mylesbaim-412059.webp" width="400" alt="复刻《铃芽之旅》：水中废墟里的门"></a><br>
 <b><a href="../works/mylesbaim-412059.md">复刻《铃芽之旅》：水中废墟里的门</a></b><br>
-<sub>@⁠mylesBaiM · ▶ 3,855 · ♥ 41</sub>
+<sub>@⁠mylesBaiM · ▶ 3,870 · ♥ 41</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-927525.md"><img src="../assets/covers/n1njacodex-927525.webp" width="400" alt="脖子超长的蜡笔狮子毛绒版"></a><br>
 <b><a href="../works/n1njacodex-927525.md">脖子超长的蜡笔狮子毛绒版</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 1,866 · ♥ 36</sub>
+<sub>@⁠N1njaCodex · ▶ 1,891 · ♥ 36</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-082892.md"><img src="../assets/covers/andrewonxyz-082892.webp" width="400" alt="「我已抵达」：光环中裂开的人像"></a><br>
 <b><a href="../works/andrewonxyz-082892.md">「我已抵达」：光环中裂开的人像</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 2,201 · ♥ 29</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 2,217 · ♥ 29</sub>
 </td>
 </tr>
 <tr>
@@ -171,38 +171,38 @@
 <td width="50%" valign="top">
 <a href="../works/mylesbaim-720832.md"><img src="../assets/covers/mylesbaim-720832.webp" width="400" alt="复刻《铃芽之旅》：荒草中的摩天轮"></a><br>
 <b><a href="../works/mylesbaim-720832.md">复刻《铃芽之旅》：荒草中的摩天轮</a></b><br>
-<sub>@⁠mylesBaiM · ▶ 2,338 · ♥ 25</sub>
+<sub>@⁠mylesBaiM · ▶ 2,361 · ♥ 25</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-721211.md"><img src="../assets/covers/andrewonxyz-721211.webp" width="400" alt="Singularitas：宝石光隧"></a><br>
 <b><a href="../works/andrewonxyz-721211.md">Singularitas：宝石光隧</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 1,076 · ♥ 24</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 1,221 · ♥ 25</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/rjasonha-128023.md"><img src="../assets/covers/rjasonha-128023.webp" width="400" alt="霓虹街头拉面的章鱼师傅"></a><br>
 <b><a href="../works/rjasonha-128023.md">霓虹街头拉面的章鱼师傅</a></b><br>
-<sub>@⁠RJasonHA · ▶ 4,259 · ♥ 23</sub>
+<sub>@⁠RJasonHA · ▶ 4,267 · ♥ 23</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/leviwoyun-294265.md"><img src="../assets/covers/leviwoyun-294265.webp" width="400" alt="temp = 30：升温中的峡谷湖面"></a><br>
 <b><a href="../works/leviwoyun-294265.md">temp = 30：升温中的峡谷湖面</a></b><br>
-<sub>@⁠Leviwoyun · ▶ 1,422 · ♥ 23</sub>
+<sub>@⁠Leviwoyun · ▶ 1,479 · ♥ 23</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/promptrumble-162523.md"><img src="../assets/covers/promptrumble-162523.webp" width="400" alt="小拖船航行在灯下的旧海图上"></a><br>
 <b><a href="../works/promptrumble-162523.md">小拖船航行在灯下的旧海图上</a></b><br>
-<sub>@⁠PromptRumble · ▶ 357 · ♥ 16</sub>
+<sub>@⁠PromptRumble · ▶ 403 · ♥ 16</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/spectromachina-394274.md"><img src="../assets/covers/spectromachina-394274.webp" width="400" alt="飞船穿越水晶陨石带，49 秒做成"></a><br>
 <b><a href="../works/spectromachina-394274.md">飞船穿越水晶陨石带，49 秒做成</a></b><br>
-<sub>@⁠Spectromachina · ▶ 803 · ♥ 12</sub>
+<sub>@⁠Spectromachina · ▶ 808 · ♥ 12</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/shashin-bhaskar-725907.md"><img src="../assets/covers/shashin-bhaskar-725907.webp" width="400" alt="拼布草地上吃草的小羊微缩景"></a><br>
@@ -214,36 +214,36 @@
 <td width="50%" valign="top">
 <a href="../works/aliarifsoydas-204104.md"><img src="../assets/covers/aliarifsoydas-204104.webp" width="400" alt="夕阳下弯成球面的伊斯坦布尔"></a><br>
 <b><a href="../works/aliarifsoydas-204104.md">夕阳下弯成球面的伊斯坦布尔</a></b><br>
-<sub>@⁠aliarifsoydas · ▶ 209 · ♥ 5</sub>
+<sub>@⁠aliarifsoydas · ▶ 215 · ♥ 5</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/zincharbor-520929.md"><img src="../assets/covers/zincharbor-520929.webp" width="400" alt="桌上的方脑袋电视小机器人"></a><br>
 <b><a href="../works/zincharbor-520929.md">桌上的方脑袋电视小机器人</a></b><br>
-<sub>@⁠zincharbor · ▶ 122 · ♥ 5</sub>
+<sub>@⁠zincharbor · ▶ 123 · ♥ 5</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/dannyspvnk-130703.md"><img src="../assets/covers/dannyspvnk-130703.webp" width="400" alt="蛇鹫骑单车穿越非洲草原"></a><br>
-<b><a href="../works/dannyspvnk-130703.md">蛇鹫骑单车穿越非洲草原</a></b><br>
-<sub>@⁠Dannyspvnk · ▶ 278 · ♥ 2</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/low-perplexity-426996.md"><img src="../assets/covers/low-perplexity-426996.webp" width="400" alt="自写重拓扑工具，为动漫少女铺四边面"></a><br>
 <b><a href="../works/low-perplexity-426996.md">自写重拓扑工具，为动漫少女铺四边面</a></b><br>
-<sub>@⁠low_perplexity · ▶ 203 · ♥ 2</sub>
+<sub>@⁠low_perplexity · ▶ 520 · ♥ 4</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/dannyspvnk-130703.md"><img src="../assets/covers/dannyspvnk-130703.webp" width="400" alt="蛇鹫骑单车穿越非洲草原"></a><br>
+<b><a href="../works/dannyspvnk-130703.md">蛇鹫骑单车穿越非洲草原</a></b><br>
+<sub>@⁠Dannyspvnk · ▶ 282 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/leo-xiaolei-528052.md"><img src="../assets/covers/leo-xiaolei-528052.webp" width="400" alt="用设计工具框选太阳"></a><br>
 <b><a href="../works/leo-xiaolei-528052.md">用设计工具框选太阳</a></b><br>
-<sub>@⁠leo_xiaolei · ▶ 832 · ♥ 0</sub>
+<sub>@⁠leo_xiaolei · ▶ 833 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/dboy-yi2025-591194.md"><img src="../assets/covers/dboy-yi2025-591194.webp" width="400" alt="以假乱真的城市夜间车流"></a><br>
 <b><a href="../works/dboy-yi2025-591194.md">以假乱真的城市夜间车流</a></b><br>
-<sub>@⁠dboy_yi2025 · ▶ 113 · ♥ 0</sub>
+<sub>@⁠dboy_yi2025 · ▶ 114 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
@@ -255,14 +255,14 @@
 <td width="50%" valign="top">
 <a href="../works/mixiqp-538111.md"><img src="../assets/covers/mixiqp-538111.webp" width="400" alt="月夜栈桥上骑车的鹈鹕，车轮生光"></a><br>
 <b><a href="../works/mixiqp-538111.md">月夜栈桥上骑车的鹈鹕，车轮生光</a></b><br>
-<sub>@⁠Mixiqp · ▶ 87 · ♥ 0</sub>
+<sub>@⁠Mixiqp · ▶ 90 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/888wing-237508.md"><img src="../assets/covers/888wing-237508.webp" width="400" alt="水边亮灯的卡通日式城堡"></a><br>
 <b><a href="../works/888wing-237508.md">水边亮灯的卡通日式城堡</a></b><br>
-<sub>@⁠888wing · ▶ 86 · ♥ 0</sub>
+<sub>@⁠888wing · ▶ 88 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/yinghao189761-223021.md"><img src="../assets/covers/yinghao189761-223021.webp" width="400" alt="围红围巾的鹈鹕在海边骑单车"></a><br>

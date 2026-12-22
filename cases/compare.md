@@ -3,153 +3,165 @@
 
 [← All categories](../README.md#categories) · [简体中文](compare.zh-CN.md)
 
-<sub>373 works · page 1 of 2 · most liked first</sub>
+<sub>381 works · page 1 of 2 · most liked first</sub>
 
 **1** · [2](compare-2.md)
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/alexalbert-971953.md"><img src="../assets/covers/alexalbert-971953.webp" width="400" alt="Opus 4.5 vs 5.6: a pelican riding a bicycle"></a><br>
+<b><a href="../works/alexalbert-971953.md">Opus 4.5 vs 5.6: a pelican riding a bicycle</a></b><br>
+<sub>@⁠alexalbert__ · ▶ 1.19M · ♥ 19.2K</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/n1njacodex-126856.md"><img src="../assets/covers/n1njacodex-126856.webp" width="400" alt="Opus 5.5 vs 5.6: desert gas station at sunset"></a><br>
 <b><a href="../works/n1njacodex-126856.md">Opus 5.5 vs 5.6: desert gas station at sunset</a></b><br>
 <sub>@⁠N1njaCodex · ▶ 597K · ♥ 3.3K</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/marcthecreatorr-175477.md"><img src="../assets/covers/marcthecreatorr-175477.webp" width="400" alt="Opus 5.6 vs 5.5: SVG fox in a library at night"></a><br>
-<b><a href="../works/marcthecreatorr-175477.md">Opus 5.6 vs 5.5: SVG fox in a library at night</a></b><br>
-<sub>@⁠marcthecreatorr · ▶ 351K · ♥ 1.7K</sub>
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/semichenkko-994862.md"><img src="../assets/covers/semichenkko-994862.webp" width="400" alt="Opus 5.6 vs Astra 6.2: clay gas mask in Blender"></a><br>
-<b><a href="../works/semichenkko-994862.md">Opus 5.6 vs Astra 6.2: clay gas mask in Blender</a></b><br>
-<sub>@⁠semichenkko · ▶ 301K · ♥ 1.2K</sub>
+<a href="../works/marcthecreatorr-175477.md"><img src="../assets/covers/marcthecreatorr-175477.webp" width="400" alt="Opus 5.6 vs 5.5: SVG fox in a library at night"></a><br>
+<b><a href="../works/marcthecreatorr-175477.md">Opus 5.6 vs 5.5: SVG fox in a library at night</a></b><br>
+<sub>@⁠marcthecreatorr · ▶ 353K · ♥ 1.7K</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/haruk9an-035526.md"><img src="../assets/covers/haruk9an-035526.webp" width="400" alt="Fable 5.2 vs Opus 5.6: GTA 6-style airboat swamp"></a><br>
 <b><a href="../works/haruk9an-035526.md">Fable 5.2 vs Opus 5.6: GTA 6-style airboat swamp</a></b><br>
-<sub>@⁠Haruk9an · ▶ 6.38M · ♥ 1.1K</sub>
+<sub>@⁠Haruk9an · ▶ 7.41M · ♥ 1.3K</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/0xrhinox-013898.md"><img src="../assets/covers/0xrhinox-013898.webp" width="400" alt="MiniMax M4 vs Opus 5.6: chainsawing a nutcracker"></a><br>
-<b><a href="../works/0xrhinox-013898.md">MiniMax M4 vs Opus 5.6: chainsawing a nutcracker</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 188K · ♥ 1K</sub>
+<a href="../works/meent0-948176.md"><img src="../assets/covers/meent0-948176.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: sculpting a character"></a><br>
+<b><a href="../works/meent0-948176.md">Opus 5.6 vs GPT-6.3 Astra: sculpting a character</a></b><br>
+<sub>@⁠meent0 · ▶ 402K · ♥ 1.3K</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-713966.md"><img src="../assets/covers/n1njacodex-713966.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: carving a toy soldier"></a><br>
-<b><a href="../works/n1njacodex-713966.md">GPT-6.3 Astra vs Opus 5.6: carving a toy soldier</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 527K · ♥ 994</sub>
+<a href="../works/semichenkko-994862.md"><img src="../assets/covers/semichenkko-994862.webp" width="400" alt="Opus 5.6 vs Astra 6.2: clay gas mask in Blender"></a><br>
+<b><a href="../works/semichenkko-994862.md">Opus 5.6 vs Astra 6.2: clay gas mask in Blender</a></b><br>
+<sub>@⁠semichenkko · ▶ 302K · ♥ 1.2K</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0chob-712981.md"><img src="../assets/covers/0chob-712981.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: red supercar in snow"></a><br>
 <b><a href="../works/0chob-712981.md">GPT-6.3 Astra vs Opus 5.6: red supercar in snow</a></b><br>
-<sub>@⁠0chob · ▶ 420K · ♥ 970</sub>
+<sub>@⁠0chob · ▶ 448K · ♥ 1K</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/hhajiminb-039480.md"><img src="../assets/covers/hhajiminb-039480.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: candy cane from syrup"></a><br>
-<b><a href="../works/hhajiminb-039480.md">Opus 5.6 vs GPT-6.3 Astra: candy cane from syrup</a></b><br>
-<sub>@⁠HHAJIMINB · ▶ 540K · ♥ 952</sub>
+<a href="../works/0xrhinox-013898.md"><img src="../assets/covers/0xrhinox-013898.webp" width="400" alt="MiniMax M4 vs Opus 5.6: chainsawing a nutcracker"></a><br>
+<b><a href="../works/0xrhinox-013898.md">MiniMax M4 vs Opus 5.6: chainsawing a nutcracker</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 189K · ♥ 1K</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-713966.md"><img src="../assets/covers/n1njacodex-713966.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: carving a toy soldier"></a><br>
+<b><a href="../works/n1njacodex-713966.md">GPT-6.3 Astra vs Opus 5.6: carving a toy soldier</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 529K · ♥ 994</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-817084.md"><img src="../assets/covers/pr0mptcat-817084.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: snowcat in a blizzard"></a><br>
 <b><a href="../works/pr0mptcat-817084.md">Opus 5.6 vs GPT-6.2 Astra: snowcat in a blizzard</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 77.7K · ♥ 681</sub>
+<sub>@⁠pr0mptcat · ▶ 77.9K · ♥ 679</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-170740.md"><img src="../assets/covers/pr0mptcat-170740.webp" width="400" alt="Opus 5.6 vs 5.5: rescue helicopter in a storm"></a><br>
 <b><a href="../works/pr0mptcat-170740.md">Opus 5.6 vs 5.5: rescue helicopter in a storm</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 72.1K · ♥ 647</sub>
+<sub>@⁠pr0mptcat · ▶ 72.3K · ♥ 645</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-552304.md"><img src="../assets/covers/0xrhinox-552304.webp" width="400" alt="MiniMax M4 vs Opus 5.6: gingerbread man dough"></a><br>
 <b><a href="../works/0xrhinox-552304.md">MiniMax M4 vs Opus 5.6: gingerbread man dough</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 164K · ♥ 615</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/mylesbaim-583829.md"><img src="../assets/covers/mylesbaim-583829.webp" width="400" alt="6.3 Astra vs Opus 5.6: Weathering With You storm"></a><br>
-<b><a href="../works/mylesbaim-583829.md">6.3 Astra vs Opus 5.6: Weathering With You storm</a></b><br>
-<sub>@⁠mylesBaiM · ▶ 212K · ♥ 586</sub>
+<sub>@⁠0xRhinoX · ▶ 165K · ♥ 615</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/mylesbaim-583829.md"><img src="../assets/covers/mylesbaim-583829.webp" width="400" alt="6.3 Astra vs Opus 5.6: Weathering With You storm"></a><br>
+<b><a href="../works/mylesbaim-583829.md">6.3 Astra vs Opus 5.6: Weathering With You storm</a></b><br>
+<sub>@⁠mylesBaiM · ▶ 213K · ♥ 586</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/pr0mptcat-795501.md"><img src="../assets/covers/pr0mptcat-795501.webp" width="400" alt="Opus 5.6 vs 5.5: rally car in a dark forest"></a><br>
 <b><a href="../works/pr0mptcat-795501.md">Opus 5.6 vs 5.5: rally car in a dark forest</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 129K · ♥ 586</sub>
+<sub>@⁠pr0mptcat · ▶ 130K · ♥ 585</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-597154.md"><img src="../assets/covers/n1njacodex-597154.webp" width="400" alt="Opus 5.5 vs 5.6: windmill under a blazing sunset"></a><br>
 <b><a href="../works/n1njacodex-597154.md">Opus 5.5 vs 5.6: windmill under a blazing sunset</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 69K · ♥ 530</sub>
+<sub>@⁠N1njaCodex · ▶ 69.1K · ♥ 531</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/lumesssss-044773.md"><img src="../assets/covers/lumesssss-044773.webp" width="400" alt="Opus 5.6 vs Astra 6.3 vs Neon 4: make my cat"></a><br>
+<b><a href="../works/lumesssss-044773.md">Opus 5.6 vs Astra 6.3 vs Neon 4: make my cat</a></b><br>
+<sub>@⁠Lumesssss · ▶ 3.17M · ♥ 527</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-519627.md"><img src="../assets/covers/pr0mptcat-519627.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: boat among sea cliffs"></a><br>
 <b><a href="../works/pr0mptcat-519627.md">GPT-6.3 Astra vs Opus 5.6: boat among sea cliffs</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 70.8K · ♥ 459</sub>
+<sub>@⁠pr0mptcat · ▶ 75.3K · ♥ 467</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/theaidesk-943911.md"><img src="../assets/covers/theaidesk-943911.webp" width="400" alt="Opus 5.5 vs 5.6: castle on a misty cliff at dusk"></a><br>
 <b><a href="../works/theaidesk-943911.md">Opus 5.5 vs 5.6: castle on a misty cliff at dusk</a></b><br>
-<sub>@⁠theaidesk_ · ▶ 32.4K · ♥ 405</sub>
+<sub>@⁠theaidesk_ · ▶ 32.5K · ♥ 405</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-615488.md"><img src="../assets/covers/n1njacodex-615488.webp" width="400" alt="Opus 5.5 vs 5.6: red-sailed junk in a karst bay"></a><br>
 <b><a href="../works/n1njacodex-615488.md">Opus 5.5 vs 5.6: red-sailed junk in a karst bay</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 24.7K · ♥ 390</sub>
+<sub>@⁠N1njaCodex · ▶ 24.8K · ♥ 390</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/jamesmalsawm-986927.md"><img src="../assets/covers/jamesmalsawm-986927.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: snowy lantern town"></a><br>
 <b><a href="../works/jamesmalsawm-986927.md">Opus 5.6 vs Gemini 4 Neon: snowy lantern town</a></b><br>
-<sub>@⁠JamesMalsawm · ▶ 54.5K · ♥ 362</sub>
+<sub>@⁠JamesMalsawm · ▶ 54.8K · ♥ 362</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-123361.md"><img src="../assets/covers/pr0mptcat-123361.webp" width="400" alt="Opus 5.6 vs 5.5: airliner on a runway at dusk"></a><br>
 <b><a href="../works/pr0mptcat-123361.md">Opus 5.6 vs 5.5: airliner on a runway at dusk</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 37.2K · ♥ 360</sub>
+<sub>@⁠pr0mptcat · ▶ 37.2K · ♥ 359</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-625478.md"><img src="../assets/covers/0xrhinox-625478.webp" width="400" alt="MiniMax M4 vs Opus 5.6: chocolate Santa, poured"></a><br>
 <b><a href="../works/0xrhinox-625478.md">MiniMax M4 vs Opus 5.6: chocolate Santa, poured</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 234K · ♥ 331</sub>
+<sub>@⁠0xRhinoX · ▶ 236K · ♥ 332</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0chob-307994.md"><img src="../assets/covers/0chob-307994.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: raising Stonehenge"></a><br>
 <b><a href="../works/0chob-307994.md">GPT-6.3 Astra vs Opus 5.6: raising Stonehenge</a></b><br>
-<sub>@⁠0chob · ▶ 100K · ♥ 325</sub>
+<sub>@⁠0chob · ▶ 101K · ♥ 326</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/semichenkko-402821.md"><img src="../assets/covers/semichenkko-402821.webp" width="400" alt="Opus 5.6 vs Astra 6.2: orange-suited astronaut"></a><br>
 <b><a href="../works/semichenkko-402821.md">Opus 5.6 vs Astra 6.2: orange-suited astronaut</a></b><br>
-<sub>@⁠semichenkko · ▶ 123K · ♥ 318</sub>
+<sub>@⁠semichenkko · ▶ 124K · ♥ 319</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/pr0mptcat-539387.md"><img src="../assets/covers/pr0mptcat-539387.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: autumn rally stage"></a><br>
-<b><a href="../works/pr0mptcat-539387.md">GPT-6.3 Astra vs Opus 5.6: autumn rally stage</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 50.7K · ♥ 316</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/pr0mptcat-917927.md"><img src="../assets/covers/pr0mptcat-917927.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: supercar in the rain"></a><br>
 <b><a href="../works/pr0mptcat-917927.md">GPT-6.3 Astra vs Opus 5.6: supercar in the rain</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 62.4K · ♥ 311</sub>
+<sub>@⁠pr0mptcat · ▶ 64.5K · ♥ 316</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-539387.md"><img src="../assets/covers/pr0mptcat-539387.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: autumn rally stage"></a><br>
+<b><a href="../works/pr0mptcat-539387.md">GPT-6.3 Astra vs Opus 5.6: autumn rally stage</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 50.9K · ♥ 314</sub>
 </td>
 </tr>
 <tr>
@@ -161,355 +173,391 @@
 <td width="50%" valign="top">
 <a href="../works/andreysuperior-358853.md"><img src="../assets/covers/andreysuperior-358853.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: helicopter by cliffs"></a><br>
 <b><a href="../works/andreysuperior-358853.md">GPT-6.3 Astra vs Opus 5.6: helicopter by cliffs</a></b><br>
-<sub>@⁠andreysuperior · ▶ 62K · ♥ 298</sub>
+<sub>@⁠andreysuperior · ▶ 62.6K · ♥ 299</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-810285.md"><img src="../assets/covers/0xorionvega-810285.webp" width="400" alt="Gemini 4 Neon vs Opus 5.6: plague doctor mask"></a><br>
 <b><a href="../works/0xorionvega-810285.md">Gemini 4 Neon vs Opus 5.6: plague doctor mask</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 45.9K · ♥ 298</sub>
+<sub>@⁠0xOrionVega · ▶ 46.1K · ♥ 298</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/vib3coded-026855.md"><img src="../assets/covers/vib3coded-026855.webp" width="400" alt="Opus 5.6 vs 5.5: Leopard 2A7 tank in misty woods"></a><br>
 <b><a href="../works/vib3coded-026855.md">Opus 5.6 vs 5.5: Leopard 2A7 tank in misty woods</a></b><br>
-<sub>@⁠vib3coded · ▶ 23.1K · ♥ 274</sub>
+<sub>@⁠vib3coded · ▶ 23.3K · ♥ 274</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-150815.md"><img src="../assets/covers/n1njacodex-150815.webp" width="400" alt="Opus 5.6 vs Astra 6.2: crested bronze helmet"></a><br>
 <b><a href="../works/n1njacodex-150815.md">Opus 5.6 vs Astra 6.2: crested bronze helmet</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 73.7K · ♥ 266</sub>
+<sub>@⁠N1njaCodex · ▶ 73.8K · ♥ 266</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-133825.md"><img src="../assets/covers/pr0mptcat-133825.webp" width="400" alt="Opus 5.6 vs 5.5: plow truck on a wet night road"></a><br>
 <b><a href="../works/pr0mptcat-133825.md">Opus 5.6 vs 5.5: plow truck on a wet night road</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 63.2K · ♥ 262</sub>
+<sub>@⁠pr0mptcat · ▶ 63.3K · ♥ 262</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/lucian-03-111807.md"><img src="../assets/covers/lucian-03-111807.webp" width="400" alt="Opus 5.6 vs 5.5: yellow excavator simulator"></a><br>
 <b><a href="../works/lucian-03-111807.md">Opus 5.6 vs 5.5: yellow excavator simulator</a></b><br>
-<sub>@⁠lucian__03 · ▶ 28.4K · ♥ 240</sub>
+<sub>@⁠lucian__03 · ▶ 28.5K · ♥ 240</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-723924.md"><img src="../assets/covers/0xrhinox-723924.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: brass diving helmet"></a><br>
 <b><a href="../works/0xrhinox-723924.md">Opus 5.6 vs Gemini 4 Neon: brass diving helmet</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 48.1K · ♥ 234</sub>
+<sub>@⁠0xRhinoX · ▶ 48.2K · ♥ 235</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/mrtacticalx-452937.md"><img src="../assets/covers/mrtacticalx-452937.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: rooftop glass pool"></a><br>
+<b><a href="../works/mrtacticalx-452937.md">Opus 5.6 vs GPT-6.3 Astra: rooftop glass pool</a></b><br>
+<sub>@⁠MrTacticalX · ▶ 46.3K · ♥ 223</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-357265.md"><img src="../assets/covers/pr0mptcat-357265.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: creek in a red canyon"></a><br>
 <b><a href="../works/pr0mptcat-357265.md">GPT-6.3 Astra vs Opus 5.6: creek in a red canyon</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 34.5K · ♥ 215</sub>
+<sub>@⁠pr0mptcat · ▶ 35.2K · ♥ 216</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/omedvibecodes-615753.md"><img src="../assets/covers/omedvibecodes-615753.webp" width="400" alt="Opus 5.5 vs 5.6: desert temple-fortress"></a><br>
 <b><a href="../works/omedvibecodes-615753.md">Opus 5.5 vs 5.6: desert temple-fortress</a></b><br>
-<sub>@⁠OmedVibeCodes · ▶ 20.2K · ♥ 215</sub>
+<sub>@⁠OmedVibeCodes · ▶ 20.5K · ♥ 216</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/maxq5xs-780481.md"><img src="../assets/covers/maxq5xs-780481.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: horned frost sword"></a><br>
 <b><a href="../works/maxq5xs-780481.md">Opus 5.6 vs GPT-6.3 Astra: horned frost sword</a></b><br>
-<sub>@⁠Maxq5xs · ▶ 54.5K · ♥ 210</sub>
+<sub>@⁠Maxq5xs · ▶ 54.6K · ♥ 210</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-113269.md"><img src="../assets/covers/0xrhinox-113269.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: Tutankhamun's mask"></a><br>
 <b><a href="../works/0xrhinox-113269.md">Opus 5.6 vs Gemini 4 Neon: Tutankhamun's mask</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 85.3K · ♥ 201</sub>
+<sub>@⁠0xRhinoX · ▶ 85.6K · ♥ 201</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0chob-064038.md"><img src="../assets/covers/0chob-064038.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: building the Eiffel"></a><br>
+<b><a href="../works/0chob-064038.md">GPT-6.3 Astra vs Opus 5.6: building the Eiffel</a></b><br>
+<sub>@⁠0chob · ▶ 48.6K · ♥ 199</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/aura-uniiiii-637326.md"><img src="../assets/covers/aura-uniiiii-637326.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: white stone dragon"></a><br>
+<b><a href="../works/aura-uniiiii-637326.md">Opus 5.6 vs GPT-6.3 Astra: white stone dragon</a></b><br>
+<sub>@⁠aura_uniiiii · ▶ 55.1K · ♥ 198</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/rezait00-442564.md"><img src="../assets/covers/rezait00-442564.webp" width="400" alt="Opus 5.6 vs 5.5: car headlights in pure Three.js"></a><br>
 <b><a href="../works/rezait00-442564.md">Opus 5.6 vs 5.5: car headlights in pure Three.js</a></b><br>
-<sub>@⁠RezAIT00 · ▶ 15.5K · ♥ 186</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/vib3coded-252689.md"><img src="../assets/covers/vib3coded-252689.webp" width="400" alt="Opus 5.6 vs 5.5: Abrams tank in desert dunes"></a><br>
-<b><a href="../works/vib3coded-252689.md">Opus 5.6 vs 5.5: Abrams tank in desert dunes</a></b><br>
-<sub>@⁠vib3coded · ▶ 13.3K · ♥ 179</sub>
+<sub>@⁠RezAIT00 · ▶ 15.6K · ♥ 186</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/vib3coded-252689.md"><img src="../assets/covers/vib3coded-252689.webp" width="400" alt="Opus 5.6 vs 5.5: Abrams tank in desert dunes"></a><br>
+<b><a href="../works/vib3coded-252689.md">Opus 5.6 vs 5.5: Abrams tank in desert dunes</a></b><br>
+<sub>@⁠vib3coded · ▶ 13.4K · ♥ 179</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/pr0mptcat-200938.md"><img src="../assets/covers/pr0mptcat-200938.webp" width="400" alt="Opus 5.6 vs 5.5: wildfire ringing a forest lake"></a><br>
 <b><a href="../works/pr0mptcat-200938.md">Opus 5.6 vs 5.5: wildfire ringing a forest lake</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 29.7K · ♥ 175</sub>
+<sub>@⁠pr0mptcat · ▶ 29.9K · ♥ 175</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-515107.md"><img src="../assets/covers/n1njacodex-515107.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: tree carved from ice"></a><br>
 <b><a href="../works/n1njacodex-515107.md">GPT-6.3 Astra vs Opus 5.6: tree carved from ice</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 26.6K · ♥ 175</sub>
+<sub>@⁠N1njaCodex · ▶ 26.8K · ♥ 175</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-534382.md"><img src="../assets/covers/pr0mptcat-534382.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: toy rally car"></a><br>
+<b><a href="../works/pr0mptcat-534382.md">GPT-6.3 Astra vs Opus 5.6: toy rally car</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 18.2K · ♥ 169</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/devdivygoyal-140538.md"><img src="../assets/covers/devdivygoyal-140538.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: helicopters at sunset"></a><br>
+<b><a href="../works/devdivygoyal-140538.md">GPT-6.3 Astra vs Opus 5.6: helicopters at sunset</a></b><br>
+<sub>@⁠devdivygoyal · ▶ 41K · ♥ 168</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/athensxbt-829713.md"><img src="../assets/covers/athensxbt-829713.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: tourbillon watch"></a><br>
+<b><a href="../works/athensxbt-829713.md">GPT-6.3 Astra vs Opus 5.6: tourbillon watch</a></b><br>
+<sub>@⁠athensxbt · ▶ 26.4K · ♥ 166</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-784392.md"><img src="../assets/covers/n1njacodex-784392.webp" width="400" alt="Opus 5.6 vs Astra 6.2: masked LEGO fighter pilot"></a><br>
 <b><a href="../works/n1njacodex-784392.md">Opus 5.6 vs Astra 6.2: masked LEGO fighter pilot</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 25.2K · ♥ 167</sub>
+<sub>@⁠N1njaCodex · ▶ 25.3K · ♥ 166</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/devdivygoyal-140538.md"><img src="../assets/covers/devdivygoyal-140538.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: helicopters at sunset"></a><br>
-<b><a href="../works/devdivygoyal-140538.md">GPT-6.3 Astra vs Opus 5.6: helicopters at sunset</a></b><br>
-<sub>@⁠devdivygoyal · ▶ 38K · ♥ 164</sub>
+<a href="../works/zuvexxx-211575.md"><img src="../assets/covers/zuvexxx-211575.webp" width="400" alt="Opus 5.6 vs Astra 6.2: crystal-quilled hedgehog"></a><br>
+<b><a href="../works/zuvexxx-211575.md">Opus 5.6 vs Astra 6.2: crystal-quilled hedgehog</a></b><br>
+<sub>@⁠zuvexxx · ▶ 29.9K · ♥ 165</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/vib3coded-770468.md"><img src="../assets/covers/vib3coded-770468.webp" width="400" alt="GPT-6.2 Astra vs Opus 5.6: spaceship above Earth"></a><br>
 <b><a href="../works/vib3coded-770468.md">GPT-6.2 Astra vs Opus 5.6: spaceship above Earth</a></b><br>
-<sub>@⁠vib3coded · ▶ 21.6K · ♥ 163</sub>
+<sub>@⁠vib3coded · ▶ 21.9K · ♥ 162</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/zuvexxx-211575.md"><img src="../assets/covers/zuvexxx-211575.webp" width="400" alt="Opus 5.6 vs Astra 6.2: crystal-quilled hedgehog"></a><br>
-<b><a href="../works/zuvexxx-211575.md">Opus 5.6 vs Astra 6.2: crystal-quilled hedgehog</a></b><br>
-<sub>@⁠zuvexxx · ▶ 29.6K · ♥ 162</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-452812.md"><img src="../assets/covers/pr0mptcat-452812.webp" width="400" alt="Opus 5.6 vs Fable 5.2 + Astra: burning oil rig"></a><br>
 <b><a href="../works/pr0mptcat-452812.md">Opus 5.6 vs Fable 5.2 + Astra: burning oil rig</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 25.7K · ♥ 161</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/spac89-644288.md"><img src="../assets/covers/spac89-644288.webp" width="400" alt="Opus 5.6 vs 5.5: pearly ribbed S-curves in a row"></a><br>
-<b><a href="../works/spac89-644288.md">Opus 5.6 vs 5.5: pearly ribbed S-curves in a row</a></b><br>
-<sub>@⁠SPAC89 · ▶ 16K · ♥ 158</sub>
+<sub>@⁠pr0mptcat · ▶ 25.8K · ♥ 161</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-942455.md"><img src="../assets/covers/n1njacodex-942455.webp" width="400" alt="Opus 5.6 vs Astra 6.2 vs Hy3D 3.6: hazmat diver"></a><br>
 <b><a href="../works/n1njacodex-942455.md">Opus 5.6 vs Astra 6.2 vs Hy3D 3.6: hazmat diver</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 15.7K · ♥ 158</sub>
+<sub>@⁠N1njaCodex · ▶ 15.9K · ♥ 159</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/pr0mptcat-643591.md"><img src="../assets/covers/pr0mptcat-643591.webp" width="400" alt="Opus 5.6 vs 5.5: meteor streaking toward the sea"></a><br>
-<b><a href="../works/pr0mptcat-643591.md">Opus 5.6 vs 5.5: meteor streaking toward the sea</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 20.8K · ♥ 155</sub>
+<a href="../works/spac89-644288.md"><img src="../assets/covers/spac89-644288.webp" width="400" alt="Opus 5.6 vs 5.5: pearly ribbed S-curves in a row"></a><br>
+<b><a href="../works/spac89-644288.md">Opus 5.6 vs 5.5: pearly ribbed S-curves in a row</a></b><br>
+<sub>@⁠SPAC89 · ▶ 16.1K · ♥ 158</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-643591.md"><img src="../assets/covers/pr0mptcat-643591.webp" width="400" alt="Opus 5.6 vs 5.5: meteor streaking toward the sea"></a><br>
+<b><a href="../works/pr0mptcat-643591.md">Opus 5.6 vs 5.5: meteor streaking toward the sea</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 20.9K · ♥ 155</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-051540.md"><img src="../assets/covers/0xorionvega-051540.webp" width="400" alt="MiniMax M4 vs Opus 5.6: chibi samurai's slash"></a><br>
 <b><a href="../works/0xorionvega-051540.md">MiniMax M4 vs Opus 5.6: chibi samurai's slash</a></b><br>
 <sub>@⁠0xOrionVega · ▶ 24.9K · ♥ 154</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-468486.md"><img src="../assets/covers/noclipepe-468486.webp" width="400" alt="Qwen4 vs Opus 5.6 vs Astra vs Neon: LEGO R2-D2"></a><br>
 <b><a href="../works/noclipepe-468486.md">Qwen4 vs Opus 5.6 vs Astra vs Neon: LEGO R2-D2</a></b><br>
-<sub>@⁠noclipepe · ▶ 21.2K · ♥ 153</sub>
+<sub>@⁠noclipepe · ▶ 21.5K · ♥ 153</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/rezait00-359527.md"><img src="../assets/covers/rezait00-359527.webp" width="400" alt="Opus 5.6 vs 5.5: Tokyo on a floating island"></a><br>
 <b><a href="../works/rezait00-359527.md">Opus 5.6 vs 5.5: Tokyo on a floating island</a></b><br>
 <sub>@⁠RezAIT00 · ▶ 20.6K · ♥ 148</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-405136.md"><img src="../assets/covers/pr0mptcat-405136.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: mountain supercar run"></a><br>
 <b><a href="../works/pr0mptcat-405136.md">GPT-6.3 Astra vs Opus 5.6: mountain supercar run</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 55.4K · ♥ 145</sub>
+<sub>@⁠pr0mptcat · ▶ 55.9K · ♥ 147</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-771349.md"><img src="../assets/covers/noclipepe-771349.webp" width="400" alt="Opus 5.6 vs 5.5: red-hot ball meets a watermelon"></a><br>
 <b><a href="../works/noclipepe-771349.md">Opus 5.6 vs 5.5: red-hot ball meets a watermelon</a></b><br>
-<sub>@⁠noclipepe · ▶ 59.5K · ♥ 140</sub>
+<sub>@⁠noclipepe · ▶ 59.6K · ♥ 140</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-147502.md"><img src="../assets/covers/shmopixbzn-147502.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: cursed sword in stone"></a><br>
 <b><a href="../works/shmopixbzn-147502.md">GPT-6.3 Astra vs Opus 5.6: cursed sword in stone</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 13.1K · ♥ 140</sub>
+<sub>@⁠shmopixbzn · ▶ 13.4K · ♥ 140</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-097917.md"><img src="../assets/covers/n1njacodex-097917.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: ice-sculpted owl"></a><br>
 <b><a href="../works/n1njacodex-097917.md">GPT-6.3 Astra vs Opus 5.6: ice-sculpted owl</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 51.4K · ♥ 136</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-964866.md"><img src="../assets/covers/aimind-ai-964866.webp" width="400" alt="Opus 5.5 vs 5.6: Eiffel Tower in Blender for $3"></a><br>
-<b><a href="../works/aimind-ai-964866.md">Opus 5.5 vs 5.6: Eiffel Tower in Blender for $3</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 20.9K · ♥ 135</sub>
+<sub>@⁠N1njaCodex · ▶ 52.2K · ♥ 136</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-964866.md"><img src="../assets/covers/aimind-ai-964866.webp" width="400" alt="Opus 5.5 vs 5.6: Eiffel Tower in Blender for $3"></a><br>
+<b><a href="../works/aimind-ai-964866.md">Opus 5.5 vs 5.6: Eiffel Tower in Blender for $3</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 20.9K · ♥ 134</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-900387.md"><img src="../assets/covers/pr0mptcat-900387.webp" width="400" alt="Opus 5.6 vs 5.5: helicopter over a snowy road"></a><br>
 <b><a href="../works/pr0mptcat-900387.md">Opus 5.6 vs 5.5: helicopter over a snowy road</a></b><br>
 <sub>@⁠pr0mptcat · ▶ 15.8K · ♥ 134</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-821712.md"><img src="../assets/covers/pr0mptcat-821712.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: jet ski off an island"></a><br>
 <b><a href="../works/pr0mptcat-821712.md">Opus 5.6 vs GPT-6.2 Astra: jet ski off an island</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 21.1K · ♥ 132</sub>
+<sub>@⁠pr0mptcat · ▶ 21.3K · ♥ 132</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/athensxbt-577138.md"><img src="../assets/covers/athensxbt-577138.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: Christmas steam train"></a><br>
+<b><a href="../works/athensxbt-577138.md">GPT-6.3 Astra vs Opus 5.6: Christmas steam train</a></b><br>
+<sub>@⁠athensxbt · ▶ 61.5K · ♥ 127</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-668129.md"><img src="../assets/covers/n1njacodex-668129.webp" width="400" alt="Opus 5.6 vs Astra 6.2: spiked crusader helmet"></a><br>
 <b><a href="../works/n1njacodex-668129.md">Opus 5.6 vs Astra 6.2: spiked crusader helmet</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 31.4K · ♥ 126</sub>
+<sub>@⁠N1njaCodex · ▶ 31.5K · ♥ 125</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/athensxbt-577138.md"><img src="../assets/covers/athensxbt-577138.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: Christmas steam train"></a><br>
-<b><a href="../works/athensxbt-577138.md">GPT-6.3 Astra vs Opus 5.6: Christmas steam train</a></b><br>
-<sub>@⁠athensxbt · ▶ 60.8K · ♥ 125</sub>
+<a href="../works/0xcodder-042791.md"><img src="../assets/covers/0xcodder-042791.webp" width="400" alt="Opus 5.6 vs Astra 6.2: rusty WALL-E in Blender"></a><br>
+<b><a href="../works/0xcodder-042791.md">Opus 5.6 vs Astra 6.2: rusty WALL-E in Blender</a></b><br>
+<sub>@⁠0xCodder · ▶ 22.6K · ♥ 125</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-288440.md"><img src="../assets/covers/pr0mptcat-288440.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: combine harvester"></a><br>
 <b><a href="../works/pr0mptcat-288440.md">Opus 5.6 vs GPT-6.2 Astra: combine harvester</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 22.4K · ♥ 124</sub>
+<sub>@⁠pr0mptcat · ▶ 22.5K · ♥ 123</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/0xcodder-042791.md"><img src="../assets/covers/0xcodder-042791.webp" width="400" alt="Opus 5.6 vs Astra 6.2: rusty WALL-E in Blender"></a><br>
-<b><a href="../works/0xcodder-042791.md">Opus 5.6 vs Astra 6.2: rusty WALL-E in Blender</a></b><br>
-<sub>@⁠0xCodder · ▶ 22.4K · ♥ 124</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-145939.md"><img src="../assets/covers/0xorionvega-145939.webp" width="400" alt="Opus 5.6 vs MiniMax M4: Hatsune Miku in Blender"></a><br>
 <b><a href="../works/0xorionvega-145939.md">Opus 5.6 vs MiniMax M4: Hatsune Miku in Blender</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 19.9K · ♥ 119</sub>
+<sub>@⁠0xOrionVega · ▶ 20K · ♥ 119</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-681345.md"><img src="../assets/covers/n1njacodex-681345.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: lit gingerbread house"></a><br>
 <b><a href="../works/n1njacodex-681345.md">GPT-6.3 Astra vs Opus 5.6: lit gingerbread house</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 16.5K · ♥ 119</sub>
+<sub>@⁠N1njaCodex · ▶ 17.1K · ♥ 117</sub>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-543761.md"><img src="../assets/covers/aimind-ai-543761.webp" width="400" alt="Opus 5.6 vs 5.5 vs Neon: brass propeller plane"></a><br>
-<b><a href="../works/aimind-ai-543761.md">Opus 5.6 vs 5.5 vs Neon: brass propeller plane</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 15K · ♥ 114</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/noclipepe-637604.md"><img src="../assets/covers/noclipepe-637604.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra vs Neon 4: tabby cat"></a><br>
-<b><a href="../works/noclipepe-637604.md">Opus 5.6 vs GPT-6.3 Astra vs Neon 4: tabby cat</a></b><br>
-<sub>@⁠noclipepe · ▶ 24K · ♥ 113</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/hnyonh-114708.md"><img src="../assets/covers/hnyonh-114708.webp" width="400" alt="GPT-6.2 Astra vs Opus 5.6: sunlit otter café map"></a><br>
 <b><a href="../works/hnyonh-114708.md">GPT-6.2 Astra vs Opus 5.6: sunlit otter café map</a></b><br>
-<sub>@⁠hnyonh · ▶ 6K · ♥ 113</sub>
+<sub>@⁠hnyonh · ▶ 6.4K · ♥ 116</sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-637604.md"><img src="../assets/covers/noclipepe-637604.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra vs Neon 4: tabby cat"></a><br>
+<b><a href="../works/noclipepe-637604.md">Opus 5.6 vs GPT-6.3 Astra vs Neon 4: tabby cat</a></b><br>
+<sub>@⁠noclipepe · ▶ 24.7K · ♥ 113</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-543761.md"><img src="../assets/covers/aimind-ai-543761.webp" width="400" alt="Opus 5.6 vs 5.5 vs Neon: brass propeller plane"></a><br>
+<b><a href="../works/aimind-ai-543761.md">Opus 5.6 vs 5.5 vs Neon: brass propeller plane</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 15.1K · ♥ 113</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/vib3coded-769523.md"><img src="../assets/covers/vib3coded-769523.webp" width="400" alt="MiniMax M4 vs Opus 5.6: Viking fjord in jelly"></a><br>
 <b><a href="../works/vib3coded-769523.md">MiniMax M4 vs Opus 5.6: Viking fjord in jelly</a></b><br>
-<sub>@⁠vib3coded · ▶ 6K · ♥ 113</sub>
+<sub>@⁠vib3coded · ▶ 6.2K · ♥ 112</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xcodder-391777.md"><img src="../assets/covers/0xcodder-391777.webp" width="400" alt="Opus 5.6 vs Astra 6.2: striped T-rex in Blender"></a><br>
 <b><a href="../works/0xcodder-391777.md">Opus 5.6 vs Astra 6.2: striped T-rex in Blender</a></b><br>
-<sub>@⁠0xCodder · ▶ 19.3K · ♥ 107</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/noclipepe-638881.md"><img src="../assets/covers/noclipepe-638881.webp" width="400" alt="Opus 5.6 vs 5.5: 12-stage domino chain reaction"></a><br>
-<b><a href="../works/noclipepe-638881.md">Opus 5.6 vs 5.5: 12-stage domino chain reaction</a></b><br>
-<sub>@⁠noclipepe · ▶ 15.9K · ♥ 107</sub>
+<sub>@⁠0xCodder · ▶ 19.4K · ♥ 107</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/noclipepe-638881.md"><img src="../assets/covers/noclipepe-638881.webp" width="400" alt="Opus 5.6 vs 5.5: 12-stage domino chain reaction"></a><br>
+<b><a href="../works/noclipepe-638881.md">Opus 5.6 vs 5.5: 12-stage domino chain reaction</a></b><br>
+<sub>@⁠noclipepe · ▶ 16K · ♥ 107</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/noclipepe-292123.md"><img src="../assets/covers/noclipepe-292123.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: DeLorean in Blender"></a><br>
 <b><a href="../works/noclipepe-292123.md">Opus 5.6 vs GPT-6.2 Astra: DeLorean in Blender</a></b><br>
-<sub>@⁠noclipepe · ▶ 15.9K · ♥ 105</sub>
+<sub>@⁠noclipepe · ▶ 16K · ♥ 106</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/theaidesk-426274.md"><img src="../assets/covers/theaidesk-426274.webp" width="400" alt="Opus 5.5 vs 5.6: Statue of Liberty at sunset"></a><br>
 <b><a href="../works/theaidesk-426274.md">Opus 5.5 vs 5.6: Statue of Liberty at sunset</a></b><br>
 <sub>@⁠theaidesk_ · ▶ 9.8K · ♥ 104</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/rezait00-369324.md"><img src="../assets/covers/rezait00-369324.webp" width="400" alt="Opus 5.6 vs Fable 5.2 vs 5.5: Great Wall island"></a><br>
 <b><a href="../works/rezait00-369324.md">Opus 5.6 vs Fable 5.2 vs 5.5: Great Wall island</a></b><br>
 <sub>@⁠RezAIT00 · ▶ 11.9K · ♥ 97</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-572431.md"><img src="../assets/covers/pr0mptcat-572431.webp" width="400" alt="Opus 5.6 vs 5.5: snowmobile pack on fresh snow"></a><br>
 <b><a href="../works/pr0mptcat-572431.md">Opus 5.6 vs 5.5: snowmobile pack on fresh snow</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 11.4K · ♥ 96</sub>
+<sub>@⁠pr0mptcat · ▶ 11.5K · ♥ 96</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-204886.md"><img src="../assets/covers/noclipepe-204886.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: water park in a lemon"></a><br>
+<b><a href="../works/noclipepe-204886.md">GPT-6.3 Astra vs Opus 5.6: water park in a lemon</a></b><br>
+<sub>@⁠noclipepe · ▶ 14.2K · ♥ 94</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/noclipepe-204886.md"><img src="../assets/covers/noclipepe-204886.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: water park in a lemon"></a><br>
-<b><a href="../works/noclipepe-204886.md">GPT-6.3 Astra vs Opus 5.6: water park in a lemon</a></b><br>
-<sub>@⁠noclipepe · ▶ 13.9K · ♥ 94</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/andreysuperior-445753.md"><img src="../assets/covers/andreysuperior-445753.webp" width="400" alt="Opus 5.6 vs Fable 5.2: cargo jet over clouds"></a><br>
 <b><a href="../works/andreysuperior-445753.md">Opus 5.6 vs Fable 5.2: cargo jet over clouds</a></b><br>
-<sub>@⁠andreysuperior · ▶ 5.8K · ♥ 93</sub>
+<sub>@⁠andreysuperior · ▶ 5.9K · ♥ 93</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-539864.md"><img src="../assets/covers/n1njacodex-539864.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: boat by a glowing egg"></a><br>
+<b><a href="../works/n1njacodex-539864.md">GPT-6.3 Astra vs Opus 5.6: boat by a glowing egg</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 7.4K · ♥ 92</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/karanc-12-228916.md"><img src="../assets/covers/karanc-12-228916.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: winter mountain town"></a><br>
 <b><a href="../works/karanc-12-228916.md">Opus 5.6 vs Gemini 4 Neon: winter mountain town</a></b><br>
-<sub>@⁠karanC_12 · ▶ 7.6K · ♥ 91</sub>
+<sub>@⁠karanC_12 · ▶ 7.7K · ♥ 91</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-539864.md"><img src="../assets/covers/n1njacodex-539864.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: boat by a glowing egg"></a><br>
-<b><a href="../works/n1njacodex-539864.md">GPT-6.3 Astra vs Opus 5.6: boat by a glowing egg</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 7K · ♥ 91</sub>
+<a href="../works/zuvexxx-876007.md"><img src="../assets/covers/zuvexxx-876007.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: blue R34 in a garage"></a><br>
+<b><a href="../works/zuvexxx-876007.md">GPT-6.3 Astra vs Opus 5.6: blue R34 in a garage</a></b><br>
+<sub>@⁠zuvexxx · ▶ 6.5K · ♥ 91</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/zuvexxx-876007.md"><img src="../assets/covers/zuvexxx-876007.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: blue R34 in a garage"></a><br>
-<b><a href="../works/zuvexxx-876007.md">GPT-6.3 Astra vs Opus 5.6: blue R34 in a garage</a></b><br>
-<sub>@⁠zuvexxx · ▶ 6.4K · ♥ 91</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/vib3coded-632815.md"><img src="../assets/covers/vib3coded-632815.webp" width="400" alt="GPT-6.2 Astra vs Opus 5.6: glowing space station"></a><br>
 <b><a href="../works/vib3coded-632815.md">GPT-6.2 Astra vs Opus 5.6: glowing space station</a></b><br>
-<sub>@⁠vib3coded · ▶ 6K · ♥ 90</sub>
+<sub>@⁠vib3coded · ▶ 6.1K · ♥ 88</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-045563.md"><img src="../assets/covers/n1njacodex-045563.webp" width="400" alt="Opus 5.6 vs Astra 6.2: ruby gladiator helmet"></a><br>
+<b><a href="../works/n1njacodex-045563.md">Opus 5.6 vs Astra 6.2: ruby gladiator helmet</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 7.3K · ♥ 84</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-729182.md"><img src="../assets/covers/0xrhinox-729182.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: making a candy cane"></a><br>
+<b><a href="../works/0xrhinox-729182.md">GPT-6.3 Astra vs Opus 5.6: making a candy cane</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 338K · ♥ 83</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-351882.md"><img src="../assets/covers/andreysuperior-351882.webp" width="400" alt="Opus 5.6 vs Gemini 3 Pro: knight in a red tabard"></a><br>
+<b><a href="../works/andreysuperior-351882.md">Opus 5.6 vs Gemini 3 Pro: knight in a red tabard</a></b><br>
+<sub>@⁠andreysuperior · ▶ 6.2K · ♥ 83</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0xdeliriumm-851440.md"><img src="../assets/covers/0xdeliriumm-851440.webp" width="400" alt="Opus 5.6 vs Astra 6.2: Porsche under neon bars"></a><br>
 <b><a href="../works/0xdeliriumm-851440.md">Opus 5.6 vs Astra 6.2: Porsche under neon bars</a></b><br>
-<sub>@⁠0xDeliriumm · ▶ 95.4K · ♥ 86</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/n1njacodex-045563.md"><img src="../assets/covers/n1njacodex-045563.webp" width="400" alt="Opus 5.6 vs Astra 6.2: ruby gladiator helmet"></a><br>
-<b><a href="../works/n1njacodex-045563.md">Opus 5.6 vs Astra 6.2: ruby gladiator helmet</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 7.2K · ♥ 85</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/andreysuperior-351882.md"><img src="../assets/covers/andreysuperior-351882.webp" width="400" alt="Opus 5.6 vs Gemini 3 Pro: knight in a red tabard"></a><br>
-<b><a href="../works/andreysuperior-351882.md">Opus 5.6 vs Gemini 3 Pro: knight in a red tabard</a></b><br>
-<sub>@⁠andreysuperior · ▶ 6.1K · ♥ 83</sub>
+<sub>@⁠0xDeliriumm · ▶ 101K · ♥ 82</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-806111.md"><img src="../assets/covers/pr0mptcat-806111.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: camo-wrapped race car"></a><br>
 <b><a href="../works/pr0mptcat-806111.md">Opus 5.6 vs GPT-6.3 Astra: camo-wrapped race car</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 9.1K · ♥ 82</sub>
+<sub>@⁠pr0mptcat · ▶ 9.2K · ♥ 82</sub>
 </td>
 </tr>
 <tr>
@@ -528,12 +576,12 @@
 <td width="50%" valign="top">
 <a href="../works/andreysuperior-765736.md"><img src="../assets/covers/andreysuperior-765736.webp" width="400" alt="Opus 5.6 vs Fable 5.2: armored samurai"></a><br>
 <b><a href="../works/andreysuperior-765736.md">Opus 5.6 vs Fable 5.2: armored samurai</a></b><br>
-<sub>@⁠andreysuperior · ▶ 6.2K · ♥ 80</sub>
+<sub>@⁠andreysuperior · ▶ 6.3K · ♥ 79</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/dav338876-427413.md"><img src="../assets/covers/dav338876-427413.webp" width="400" alt="Opus 5.5 vs 5.6: starfighter by a ring station"></a><br>
-<b><a href="../works/dav338876-427413.md">Opus 5.5 vs 5.6: starfighter by a ring station</a></b><br>
-<sub>@⁠Dav338876 · ▶ 14.9K · ♥ 79</sub>
+<a href="../works/vib3coded-459270.md"><img src="../assets/covers/vib3coded-459270.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: jelly island villa"></a><br>
+<b><a href="../works/vib3coded-459270.md">GPT-6.3 Astra vs Opus 5.6: jelly island villa</a></b><br>
+<sub>@⁠vib3coded · ▶ 3.7K · ♥ 78</sub>
 </td>
 </tr>
 <tr>
@@ -543,64 +591,76 @@
 <sub>@⁠pr0mptcat · ▶ 13.9K · ♥ 77</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-051449.md"><img src="../assets/covers/n1njacodex-051449.webp" width="400" alt="Opus 5.6 vs Astra 6.2: toy construction worker"></a><br>
-<b><a href="../works/n1njacodex-051449.md">Opus 5.6 vs Astra 6.2: toy construction worker</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 16.3K · ♥ 76</sub>
+<a href="../works/zuvexxx-886656.md"><img src="../assets/covers/zuvexxx-886656.webp" width="400" alt="Opus 5.6 vs Astra 6.3: Excalibur, 96KB vs 118MB"></a><br>
+<b><a href="../works/zuvexxx-886656.md">Opus 5.6 vs Astra 6.3: Excalibur, 96KB vs 118MB</a></b><br>
+<sub>@⁠zuvexxx · ▶ 12.1K · ♥ 77</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-051449.md"><img src="../assets/covers/n1njacodex-051449.webp" width="400" alt="Opus 5.6 vs Astra 6.2: toy construction worker"></a><br>
+<b><a href="../works/n1njacodex-051449.md">Opus 5.6 vs Astra 6.2: toy construction worker</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 16.4K · ♥ 76</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/iryhacodex-207497.md"><img src="../assets/covers/iryhacodex-207497.webp" width="400" alt="MiniMax M4 vs Opus 5.6: pagoda garden in a bowl"></a><br>
 <b><a href="../works/iryhacodex-207497.md">MiniMax M4 vs Opus 5.6: pagoda garden in a bowl</a></b><br>
-<sub>@⁠IryhaCodex · ▶ 5.2K · ♥ 76</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xrhinox-087280.md"><img src="../assets/covers/0xrhinox-087280.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: Michelangelo's David"></a><br>
-<b><a href="../works/0xrhinox-087280.md">Opus 5.6 vs Gemini 4 Neon: Michelangelo's David</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 16.1K · ♥ 75</sub>
+<sub>@⁠IryhaCodex · ▶ 5.3K · ♥ 76</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/pr0mptcat-938808.md"><img src="../assets/covers/pr0mptcat-938808.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: off-roader in dunes"></a><br>
-<b><a href="../works/pr0mptcat-938808.md">Opus 5.6 vs GPT-6.2 Astra: off-roader in dunes</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 15.7K · ♥ 75</sub>
+<a href="../works/0xrhinox-087280.md"><img src="../assets/covers/0xrhinox-087280.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: Michelangelo's David"></a><br>
+<b><a href="../works/0xrhinox-087280.md">Opus 5.6 vs Gemini 4 Neon: Michelangelo's David</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 16.2K · ♥ 75</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/zuvexxx-886656.md"><img src="../assets/covers/zuvexxx-886656.webp" width="400" alt="Opus 5.6 vs Astra 6.3: Excalibur, 96KB vs 118MB"></a><br>
-<b><a href="../works/zuvexxx-886656.md">Opus 5.6 vs Astra 6.3: Excalibur, 96KB vs 118MB</a></b><br>
-<sub>@⁠zuvexxx · ▶ 11.9K · ♥ 75</sub>
+<a href="../works/pr0mptcat-938808.md"><img src="../assets/covers/pr0mptcat-938808.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: off-roader in dunes"></a><br>
+<b><a href="../works/pr0mptcat-938808.md">Opus 5.6 vs GPT-6.2 Astra: off-roader in dunes</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 15.8K · ♥ 75</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-862585.md"><img src="../assets/covers/pr0mptcat-862585.webp" width="400" alt="Opus 5.6 vs MiniMax M4: rally under cherry trees"></a><br>
 <b><a href="../works/pr0mptcat-862585.md">Opus 5.6 vs MiniMax M4: rally under cherry trees</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 4.9K · ♥ 74</sub>
+<sub>@⁠pr0mptcat · ▶ 5.1K · ♥ 74</sub>
 </td>
+<td width="50%" valign="top">
+<a href="../works/anikacodes-546975.md"><img src="../assets/covers/anikacodes-546975.webp" width="400" alt="Sonnet 5.6 vs Opus 5.6: pelican on a horse"></a><br>
+<b><a href="../works/anikacodes-546975.md">Sonnet 5.6 vs Opus 5.6: pelican on a horse</a></b><br>
+<sub>@⁠AnikaCodes · ▶ 3.4K · ♥ 74</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/kinderlayer-632959.md"><img src="../assets/covers/kinderlayer-632959.webp" width="400" alt="Opus 5.6 vs Fable 5.2: chess until one cracks"></a><br>
 <b><a href="../works/kinderlayer-632959.md">Opus 5.6 vs Fable 5.2: chess until one cracks</a></b><br>
 <sub>@⁠kinderlayer · ▶ 3.8K · ♥ 72</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/leviwoyun-890331.md"><img src="../assets/covers/leviwoyun-890331.webp" width="400" alt="GPT 6.3sol vs Opus vs Sonnet 5.6: Inception top"></a><br>
 <b><a href="../works/leviwoyun-890331.md">GPT 6.3sol vs Opus vs Sonnet 5.6: Inception top</a></b><br>
-<sub>@⁠Leviwoyun · ▶ 17.6K · ♥ 70</sub>
+<sub>@⁠Leviwoyun · ▶ 17.7K · ♥ 70</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/iryhacodex-184906.md"><img src="../assets/covers/iryhacodex-184906.webp" width="400" alt="MiniMax M4 vs Opus 5.6: galleons under full sail"></a><br>
 <b><a href="../works/iryhacodex-184906.md">MiniMax M4 vs Opus 5.6: galleons under full sail</a></b><br>
 <sub>@⁠IryhaCodex · ▶ 5.5K · ♥ 68</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/vib3coded-941645.md"><img src="../assets/covers/vib3coded-941645.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: PzH 2000 howitzer"></a><br>
 <b><a href="../works/vib3coded-941645.md">Opus 5.6 vs GPT-6.2 Astra: PzH 2000 howitzer</a></b><br>
-<sub>@⁠vib3coded · ▶ 3.6K · ♥ 68</sub>
+<sub>@⁠vib3coded · ▶ 3.7K · ♥ 68</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-611505.md"><img src="../assets/covers/shmopixbzn-611505.webp" width="400" alt="Astra 6.3 vs Opus 5.6: orange Lamborghini"></a><br>
+<b><a href="../works/shmopixbzn-611505.md">Astra 6.3 vs Opus 5.6: orange Lamborghini</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 6.5K · ♥ 65</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-922309.md"><img src="../assets/covers/pr0mptcat-922309.webp" width="400" alt="Opus 5.6 vs 5.5, low effort: yellow drift car"></a><br>
@@ -617,50 +677,38 @@
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-984621.md"><img src="../assets/covers/n1njacodex-984621.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: tiered Christmas cake"></a><br>
 <b><a href="../works/n1njacodex-984621.md">GPT-6.3 Astra vs Opus 5.6: tiered Christmas cake</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 18.3K · ♥ 64</sub>
+<sub>@⁠N1njaCodex · ▶ 19.2K · ♥ 64</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-611505.md"><img src="../assets/covers/shmopixbzn-611505.webp" width="400" alt="Astra 6.3 vs Opus 5.6: orange Lamborghini"></a><br>
-<b><a href="../works/shmopixbzn-611505.md">Astra 6.3 vs Opus 5.6: orange Lamborghini</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 6.5K · ♥ 64</sub>
-</td>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-114372.md"><img src="../assets/covers/n1njacodex-114372.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: bronze knight casting"></a><br>
 <b><a href="../works/n1njacodex-114372.md">GPT-6.3 Astra vs Opus 5.6: bronze knight casting</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 5.6K · ♥ 64</sub>
+<sub>@⁠N1njaCodex · ▶ 5.9K · ♥ 63</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/zuvexxx-938087.md"><img src="../assets/covers/zuvexxx-938087.webp" width="400" alt="MiniMax M4 vs Opus 5.6: plaid Christmas stocking"></a><br>
 <b><a href="../works/zuvexxx-938087.md">MiniMax M4 vs Opus 5.6: plaid Christmas stocking</a></b><br>
-<sub>@⁠zuvexxx · ▶ 2K · ♥ 63</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/n1njacodex-727913.md"><img src="../assets/covers/n1njacodex-727913.webp" width="400" alt="Opus 5.6 vs Astra vs Tripo: orange hazmat suit"></a><br>
-<b><a href="../works/n1njacodex-727913.md">Opus 5.6 vs Astra vs Tripo: orange hazmat suit</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 10.4K · ♥ 62</sub>
+<sub>@⁠zuvexxx · ▶ 2.1K · ♥ 62</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/super-nius-515814.md"><img src="../assets/covers/super-nius-515814.webp" width="400" alt="Opus 5.6 vs Fable 5.2: pelican with fish basket"></a><br>
 <b><a href="../works/super-nius-515814.md">Opus 5.6 vs Fable 5.2: pelican with fish basket</a></b><br>
-<sub>@⁠Super_Nius · ▶ 26.2K · ♥ 61</sub>
+<sub>@⁠Super_Nius · ▶ 26.4K · ♥ 61</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/vib3coded-873570.md"><img src="../assets/covers/vib3coded-873570.webp" width="400" alt="Opus 5.6 vs Astra 6.2: vintage brass diving suit"></a><br>
-<b><a href="../works/vib3coded-873570.md">Opus 5.6 vs Astra 6.2: vintage brass diving suit</a></b><br>
-<sub>@⁠vib3coded · ▶ 3.4K · ♥ 61</sub>
+<a href="../works/n1njacodex-727913.md"><img src="../assets/covers/n1njacodex-727913.webp" width="400" alt="Opus 5.6 vs Astra vs Tripo: orange hazmat suit"></a><br>
+<b><a href="../works/n1njacodex-727913.md">Opus 5.6 vs Astra vs Tripo: orange hazmat suit</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 10.5K · ♥ 61</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/bobaaa-ai-776756.md"><img src="../assets/covers/bobaaa-ai-776756.webp" width="400" alt="Opus 5.6 vs Astra 6.2: astronaut with backpack"></a><br>
-<b><a href="../works/bobaaa-ai-776756.md">Opus 5.6 vs Astra 6.2: astronaut with backpack</a></b><br>
-<sub>@⁠bobaaa_ai · ▶ 1.9K · ♥ 61</sub>
+<a href="../works/vib3coded-873570.md"><img src="../assets/covers/vib3coded-873570.webp" width="400" alt="Opus 5.6 vs Astra 6.2: vintage brass diving suit"></a><br>
+<b><a href="../works/vib3coded-873570.md">Opus 5.6 vs Astra 6.2: vintage brass diving suit</a></b><br>
+<sub>@⁠vib3coded · ▶ 3.5K · ♥ 61</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-769595.md"><img src="../assets/covers/0xorionvega-769595.webp" width="400" alt="Gemini 4 Neon vs Opus 5.6: kabuto and face mask"></a><br>
@@ -672,7 +720,7 @@
 <td width="50%" valign="top">
 <a href="../works/noclipepe-167092.md"><img src="../assets/covers/noclipepe-167092.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: a blender in Blender"></a><br>
 <b><a href="../works/noclipepe-167092.md">Opus 5.6 vs GPT-6.2 Astra: a blender in Blender</a></b><br>
-<sub>@⁠noclipepe · ▶ 7K · ♥ 60</sub>
+<sub>@⁠noclipepe · ▶ 7.1K · ♥ 60</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/marlenuii-113861.md"><img src="../assets/covers/marlenuii-113861.webp" width="400" alt="GPT-6.2 Astra vs Opus 5.6: ringed craft in orbit"></a><br>
@@ -682,93 +730,105 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/bobaaa-ai-776756.md"><img src="../assets/covers/bobaaa-ai-776756.webp" width="400" alt="Opus 5.6 vs Astra 6.2: astronaut with backpack"></a><br>
+<b><a href="../works/bobaaa-ai-776756.md">Opus 5.6 vs Astra 6.2: astronaut with backpack</a></b><br>
+<sub>@⁠bobaaa_ai · ▶ 1.9K · ♥ 60</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/0xrhinox-793356.md"><img src="../assets/covers/0xrhinox-793356.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: gold pocket watch"></a><br>
 <b><a href="../works/0xrhinox-793356.md">Opus 5.6 vs Gemini 4 Neon: gold pocket watch</a></b><br>
 <sub>@⁠0xRhinoX · ▶ 10.2K · ♥ 59</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-890827.md"><img src="../assets/covers/n1njacodex-890827.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: ice swans in a heart"></a><br>
-<b><a href="../works/n1njacodex-890827.md">GPT-6.3 Astra vs Opus 5.6: ice swans in a heart</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 6.2K · ♥ 59</sub>
+<a href="../works/dorianxxbt-230880.md"><img src="../assets/covers/dorianxxbt-230880.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: crystal shadow hero"></a><br>
+<b><a href="../works/dorianxxbt-230880.md">Opus 5.6 vs GPT-6.2 Astra: crystal shadow hero</a></b><br>
+<sub>@⁠Dorianxxbt · ▶ 7.9K · ♥ 59</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-505163.md"><img src="../assets/covers/pr0mptcat-505163.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: runway drag race"></a><br>
+<b><a href="../works/pr0mptcat-505163.md">Opus 5.6 vs GPT-6.3 Astra: runway drag race</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 7.2K · ♥ 59</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/pr0mptcat-505163.md"><img src="../assets/covers/pr0mptcat-505163.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: runway drag race"></a><br>
-<b><a href="../works/pr0mptcat-505163.md">Opus 5.6 vs GPT-6.3 Astra: runway drag race</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 5.8K · ♥ 59</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/0xorionvega-580065.md"><img src="../assets/covers/0xorionvega-580065.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: goth anime figurine"></a><br>
 <b><a href="../works/0xorionvega-580065.md">Opus 5.6 vs GPT-6.3 Astra: goth anime figurine</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 20.5K · ♥ 58</sub>
+<sub>@⁠0xOrionVega · ▶ 20.6K · ♥ 58</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-310755.md"><img src="../assets/covers/0xrhinox-310755.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: snowman snow globe"></a><br>
+<b><a href="../works/0xrhinox-310755.md">GPT-6.3 Astra vs Opus 5.6: snowman snow globe</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 9.5K · ♥ 58</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0chob-101932.md"><img src="../assets/covers/0chob-101932.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: dough to glazed donut"></a><br>
 <b><a href="../works/0chob-101932.md">GPT-6.3 Astra vs Opus 5.6: dough to glazed donut</a></b><br>
-<sub>@⁠0chob · ▶ 8.9K · ♥ 58</sub>
+<sub>@⁠0chob · ▶ 9K · ♥ 58</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/dorianxxbt-230880.md"><img src="../assets/covers/dorianxxbt-230880.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: crystal shadow hero"></a><br>
-<b><a href="../works/dorianxxbt-230880.md">Opus 5.6 vs GPT-6.2 Astra: crystal shadow hero</a></b><br>
-<sub>@⁠Dorianxxbt · ▶ 6.8K · ♥ 58</sub>
+<a href="../works/n1njacodex-890827.md"><img src="../assets/covers/n1njacodex-890827.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: ice swans in a heart"></a><br>
+<b><a href="../works/n1njacodex-890827.md">GPT-6.3 Astra vs Opus 5.6: ice swans in a heart</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 6.6K · ♥ 58</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-344740.md"><img src="../assets/covers/pr0mptcat-344740.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: tank in a dust storm"></a><br>
 <b><a href="../works/pr0mptcat-344740.md">GPT-6.3 Astra vs Opus 5.6: tank in a dust storm</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 3.6K · ♥ 58</sub>
+<sub>@⁠pr0mptcat · ▶ 3.7K · ♥ 58</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/0xrhinox-310755.md"><img src="../assets/covers/0xrhinox-310755.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: snowman snow globe"></a><br>
-<b><a href="../works/0xrhinox-310755.md">GPT-6.3 Astra vs Opus 5.6: snowman snow globe</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 9.1K · ♥ 57</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-300578.md"><img src="../assets/covers/0xrhinox-300578.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: building Babylon"></a><br>
 <b><a href="../works/0xrhinox-300578.md">Opus 5.6 vs GPT-6.3 Astra: building Babylon</a></b><br>
 <sub>@⁠0xRhinoX · ▶ 4.9K · ♥ 57</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/iryhacodex-342138.md"><img src="../assets/covers/iryhacodex-342138.webp" width="400" alt="MiniMax M4 vs Opus 5.6: house on a lace doily"></a><br>
 <b><a href="../works/iryhacodex-342138.md">MiniMax M4 vs Opus 5.6: house on a lace doily</a></b><br>
 <sub>@⁠IryhaCodex · ▶ 3.1K · ♥ 57</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="../works/ambassador-grim-275418.md"><img src="../assets/covers/ambassador-grim-275418.webp" width="400" alt="Opus 5.6 vs Fable 5.2 + Astra: oil rig in fog"></a><br>
-<b><a href="../works/ambassador-grim-275418.md">Opus 5.6 vs Fable 5.2 + Astra: oil rig in fog</a></b><br>
-<sub>@⁠ambassador_grim · ▶ 1.5K · ♥ 57</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xrhinox-956676.md"><img src="../assets/covers/0xrhinox-956676.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: gingerbread builders"></a><br>
-<b><a href="../works/0xrhinox-956676.md">GPT-6.3 Astra vs Opus 5.6: gingerbread builders</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 6.4K · ♥ 55</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/pr0mptcat-243541.md"><img src="../assets/covers/pr0mptcat-243541.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: night road paving"></a><br>
-<b><a href="../works/pr0mptcat-243541.md">Opus 5.6 vs GPT-6.2 Astra: night road paving</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 4.9K · ♥ 55</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/vib3coded-459270.md"><img src="../assets/covers/vib3coded-459270.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: jelly island villa"></a><br>
-<b><a href="../works/vib3coded-459270.md">GPT-6.3 Astra vs Opus 5.6: jelly island villa</a></b><br>
-<sub>@⁠vib3coded · ▶ 1.9K · ♥ 55</sub>
+<a href="../works/envoldev-050235.md"><img src="../assets/covers/envoldev-050235.webp" width="400" alt="Opus 5.6, Sonnet 5.6, Astra, Fable: emerald wave"></a><br>
+<b><a href="../works/envoldev-050235.md">Opus 5.6, Sonnet 5.6, Astra, Fable: emerald wave</a></b><br>
+<sub>@⁠EnvolDev · ▶ 13.1K · ♥ 56</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-165227.md"><img src="../assets/covers/0xorionvega-165227.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: red-haired heroine"></a><br>
 <b><a href="../works/0xorionvega-165227.md">GPT-6.3 Astra vs Opus 5.6: red-haired heroine</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 11.9K · ♥ 54</sub>
+<sub>@⁠0xOrionVega · ▶ 12.1K · ♥ 56</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-561797.md"><img src="../assets/covers/pr0mptcat-561797.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: flying inside a PC"></a><br>
+<b><a href="../works/pr0mptcat-561797.md">GPT-6.3 Astra vs Opus 5.6: flying inside a PC</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 2.3K · ♥ 56</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-956676.md"><img src="../assets/covers/0xrhinox-956676.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: gingerbread builders"></a><br>
+<b><a href="../works/0xrhinox-956676.md">GPT-6.3 Astra vs Opus 5.6: gingerbread builders</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 6.5K · ♥ 55</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-243541.md"><img src="../assets/covers/pr0mptcat-243541.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: night road paving"></a><br>
+<b><a href="../works/pr0mptcat-243541.md">Opus 5.6 vs GPT-6.2 Astra: night road paving</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 4.9K · ♥ 55</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/deepstarts-766919.md"><img src="../assets/covers/deepstarts-766919.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: wide-eyed tabby cat"></a><br>
+<b><a href="../works/deepstarts-766919.md">GPT-6.3 Astra vs Opus 5.6: wide-eyed tabby cat</a></b><br>
+<sub>@⁠DeepStarts · ▶ 3.2K · ♥ 55</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-706296.md"><img src="../assets/covers/pr0mptcat-706296.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: night wheat harvest"></a><br>
@@ -783,21 +843,21 @@
 <sub>@⁠0xRhinoX · ▶ 6.5K · ♥ 54</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/0xorionvega-432578.md"><img src="../assets/covers/0xorionvega-432578.webp" width="400" alt="Opus 5.6 vs 5.5: seaside rail crossing in summer"></a><br>
-<b><a href="../works/0xorionvega-432578.md">Opus 5.6 vs 5.5: seaside rail crossing in summer</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 4.8K · ♥ 53</sub>
+<a href="../works/shmopixbzn-337961.md"><img src="../assets/covers/shmopixbzn-337961.webp" width="400" alt="Opus 5.6 vs Astra 6.3: splat-built snowy cottage"></a><br>
+<b><a href="../works/shmopixbzn-337961.md">Opus 5.6 vs Astra 6.3: splat-built snowy cottage</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 5.6K · ♥ 53</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/deepstarts-766919.md"><img src="../assets/covers/deepstarts-766919.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: wide-eyed tabby cat"></a><br>
-<b><a href="../works/deepstarts-766919.md">GPT-6.3 Astra vs Opus 5.6: wide-eyed tabby cat</a></b><br>
-<sub>@⁠DeepStarts · ▶ 2.6K · ♥ 53</sub>
+<a href="../works/0xorionvega-432578.md"><img src="../assets/covers/0xorionvega-432578.webp" width="400" alt="Opus 5.6 vs 5.5: seaside rail crossing in summer"></a><br>
+<b><a href="../works/0xorionvega-432578.md">Opus 5.6 vs 5.5: seaside rail crossing in summer</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 4.8K · ♥ 53</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/shmopixbzn-337961.md"><img src="../assets/covers/shmopixbzn-337961.webp" width="400" alt="Opus 5.6 vs Astra 6.3: splat-built snowy cottage"></a><br>
-<b><a href="../works/shmopixbzn-337961.md">Opus 5.6 vs Astra 6.3: splat-built snowy cottage</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 5.4K · ♥ 52</sub>
+<a href="../works/shmopixbzn-716114.md"><img src="../assets/covers/shmopixbzn-716114.webp" width="400" alt="Opus 5.6 vs Astra 6.3: pastel winged moon scythe"></a><br>
+<b><a href="../works/shmopixbzn-716114.md">Opus 5.6 vs Astra 6.3: pastel winged moon scythe</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 7.4K · ♥ 52</sub>
 </td>
 </tr>
 <tr>
@@ -807,124 +867,136 @@
 <sub>@⁠noclipepe · ▶ 4.9K · ♥ 52</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/0xrhinox-030669.md"><img src="../assets/covers/0xrhinox-030669.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: lathe-turned carousel"></a><br>
-<b><a href="../works/0xrhinox-030669.md">GPT-6.3 Astra vs Opus 5.6: lathe-turned carousel</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 8.1K · ♥ 51</sub>
+<a href="../works/n1njacodex-540693.md"><img src="../assets/covers/n1njacodex-540693.webp" width="400" alt="Opus 5.5 vs 5.6: fly through a ring station"></a><br>
+<b><a href="../works/n1njacodex-540693.md">Opus 5.5 vs 5.6: fly through a ring station</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 13.6K · ♥ 51</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-030669.md"><img src="../assets/covers/0xrhinox-030669.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: lathe-turned carousel"></a><br>
+<b><a href="../works/0xrhinox-030669.md">GPT-6.3 Astra vs Opus 5.6: lathe-turned carousel</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 8.4K · ♥ 51</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/lumesssss-084683.md"><img src="../assets/covers/lumesssss-084683.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: summit over clouds"></a><br>
 <b><a href="../works/lumesssss-084683.md">Opus 5.6 vs GPT-6.3 Astra: summit over clouds</a></b><br>
-<sub>@⁠Lumesssss · ▶ 7.9K · ♥ 50</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/jamesmalsawm-175809.md"><img src="../assets/covers/jamesmalsawm-175809.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: log to toy soldier"></a><br>
-<b><a href="../works/jamesmalsawm-175809.md">GPT-6.3 Astra vs Opus 5.6: log to toy soldier</a></b><br>
-<sub>@⁠JamesMalsawm · ▶ 7.2K · ♥ 50</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/noclipepe-758528.md"><img src="../assets/covers/noclipepe-758528.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: hot ball vs ornaments"></a><br>
-<b><a href="../works/noclipepe-758528.md">GPT-6.3 Astra vs Opus 5.6: hot ball vs ornaments</a></b><br>
-<sub>@⁠noclipepe · ▶ 3.9K · ♥ 50</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xcodder-821340.md"><img src="../assets/covers/0xcodder-821340.webp" width="400" alt="Opus 5.6 vs Astra 6.2: SpongeBob in Blender"></a><br>
-<b><a href="../works/0xcodder-821340.md">Opus 5.6 vs Astra 6.2: SpongeBob in Blender</a></b><br>
-<sub>@⁠0xCodder · ▶ 19.3K · ♥ 49</sub>
+<sub>@⁠Lumesssss · ▶ 8.1K · ♥ 50</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-684670.md"><img src="../assets/covers/shmopixbzn-684670.webp" width="400" alt="Opus 5.6 vs Astra 6.3: crystal blade in 127 KB"></a><br>
 <b><a href="../works/shmopixbzn-684670.md">Opus 5.6 vs Astra 6.3: crystal blade in 127 KB</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 5.1K · ♥ 49</sub>
+<sub>@⁠shmopixbzn · ▶ 5.2K · ♥ 50</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/lingo24-752141.md"><img src="../assets/covers/lingo24-752141.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: cycling crocodile"></a><br>
-<b><a href="../works/lingo24-752141.md">Opus 5.6 vs GPT-6.2 Astra: cycling crocodile</a></b><br>
-<sub>@⁠lingo24 · ▶ 33.2K · ♥ 48</sub>
+<a href="../works/noclipepe-758528.md"><img src="../assets/covers/noclipepe-758528.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: hot ball vs ornaments"></a><br>
+<b><a href="../works/noclipepe-758528.md">GPT-6.3 Astra vs Opus 5.6: hot ball vs ornaments</a></b><br>
+<sub>@⁠noclipepe · ▶ 4K · ♥ 50</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/xiaosangawa-142054.md"><img src="../assets/covers/xiaosangawa-142054.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: pouring a candy cane"></a><br>
-<b><a href="../works/xiaosangawa-142054.md">Opus 5.6 vs GPT-6.3 Astra: pouring a candy cane</a></b><br>
-<sub>@⁠xiaosangawa · ▶ 10.6K · ♥ 48</sub>
+<a href="../works/lingo24-752141.md"><img src="../assets/covers/lingo24-752141.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: cycling crocodile"></a><br>
+<b><a href="../works/lingo24-752141.md">Opus 5.6 vs GPT-6.2 Astra: cycling crocodile</a></b><br>
+<sub>@⁠lingo24 · ▶ 33.3K · ♥ 49</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xcodder-821340.md"><img src="../assets/covers/0xcodder-821340.webp" width="400" alt="Opus 5.6 vs Astra 6.2: SpongeBob in Blender"></a><br>
+<b><a href="../works/0xcodder-821340.md">Opus 5.6 vs Astra 6.2: SpongeBob in Blender</a></b><br>
+<sub>@⁠0xCodder · ▶ 19.4K · ♥ 49</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/jamesmalsawm-175809.md"><img src="../assets/covers/jamesmalsawm-175809.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: log to toy soldier"></a><br>
+<b><a href="../works/jamesmalsawm-175809.md">GPT-6.3 Astra vs Opus 5.6: log to toy soldier</a></b><br>
+<sub>@⁠JamesMalsawm · ▶ 7.3K · ♥ 49</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/notjazii-614109.md"><img src="../assets/covers/notjazii-614109.webp" width="400" alt="Opus 5.6 vs 5.5: galleon sailing a violet dusk"></a><br>
 <b><a href="../works/notjazii-614109.md">Opus 5.6 vs 5.5: galleon sailing a violet dusk</a></b><br>
-<sub>@⁠notjazii · ▶ 7.1K · ♥ 48</sub>
+<sub>@⁠notjazii · ▶ 7.2K · ♥ 48</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-386259.md"><img src="../assets/covers/shmopixbzn-386259.webp" width="400" alt="Opus 5.6 vs Astra 6.3: green-fire crescent blade"></a><br>
+<b><a href="../works/shmopixbzn-386259.md">Opus 5.6 vs Astra 6.3: green-fire crescent blade</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 3.8K · ♥ 47</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/octoberry-824265.md"><img src="../assets/covers/octoberry-824265.webp" width="400" alt="Opus 5.6 vs 5.5: three-masted ship at sunset"></a><br>
 <b><a href="../works/octoberry-824265.md">Opus 5.6 vs 5.5: three-masted ship at sunset</a></b><br>
 <sub>@⁠Octoberry · ▶ 1.9K · ♥ 47</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-386259.md"><img src="../assets/covers/shmopixbzn-386259.webp" width="400" alt="Opus 5.6 vs Astra 6.3: green-fire crescent blade"></a><br>
-<b><a href="../works/shmopixbzn-386259.md">Opus 5.6 vs Astra 6.3: green-fire crescent blade</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 3.6K · ♥ 46</sub>
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/n1njacodex-000955.md"><img src="../assets/covers/n1njacodex-000955.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: linden-wood whittling"></a><br>
+<b><a href="../works/n1njacodex-000955.md">GPT-6.3 Astra vs Opus 5.6: linden-wood whittling</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 6.6K · ♥ 45</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/0xrhinox-619715.md"><img src="../assets/covers/0xrhinox-619715.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: gingerbread cottage"></a><br>
 <b><a href="../works/0xrhinox-619715.md">GPT-6.3 Astra vs Opus 5.6: gingerbread cottage</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 6.1K · ♥ 44</sub>
+<sub>@⁠0xRhinoX · ▶ 7K · ♥ 44</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-089094.md"><img src="../assets/covers/n1njacodex-089094.webp" width="400" alt="Opus 5.6 vs Fable 5.2: 100-gun ship of the line"></a><br>
 <b><a href="../works/n1njacodex-089094.md">Opus 5.6 vs Fable 5.2: 100-gun ship of the line</a></b><br>
 <sub>@⁠N1njaCodex · ▶ 3.6K · ♥ 44</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/haruk9an-213144.md"><img src="../assets/covers/haruk9an-213144.webp" width="400" alt="Opus 5.6 vs Fable 5.2: zeppelin skyship Aurora"></a><br>
 <b><a href="../works/haruk9an-213144.md">Opus 5.6 vs Fable 5.2: zeppelin skyship Aurora</a></b><br>
-<sub>@⁠Haruk9an · ▶ 4.8K · ♥ 43</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-904460.md"><img src="../assets/covers/shmopixbzn-904460.webp" width="400" alt="MiniMax M4 vs Opus 5.6: rusty robot in a scarf"></a><br>
-<b><a href="../works/shmopixbzn-904460.md">MiniMax M4 vs Opus 5.6: rusty robot in a scarf</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 2.3K · ♥ 41</sub>
+<sub>@⁠Haruk9an · ▶ 5K · ♥ 43</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-904460.md"><img src="../assets/covers/shmopixbzn-904460.webp" width="400" alt="MiniMax M4 vs Opus 5.6: rusty robot in a scarf"></a><br>
+<b><a href="../works/shmopixbzn-904460.md">MiniMax M4 vs Opus 5.6: rusty robot in a scarf</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 2.3K · ♥ 42</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/insomnia-vip-710534.md"><img src="../assets/covers/insomnia-vip-710534.webp" width="400" alt="Opus 5.6 vs Astra 6.2: spacesuit in a 360° turn"></a><br>
 <b><a href="../works/insomnia-vip-710534.md">Opus 5.6 vs Astra 6.2: spacesuit in a 360° turn</a></b><br>
 <sub>@⁠insomnia_vip · ▶ 1.5K · ♥ 41</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-485147.md"><img src="../assets/covers/noclipepe-485147.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: pop-up storybook"></a><br>
 <b><a href="../works/noclipepe-485147.md">Opus 5.6 vs GPT-6.2 Astra: pop-up storybook</a></b><br>
 <sub>@⁠noclipepe · ▶ 3.2K · ♥ 40</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/aimind-ai-767883.md"><img src="../assets/covers/aimind-ai-767883.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: Santa's toy factory"></a><br>
 <b><a href="../works/aimind-ai-767883.md">Opus 5.6 vs GPT-6.3 Astra: Santa's toy factory</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 12K · ♥ 39</sub>
+<sub>@⁠AIMind_Ai · ▶ 12.5K · ♥ 39</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/jamesmalsawm-377100.md"><img src="../assets/covers/jamesmalsawm-377100.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: Colosseum in 80 AD"></a><br>
 <b><a href="../works/jamesmalsawm-377100.md">Opus 5.6 vs Gemini 4 Neon: Colosseum in 80 AD</a></b><br>
 <sub>@⁠JamesMalsawm · ▶ 3.1K · ♥ 39</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/evgenia-vibes-819052.md"><img src="../assets/covers/evgenia-vibes-819052.webp" width="400" alt="Opus 5.5 vs 5.6: a tiny planet with a living city"></a><br>
+<b><a href="../works/evgenia-vibes-819052.md">Opus 5.5 vs 5.6: a tiny planet with a living city</a></b><br>
+<sub>@⁠evgenia_vibes · ▶ 1.2K · ♥ 39</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/semichenkko-783827.md"><img src="../assets/covers/semichenkko-783827.webp" width="400" alt="Opus 5.6 vs Astra 6.2: catgirl in a pink hood"></a><br>
 <b><a href="../works/semichenkko-783827.md">Opus 5.6 vs Astra 6.2: catgirl in a pink hood</a></b><br>
-<sub>@⁠semichenkko · ▶ 9.5K · ♥ 38</sub>
+<sub>@⁠semichenkko · ▶ 9.6K · ♥ 38</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/masamunecode-432752.md"><img src="../assets/covers/masamunecode-432752.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: bust of Nefertiti"></a><br>
@@ -934,9 +1006,9 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-548496.md"><img src="../assets/covers/n1njacodex-548496.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: ice-block castle"></a><br>
-<b><a href="../works/n1njacodex-548496.md">GPT-6.3 Astra vs Opus 5.6: ice-block castle</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 3.9K · ♥ 38</sub>
+<a href="../works/n1njacodex-658439.md"><img src="../assets/covers/n1njacodex-658439.webp" width="400" alt="Astra 6.3 vs Opus 5.6: chiseled wooden figure"></a><br>
+<b><a href="../works/n1njacodex-658439.md">Astra 6.3 vs Opus 5.6: chiseled wooden figure</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 4.5K · ♥ 38</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/aimind-ai-621531.md"><img src="../assets/covers/aimind-ai-621531.webp" width="400" alt="Opus 5.6 vs Fable 5.2: chameleon on a branch"></a><br>
@@ -946,62 +1018,74 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-658439.md"><img src="../assets/covers/n1njacodex-658439.webp" width="400" alt="Astra 6.3 vs Opus 5.6: chiseled wooden figure"></a><br>
-<b><a href="../works/n1njacodex-658439.md">Astra 6.3 vs Opus 5.6: chiseled wooden figure</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 4.4K · ♥ 37</sub>
+<a href="../works/n1njacodex-548496.md"><img src="../assets/covers/n1njacodex-548496.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: ice-block castle"></a><br>
+<b><a href="../works/n1njacodex-548496.md">GPT-6.3 Astra vs Opus 5.6: ice-block castle</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 4.1K · ♥ 37</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/n1njacodex-173588.md"><img src="../assets/covers/n1njacodex-173588.webp" width="400" alt="Opus 5.6 vs Astra 6.2: fur-hooded polar explorer"></a><br>
-<b><a href="../works/n1njacodex-173588.md">Opus 5.6 vs Astra 6.2: fur-hooded polar explorer</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2.2K · ♥ 37</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/aimind-ai-729268.md"><img src="../assets/covers/aimind-ai-729268.webp" width="400" alt="Opus 5.6 vs 5.5: four seasons inside a glass jar"></a><br>
 <b><a href="../works/aimind-ai-729268.md">Opus 5.6 vs 5.5: four seasons inside a glass jar</a></b><br>
 <sub>@⁠AIMind_Ai · ▶ 2K · ♥ 37</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xorionvega-408827.md"><img src="../assets/covers/0xorionvega-408827.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: building Pisa's tower"></a><br>
-<b><a href="../works/0xorionvega-408827.md">GPT-6.3 Astra vs Opus 5.6: building Pisa's tower</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 6.3K · ♥ 36</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/andreysuperior-677384.md"><img src="../assets/covers/andreysuperior-677384.webp" width="400" alt="Opus 5.6 vs Fable 5.2: big-eared little creature"></a><br>
-<b><a href="../works/andreysuperior-677384.md">Opus 5.6 vs Fable 5.2: big-eared little creature</a></b><br>
-<sub>@⁠andreysuperior · ▶ 3.4K · ♥ 36</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xcodder-289914.md"><img src="../assets/covers/0xcodder-289914.webp" width="400" alt="Opus 5.6 vs Astra 6.2: Baymax in Blender"></a><br>
-<b><a href="../works/0xcodder-289914.md">Opus 5.6 vs Astra 6.2: Baymax in Blender</a></b><br>
-<sub>@⁠0xCodder · ▶ 5.7K · ♥ 35</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/aimind-ai-662646.md"><img src="../assets/covers/aimind-ai-662646.webp" width="400" alt="Opus 5.6 vs GPT-6.3 Astra: Krampus figurine"></a><br>
 <b><a href="../works/aimind-ai-662646.md">Opus 5.6 vs GPT-6.3 Astra: Krampus figurine</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 6.2K · ♥ 34</sub>
+<sub>@⁠AIMind_Ai · ▶ 6.5K · ♥ 36</sub>
 </td>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-408827.md"><img src="../assets/covers/0xorionvega-408827.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: building Pisa's tower"></a><br>
+<b><a href="../works/0xorionvega-408827.md">GPT-6.3 Astra vs Opus 5.6: building Pisa's tower</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 6.4K · ♥ 36</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-677384.md"><img src="../assets/covers/andreysuperior-677384.webp" width="400" alt="Opus 5.6 vs Fable 5.2: big-eared little creature"></a><br>
+<b><a href="../works/andreysuperior-677384.md">Opus 5.6 vs Fable 5.2: big-eared little creature</a></b><br>
+<sub>@⁠andreysuperior · ▶ 3.6K · ♥ 36</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-173588.md"><img src="../assets/covers/n1njacodex-173588.webp" width="400" alt="Opus 5.6 vs Astra 6.2: fur-hooded polar explorer"></a><br>
+<b><a href="../works/n1njacodex-173588.md">Opus 5.6 vs Astra 6.2: fur-hooded polar explorer</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2.3K · ♥ 36</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xcodder-289914.md"><img src="../assets/covers/0xcodder-289914.webp" width="400" alt="Opus 5.6 vs Astra 6.2: Baymax in Blender"></a><br>
+<b><a href="../works/0xcodder-289914.md">Opus 5.6 vs Astra 6.2: Baymax in Blender</a></b><br>
+<sub>@⁠0xCodder · ▶ 5.8K · ♥ 35</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-093877.md"><img src="../assets/covers/0xrhinox-093877.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: sword in the stone"></a><br>
+<b><a href="../works/0xrhinox-093877.md">GPT-6.3 Astra vs Opus 5.6: sword in the stone</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 4.1K · ♥ 35</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-150558.md"><img src="../assets/covers/shmopixbzn-150558.webp" width="400" alt="Astra 6.3 vs Opus 5.6: ram-horned demon helm"></a><br>
+<b><a href="../works/shmopixbzn-150558.md">Astra 6.3 vs Opus 5.6: ram-horned demon helm</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 2K · ♥ 35</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0chob-317255.md"><img src="../assets/covers/0chob-317255.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: ice-carved reindeer"></a><br>
+<b><a href="../works/0chob-317255.md">GPT-6.3 Astra vs Opus 5.6: ice-carved reindeer</a></b><br>
+<sub>@⁠0chob · ▶ 6.8K · ♥ 34</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-705814.md"><img src="../assets/covers/noclipepe-705814.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: gas mask sculpt-off"></a><br>
 <b><a href="../works/noclipepe-705814.md">Opus 5.6 vs GPT-6.2 Astra: gas mask sculpt-off</a></b><br>
 <sub>@⁠noclipepe · ▶ 5.7K · ♥ 34</sub>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/0xrhinox-093877.md"><img src="../assets/covers/0xrhinox-093877.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: sword in the stone"></a><br>
-<b><a href="../works/0xrhinox-093877.md">GPT-6.3 Astra vs Opus 5.6: sword in the stone</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 4K · ♥ 34</sub>
-</td>
 <td width="50%" valign="top">
 <a href="../works/iryhacodex-416305.md"><img src="../assets/covers/iryhacodex-416305.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: seated monkey"></a><br>
 <b><a href="../works/iryhacodex-416305.md">GPT-6.3 Astra vs Opus 5.6: seated monkey</a></b><br>
-<sub>@⁠IryhaCodex · ▶ 4.7K · ♥ 33</sub>
+<sub>@⁠IryhaCodex · ▶ 4.8K · ♥ 33</sub>
 </td>
 </tr>
 <tr>
@@ -1011,88 +1095,76 @@
 <sub>@⁠srikanthvaluri · ▶ 3.3K · ♥ 33</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/0chob-317255.md"><img src="../assets/covers/0chob-317255.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: ice-carved reindeer"></a><br>
-<b><a href="../works/0chob-317255.md">GPT-6.3 Astra vs Opus 5.6: ice-carved reindeer</a></b><br>
-<sub>@⁠0chob · ▶ 6.5K · ♥ 32</sub>
+<a href="../works/iryhacodex-908903.md"><img src="../assets/covers/iryhacodex-908903.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: sakura sky island"></a><br>
+<b><a href="../works/iryhacodex-908903.md">GPT-6.3 Astra vs Opus 5.6: sakura sky island</a></b><br>
+<sub>@⁠IryhaCodex · ▶ 1.8K · ♥ 32</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/shmopixbzn-150558.md"><img src="../assets/covers/shmopixbzn-150558.webp" width="400" alt="Astra 6.3 vs Opus 5.6: ram-horned demon helm"></a><br>
-<b><a href="../works/shmopixbzn-150558.md">Astra 6.3 vs Opus 5.6: ram-horned demon helm</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 1.7K · ♥ 32</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/aimind-ai-664316.md"><img src="../assets/covers/aimind-ai-664316.webp" width="400" alt="Opus 5.6 vs Fable 5.2: reindeer from a birch log"></a><br>
 <b><a href="../works/aimind-ai-664316.md">Opus 5.6 vs Fable 5.2: reindeer from a birch log</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 3K · ♥ 31</sub>
+<sub>@⁠AIMind_Ai · ▶ 3.1K · ♥ 31</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-947239.md"><img src="../assets/covers/shmopixbzn-947239.webp" width="400" alt="Astra 6.3 vs Opus 5.6: rainy ramen alley at dusk"></a><br>
+<b><a href="../works/shmopixbzn-947239.md">Astra 6.3 vs Opus 5.6: rainy ramen alley at dusk</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 2.7K · ♥ 30</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0chob-320481.md"><img src="../assets/covers/0chob-320481.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: raising the Colosseum"></a><br>
 <b><a href="../works/0chob-320481.md">GPT-6.3 Astra vs Opus 5.6: raising the Colosseum</a></b><br>
-<sub>@⁠0chob · ▶ 2.7K · ♥ 29</sub>
+<sub>@⁠0chob · ▶ 2.8K · ♥ 29</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-947239.md"><img src="../assets/covers/shmopixbzn-947239.webp" width="400" alt="Astra 6.3 vs Opus 5.6: rainy ramen alley at dusk"></a><br>
-<b><a href="../works/shmopixbzn-947239.md">Astra 6.3 vs Opus 5.6: rainy ramen alley at dusk</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 2.6K · ♥ 29</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-809075.md"><img src="../assets/covers/noclipepe-809075.webp" width="400" alt="Sonnet 5.6 vs Opus 5.6: silver nacre shell"></a><br>
 <b><a href="../works/noclipepe-809075.md">Sonnet 5.6 vs Opus 5.6: silver nacre shell</a></b><br>
-<sub>@⁠noclipepe · ▶ 1.4K · ♥ 29</sub>
+<sub>@⁠noclipepe · ▶ 1.5K · ♥ 29</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/make-claude-448417.md"><img src="../assets/covers/make-claude-448417.webp" width="400" alt="Opus 5.6 vs 5.5: storm helicopter, 17 vs 47 min"></a><br>
 <b><a href="../works/make-claude-448417.md">Opus 5.6 vs 5.5: storm helicopter, 17 vs 47 min</a></b><br>
 <sub>@⁠make_claude · ▶ 6.3K · ♥ 28</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-869203.md"><img src="../assets/covers/0xorionvega-869203.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: lit-up Santa sleigh"></a><br>
 <b><a href="../works/0xorionvega-869203.md">GPT-6.3 Astra vs Opus 5.6: lit-up Santa sleigh</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 3.9K · ♥ 28</sub>
+<sub>@⁠0xOrionVega · ▶ 4.4K · ♥ 28</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-066278.md"><img src="../assets/covers/0xrhinox-066278.webp" width="400" alt="Opus 5.5 vs 5.6: lonely konbini on a dusk road"></a><br>
 <b><a href="../works/0xrhinox-066278.md">Opus 5.5 vs 5.6: lonely konbini on a dusk road</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 2.5K · ♥ 28</sub>
+<sub>@⁠0xRhinoX · ▶ 2.6K · ♥ 28</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-981843.md"><img src="../assets/covers/n1njacodex-981843.webp" width="400" alt="Opus 5.6 vs Astra 6.2: LEGO welder, mask raised"></a><br>
 <b><a href="../works/n1njacodex-981843.md">Opus 5.6 vs Astra 6.2: LEGO welder, mask raised</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2.2K · ♥ 28</sub>
+<sub>@⁠N1njaCodex · ▶ 2.3K · ♥ 28</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-985820.md"><img src="../assets/covers/0xrhinox-985820.webp" width="400" alt="MiniMax M4 vs Opus 5.6: candy brick train"></a><br>
 <b><a href="../works/0xrhinox-985820.md">MiniMax M4 vs Opus 5.6: candy brick train</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 1.3K · ♥ 28</sub>
+<sub>@⁠0xRhinoX · ▶ 1.5K · ♥ 28</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/lateascent-357055.md"><img src="../assets/covers/lateascent-357055.webp" width="400" alt="Opus 5.6 vs Astra vs Neon: LEGO Capitol train"></a><br>
 <b><a href="../works/lateascent-357055.md">Opus 5.6 vs Astra vs Neon: LEGO Capitol train</a></b><br>
-<sub>@⁠lateascent · ▶ 489 · ♥ 28</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/haruk9an-649618.md"><img src="../assets/covers/haruk9an-649618.webp" width="400" alt="Fable 5.2 vs Opus 5.6: snowy cabin and snowman"></a><br>
-<b><a href="../works/haruk9an-649618.md">Fable 5.2 vs Opus 5.6: snowy cabin and snowman</a></b><br>
-<sub>@⁠Haruk9an · ▶ 3.4K · ♥ 27</sub>
+<sub>@⁠lateascent · ▶ 545 · ♥ 28</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/everygen-713882.md"><img src="../assets/covers/everygen-713882.webp" width="400" alt="Opus 5.5 vs 5.6: 24h diner and taxi in the rain"></a><br>
-<b><a href="../works/everygen-713882.md">Opus 5.5 vs 5.6: 24h diner and taxi in the rain</a></b><br>
-<sub>@⁠everygen · ▶ 2.7K · ♥ 27</sub>
+<a href="../works/haruk9an-649618.md"><img src="../assets/covers/haruk9an-649618.webp" width="400" alt="Fable 5.2 vs Opus 5.6: snowy cabin and snowman"></a><br>
+<b><a href="../works/haruk9an-649618.md">Fable 5.2 vs Opus 5.6: snowy cabin and snowman</a></b><br>
+<sub>@⁠Haruk9an · ▶ 3.7K · ♥ 27</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-422880.md"><img src="../assets/covers/shmopixbzn-422880.webp" width="400" alt="Fable 5.2 vs Opus 5.6: Challenger 3 tank"></a><br>
@@ -1102,110 +1174,38 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/0xorionvega-520669.md"><img src="../assets/covers/0xorionvega-520669.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: Parthenon in 432 BC"></a><br>
-<b><a href="../works/0xorionvega-520669.md">GPT-6.3 Astra vs Opus 5.6: Parthenon in 432 BC</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 2.9K · ♥ 25</sub>
+<a href="../works/shmopixbzn-471504.md"><img src="../assets/covers/shmopixbzn-471504.webp" width="400" alt="MiniMax M4 vs Opus 5.6: last garden on Mars"></a><br>
+<b><a href="../works/shmopixbzn-471504.md">MiniMax M4 vs Opus 5.6: last garden on Mars</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 3.2K · ♥ 26</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/leo114119-317296.md"><img src="../assets/covers/leo114119-317296.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: 3D pelican bike ride"></a><br>
-<b><a href="../works/leo114119-317296.md">GPT-6.3 Astra vs Opus 5.6: 3D pelican bike ride</a></b><br>
-<sub>@⁠leo114119 · ▶ 2.6K · ♥ 25</sub>
+<a href="../works/0xorionvega-520669.md"><img src="../assets/covers/0xorionvega-520669.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: Parthenon in 432 BC"></a><br>
+<b><a href="../works/0xorionvega-520669.md">GPT-6.3 Astra vs Opus 5.6: Parthenon in 432 BC</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 3K · ♥ 26</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-814564.md"><img src="../assets/covers/shmopixbzn-814564.webp" width="400" alt="Opus 5.6 vs Astra 6.3: crescent-moon orb staff"></a><br>
 <b><a href="../works/shmopixbzn-814564.md">Opus 5.6 vs Astra 6.3: crescent-moon orb staff</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 2.4K · ♥ 25</sub>
+<sub>@⁠shmopixbzn · ▶ 2.8K · ♥ 26</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-000955.md"><img src="../assets/covers/n1njacodex-000955.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: linden-wood whittling"></a><br>
-<b><a href="../works/n1njacodex-000955.md">GPT-6.3 Astra vs Opus 5.6: linden-wood whittling</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2.1K · ♥ 25</sub>
+<a href="../works/amsterflow-873577.md"><img src="../assets/covers/amsterflow-873577.webp" width="400" alt="Opus 5.6 vs Astra 6.3: sports car on a snow road"></a><br>
+<b><a href="../works/amsterflow-873577.md">Opus 5.6 vs Astra 6.3: sports car on a snow road</a></b><br>
+<sub>@⁠AmsterFlow · ▶ 967 · ♥ 26</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/leo114119-317296.md"><img src="../assets/covers/leo114119-317296.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: 3D pelican bike ride"></a><br>
+<b><a href="../works/leo114119-317296.md">GPT-6.3 Astra vs Opus 5.6: 3D pelican bike ride</a></b><br>
+<sub>@⁠leo114119 · ▶ 2.7K · ♥ 25</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-309677.md"><img src="../assets/covers/shmopixbzn-309677.webp" width="400" alt="Fable 5.2 vs Opus 5.6: katana with dragon tsuba"></a><br>
 <b><a href="../works/shmopixbzn-309677.md">Fable 5.2 vs Opus 5.6: katana with dragon tsuba</a></b><br>
 <sub>@⁠shmopixbzn · ▶ 1.7K · ♥ 25</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-471504.md"><img src="../assets/covers/shmopixbzn-471504.webp" width="400" alt="MiniMax M4 vs Opus 5.6: last garden on Mars"></a><br>
-<b><a href="../works/shmopixbzn-471504.md">MiniMax M4 vs Opus 5.6: last garden on Mars</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 3.2K · ♥ 24</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-716114.md"><img src="../assets/covers/shmopixbzn-716114.webp" width="400" alt="Opus 5.6 vs Astra 6.3: pastel winged moon scythe"></a><br>
-<b><a href="../works/shmopixbzn-716114.md">Opus 5.6 vs Astra 6.3: pastel winged moon scythe</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 2.2K · ♥ 24</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-636796.md"><img src="../assets/covers/aimind-ai-636796.webp" width="400" alt="Opus 5.6 vs Argon vs Astra: spinning a sweater"></a><br>
-<b><a href="../works/aimind-ai-636796.md">Opus 5.6 vs Argon vs Astra: spinning a sweater</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 1.8K · ♥ 24</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-518754.md"><img src="../assets/covers/aimind-ai-518754.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: boiling a candy cane"></a><br>
-<b><a href="../works/aimind-ai-518754.md">Opus 5.6 vs GPT-6.2 Astra: boiling a candy cane</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 1.7K · ♥ 24</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/semichenkko-579921.md"><img src="../assets/covers/semichenkko-579921.webp" width="400" alt="Opus 5.6 vs Astra 6.2: Baby Yoda in Blender"></a><br>
-<b><a href="../works/semichenkko-579921.md">Opus 5.6 vs Astra 6.2: Baby Yoda in Blender</a></b><br>
-<sub>@⁠semichenkko · ▶ 2.9K · ♥ 23</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/athensxbt-787857.md"><img src="../assets/covers/athensxbt-787857.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: Santa over the city"></a><br>
-<b><a href="../works/athensxbt-787857.md">GPT-6.3 Astra vs Opus 5.6: Santa over the city</a></b><br>
-<sub>@⁠athensxbt · ▶ 2.7K · ♥ 23</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xrhinox-417810.md"><img src="../assets/covers/0xrhinox-417810.webp" width="400" alt="MiniMax M4 vs Opus 5.6: red velvet Santa cake"></a><br>
-<b><a href="../works/0xrhinox-417810.md">MiniMax M4 vs Opus 5.6: red velvet Santa cake</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 1.7K · ♥ 23</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-445495.md"><img src="../assets/covers/aimind-ai-445495.webp" width="400" alt="Opus 5.6 vs Gemini 4 Neon: pink furry monster"></a><br>
-<b><a href="../works/aimind-ai-445495.md">Opus 5.6 vs Gemini 4 Neon: pink furry monster</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 1.1K · ♥ 23</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-614406.md"><img src="../assets/covers/shmopixbzn-614406.webp" width="400" alt="Astra 6.3 vs Opus 5.6: ice castle in pure splats"></a><br>
-<b><a href="../works/shmopixbzn-614406.md">Astra 6.3 vs Opus 5.6: ice castle in pure splats</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 1.1K · ♥ 23</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/0xorionvega-840757.md"><img src="../assets/covers/0xorionvega-840757.webp" width="400" alt="GPT-6.3 Astra vs Opus 5.6: carousel snow globe"></a><br>
-<b><a href="../works/0xorionvega-840757.md">GPT-6.3 Astra vs Opus 5.6: carousel snow globe</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 4K · ♥ 22</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/noclipepe-459699.md"><img src="../assets/covers/noclipepe-459699.webp" width="400" alt="Opus 5.6 vs GPT-6.2 Astra: Liberty turning green"></a><br>
-<b><a href="../works/noclipepe-459699.md">Opus 5.6 vs GPT-6.2 Astra: Liberty turning green</a></b><br>
-<sub>@⁠noclipepe · ▶ 1.3K · ♥ 22</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/marlenuii-370744.md"><img src="../assets/covers/marlenuii-370744.webp" width="400" alt="Opus 5.6 vs GPT-6 Astra: weathered cliff castle"></a><br>
-<b><a href="../works/marlenuii-370744.md">Opus 5.6 vs GPT-6 Astra: weathered cliff castle</a></b><br>
-<sub>@⁠Marlenuii · ▶ 1.3K · ♥ 22</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/leo114119-165931.md"><img src="../assets/covers/leo114119-165931.webp" width="400" alt="MiniMax M4 vs Opus 5.6: ringed spaceship in code"></a><br>
-<b><a href="../works/leo114119-165931.md">MiniMax M4 vs Opus 5.6: ringed spaceship in code</a></b><br>
-<sub>@⁠leo114119 · ▶ 2.8K · ♥ 21</sub>
 </td>
 </tr>
 </table>

@@ -14,21 +14,21 @@
 
 > “Is it made by Opus 5.6 or Gemini 4 Neon via code? 🤔”
 >
-> — [Yipeng Gao ✈️ NeurIPS Atlanta (@GaoYipeng)](https://x.com/GaoYipeng), in the post · 帖子原文
+> — [Yipeng Gao (@GaoYipeng)](https://x.com/GaoYipeng), in the post · 帖子原文
 
 | | |
 |:--|:--|
-| **Author · 作者** | [Yipeng Gao ✈️ NeurIPS Atlanta (@GaoYipeng)](https://x.com/GaoYipeng) |
+| **Author · 作者** | [Yipeng Gao (@GaoYipeng)](https://x.com/GaoYipeng) |
 | **Posted · 发布** | Nov 27, 2026 · 2026 年 11 月 27 日 |
-| **On X · X 上的数据** | ▶ 6.4K views · ♥ 21 likes · 1 reposts <sub>(read Dec 14, 06:55 UTC)</sub> |
+| **On X · X 上的数据** | ▶ 6.4K views · ♥ 21 likes · 1 reposts <sub>(read Dec 22, 02:10 UTC)</sub> |
 | **Category · 分类** | ✨ [More standouts](../cases/more.md) · [更多佳作](../cases/more.zh-CN.md) |
 
 ### 🧰 Make one like it · 做一个类似的
 
-On [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=gaoyipeng-626533), Claude Code runs on a cloud Mac with Blender; give it a brief and it writes the code, renders the video or scene and puts it on your canvas. Opus 5.6 itself isn’t available anywhere until Anthropic releases it.
+On [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=gaoyipeng-626533), Claude Code runs on a cloud Mac with Blender; give it a brief and it writes the code, renders the video or scene and puts it on your canvas. Its page lists the models it runs today; Opus 5.6 itself is out in Claude, Claude Code and the Claude API.
 
-在 Flowith 上，Claude Code 跑在带 Blender 的云端 Mac 上：给它一段需求，它写代码、渲染出视频或场景，放到你的画布上。Opus 5.6 本身要等 Anthropic 发布后才能用。
+在 Flowith 上，Claude Code 跑在带 Blender 的云端 Mac 上：给它一段需求，它写代码、渲染出视频或场景，放到你的画布上。它现在用哪些模型，以页面上写的为准；Opus 5.6 本身已经可以在 Claude、Claude Code 和 Claude API 里用。
 
-**[▶ Open Claude Code on Flowith · 在 Flowith 打开 Claude Code](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=gaoyipeng-626533-claude-code)**
+**[▶ Open Claude Code on Flowith · 在 Flowith 打开 Claude Code](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=gaoyipeng-626533-claude-code)** · [📖 Guide](../GUIDE.md) · [教程](../GUIDE.zh-CN.md)
 
-<sub>The work, the post and the video belong to Yipeng Gao ✈️ NeurIPS Atlanta. Want it taken down? [Open an issue](https://github.com/flowith-ai/awesome-claude-opus-5.6/issues/new?template=take-my-post-down.yml) or email support@flowith.cc. · 作品、帖子和视频归作者所有，申请下架请开 issue 或发邮件。</sub>
+<sub>The work, the post and the video belong to Yipeng Gao. Want it taken down? [Open an issue](https://github.com/flowith-ai/awesome-claude-opus-5.6/issues/new?template=take-my-post-down.yml) or email support@flowith.cc. · 作品、帖子和视频归作者所有，申请下架请开 issue 或发邮件。</sub>
