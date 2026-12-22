@@ -3,26 +3,26 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](visuals.md)
 
-<sub>15 件 · 按点赞排序</sub>
+<sub>16 件 · 按点赞排序</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/leviwoyun-443535.md"><img src="../assets/covers/leviwoyun-443535.webp" width="400" alt="国画水墨：每一笔都是代码"></a><br>
 <b><a href="../works/leviwoyun-443535.md">国画水墨：每一笔都是代码</a></b><br>
-<sub>@⁠Leviwoyun · ▶ 1.1万 · ♥ 102</sub>
+<sub>@⁠Leviwoyun · ▶ 1.1万 · ♥ 103</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/j4kcdq-944166.md"><img src="../assets/covers/j4kcdq-944166.webp" width="400" alt="火焰般翻涌的黑洞，仅一个 HTML"></a><br>
 <b><a href="../works/j4kcdq-944166.md">火焰般翻涌的黑洞，仅一个 HTML</a></b><br>
-<sub>@⁠j4kcdq · ▶ 3,725 · ♥ 50</sub>
+<sub>@⁠j4kcdq · ▶ 3,740 · ♥ 49</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/motion-viz-555158.md"><img src="../assets/covers/motion-viz-555158.webp" width="400" alt="毛绒玩偶裙女孩，扫描仪胶片质感"></a><br>
 <b><a href="../works/motion-viz-555158.md">毛绒玩偶裙女孩，扫描仪胶片质感</a></b><br>
-<sub>@⁠Motion_Viz · ▶ 2,786 · ♥ 46</sub>
+<sub>@⁠Motion_Viz · ▶ 2,803 · ♥ 47</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/aura-uniiiii-514894.md"><img src="../assets/covers/aura-uniiiii-514894.webp" width="400" alt="鹈鹕快送：暴雨夜也准时"></a><br>
@@ -34,12 +34,12 @@
 <td width="50%" valign="top">
 <a href="../works/rjasonha-478565.md"><img src="../assets/covers/rjasonha-478565.webp" width="400" alt="星际穿越质感的黑洞，看久会晕"></a><br>
 <b><a href="../works/rjasonha-478565.md">星际穿越质感的黑洞，看久会晕</a></b><br>
-<sub>@⁠RJasonHA · ▶ 1,247 · ♥ 23</sub>
+<sub>@⁠RJasonHA · ▶ 1,252 · ♥ 23</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/maindrovex-199528.md"><img src="../assets/covers/maindrovex-199528.webp" width="400" alt="斗笠剑客大战绿色像素巨龙"></a><br>
 <b><a href="../works/maindrovex-199528.md">斗笠剑客大战绿色像素巨龙</a></b><br>
-<sub>@⁠maindrovex · ▶ 1,950 · ♥ 15</sub>
+<sub>@⁠maindrovex · ▶ 2,035 · ♥ 15</sub>
 </td>
 </tr>
 <tr>
@@ -51,46 +51,51 @@
 <td width="50%" valign="top">
 <a href="../works/rjasonha-846689.md"><img src="../assets/covers/rjasonha-846689.webp" width="400" alt="一次直出：鹈鹕沿海边栏杆骑车"></a><br>
 <b><a href="../works/rjasonha-846689.md">一次直出：鹈鹕沿海边栏杆骑车</a></b><br>
-<sub>@⁠RJasonHA · ▶ 899 · ♥ 10</sub>
+<sub>@⁠RJasonHA · ▶ 901 · ♥ 10</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/jumperz-152856.md"><img src="../assets/covers/jumperz-152856.webp" width="400" alt="标志短片：键帽、圆规和起皱的纸"></a><br>
+<b><a href="../works/jumperz-152856.md">标志短片：键帽、圆规和起皱的纸</a></b><br>
+<sub>@⁠jumperz · ▶ 731 · ♥ 5</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/ertanlabs-273389.md"><img src="../assets/covers/ertanlabs-273389.webp" width="400" alt="字符拼成的 3D 章鱼鼓手"></a><br>
 <b><a href="../works/ertanlabs-273389.md">字符拼成的 3D 章鱼鼓手</a></b><br>
-<sub>@⁠ertanlabs · ▶ 491 · ♥ 5</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/athensxbt-013871.md"><img src="../assets/covers/athensxbt-013871.webp" width="400" alt="一万多笔重画蒙娜丽莎，17 分钟"></a><br>
-<b><a href="../works/athensxbt-013871.md">一万多笔重画蒙娜丽莎，17 分钟</a></b><br>
-<sub>@⁠athensxbt · ▶ 274 · ♥ 4</sub>
+<sub>@⁠ertanlabs · ▶ 551 · ♥ 5</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/athensxbt-013871.md"><img src="../assets/covers/athensxbt-013871.webp" width="400" alt="一万多笔重画蒙娜丽莎，17 分钟"></a><br>
+<b><a href="../works/athensxbt-013871.md">一万多笔重画蒙娜丽莎，17 分钟</a></b><br>
+<sub>@⁠athensxbt · ▶ 308 · ♥ 4</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/liliynz1-540077.md"><img src="../assets/covers/liliynz1-540077.webp" width="400" alt="可在线拧旋钮的复古 CRT 示波器"></a><br>
 <b><a href="../works/liliynz1-540077.md">可在线拧旋钮的复古 CRT 示波器</a></b><br>
-<sub>@⁠liliynz1 · ▶ 269 · ♥ 2</sub>
+<sub>@⁠liliynz1 · ▶ 270 · ♥ 2</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/laht90-915426.md"><img src="../assets/covers/laht90-915426.webp" width="400" alt="回燃瞬间：火球冲出木门"></a><br>
 <b><a href="../works/laht90-915426.md">回燃瞬间：火球冲出木门</a></b><br>
 <sub>@⁠laht90 · ▶ 93 · ♥ 1</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/smartfoxdev-793000.md"><img src="../assets/covers/smartfoxdev-793000.webp" width="400" alt="Swift 着色器画的水滴吉祥物"></a><br>
 <b><a href="../works/smartfoxdev-793000.md">Swift 着色器画的水滴吉祥物</a></b><br>
 <sub>@⁠SmartFoxDev · ▶ 147 · ♥ 0</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/hadijafriai-642362.md"><img src="../assets/covers/hadijafriai-642362.webp" width="400" alt="蚁巢工作流：橙蚁干活，白蚁审核"></a><br>
 <b><a href="../works/hadijafriai-642362.md">蚁巢工作流：橙蚁干活，白蚁审核</a></b><br>
 <sub>@⁠HadijafriAI · ▶ 65 · ♥ 0</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/giantboiis-830451.md"><img src="../assets/covers/giantboiis-830451.webp" width="400" alt="戴红帽的鹈鹕骑车穿过海边栈桥"></a><br>
 <b><a href="../works/giantboiis-830451.md">戴红帽的鹈鹕骑车穿过海边栈桥</a></b><br>

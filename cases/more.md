@@ -15,38 +15,38 @@
 <td width="50%" valign="top">
 <a href="../works/octoberry-549535.md"><img src="../assets/covers/octoberry-549535.webp" width="400" alt="The Portal: a glowing eye in purple tendrils"></a><br>
 <b><a href="../works/octoberry-549535.md">The Portal: a glowing eye in purple tendrils</a></b><br>
-<sub>@⁠Octoberry · ▶ 71K · ♥ 815</sub>
+<sub>@⁠Octoberry · ▶ 72.4K · ♥ 815</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/notjazii-287677.md"><img src="../assets/covers/notjazii-287677.webp" width="400" alt="Pelican cycles home with breakfast by the sea"></a><br>
 <b><a href="../works/notjazii-287677.md">Pelican cycles home with breakfast by the sea</a></b><br>
-<sub>@⁠notjazii · ▶ 120K · ♥ 711</sub>
+<sub>@⁠notjazii · ▶ 121K · ♥ 711</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pulkit-kudiwal-441686.md"><img src="../assets/covers/pulkit-kudiwal-441686.webp" width="400" alt="Phone, bell and 'Earnings' sheet afloat in white"></a><br>
 <b><a href="../works/pulkit-kudiwal-441686.md">Phone, bell and 'Earnings' sheet afloat in white</a></b><br>
-<sub>@⁠Pulkit_Kudiwal · ▶ 16.1K · ♥ 378</sub>
+<sub>@⁠Pulkit_Kudiwal · ▶ 16.3K · ♥ 379</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/rezait00-164985.md"><img src="../assets/covers/rezait00-164985.webp" width="400" alt="Watchmaker at a lamplit bench of tiny parts"></a><br>
 <b><a href="../works/rezait00-164985.md">Watchmaker at a lamplit bench of tiny parts</a></b><br>
-<sub>@⁠RezAIT00 · ▶ 26.8K · ♥ 356</sub>
+<sub>@⁠RezAIT00 · ▶ 26.9K · ♥ 356</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/dummerspast39-771999.md"><img src="../assets/covers/dummerspast39-771999.webp" width="400" alt="Shattering cyan glass: why the NSA is panicking"></a><br>
-<b><a href="../works/dummerspast39-771999.md">Shattering cyan glass: why the NSA is panicking</a></b><br>
-<sub>@⁠dummerspast39 · ▶ 35K · ♥ 265</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/gkev1n-567093.md"><img src="../assets/covers/gkev1n-567093.webp" width="400" alt="The Pelican Rider: seaside sunset bike ride"></a><br>
 <b><a href="../works/gkev1n-567093.md">The Pelican Rider: seaside sunset bike ride</a></b><br>
 <sub>@⁠GKev1n · ▶ 140K · ♥ 263</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/dummerspast39-771999.md"><img src="../assets/covers/dummerspast39-771999.webp" width="400" alt="Shattering cyan glass: why the NSA is panicking"></a><br>
+<b><a href="../works/dummerspast39-771999.md">Shattering cyan glass: why the NSA is panicking</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 35.1K · ♥ 263</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-104163.md"><img src="../assets/covers/andrewonxyz-104163.webp" width="400" alt="Tuxedo man with a starburst head farms aura"></a><br>
@@ -70,7 +70,7 @@
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-094450.md"><img src="../assets/covers/n1njacodex-094450.webp" width="400" alt="Blue crayon shark sketch becomes a plush toy"></a><br>
 <b><a href="../works/n1njacodex-094450.md">Blue crayon shark sketch becomes a plush toy</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 18.6K · ♥ 133</sub>
+<sub>@⁠N1njaCodex · ▶ 18.7K · ♥ 133</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-493967.md"><img src="../assets/covers/n1njacodex-493967.webp" width="400" alt="Goofy kid's squirrel drawing, now a bouncy plush"></a><br>
@@ -94,12 +94,12 @@
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-216344.md"><img src="../assets/covers/andrewonxyz-216344.webp" width="400" alt="Wool-on-linen tapestry of riders, all in code"></a><br>
 <b><a href="../works/andrewonxyz-216344.md">Wool-on-linen tapestry of riders, all in code</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 4.2K · ♥ 95</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 4.9K · ♥ 100</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-264390.md"><img src="../assets/covers/pr0mptcat-264390.webp" width="400" alt="Green supercar racing a palm-lined coast road"></a><br>
 <b><a href="../works/pr0mptcat-264390.md">Green supercar racing a palm-lined coast road</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 4.2K · ♥ 83</sub>
+<sub>@⁠pr0mptcat · ▶ 4.3K · ♥ 83</sub>
 </td>
 </tr>
 <tr>
@@ -111,14 +111,14 @@
 <td width="50%" valign="top">
 <a href="../works/laxmanacharyaa-723448.md"><img src="../assets/covers/laxmanacharyaa-723448.webp" width="400" alt="Rocket liftoff promo: 'Grab your spot today!'"></a><br>
 <b><a href="../works/laxmanacharyaa-723448.md">Rocket liftoff promo: 'Grab your spot today!'</a></b><br>
-<sub>@⁠laxmanacharyaa · ▶ 3.1K · ♥ 66</sub>
+<sub>@⁠laxmanacharyaa · ▶ 3.1K · ♥ 65</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/yanhua1010-973585.md"><img src="../assets/covers/yanhua1010-973585.webp" width="400" alt="Paper boat at sunset: 'That is an anchor.'"></a><br>
 <b><a href="../works/yanhua1010-973585.md">Paper boat at sunset: 'That is an anchor.'</a></b><br>
-<sub>@⁠yanhua1010 · ▶ 19.2K · ♥ 51</sub>
+<sub>@⁠yanhua1010 · ▶ 19.4K · ♥ 51</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-904994.md"><img src="../assets/covers/n1njacodex-904994.webp" width="400" alt="Scribble Mouse: one giant eye, scribbly tail"></a><br>
@@ -130,7 +130,7 @@
 <td width="50%" valign="top">
 <a href="../works/mylesbaim-145187.md"><img src="../assets/covers/mylesbaim-145187.webp" width="400" alt="Sea of clouds above the sky, Weathering with You"></a><br>
 <b><a href="../works/mylesbaim-145187.md">Sea of clouds above the sky, Weathering with You</a></b><br>
-<sub>@⁠mylesBaiM · ▶ 12K · ♥ 45</sub>
+<sub>@⁠mylesBaiM · ▶ 12.1K · ♥ 45</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/sadalbert10-911107.md"><img src="../assets/covers/sadalbert10-911107.webp" width="400" alt="Pine forest beneath lilac snowy peaks, in code"></a><br>
@@ -171,14 +171,14 @@
 <td width="50%" valign="top">
 <a href="../works/mylesbaim-720832.md"><img src="../assets/covers/mylesbaim-720832.webp" width="400" alt="Suzume's abandoned Ferris wheel, overgrown"></a><br>
 <b><a href="../works/mylesbaim-720832.md">Suzume's abandoned Ferris wheel, overgrown</a></b><br>
-<sub>@⁠mylesBaiM · ▶ 2.3K · ♥ 25</sub>
+<sub>@⁠mylesBaiM · ▶ 2.4K · ♥ 25</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-721211.md"><img src="../assets/covers/andrewonxyz-721211.webp" width="400" alt="Singularitas: a tunnel of jeweled rings"></a><br>
 <b><a href="../works/andrewonxyz-721211.md">Singularitas: a tunnel of jeweled rings</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 1.1K · ♥ 24</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 1.2K · ♥ 25</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/rjasonha-128023.md"><img src="../assets/covers/rjasonha-128023.webp" width="400" alt="Octopus chef pulls noodles in a neon city"></a><br>
@@ -190,19 +190,19 @@
 <td width="50%" valign="top">
 <a href="../works/leviwoyun-294265.md"><img src="../assets/covers/leviwoyun-294265.webp" width="400" alt="'temp = 30': a canyon lake as the heat climbs"></a><br>
 <b><a href="../works/leviwoyun-294265.md">'temp = 30': a canyon lake as the heat climbs</a></b><br>
-<sub>@⁠Leviwoyun · ▶ 1.4K · ♥ 23</sub>
+<sub>@⁠Leviwoyun · ▶ 1.5K · ♥ 23</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/promptrumble-162523.md"><img src="../assets/covers/promptrumble-162523.webp" width="400" alt="Toy tugboat sails an old sea chart by lamplight"></a><br>
 <b><a href="../works/promptrumble-162523.md">Toy tugboat sails an old sea chart by lamplight</a></b><br>
-<sub>@⁠PromptRumble · ▶ 357 · ♥ 16</sub>
+<sub>@⁠PromptRumble · ▶ 403 · ♥ 16</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/spectromachina-394274.md"><img src="../assets/covers/spectromachina-394274.webp" width="400" alt="Starfighter weaves through crystal asteroids"></a><br>
 <b><a href="../works/spectromachina-394274.md">Starfighter weaves through crystal asteroids</a></b><br>
-<sub>@⁠Spectromachina · ▶ 803 · ♥ 12</sub>
+<sub>@⁠Spectromachina · ▶ 808 · ♥ 12</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/shashin-bhaskar-725907.md"><img src="../assets/covers/shashin-bhaskar-725907.webp" width="400" alt="Tiny diorama of sheep on a patchwork meadow"></a><br>
@@ -214,36 +214,36 @@
 <td width="50%" valign="top">
 <a href="../works/aliarifsoydas-204104.md"><img src="../assets/covers/aliarifsoydas-204104.webp" width="400" alt="Istanbul sunset bent around a glowing sphere"></a><br>
 <b><a href="../works/aliarifsoydas-204104.md">Istanbul sunset bent around a glowing sphere</a></b><br>
-<sub>@⁠aliarifsoydas · ▶ 209 · ♥ 5</sub>
+<sub>@⁠aliarifsoydas · ▶ 215 · ♥ 5</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/zincharbor-520929.md"><img src="../assets/covers/zincharbor-520929.webp" width="400" alt="Tiny TV-head robot on a desk beside a mug"></a><br>
 <b><a href="../works/zincharbor-520929.md">Tiny TV-head robot on a desk beside a mug</a></b><br>
-<sub>@⁠zincharbor · ▶ 122 · ♥ 5</sub>
+<sub>@⁠zincharbor · ▶ 123 · ♥ 5</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/dannyspvnk-130703.md"><img src="../assets/covers/dannyspvnk-130703.webp" width="400" alt="Secretary bird cycles across the savanna"></a><br>
-<b><a href="../works/dannyspvnk-130703.md">Secretary bird cycles across the savanna</a></b><br>
-<sub>@⁠Dannyspvnk · ▶ 278 · ♥ 2</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/low-perplexity-426996.md"><img src="../assets/covers/low-perplexity-426996.webp" width="400" alt="Self-written retopo tool meshes an anime girl"></a><br>
 <b><a href="../works/low-perplexity-426996.md">Self-written retopo tool meshes an anime girl</a></b><br>
-<sub>@⁠low_perplexity · ▶ 203 · ♥ 2</sub>
+<sub>@⁠low_perplexity · ▶ 520 · ♥ 4</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/dannyspvnk-130703.md"><img src="../assets/covers/dannyspvnk-130703.webp" width="400" alt="Secretary bird cycles across the savanna"></a><br>
+<b><a href="../works/dannyspvnk-130703.md">Secretary bird cycles across the savanna</a></b><br>
+<sub>@⁠Dannyspvnk · ▶ 282 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/leo-xiaolei-528052.md"><img src="../assets/covers/leo-xiaolei-528052.webp" width="400" alt="Selecting the Sun with a design-tool cursor"></a><br>
 <b><a href="../works/leo-xiaolei-528052.md">Selecting the Sun with a design-tool cursor</a></b><br>
-<sub>@⁠leo_xiaolei · ▶ 832 · ♥ 0</sub>
+<sub>@⁠leo_xiaolei · ▶ 833 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/dboy-yi2025-591194.md"><img src="../assets/covers/dboy-yi2025-591194.webp" width="400" alt="Photoreal night traffic jam on a city boulevard"></a><br>
 <b><a href="../works/dboy-yi2025-591194.md">Photoreal night traffic jam on a city boulevard</a></b><br>
-<sub>@⁠dboy_yi2025 · ▶ 113 · ♥ 0</sub>
+<sub>@⁠dboy_yi2025 · ▶ 114 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
@@ -255,14 +255,14 @@
 <td width="50%" valign="top">
 <a href="../works/mixiqp-538111.md"><img src="../assets/covers/mixiqp-538111.webp" width="400" alt="Pelican rides a moonlit pier in a spray of light"></a><br>
 <b><a href="../works/mixiqp-538111.md">Pelican rides a moonlit pier in a spray of light</a></b><br>
-<sub>@⁠Mixiqp · ▶ 87 · ♥ 0</sub>
+<sub>@⁠Mixiqp · ▶ 90 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/888wing-237508.md"><img src="../assets/covers/888wing-237508.webp" width="400" alt="Toon Japanese castle glowing by the water"></a><br>
 <b><a href="../works/888wing-237508.md">Toon Japanese castle glowing by the water</a></b><br>
-<sub>@⁠888wing · ▶ 86 · ♥ 0</sub>
+<sub>@⁠888wing · ▶ 88 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/yinghao189761-223021.md"><img src="../assets/covers/yinghao189761-223021.webp" width="400" alt="Pelican in a red scarf cycling a sunset beach"></a><br>

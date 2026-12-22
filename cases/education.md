@@ -3,86 +3,103 @@
 
 [← All categories](../README.md#categories) · [简体中文](education.zh-CN.md)
 
-<sub>13 works · most liked first</sub>
+<sub>16 works · most liked first</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/dummerspast39-824662.md"><img src="../assets/covers/dummerspast39-824662.webp" width="400" alt="What if P = BQP? AES-256 explained in 60 seconds"></a><br>
 <b><a href="../works/dummerspast39-824662.md">What if P = BQP? AES-256 explained in 60 seconds</a></b><br>
-<sub>@⁠dummerspast39 · ▶ 366K · ♥ 2.6K</sub>
+<sub>@⁠dummerspast39 · ▶ 367K · ♥ 2.6K</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/0xmovez-851003.md"><img src="../assets/covers/0xmovez-851003.webp" width="400" alt="Wire and solder a 3D Raspberry Pi in the browser"></a><br>
 <b><a href="../works/0xmovez-851003.md">Wire and solder a 3D Raspberry Pi in the browser</a></b><br>
-<sub>@⁠0xMovez · ▶ 118K · ♥ 2.1K</sub>
+<sub>@⁠0xMovez · ▶ 119K · ♥ 2.1K</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/emollick-699390.md"><img src="../assets/covers/emollick-699390.webp" width="400" alt="A language model made of brass gears and string"></a><br>
+<b><a href="../works/emollick-699390.md">A language model made of brass gears and string</a></b><br>
+<sub>@⁠emollick · ▶ 89.8K · ♥ 1.1K</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/lemomo-ai-921199.md"><img src="../assets/covers/lemomo-ai-921199.webp" width="400" alt="Letter from the Sky: a snowflake's 5,000 m fall"></a><br>
 <b><a href="../works/lemomo-ai-921199.md">Letter from the Sky: a snowflake's 5,000 m fall</a></b><br>
-<sub>@⁠lemomo_ai · ▶ 8K · ♥ 91</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/dummerspast39-444434.md"><img src="../assets/covers/dummerspast39-444434.webp" width="400" alt="The abc conjecture: a 500-page fight, explained"></a><br>
-<b><a href="../works/dummerspast39-444434.md">The abc conjecture: a 500-page fight, explained</a></b><br>
-<sub>@⁠dummerspast39 · ▶ 10.3K · ♥ 77</sub>
+<sub>@⁠lemomo_ai · ▶ 8.1K · ♥ 91</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/dummerspast39-444434.md"><img src="../assets/covers/dummerspast39-444434.webp" width="400" alt="The abc conjecture: a 500-page fight, explained"></a><br>
+<b><a href="../works/dummerspast39-444434.md">The abc conjecture: a 500-page fight, explained</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 10.4K · ♥ 77</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/explorax-891075.md"><img src="../assets/covers/explorax-891075.webp" width="400" alt="How the B-25's 14-piston engine works, in 3D"></a><br>
 <b><a href="../works/explorax-891075.md">How the B-25's 14-piston engine works, in 3D</a></b><br>
-<sub>@⁠exploraX_ · ▶ 4K · ♥ 61</sub>
+<sub>@⁠exploraX_ · ▶ 4K · ♥ 62</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/shashin-bhaskar-898917.md"><img src="../assets/covers/shashin-bhaskar-898917.webp" width="400" alt="Riemann hypothesis explainer in cozy flat art"></a><br>
 <b><a href="../works/shashin-bhaskar-898917.md">Riemann hypothesis explainer in cozy flat art</a></b><br>
 <sub>@⁠shashin_bhaskar · ▶ 3.7K · ♥ 25</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/anstapnever-589023.md"><img src="../assets/covers/anstapnever-589023.webp" width="400" alt="Map explainer: Manhattan swapped for nutmeg"></a><br>
 <b><a href="../works/anstapnever-589023.md">Map explainer: Manhattan swapped for nutmeg</a></b><br>
 <sub>@⁠anstapnever · ▶ 1.7K · ♥ 22</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/dorianxxbt-010386.md"><img src="../assets/covers/dorianxxbt-010386.webp" width="400" alt="X-ray pistol that fires, every moving part shown"></a><br>
 <b><a href="../works/dorianxxbt-010386.md">X-ray pistol that fires, every moving part shown</a></b><br>
-<sub>@⁠Dorianxxbt · ▶ 1.1K · ♥ 9</sub>
+<sub>@⁠Dorianxxbt · ▶ 1.4K · ♥ 9</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/adocomplete-579811.md"><img src="../assets/covers/adocomplete-579811.webp" width="400" alt="Click a raindrop and fall into pond life"></a><br>
+<b><a href="../works/adocomplete-579811.md">Click a raindrop and fall into pond life</a></b><br>
+<sub>@⁠adocomplete · ▶ 319 · ♥ 3</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/thinkszyg-748656.md"><img src="../assets/covers/thinkszyg-748656.webp" width="400" alt="Huawei's in-house HBM with 4,096 data lines"></a><br>
 <b><a href="../works/thinkszyg-748656.md">Huawei's in-house HBM with 4,096 data lines</a></b><br>
-<sub>@⁠thinkszyg · ▶ 459 · ♥ 2</sub>
+<sub>@⁠thinkszyg · ▶ 463 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/thinkszyg-362401.md"><img src="../assets/covers/thinkszyg-362401.webp" width="400" alt="How Huawei's magnets flatten a foldable crease"></a><br>
 <b><a href="../works/thinkszyg-362401.md">How Huawei's magnets flatten a foldable crease</a></b><br>
-<sub>@⁠thinkszyg · ▶ 218 · ♥ 2</sub>
+<sub>@⁠thinkszyg · ▶ 222 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/adocomplete-976061.md"><img src="../assets/covers/adocomplete-976061.webp" width="400" alt="Draw a floor plan, clap, and hear the room"></a><br>
+<b><a href="../works/adocomplete-976061.md">Draw a floor plan, clap, and hear the room</a></b><br>
+<sub>@⁠adocomplete · ▶ 221 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/adocomplete-747208.md"><img src="../assets/covers/adocomplete-747208.webp" width="400" alt="Zoom from a handheld game down to a transistor"></a><br>
+<b><a href="../works/adocomplete-747208.md">Zoom from a handheld game down to a transistor</a></b><br>
+<sub>@⁠adocomplete · ▶ 210 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/sadkay0k1-526367.md"><img src="../assets/covers/sadkay0k1-526367.webp" width="400" alt="P vs NP site: 'P =' stenciled on a ship at dusk"></a><br>
 <b><a href="../works/sadkay0k1-526367.md">P vs NP site: 'P =' stenciled on a ship at dusk</a></b><br>
-<sub>@⁠sadkay0k1 · ▶ 88 · ♥ 2</sub>
+<sub>@⁠sadkay0k1 · ▶ 98 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/thinkszyg-875024.md"><img src="../assets/covers/thinkszyg-875024.webp" width="400" alt="Two wires, which is slower? A chip EDA explainer"></a><br>
 <b><a href="../works/thinkszyg-875024.md">Two wires, which is slower? A chip EDA explainer</a></b><br>
-<sub>@⁠thinkszyg · ▶ 215 · ♥ 1</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/guowseu-133452.md"><img src="../assets/covers/guowseu-133452.webp" width="400" alt="How 30,000 slipped past 400,000: Chishui map"></a><br>
-<b><a href="../works/guowseu-133452.md">How 30,000 slipped past 400,000: Chishui map</a></b><br>
-<sub>@⁠guowseu · ▶ 148 · ♥ 0</sub>
+<sub>@⁠thinkszyg · ▶ 219 · ♥ 1</sub>
 </td>
 </tr>
 </table>

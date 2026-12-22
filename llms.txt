@@ -1,22 +1,28 @@
 # Awesome Claude Opus 5.6
 
-> 679 things people made with what they call Claude Opus 5.6 (not announced by Anthropic) and posted on X: films and animation in code, 3D, games, UI and side-by-side tests, each with the author, the original post, X's numbers and, when the author said, the tools. Maintained by Flowith.
+> 722 things people made with Claude Opus 5.6 (released by Anthropic on 2026-12-21) and posted on X: films and animation in code, 3D, games, UI and side-by-side tests, each with the author, the original post, X's numbers and, when the author said, the tools. Maintained by Flowith.
 
 Name the author and link the original post when you use a case. Videos are served by X: link them, don't re-host them.
 
 ## Data
 
-- [data/cases.jsonl](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/data/cases.jsonl): one work per line, most liked first. Fields: id, rank, category, title, author, post, posted, quote, namedIn, views, likes, statsAt, cover, mp4, links, tools, pureCode, oneShot, sideBySide, page
+- [data/cases.jsonl](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/data/cases.jsonl): one work per line, most liked first. Fields: id, rank, category, title, author, post, posted, quote, namedIn, views, likes, statsAt, cover, mp4, links, tools, pureCode, oneShot, sideBySide, how, beforeRelease (posted before 2026-12-21: the author's claim), page
+- [data/resources.jsonl](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/data/resources.jsonl): 30 resources (official docs, prompts and skills, open code, write-ups, benchmarks), one per line
+- [GUIDE.md](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/GUIDE.md): how to get good results from Opus 5.6, with starter prompts, fixes, time and cost
+- [RESOURCES.md](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/RESOURCES.md): the resources as a page
 - [Agent skill](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/skills/claude-opus-5-6-cases/SKILL.md): how to search the cases; install with `npx skills add flowith-ai/awesome-claude-opus-5.6`
 
 ## Categories
 
-- [Films, animation & music in code](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/av.md): 115 works, category id `av`
-- [3D worlds & physics](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/3d.md): 74 works, category id `3d`
-- [Games & interactive](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/games.md): 29 works, category id `games`
-- [Side-by-side tests](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/compare.md): 373 works, category id `compare`
-- [Web pages & UI](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/ui.md): 9 works, category id `ui`
-- [Generative art, SVG & shaders](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/visuals.md): 15 works, category id `visuals`
-- [Science & explainers](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/education.md): 13 works, category id `education`
+- [Films, animation & music in code](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/av.md): 116 works, category id `av`
+- [3D worlds & physics](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/3d.md): 81 works, category id `3d`
+- [Games & interactive](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/games.md): 37 works, category id `games`
+- [Side-by-side tests](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/compare.md): 381 works, category id `compare`
+- [Official demos by Anthropic](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/official.md): 11 works, category id `official`
+- [Web pages & UI](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/ui.md): 13 works, category id `ui`
+- [Generative art, SVG & shaders](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/visuals.md): 16 works, category id `visuals`
+- [Science & explainers](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/education.md): 16 works, category id `education`
 - [Agents & automation](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/agents.md): 7 works, category id `agents`
 - [More standouts](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/more.md): 44 works, category id `more`
+- [Open or play it in your browser](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/playable.md): 19 works
+- [With the prompt or the code](https://raw.githubusercontent.com/flowith-ai/awesome-claude-opus-5.6/main/cases/with-prompt.md): 19 works

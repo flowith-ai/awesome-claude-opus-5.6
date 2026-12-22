@@ -1,0 +1,980 @@
+{
+ "note": "Edit here, then run scripts/build.mjs. Every link was opened on the date in stats.at.",
+ "checkedAt": "2026-12-22T02:20:00Z",
+ "categories": [
+  {
+   "id": "official",
+   "icon": "📘",
+   "en": "Official docs and guides",
+   "zh": "官方文档与指南"
+  },
+  {
+   "id": "prompts",
+   "icon": "🧩",
+   "en": "Prompts, skills and rules you can copy",
+   "zh": "能直接抄的提示词、skill 和规则"
+  },
+  {
+   "id": "code",
+   "icon": "💻",
+   "en": "Open code Opus 5.6 wrote",
+   "zh": "Opus 5.6 写的开源代码"
+  },
+  {
+   "id": "reading",
+   "icon": "📝",
+   "en": "Hands-on guides and write-ups",
+   "zh": "实操教程与经验文章"
+  },
+  {
+   "id": "benchmarks",
+   "icon": "📊",
+   "en": "Benchmarks and same-prompt tests",
+   "zh": "评测与同题测试"
+  }
+ ],
+ "items": [
+  {
+   "id": "getting-the-most",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": true,
+   "title": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》"
+   },
+   "what": {
+    "en": "Anthropic’s launch-day guide, with the full prompts behind its demos: a chess engine, a circuit board, a bid sheet from drawings, a jigsaw.",
+    "zh": "Anthropic 发布当天的指南，附演示用的完整提示词：象棋引擎、电路板、看图纸做报价单、拼图。"
+   },
+   "how": {
+    "en": "Read this one first. Copy the 3D-scene prompt and the CLAUDE.md lines.",
+    "zh": "先读这篇。3D 场景那段提示词和 CLAUDE.md 那几行可以直接抄。"
+   },
+   "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+   "links": [],
+   "by": {
+    "name": "Addy Osmani, Anthropic",
+    "url": "https://claude.dev"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "prompting-guide",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": true,
+   "title": {
+    "en": "Prompting Claude Opus 5.6",
+    "zh": "Opus 5.6 提示词指南"
+   },
+   "what": {
+    "en": "Text to add for each problem (too much research, too many check-ins, slow tests, plain visuals), with the cost Anthropic measured.",
+    "zh": "按问题给出要加的话：查得太多、问得太多、测试太慢、画面太素，并写明 Anthropic 实测的代价。"
+   },
+   "how": {
+    "en": "For apps on the API. Claude Code already has its own prompts, so don’t paste these in there.",
+    "zh": "给直接调 API 的应用用。Claude Code 自带提示词，不用往里贴。"
+   },
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6",
+   "links": [],
+   "by": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "migration-guide",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Migration guide to Opus 5.6",
+    "zh": "迁移到 Opus 5.6"
+   },
+   "what": {
+    "en": "What to change in code that calls an older model, and which settings now return an error.",
+    "zh": "从旧模型换过来要改哪些代码，哪些参数现在会报错。"
+   },
+   "how": {
+    "en": "In Claude Code, run `/claude-api migrate`.",
+    "zh": "在 Claude Code 里跑 `/claude-api migrate`。"
+   },
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "links": [],
+   "by": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "model-overview",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Model page: ID, limits, price",
+    "zh": "模型页：ID、上限、价格"
+   },
+   "what": {
+    "en": "`claude-opus-5-6`, 1M-token context, 128K output, $4 in and $20 out per million tokens.",
+    "zh": "`claude-opus-5-6`，100 万 token 上下文，单次最多输出 12.8 万，每百万 token 输入 4 美元、输出 20 美元。"
+   },
+   "how": {
+    "en": "Check it before you budget a long run.",
+    "zh": "跑长任务前先看这页算预算。"
+   },
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+   "links": [
+    {
+     "label": "What’s new",
+     "zh": "更新内容",
+     "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6"
+    }
+   ],
+   "by": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "launch-post",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Introducing Claude Opus 5.6 and Sonnet 5.6",
+    "zh": "Opus 5.6 与 Sonnet 5.6 发布公告"
+   },
+   "what": {
+    "en": "The announcement of December 21, 2026: benchmarks, demos, prices and safeguards.",
+    "zh": "2026 年 12 月 21 日的发布公告：跑分、演示、价格和安全限制。"
+   },
+   "how": {
+    "en": "For what it can’t do and what it refuses, read the system card.",
+    "zh": "想知道它做不到什么、会拒绝什么，看系统卡。"
+   },
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "links": [
+    {
+     "label": "System card",
+     "zh": "系统卡",
+     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+    }
+   ],
+   "by": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "3d-builds",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": true,
+   "title": {
+    "en": "Claude 3D Builds",
+    "zh": "Claude 3D Builds：说一句话，做出能打印的 3D 件"
+   },
+   "what": {
+    "en": "Describe a part, get a 3D model you can change and export as STL, 3MF or STEP. Beta on Pro, Max and Ultra.",
+    "zh": "描述一个零件，得到能改的 3D 模型，可导出 STL、3MF、STEP。Pro、Max、Ultra 可用，测试版。"
+   },
+   "how": {
+    "en": "Start with one object and real measurements, then print it.",
+    "zh": "先做一个小物件，给出真实尺寸，再拿去打印。"
+   },
+   "url": "https://claude.com/resources/articles/claude-3d-builds",
+   "links": [
+    {
+     "label": "Release note",
+     "zh": "更新说明",
+     "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+    }
+   ],
+   "by": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "unhobbling-harnesses",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Unhobbling agent harnesses",
+    "zh": "给 Agent 框架松绑"
+   },
+   "what": {
+    "en": "Why instructions written for older models hold newer ones back, and how to find and remove them.",
+    "zh": "为旧模型写的规则怎么拖累新模型，怎么找出来删掉。"
+   },
+   "how": {
+    "en": "Run `/claude-api harness-audit` on your agent’s code.",
+    "zh": "对自己的 Agent 代码跑 `/claude-api harness-audit`。"
+   },
+   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "links": [],
+   "by": {
+    "name": "Lance Martin, Anthropic",
+    "url": "https://claude.dev"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "rethinking-claude-code",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Rethinking Claude Code best practices",
+    "zh": "重新想想 Claude Code 的最佳实践"
+   },
+   "what": {
+    "en": "Which old Claude Code habits to drop with current models.",
+    "zh": "用现在的模型，哪些 Claude Code 老习惯该丢掉。"
+   },
+   "how": {
+    "en": "Run `/doctor prompt-audit` on your CLAUDE.md, then compare with this.",
+    "zh": "先用 `/doctor prompt-audit` 查一遍 CLAUDE.md，再对照这篇。"
+   },
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "links": [],
+   "by": {
+    "name": "Lydia Hallie, Anthropic",
+    "url": "https://claude.dev"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "which-model",
+   "category": "official",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Which Claude model should you build with?",
+    "zh": "该用哪个 Claude 模型"
+   },
+   "what": {
+    "en": "When Opus is worth it over Sonnet, Haiku or Fable.",
+    "zh": "什么时候该用 Opus，什么时候 Sonnet、Haiku 或 Fable 就够。"
+   },
+   "how": {
+    "en": "Use it to pick a model per task instead of one for everything.",
+    "zh": "按任务选模型，不用一个跑到底。"
+   },
+   "url": "https://claude.dev/blog/which-claude-model-should-you-build-with/",
+   "links": [],
+   "by": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "claude-md-56",
+   "category": "prompts",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": true,
+   "title": {
+    "en": "CLAUDE.md for Opus and Sonnet 5.6",
+    "zh": "给 Opus / Sonnet 5.6 用的 CLAUDE.md"
+   },
+   "what": {
+    "en": "A short CLAUDE.md built from Anthropic’s guides, 12 small skills, and the official prompts quoted word for word.",
+    "zh": "按 Anthropic 指南写的短 CLAUDE.md，加 12 个小 skill，官方提示词逐字收录。"
+   },
+   "how": {
+    "en": "Copy CLAUDE.md into your project and delete what you don’t need. Read a skill before installing it.",
+    "zh": "把 CLAUDE.md 拷进项目，用不上的删掉。skill 装之前先读一遍。"
+   },
+   "url": "https://github.com/51bodila/CLAUDE.md-for-Opus-Sonnet-5.6",
+   "links": [],
+   "by": {
+    "name": "51bodila",
+    "url": "https://github.com/51bodila"
+   },
+   "stats": {
+    "stars": 17,
+    "license": "MIT",
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "last-boring-slide-prompt",
+   "category": "prompts",
+   "added": "2026-12-22",
+   "kind": "x",
+   "pick": true,
+   "title": {
+    "en": "The Last Boring Slide: the full prompt",
+    "zh": "《最后一页无聊 PPT》完整提示词"
+   },
+   "what": {
+    "en": "The prompt behind the most liked work in this list.",
+    "zh": "本列表点赞最多那件作品的提示词。"
+   },
+   "how": {
+    "en": "Keep its shape (one idea, a twist, how it is judged) and swap in your topic.",
+    "zh": "保留它的结构（一个点子、一个反转、怎么算好），换成你的主题。"
+   },
+   "url": "https://x.com/fluxxrider/status/2125701190872915996",
+   "links": [
+    {
+     "label": "The result",
+     "zh": "看成品",
+     "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"
+    }
+   ],
+   "by": {
+    "name": "Nikita (@fluxxrider)",
+    "url": "https://x.com/fluxxrider"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "sand-to-talk-prompt",
+   "category": "prompts",
+   "added": "2026-12-22",
+   "kind": "x",
+   "pick": true,
+   "title": {
+    "en": "We Taught Sand to Talk: the full prompt",
+    "zh": "《我们教会了沙子说话》完整提示词"
+   },
+   "what": {
+    "en": "A long, specific brief: 12 slides, controls, phone layout, a live scale readout.",
+    "zh": "一份写得很细的需求：12 页内容、按键、手机排版、实时比例尺。"
+   },
+   "how": {
+    "en": "A good model for an explainer: change the subject, keep the level of detail.",
+    "zh": "做讲解页可以照着写：换主题，保留细致程度。"
+   },
+   "url": "https://x.com/jayypatel18/status/2126678247375307243",
+   "links": [
+    {
+     "label": "The result",
+     "zh": "看成品",
+     "url": "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm?sk=hNrA73x5P48krtD8FCX3WA&v=5"
+    }
+   ],
+   "by": {
+    "name": "Jay Patel (@jayypatel18)",
+    "url": "https://x.com/jayypatel18"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "videos-with-prompts",
+   "category": "prompts",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": false,
+   "title": {
+    "en": "Awesome Opus 5.6 videos, with prompts",
+    "zh": "100 条 Opus 5.6 视频和提示词"
+   },
+   "what": {
+    "en": "100 videos: 13 with the prompt their author published, 87 with a prompt the repo’s author worked out from the video.",
+    "zh": "100 条视频：13 条是作者公开的提示词，87 条是仓库作者看视频反推的。"
+   },
+   "how": {
+    "en": "Check which kind you are reading; the inferred ones are not what the author typed.",
+    "zh": "看清楚是哪一种，反推的不是作者原话。"
+   },
+   "url": "https://github.com/KinGao294/awesome-opus5-6-videos",
+   "links": [],
+   "by": {
+    "name": "KinGao294",
+    "url": "https://github.com/KinGao294"
+   },
+   "stats": {
+    "stars": 1,
+    "license": "MIT",
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "fables",
+   "category": "prompts",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": false,
+   "title": {
+    "en": "Fables: advisor and orchestrator plugins",
+    "zh": "Fables：顾问与调度插件"
+   },
+   "what": {
+    "en": "Four plugins for Claude Code and Codex that spend the expensive model only where it changes the outcome. Updated for 5.6.",
+    "zh": "四个 Claude Code / Codex 插件，只在关键处用贵的模型。已更新到 5.6。"
+   },
+   "how": {
+    "en": "Try the advisor plugin first if your runs cost too much.",
+    "zh": "嫌跑一次太贵，先试顾问插件。"
+   },
+   "url": "https://github.com/czlonkowski/fables",
+   "links": [],
+   "by": {
+    "name": "Romuald Członkowski",
+    "url": "https://github.com/czlonkowski"
+   },
+   "stats": {
+    "stars": 29,
+    "license": "MIT",
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "claude-codex-settings",
+   "category": "prompts",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": false,
+   "title": {
+    "en": "Claude Code and Codex settings",
+    "zh": "Claude Code 与 Codex 配置合集"
+   },
+   "what": {
+    "en": "A daily-use setup: plugins, hooks and agents, with Opus 5.6 at medium effort as the default.",
+    "zh": "一套日常在用的配置：插件、hooks、agents，默认 Opus 5.6 medium。"
+   },
+   "how": {
+    "en": "Take single plugins or hooks, not the whole setup. Hooks run commands on your computer, so read them first.",
+    "zh": "按需挑一两个，别整套搬。hooks 会在你电脑上执行命令，先读再装。"
+   },
+   "url": "https://github.com/fcakyon/claude-codex-settings",
+   "links": [],
+   "by": {
+    "name": "Fatih Akyon",
+    "url": "https://github.com/fcakyon"
+   },
+   "stats": {
+    "stars": 1232,
+    "license": "Apache-2.0",
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "the-last-page",
+   "category": "code",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": true,
+   "title": {
+    "en": "The Last Page: an anime short in Python",
+    "zh": "《The Last Page》：纯 Python 动画短片"
+   },
+   "what": {
+    "en": "A 65-second hand-drawn-style short, painted and scored in Python. Code and the prompt are both there.",
+    "zh": "65 秒手绘风短片，画面和配乐都用 Python 写。代码和提示词都在。"
+   },
+   "how": {
+    "en": "Read PROMPT.md first, then run the code to see which part draws what.",
+    "zh": "先读 PROMPT.md，再跑代码，看每一段画的是什么。"
+   },
+   "url": "https://github.com/ChetasLua/the-last-page",
+   "links": [],
+   "by": {
+    "name": "Chetaslua",
+    "url": "https://github.com/ChetasLua"
+   },
+   "stats": {
+    "stars": 112,
+    "license": null,
+    "at": "2026-12-22"
+   },
+   "flags": [
+    "no-license"
+   ]
+  },
+  {
+   "id": "ts-rattle",
+   "category": "code",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": true,
+   "title": {
+    "en": "ts-rattle: the TypeScript 7 compiler, ported",
+    "zh": "ts-rattle：把 TypeScript 7 编译器移植一遍"
+   },
+   "what": {
+    "en": "840,000 lines in the Rattle language, written over December 18–20. The authors call it an experiment, not a product.",
+    "zh": "用 Rattle 语言写的 84 万行代码，12 月 18–20 日完成。作者说这是实验，不是产品。"
+   },
+   "how": {
+    "en": "Read the README for how a port this size was split up and checked.",
+    "zh": "看 README：这么大的移植怎么拆、怎么验。"
+   },
+   "url": "https://github.com/pingdotgg/ts-rattle",
+   "links": [],
+   "by": {
+    "name": "Ping",
+    "url": "https://github.com/pingdotgg"
+   },
+   "stats": {
+    "stars": 36,
+    "license": "MIT",
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "ten-jobs",
+   "category": "code",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": true,
+   "title": {
+    "en": "Ten jobs, one message each",
+    "zh": "十个任务，每个只发一条消息"
+   },
+   "what": {
+    "en": "Games, a film, pictures and Blender renders, each with the exact prompt and the files that came out. In Turkish.",
+    "zh": "游戏、短片、图片、Blender 渲染，每个都有原始提示词和产出文件。土耳其语。"
+   },
+   "how": {
+    "en": "Good for seeing what one message gets you before any follow-up.",
+    "zh": "想知道只发一条消息能做到什么程度，看这个。"
+   },
+   "url": "https://github.com/fornhere/opus-5-6-testleri",
+   "links": [],
+   "by": {
+    "name": "Forn AI",
+    "url": "https://github.com/fornhere"
+   },
+   "stats": {
+    "stars": 7,
+    "license": "MIT",
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "pcb-layout-boards",
+   "category": "code",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": false,
+   "title": {
+    "en": "Circuit boards laid out by AI agents",
+    "zh": "AI 画的电路板"
+   },
+   "what": {
+    "en": "Two test boards laid out in KiCad by different models, Opus 5.6 included, with the starting files and the judge.",
+    "zh": "不同模型用 KiCad 画的两块测试板（含 Opus 5.6），附起始文件和评分程序。"
+   },
+   "how": {
+    "en": "Open the KiCad files side by side, or run the judge on your own board.",
+    "zh": "用 KiCad 并排打开对比，或拿评分程序测自己的板子。"
+   },
+   "url": "https://github.com/mgwalkerjr95/ai-pcb-layout-boards",
+   "links": [],
+   "by": {
+    "name": "mgwalkerjr95",
+    "url": "https://github.com/mgwalkerjr95"
+   },
+   "stats": {
+    "stars": 26,
+    "license": null,
+    "at": "2026-12-22"
+   },
+   "flags": [
+    "no-license"
+   ]
+  },
+  {
+   "id": "machines-in-my-sleep",
+   "category": "reading",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": true,
+   "title": {
+    "en": "Machines I Built in My Sleep",
+    "zh": "《我睡觉时造出来的机器》"
+   },
+   "what": {
+    "en": "Ethan Mollick’s early-access notes: a language model made of brass gears, two films in code, a game, and 30 years of research questions re-run.",
+    "zh": "Ethan Mollick 提前试用的记录：黄铜齿轮做的语言模型、两部代码写的片子、一个游戏，还重跑了 30 年的研究问题。"
+   },
+   "how": {
+    "en": "Note how short the prompts are and where it still failed.",
+    "zh": "留意提示词有多短，以及哪些地方还是做不好。"
+   },
+   "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "links": [],
+   "by": {
+    "name": "Ethan Mollick",
+    "url": "https://www.oneusefulthing.org"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "simon-willison",
+   "category": "reading",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": true,
+   "title": {
+    "en": "Simon Willison on Opus 5.6 and Sonnet 5.6",
+    "zh": "Simon Willison 的上手记录"
+   },
+   "what": {
+    "en": "An independent first look with the prompts and full transcripts linked.",
+    "zh": "独立作者的第一手试用，附提示词和完整对话记录。"
+   },
+   "how": {
+    "en": "Open the transcripts to see what the model did step by step.",
+    "zh": "点开对话记录，看模型一步步怎么做。"
+   },
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "links": [],
+   "by": {
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "blender-13-rules",
+   "category": "reading",
+   "added": "2026-12-22",
+   "kind": "x",
+   "pick": true,
+   "title": {
+    "en": "Blender with Claude: setup, 13 rules, every prompt",
+    "zh": "用 Claude 做 Blender：安装、13 条规则、全部提示词"
+   },
+   "what": {
+    "en": "The most saved Blender guide we found. Written for Opus 5.5 and Fable 5.2; the setup and rules still apply.",
+    "zh": "我们找到的收藏最多的 Blender 教程。为 Opus 5.5 和 Fable 5.2 写的，安装和规则照样能用。"
+   },
+   "how": {
+    "en": "Do the setup once, then start from its prompts.",
+    "zh": "先照着装好，再从它的提示词改起。"
+   },
+   "url": "https://x.com/semichenkko/status/2125607927939551327",
+   "links": [],
+   "by": {
+    "name": "@semichenkko",
+    "url": "https://x.com/semichenkko"
+   },
+   "stats": {
+    "likes": 1058,
+    "bookmarks": 3935,
+    "at": "2026-12-22"
+   },
+   "flags": [
+    "written-for-5.5"
+   ]
+  },
+  {
+   "id": "blender-unreal",
+   "category": "reading",
+   "added": "2026-12-22",
+   "kind": "x",
+   "pick": false,
+   "title": {
+    "en": "From Blender to Unreal Engine",
+    "zh": "从 Blender 到 Unreal Engine"
+   },
+   "what": {
+    "en": "How to take a scene Claude built in Blender into Unreal. Written before the release.",
+    "zh": "怎么把 Claude 在 Blender 里做的场景搬进 Unreal。发布前写的。"
+   },
+   "how": {
+    "en": "Useful once your Blender scene works and you want to walk around in it.",
+    "zh": "Blender 场景做好了、想进去走一走时看。"
+   },
+   "url": "https://x.com/lumenxbt/status/2130103290490765788",
+   "links": [],
+   "by": {
+    "name": "@lumenxbt",
+    "url": "https://x.com/lumenxbt"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": [
+    "pre-release"
+   ]
+  },
+  {
+   "id": "berman-review",
+   "category": "reading",
+   "added": "2026-12-22",
+   "kind": "x",
+   "pick": false,
+   "title": {
+    "en": "Matthew Berman’s critical review",
+    "zh": "Matthew Berman 的批评意见"
+   },
+   "what": {
+    "en": "Praise for its 3D and design, and a list of complaints: it asks permission constantly, makes things up, is hard to read and slow. A deadline helped.",
+    "zh": "夸它的 3D 和设计，也列了一串毛病：总要问一句、会编、回复难读、慢。管用的办法是给截止时间。"
+   },
+   "how": {
+    "en": "Read it before you hand over an overnight job.",
+    "zh": "打算让它跑一整晚之前先看看。"
+   },
+   "url": "https://x.com/MatthewBerman/status/2135099444387520717",
+   "links": [],
+   "by": {
+    "name": "Matthew Berman",
+    "url": "https://x.com/MatthewBerman"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "zh-seven-projects",
+   "category": "reading",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Seven projects tested on video (Chinese)",
+    "zh": "中文实测：7 个项目"
+   },
+   "what": {
+    "en": "A Chinese-language video test of Opus 5.6 on seven projects.",
+    "zh": "中文视频，用七个项目实测 Opus 5.6。"
+   },
+   "how": {
+    "en": "Watch the results before copying the prompts.",
+    "zh": "先看效果，再决定抄哪个。"
+   },
+   "url": "https://www.bilibili.com/video/BV1tQUszsE7j/",
+   "links": [
+    {
+     "label": "YouTube",
+     "zh": "YouTube",
+     "url": "https://www.youtube.com/watch?v=fwu7R0gBLR8"
+    }
+   ],
+   "by": {
+    "name": "Bilibili",
+    "url": "https://www.bilibili.com/video/BV1tQUszsE7j/"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "artificial-analysis",
+   "category": "benchmarks",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": true,
+   "title": {
+    "en": "Artificial Analysis: scores and cost per task",
+    "zh": "Artificial Analysis：得分和单任务成本"
+   },
+   "what": {
+    "en": "Independent. 65 on its index at max effort, first place; at xhigh it matches Fable 5.2 at max for about a tenth of the cost. Weaker than 5.5 on long business documents.",
+    "zh": "第三方评测。max 档 65 分，第一；xhigh 档追平 Fable 5.2 的 max 档，成本约十分之一。长篇商业文档比 5.5 弱。"
+   },
+   "how": {
+    "en": "Use the per-effort table to pick a level: low already scores 59.",
+    "zh": "看各档位的表来选档：low 档就有 59 分。"
+   },
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "links": [],
+   "by": {
+    "name": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "vals",
+   "category": "benchmarks",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Vals AI",
+    "zh": "Vals AI"
+   },
+   "what": {
+    "en": "Independent tests on finance, legal and coding work. Third of 39 models on December 22.",
+    "zh": "第三方评测，偏金融、法律和编程。12 月 22 日在 39 个模型里排第三。"
+   },
+   "how": {
+    "en": "Look at the row for your field, not the average.",
+    "zh": "看你那一行的分数，别只看平均。"
+   },
+   "url": "https://www.vals.ai/models/anthropic_claude-opus-5-6",
+   "links": [],
+   "by": {
+    "name": "Vals AI",
+    "url": "https://www.vals.ai"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "gamefeel",
+   "category": "benchmarks",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": false,
+   "title": {
+    "en": "Gamefeel: how good are the games?",
+    "zh": "Gamefeel：做出来的游戏好不好玩"
+   },
+   "what": {
+    "en": "Scores models on game making and on price for performance, with the data as CSV.",
+    "zh": "给各模型做游戏的能力和性价比打分，数据是 CSV。"
+   },
+   "how": {
+    "en": "Play the entries on its site and judge for yourself.",
+    "zh": "去它的网站上自己玩一遍再判断。"
+   },
+   "url": "https://github.com/kodasdream/gamefeel-benchmark",
+   "links": [
+    {
+     "label": "Site",
+     "zh": "网站",
+     "url": "https://kodasdream.github.io/gamefeel-benchmark/"
+    }
+   ],
+   "by": {
+    "name": "kodasdream",
+    "url": "https://github.com/kodasdream"
+   },
+   "stats": {
+    "stars": 24,
+    "license": null,
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "agentbattle",
+   "category": "benchmarks",
+   "added": "2026-12-22",
+   "kind": "web",
+   "pick": false,
+   "title": {
+    "en": "Agent Battle: run both results",
+    "zh": "Agent Battle：两个结果都能跑"
+   },
+   "what": {
+    "en": "The same brief given to two models, both results live in the browser with time and cost.",
+    "zh": "同一份需求交给两个模型，两份结果都能在浏览器里跑，标了时间和花费。"
+   },
+   "how": {
+    "en": "Open both and look around before reading the verdict.",
+    "zh": "先两个都打开逛一圈，再看结论。"
+   },
+   "url": "https://agentbattle.dev/match/31-the-sunken-city",
+   "links": [],
+   "by": {
+    "name": "Agent Battle",
+    "url": "https://agentbattle.dev"
+   },
+   "stats": {
+    "at": "2026-12-22"
+   },
+   "flags": []
+  },
+  {
+   "id": "mei",
+   "category": "benchmarks",
+   "added": "2026-12-22",
+   "kind": "github",
+   "pick": false,
+   "title": {
+    "en": "mei: models’ engineering performance",
+    "zh": "mei：模型的工程能力"
+   },
+   "what": {
+    "en": "Combines several coding benchmarks into one index that also counts how maintainable the code is, with tokens and cost. Opus 5.6 is second to Fable 5.2 (December 22).",
+    "zh": "把几项编程评测合成一个指数，也看代码好不好维护，并列出 token 和成本。12 月 22 日 Opus 5.6 排第二，次于 Fable 5.2。"
+   },
+   "how": {
+    "en": "Compare score against cost before you switch models.",
+    "zh": "换模型前，拿得分和成本一起比。"
+   },
+   "url": "https://github.com/git-aarvin/mei",
+   "links": [],
+   "by": {
+    "name": "git-aarvin",
+    "url": "https://github.com/git-aarvin"
+   },
+   "stats": {
+    "stars": 36,
+    "license": "0BSD",
+    "at": "2026-12-22"
+   },
+   "flags": []
+  }
+ ]
+}

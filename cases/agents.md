@@ -10,7 +10,7 @@
 <td width="50%" valign="top">
 <a href="../works/semichenkko-920206.md"><img src="../assets/covers/semichenkko-920206.webp" width="400" alt="Grinning goblin sculpted from 126 balls of clay"></a><br>
 <b><a href="../works/semichenkko-920206.md">Grinning goblin sculpted from 126 balls of clay</a></b><br>
-<sub>@⁠semichenkko · ▶ 48.6K · ♥ 289</sub>
+<sub>@⁠semichenkko · ▶ 48.8K · ♥ 288</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/alpha404ai-711431.md"><img src="../assets/covers/alpha404ai-711431.webp" width="400" alt="Stat-arb desk replay: 7/7 spreads snapped back"></a><br>
@@ -22,7 +22,7 @@
 <td width="50%" valign="top">
 <a href="../works/fluixoo-017584.md"><img src="../assets/covers/fluixoo-017584.webp" width="400" alt="Stream-to-Shorts pipeline: 31 clips, $12,256"></a><br>
 <b><a href="../works/fluixoo-017584.md">Stream-to-Shorts pipeline: 31 clips, $12,256</a></b><br>
-<sub>@⁠fluixoo · ▶ 1.1K · ♥ 33</sub>
+<sub>@⁠fluixoo · ▶ 1.2K · ♥ 33</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/ludoonchart-461493.md"><img src="../assets/covers/ludoonchart-461493.webp" width="400" alt="864 backtests show how overfitting fakes profits"></a><br>
@@ -34,12 +34,12 @@
 <td width="50%" valign="top">
 <a href="../works/fluixoo-468908.md"><img src="../assets/covers/fluixoo-468908.webp" width="400" alt="36-agent crypto trading graph, Claude as brain"></a><br>
 <b><a href="../works/fluixoo-468908.md">36-agent crypto trading graph, Claude as brain</a></b><br>
-<sub>@⁠fluixoo · ▶ 980 · ♥ 29</sub>
+<sub>@⁠fluixoo · ▶ 985 · ♥ 29</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/alpha404ai-906511.md"><img src="../assets/covers/alpha404ai-906511.webp" width="400" alt="Retro green quant terminal: 4/4 snapped back"></a><br>
 <b><a href="../works/alpha404ai-906511.md">Retro green quant terminal: 4/4 snapped back</a></b><br>
-<sub>@⁠alpha404ai · ▶ 241 · ♥ 0</sub>
+<sub>@⁠alpha404ai · ▶ 245 · ♥ 0</sub>
 </td>
 </tr>
 <tr>

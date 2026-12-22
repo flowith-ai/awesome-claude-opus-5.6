@@ -3,105 +3,117 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](compare.md)
 
-<sub>373 件 · 第 1/2 页 · 按点赞排序</sub>
+<sub>381 件 · 第 1/2 页 · 按点赞排序</sub>
 
 **1** · [2](compare-2.zh-CN.md)
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/alexalbert-971953.md"><img src="../assets/covers/alexalbert-971953.webp" width="400" alt="4.5对比5.6：骑自行车的鹈鹕"></a><br>
+<b><a href="../works/alexalbert-971953.md">4.5对比5.6：骑自行车的鹈鹕</a></b><br>
+<sub>@⁠alexalbert__ · ▶ 119万 · ♥ 1.9万</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/n1njacodex-126856.md"><img src="../assets/covers/n1njacodex-126856.webp" width="400" alt="5.5 对比 5.6：日落沙漠加油站"></a><br>
 <b><a href="../works/n1njacodex-126856.md">5.5 对比 5.6：日落沙漠加油站</a></b><br>
 <sub>@⁠N1njaCodex · ▶ 59.7万 · ♥ 3,324</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/marcthecreatorr-175477.md"><img src="../assets/covers/marcthecreatorr-175477.webp" width="400" alt="5.6对比5.5：书房里的SVG狐狸"></a><br>
-<b><a href="../works/marcthecreatorr-175477.md">5.6对比5.5：书房里的SVG狐狸</a></b><br>
-<sub>@⁠marcthecreatorr · ▶ 35.1万 · ♥ 1,727</sub>
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/semichenkko-994862.md"><img src="../assets/covers/semichenkko-994862.webp" width="400" alt="Opus对比Astra：黏土防毒面具"></a><br>
-<b><a href="../works/semichenkko-994862.md">Opus对比Astra：黏土防毒面具</a></b><br>
-<sub>@⁠semichenkko · ▶ 30.1万 · ♥ 1,203</sub>
+<a href="../works/marcthecreatorr-175477.md"><img src="../assets/covers/marcthecreatorr-175477.webp" width="400" alt="5.6对比5.5：书房里的SVG狐狸"></a><br>
+<b><a href="../works/marcthecreatorr-175477.md">5.6对比5.5：书房里的SVG狐狸</a></b><br>
+<sub>@⁠marcthecreatorr · ▶ 35.3万 · ♥ 1,728</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/haruk9an-035526.md"><img src="../assets/covers/haruk9an-035526.webp" width="400" alt="Fable对比Opus：沼泽气垫船"></a><br>
 <b><a href="../works/haruk9an-035526.md">Fable对比Opus：沼泽气垫船</a></b><br>
-<sub>@⁠Haruk9an · ▶ 638万 · ♥ 1,142</sub>
+<sub>@⁠Haruk9an · ▶ 741万 · ♥ 1,323</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/0xrhinox-013898.md"><img src="../assets/covers/0xrhinox-013898.webp" width="400" alt="MiniMax对比Opus：胡桃夹子"></a><br>
-<b><a href="../works/0xrhinox-013898.md">MiniMax对比Opus：胡桃夹子</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 18.8万 · ♥ 1,024</sub>
+<a href="../works/meent0-948176.md"><img src="../assets/covers/meent0-948176.webp" width="400" alt="Opus对比Astra：雕动漫角色"></a><br>
+<b><a href="../works/meent0-948176.md">Opus对比Astra：雕动漫角色</a></b><br>
+<sub>@⁠meent0 · ▶ 40.2万 · ♥ 1,265</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-713966.md"><img src="../assets/covers/n1njacodex-713966.webp" width="400" alt="Astra对比Opus：木雕玩具士兵"></a><br>
-<b><a href="../works/n1njacodex-713966.md">Astra对比Opus：木雕玩具士兵</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 52.7万 · ♥ 994</sub>
+<a href="../works/semichenkko-994862.md"><img src="../assets/covers/semichenkko-994862.webp" width="400" alt="Opus对比Astra：黏土防毒面具"></a><br>
+<b><a href="../works/semichenkko-994862.md">Opus对比Astra：黏土防毒面具</a></b><br>
+<sub>@⁠semichenkko · ▶ 30.2万 · ♥ 1,200</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0chob-712981.md"><img src="../assets/covers/0chob-712981.webp" width="400" alt="Astra对比Opus：雪夜红色超跑"></a><br>
 <b><a href="../works/0chob-712981.md">Astra对比Opus：雪夜红色超跑</a></b><br>
-<sub>@⁠0chob · ▶ 42万 · ♥ 970</sub>
+<sub>@⁠0chob · ▶ 44.8万 · ♥ 1,041</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/hhajiminb-039480.md"><img src="../assets/covers/hhajiminb-039480.webp" width="400" alt="Opus对比Astra：熬制拐杖糖"></a><br>
-<b><a href="../works/hhajiminb-039480.md">Opus对比Astra：熬制拐杖糖</a></b><br>
-<sub>@⁠HHAJIMINB · ▶ 54万 · ♥ 952</sub>
+<a href="../works/0xrhinox-013898.md"><img src="../assets/covers/0xrhinox-013898.webp" width="400" alt="MiniMax对比Opus：胡桃夹子"></a><br>
+<b><a href="../works/0xrhinox-013898.md">MiniMax对比Opus：胡桃夹子</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 18.9万 · ♥ 1,023</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-713966.md"><img src="../assets/covers/n1njacodex-713966.webp" width="400" alt="Astra对比Opus：木雕玩具士兵"></a><br>
+<b><a href="../works/n1njacodex-713966.md">Astra对比Opus：木雕玩具士兵</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 52.9万 · ♥ 994</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-817084.md"><img src="../assets/covers/pr0mptcat-817084.webp" width="400" alt="Opus对比Astra：暴雪压雪车"></a><br>
 <b><a href="../works/pr0mptcat-817084.md">Opus对比Astra：暴雪压雪车</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 7.8万 · ♥ 681</sub>
+<sub>@⁠pr0mptcat · ▶ 7.8万 · ♥ 679</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-170740.md"><img src="../assets/covers/pr0mptcat-170740.webp" width="400" alt="5.6对比5.5：暴风海面直升机"></a><br>
 <b><a href="../works/pr0mptcat-170740.md">5.6对比5.5：暴风海面直升机</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 7.2万 · ♥ 647</sub>
+<sub>@⁠pr0mptcat · ▶ 7.2万 · ♥ 645</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-552304.md"><img src="../assets/covers/0xrhinox-552304.webp" width="400" alt="MiniMax对比Opus：姜饼小人"></a><br>
 <b><a href="../works/0xrhinox-552304.md">MiniMax对比Opus：姜饼小人</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 16.4万 · ♥ 615</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/mylesbaim-583829.md"><img src="../assets/covers/mylesbaim-583829.webp" width="400" alt="Astra对比Opus：天气之子暴雨"></a><br>
-<b><a href="../works/mylesbaim-583829.md">Astra对比Opus：天气之子暴雨</a></b><br>
-<sub>@⁠mylesBaiM · ▶ 21.2万 · ♥ 586</sub>
+<sub>@⁠0xRhinoX · ▶ 16.5万 · ♥ 615</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/mylesbaim-583829.md"><img src="../assets/covers/mylesbaim-583829.webp" width="400" alt="Astra对比Opus：天气之子暴雨"></a><br>
+<b><a href="../works/mylesbaim-583829.md">Astra对比Opus：天气之子暴雨</a></b><br>
+<sub>@⁠mylesBaiM · ▶ 21.3万 · ♥ 586</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/pr0mptcat-795501.md"><img src="../assets/covers/pr0mptcat-795501.webp" width="400" alt="5.6对比5.5：夜间林道拉力赛车"></a><br>
 <b><a href="../works/pr0mptcat-795501.md">5.6对比5.5：夜间林道拉力赛车</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 12.9万 · ♥ 586</sub>
+<sub>@⁠pr0mptcat · ▶ 13万 · ♥ 585</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-597154.md"><img src="../assets/covers/n1njacodex-597154.webp" width="400" alt="5.5对比5.6：晚霞下的风车农舍"></a><br>
 <b><a href="../works/n1njacodex-597154.md">5.5对比5.6：晚霞下的风车农舍</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 6.9万 · ♥ 530</sub>
+<sub>@⁠N1njaCodex · ▶ 6.9万 · ♥ 531</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/lumesssss-044773.md"><img src="../assets/covers/lumesssss-044773.webp" width="400" alt="三家对比：做我的猫"></a><br>
+<b><a href="../works/lumesssss-044773.md">三家对比：做我的猫</a></b><br>
+<sub>@⁠Lumesssss · ▶ 317万 · ♥ 527</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-519627.md"><img src="../assets/covers/pr0mptcat-519627.webp" width="400" alt="Astra对比Opus：峭壁间的快艇"></a><br>
 <b><a href="../works/pr0mptcat-519627.md">Astra对比Opus：峭壁间的快艇</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 7.1万 · ♥ 459</sub>
+<sub>@⁠pr0mptcat · ▶ 7.5万 · ♥ 467</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/theaidesk-943911.md"><img src="../assets/covers/theaidesk-943911.webp" width="400" alt="5.5对比5.6：雾中崖顶城堡"></a><br>
 <b><a href="../works/theaidesk-943911.md">5.5对比5.6：雾中崖顶城堡</a></b><br>
-<sub>@⁠theaidesk_ · ▶ 3.2万 · ♥ 405</sub>
+<sub>@⁠theaidesk_ · ▶ 3.3万 · ♥ 405</sub>
 </td>
 </tr>
 <tr>
@@ -113,43 +125,43 @@
 <td width="50%" valign="top">
 <a href="../works/jamesmalsawm-986927.md"><img src="../assets/covers/jamesmalsawm-986927.webp" width="400" alt="Opus对比Neon：雪山灯笼小镇"></a><br>
 <b><a href="../works/jamesmalsawm-986927.md">Opus对比Neon：雪山灯笼小镇</a></b><br>
-<sub>@⁠JamesMalsawm · ▶ 5.4万 · ♥ 362</sub>
+<sub>@⁠JamesMalsawm · ▶ 5.5万 · ♥ 362</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-123361.md"><img src="../assets/covers/pr0mptcat-123361.webp" width="400" alt="5.6对比5.5：黄昏跑道上的客机"></a><br>
 <b><a href="../works/pr0mptcat-123361.md">5.6对比5.5：黄昏跑道上的客机</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 3.7万 · ♥ 360</sub>
+<sub>@⁠pr0mptcat · ▶ 3.7万 · ♥ 359</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-625478.md"><img src="../assets/covers/0xrhinox-625478.webp" width="400" alt="MiniMax对比Opus：圣诞老人"></a><br>
 <b><a href="../works/0xrhinox-625478.md">MiniMax对比Opus：圣诞老人</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 23.4万 · ♥ 331</sub>
+<sub>@⁠0xRhinoX · ▶ 23.6万 · ♥ 332</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0chob-307994.md"><img src="../assets/covers/0chob-307994.webp" width="400" alt="Astra对比Opus：搭建巨石阵"></a><br>
 <b><a href="../works/0chob-307994.md">Astra对比Opus：搭建巨石阵</a></b><br>
-<sub>@⁠0chob · ▶ 10万 · ♥ 325</sub>
+<sub>@⁠0chob · ▶ 10.1万 · ♥ 326</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/semichenkko-402821.md"><img src="../assets/covers/semichenkko-402821.webp" width="400" alt="Opus对比Astra：橙色宇航员"></a><br>
 <b><a href="../works/semichenkko-402821.md">Opus对比Astra：橙色宇航员</a></b><br>
-<sub>@⁠semichenkko · ▶ 12.3万 · ♥ 318</sub>
+<sub>@⁠semichenkko · ▶ 12.4万 · ♥ 319</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/pr0mptcat-539387.md"><img src="../assets/covers/pr0mptcat-539387.webp" width="400" alt="Astra对比Opus：秋叶林道拉力"></a><br>
-<b><a href="../works/pr0mptcat-539387.md">Astra对比Opus：秋叶林道拉力</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 5.1万 · ♥ 316</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/pr0mptcat-917927.md"><img src="../assets/covers/pr0mptcat-917927.webp" width="400" alt="Astra对比Opus：雨夜街头超跑"></a><br>
 <b><a href="../works/pr0mptcat-917927.md">Astra对比Opus：雨夜街头超跑</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 6.2万 · ♥ 311</sub>
+<sub>@⁠pr0mptcat · ▶ 6.4万 · ♥ 316</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-539387.md"><img src="../assets/covers/pr0mptcat-539387.webp" width="400" alt="Astra对比Opus：秋叶林道拉力"></a><br>
+<b><a href="../works/pr0mptcat-539387.md">Astra对比Opus：秋叶林道拉力</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 5.1万 · ♥ 314</sub>
 </td>
 </tr>
 <tr>
@@ -161,7 +173,7 @@
 <td width="50%" valign="top">
 <a href="../works/andreysuperior-358853.md"><img src="../assets/covers/andreysuperior-358853.webp" width="400" alt="Astra对比Opus：海崖直升机"></a><br>
 <b><a href="../works/andreysuperior-358853.md">Astra对比Opus：海崖直升机</a></b><br>
-<sub>@⁠andreysuperior · ▶ 6.2万 · ♥ 298</sub>
+<sub>@⁠andreysuperior · ▶ 6.3万 · ♥ 299</sub>
 </td>
 </tr>
 <tr>
@@ -197,86 +209,122 @@
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-723924.md"><img src="../assets/covers/0xrhinox-723924.webp" width="400" alt="Opus对比Neon：黄铜潜水头盔"></a><br>
 <b><a href="../works/0xrhinox-723924.md">Opus对比Neon：黄铜潜水头盔</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 4.8万 · ♥ 234</sub>
+<sub>@⁠0xRhinoX · ▶ 4.8万 · ♥ 235</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/mrtacticalx-452937.md"><img src="../assets/covers/mrtacticalx-452937.webp" width="400" alt="Opus对比Astra：屋顶玻璃泳池"></a><br>
+<b><a href="../works/mrtacticalx-452937.md">Opus对比Astra：屋顶玻璃泳池</a></b><br>
+<sub>@⁠MrTacticalX · ▶ 4.6万 · ♥ 223</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-357265.md"><img src="../assets/covers/pr0mptcat-357265.webp" width="400" alt="Astra对比Opus：红岩峡谷溪流"></a><br>
 <b><a href="../works/pr0mptcat-357265.md">Astra对比Opus：红岩峡谷溪流</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 3.4万 · ♥ 215</sub>
+<sub>@⁠pr0mptcat · ▶ 3.5万 · ♥ 216</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/omedvibecodes-615753.md"><img src="../assets/covers/omedvibecodes-615753.webp" width="400" alt="5.5对比5.6：红岩沙漠神庙要塞"></a><br>
 <b><a href="../works/omedvibecodes-615753.md">5.5对比5.6：红岩沙漠神庙要塞</a></b><br>
-<sub>@⁠OmedVibeCodes · ▶ 2万 · ♥ 215</sub>
+<sub>@⁠OmedVibeCodes · ▶ 2万 · ♥ 216</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/maxq5xs-780481.md"><img src="../assets/covers/maxq5xs-780481.webp" width="400" alt="Opus对比Astra：羊角冰霜之剑"></a><br>
 <b><a href="../works/maxq5xs-780481.md">Opus对比Astra：羊角冰霜之剑</a></b><br>
-<sub>@⁠Maxq5xs · ▶ 5.4万 · ♥ 210</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xrhinox-113269.md"><img src="../assets/covers/0xrhinox-113269.webp" width="400" alt="Opus对比Neon：图坦卡蒙面具"></a><br>
-<b><a href="../works/0xrhinox-113269.md">Opus对比Neon：图坦卡蒙面具</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 8.5万 · ♥ 201</sub>
+<sub>@⁠Maxq5xs · ▶ 5.5万 · ♥ 210</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-113269.md"><img src="../assets/covers/0xrhinox-113269.webp" width="400" alt="Opus对比Neon：图坦卡蒙面具"></a><br>
+<b><a href="../works/0xrhinox-113269.md">Opus对比Neon：图坦卡蒙面具</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 8.6万 · ♥ 201</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0chob-064038.md"><img src="../assets/covers/0chob-064038.webp" width="400" alt="Astra对比Opus：造埃菲尔铁塔"></a><br>
+<b><a href="../works/0chob-064038.md">Astra对比Opus：造埃菲尔铁塔</a></b><br>
+<sub>@⁠0chob · ▶ 4.9万 · ♥ 199</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/aura-uniiiii-637326.md"><img src="../assets/covers/aura-uniiiii-637326.webp" width="400" alt="Opus对比Astra：白石巨龙"></a><br>
+<b><a href="../works/aura-uniiiii-637326.md">Opus对比Astra：白石巨龙</a></b><br>
+<sub>@⁠aura_uniiiii · ▶ 5.5万 · ♥ 198</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/rezait00-442564.md"><img src="../assets/covers/rezait00-442564.webp" width="400" alt="5.6对比5.5：纯代码汽车大灯"></a><br>
 <b><a href="../works/rezait00-442564.md">5.6对比5.5：纯代码汽车大灯</a></b><br>
 <sub>@⁠RezAIT00 · ▶ 1.6万 · ♥ 186</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/vib3coded-252689.md"><img src="../assets/covers/vib3coded-252689.webp" width="400" alt="5.6对比5.5：沙丘上的艾布拉姆斯"></a><br>
 <b><a href="../works/vib3coded-252689.md">5.6对比5.5：沙丘上的艾布拉姆斯</a></b><br>
 <sub>@⁠vib3coded · ▶ 1.3万 · ♥ 179</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-200938.md"><img src="../assets/covers/pr0mptcat-200938.webp" width="400" alt="5.6对比5.5：林火围湖航拍"></a><br>
 <b><a href="../works/pr0mptcat-200938.md">5.6对比5.5：林火围湖航拍</a></b><br>
 <sub>@⁠pr0mptcat · ▶ 3万 · ♥ 175</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-515107.md"><img src="../assets/covers/n1njacodex-515107.webp" width="400" alt="Astra对比Opus：冰雕圣诞树"></a><br>
 <b><a href="../works/n1njacodex-515107.md">Astra对比Opus：冰雕圣诞树</a></b><br>
 <sub>@⁠N1njaCodex · ▶ 2.7万 · ♥ 175</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-534382.md"><img src="../assets/covers/pr0mptcat-534382.webp" width="400" alt="Astra对比Opus：玩具拉力车"></a><br>
+<b><a href="../works/pr0mptcat-534382.md">Astra对比Opus：玩具拉力车</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 1.8万 · ♥ 169</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/devdivygoyal-140538.md"><img src="../assets/covers/devdivygoyal-140538.webp" width="400" alt="Astra对比Opus：落日直升机"></a><br>
+<b><a href="../works/devdivygoyal-140538.md">Astra对比Opus：落日直升机</a></b><br>
+<sub>@⁠devdivygoyal · ▶ 4.1万 · ♥ 168</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/athensxbt-829713.md"><img src="../assets/covers/athensxbt-829713.webp" width="400" alt="Astra对比Opus：陀飞轮手表"></a><br>
+<b><a href="../works/athensxbt-829713.md">Astra对比Opus：陀飞轮手表</a></b><br>
+<sub>@⁠athensxbt · ▶ 2.6万 · ♥ 166</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-784392.md"><img src="../assets/covers/n1njacodex-784392.webp" width="400" alt="Opus对比Astra：乐高飞行员"></a><br>
 <b><a href="../works/n1njacodex-784392.md">Opus对比Astra：乐高飞行员</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2.5万 · ♥ 167</sub>
+<sub>@⁠N1njaCodex · ▶ 2.5万 · ♥ 166</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/devdivygoyal-140538.md"><img src="../assets/covers/devdivygoyal-140538.webp" width="400" alt="Astra对比Opus：落日直升机"></a><br>
-<b><a href="../works/devdivygoyal-140538.md">Astra对比Opus：落日直升机</a></b><br>
-<sub>@⁠devdivygoyal · ▶ 3.8万 · ♥ 164</sub>
+<a href="../works/zuvexxx-211575.md"><img src="../assets/covers/zuvexxx-211575.webp" width="400" alt="Opus对比Astra：水晶刺猬战士"></a><br>
+<b><a href="../works/zuvexxx-211575.md">Opus对比Astra：水晶刺猬战士</a></b><br>
+<sub>@⁠zuvexxx · ▶ 3万 · ♥ 165</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/vib3coded-770468.md"><img src="../assets/covers/vib3coded-770468.webp" width="400" alt="Astra对比Opus：地球轨道飞船"></a><br>
 <b><a href="../works/vib3coded-770468.md">Astra对比Opus：地球轨道飞船</a></b><br>
-<sub>@⁠vib3coded · ▶ 2.2万 · ♥ 163</sub>
+<sub>@⁠vib3coded · ▶ 2.2万 · ♥ 162</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/zuvexxx-211575.md"><img src="../assets/covers/zuvexxx-211575.webp" width="400" alt="Opus对比Astra：水晶刺猬战士"></a><br>
-<b><a href="../works/zuvexxx-211575.md">Opus对比Astra：水晶刺猬战士</a></b><br>
-<sub>@⁠zuvexxx · ▶ 3万 · ♥ 162</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-452812.md"><img src="../assets/covers/pr0mptcat-452812.webp" width="400" alt="Opus对比双模型：起火钻井平台"></a><br>
 <b><a href="../works/pr0mptcat-452812.md">Opus对比双模型：起火钻井平台</a></b><br>
 <sub>@⁠pr0mptcat · ▶ 2.6万 · ♥ 161</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-942455.md"><img src="../assets/covers/n1njacodex-942455.webp" width="400" alt="三方对比：黄衣防化潜水员"></a><br>
+<b><a href="../works/n1njacodex-942455.md">三方对比：黄衣防化潜水员</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1.6万 · ♥ 159</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/spac89-644288.md"><img src="../assets/covers/spac89-644288.webp" width="400" alt="5.6对比5.5：珠光螺纹曲面雕塑"></a><br>
@@ -286,254 +334,254 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-942455.md"><img src="../assets/covers/n1njacodex-942455.webp" width="400" alt="三方对比：黄衣防化潜水员"></a><br>
-<b><a href="../works/n1njacodex-942455.md">三方对比：黄衣防化潜水员</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 1.6万 · ♥ 158</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/pr0mptcat-643591.md"><img src="../assets/covers/pr0mptcat-643591.webp" width="400" alt="5.6对比5.5：坠向海面的陨石"></a><br>
 <b><a href="../works/pr0mptcat-643591.md">5.6对比5.5：坠向海面的陨石</a></b><br>
 <sub>@⁠pr0mptcat · ▶ 2.1万 · ♥ 155</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-051540.md"><img src="../assets/covers/0xorionvega-051540.webp" width="400" alt="MiniMax对比Opus：挥刀武士"></a><br>
 <b><a href="../works/0xorionvega-051540.md">MiniMax对比Opus：挥刀武士</a></b><br>
 <sub>@⁠0xOrionVega · ▶ 2.5万 · ♥ 154</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-468486.md"><img src="../assets/covers/noclipepe-468486.webp" width="400" alt="四模型对比：照片拼乐高R2-D2"></a><br>
 <b><a href="../works/noclipepe-468486.md">四模型对比：照片拼乐高R2-D2</a></b><br>
-<sub>@⁠noclipepe · ▶ 2.1万 · ♥ 153</sub>
+<sub>@⁠noclipepe · ▶ 2.2万 · ♥ 153</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/rezait00-359527.md"><img src="../assets/covers/rezait00-359527.webp" width="400" alt="5.6对比5.5：漂浮岛上的东京"></a><br>
 <b><a href="../works/rezait00-359527.md">5.6对比5.5：漂浮岛上的东京</a></b><br>
 <sub>@⁠RezAIT00 · ▶ 2.1万 · ♥ 148</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-405136.md"><img src="../assets/covers/pr0mptcat-405136.webp" width="400" alt="Astra对比Opus：山路超跑夜驰"></a><br>
 <b><a href="../works/pr0mptcat-405136.md">Astra对比Opus：山路超跑夜驰</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 5.5万 · ♥ 145</sub>
+<sub>@⁠pr0mptcat · ▶ 5.6万 · ♥ 147</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-771349.md"><img src="../assets/covers/noclipepe-771349.webp" width="400" alt="5.6对比5.5：红热铁球烫西瓜"></a><br>
 <b><a href="../works/noclipepe-771349.md">5.6对比5.5：红热铁球烫西瓜</a></b><br>
 <sub>@⁠noclipepe · ▶ 6万 · ♥ 140</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-147502.md"><img src="../assets/covers/shmopixbzn-147502.webp" width="400" alt="Astra对比Opus：哥特诅咒之剑"></a><br>
 <b><a href="../works/shmopixbzn-147502.md">Astra对比Opus：哥特诅咒之剑</a></b><br>
 <sub>@⁠shmopixbzn · ▶ 1.3万 · ♥ 140</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-097917.md"><img src="../assets/covers/n1njacodex-097917.webp" width="400" alt="Astra对比Opus：冰雕猫头鹰"></a><br>
 <b><a href="../works/n1njacodex-097917.md">Astra对比Opus：冰雕猫头鹰</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 5.1万 · ♥ 136</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-964866.md"><img src="../assets/covers/aimind-ai-964866.webp" width="400" alt="5.5对比5.6：3美元搭埃菲尔铁塔"></a><br>
-<b><a href="../works/aimind-ai-964866.md">5.5对比5.6：3美元搭埃菲尔铁塔</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 2.1万 · ♥ 135</sub>
+<sub>@⁠N1njaCodex · ▶ 5.2万 · ♥ 136</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-964866.md"><img src="../assets/covers/aimind-ai-964866.webp" width="400" alt="5.5对比5.6：3美元搭埃菲尔铁塔"></a><br>
+<b><a href="../works/aimind-ai-964866.md">5.5对比5.6：3美元搭埃菲尔铁塔</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 2.1万 · ♥ 134</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-900387.md"><img src="../assets/covers/pr0mptcat-900387.webp" width="400" alt="5.6对比5.5：雪地公路上的直升机"></a><br>
 <b><a href="../works/pr0mptcat-900387.md">5.6对比5.5：雪地公路上的直升机</a></b><br>
 <sub>@⁠pr0mptcat · ▶ 1.6万 · ♥ 134</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-821712.md"><img src="../assets/covers/pr0mptcat-821712.webp" width="400" alt="Opus对比Astra：碧海摩托艇"></a><br>
 <b><a href="../works/pr0mptcat-821712.md">Opus对比Astra：碧海摩托艇</a></b><br>
 <sub>@⁠pr0mptcat · ▶ 2.1万 · ♥ 132</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/athensxbt-577138.md"><img src="../assets/covers/athensxbt-577138.webp" width="400" alt="Astra对比Opus：雪夜圣诞列车"></a><br>
+<b><a href="../works/athensxbt-577138.md">Astra对比Opus：雪夜圣诞列车</a></b><br>
+<sub>@⁠athensxbt · ▶ 6.1万 · ♥ 127</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-668129.md"><img src="../assets/covers/n1njacodex-668129.webp" width="400" alt="Opus对比Astra：尖刺骑士头盔"></a><br>
 <b><a href="../works/n1njacodex-668129.md">Opus对比Astra：尖刺骑士头盔</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 3.1万 · ♥ 126</sub>
+<sub>@⁠N1njaCodex · ▶ 3.1万 · ♥ 125</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/athensxbt-577138.md"><img src="../assets/covers/athensxbt-577138.webp" width="400" alt="Astra对比Opus：雪夜圣诞列车"></a><br>
-<b><a href="../works/athensxbt-577138.md">Astra对比Opus：雪夜圣诞列车</a></b><br>
-<sub>@⁠athensxbt · ▶ 6.1万 · ♥ 125</sub>
+<a href="../works/0xcodder-042791.md"><img src="../assets/covers/0xcodder-042791.webp" width="400" alt="Opus对比Astra：锈迹瓦力"></a><br>
+<b><a href="../works/0xcodder-042791.md">Opus对比Astra：锈迹瓦力</a></b><br>
+<sub>@⁠0xCodder · ▶ 2.3万 · ♥ 125</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-288440.md"><img src="../assets/covers/pr0mptcat-288440.webp" width="400" alt="Opus对比Astra：联合收割机"></a><br>
 <b><a href="../works/pr0mptcat-288440.md">Opus对比Astra：联合收割机</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 2.2万 · ♥ 124</sub>
+<sub>@⁠pr0mptcat · ▶ 2.2万 · ♥ 123</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/0xcodder-042791.md"><img src="../assets/covers/0xcodder-042791.webp" width="400" alt="Opus对比Astra：锈迹瓦力"></a><br>
-<b><a href="../works/0xcodder-042791.md">Opus对比Astra：锈迹瓦力</a></b><br>
-<sub>@⁠0xCodder · ▶ 2.2万 · ♥ 124</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-145939.md"><img src="../assets/covers/0xorionvega-145939.webp" width="400" alt="Opus对比MiniMax：初音未来"></a><br>
 <b><a href="../works/0xorionvega-145939.md">Opus对比MiniMax：初音未来</a></b><br>
 <sub>@⁠0xOrionVega · ▶ 2万 · ♥ 119</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-681345.md"><img src="../assets/covers/n1njacodex-681345.webp" width="400" alt="Astra对比Opus：亮灯姜饼屋"></a><br>
 <b><a href="../works/n1njacodex-681345.md">Astra对比Opus：亮灯姜饼屋</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 1.7万 · ♥ 119</sub>
+<sub>@⁠N1njaCodex · ▶ 1.7万 · ♥ 117</sub>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-543761.md"><img src="../assets/covers/aimind-ai-543761.webp" width="400" alt="三模型对比：黄铜螺旋桨飞机"></a><br>
-<b><a href="../works/aimind-ai-543761.md">三模型对比：黄铜螺旋桨飞机</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 1.5万 · ♥ 114</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/noclipepe-637604.md"><img src="../assets/covers/noclipepe-637604.webp" width="400" alt="三模型对比：给自家猫建模"></a><br>
-<b><a href="../works/noclipepe-637604.md">三模型对比：给自家猫建模</a></b><br>
-<sub>@⁠noclipepe · ▶ 2.4万 · ♥ 113</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/hnyonh-114708.md"><img src="../assets/covers/hnyonh-114708.webp" width="400" alt="Astra对比Opus：水獭咖啡馆"></a><br>
 <b><a href="../works/hnyonh-114708.md">Astra对比Opus：水獭咖啡馆</a></b><br>
-<sub>@⁠hnyonh · ▶ 6,033 · ♥ 113</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/vib3coded-769523.md"><img src="../assets/covers/vib3coded-769523.webp" width="400" alt="MiniMax对比Opus：果冻峡湾"></a><br>
-<b><a href="../works/vib3coded-769523.md">MiniMax对比Opus：果冻峡湾</a></b><br>
-<sub>@⁠vib3coded · ▶ 6,001 · ♥ 113</sub>
+<sub>@⁠hnyonh · ▶ 6,380 · ♥ 116</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-637604.md"><img src="../assets/covers/noclipepe-637604.webp" width="400" alt="三模型对比：给自家猫建模"></a><br>
+<b><a href="../works/noclipepe-637604.md">三模型对比：给自家猫建模</a></b><br>
+<sub>@⁠noclipepe · ▶ 2.5万 · ♥ 113</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/aimind-ai-543761.md"><img src="../assets/covers/aimind-ai-543761.webp" width="400" alt="三模型对比：黄铜螺旋桨飞机"></a><br>
+<b><a href="../works/aimind-ai-543761.md">三模型对比：黄铜螺旋桨飞机</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 1.5万 · ♥ 113</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-769523.md"><img src="../assets/covers/vib3coded-769523.webp" width="400" alt="MiniMax对比Opus：果冻峡湾"></a><br>
+<b><a href="../works/vib3coded-769523.md">MiniMax对比Opus：果冻峡湾</a></b><br>
+<sub>@⁠vib3coded · ▶ 6,240 · ♥ 112</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/0xcodder-391777.md"><img src="../assets/covers/0xcodder-391777.webp" width="400" alt="Opus对比Astra：条纹霸王龙"></a><br>
 <b><a href="../works/0xcodder-391777.md">Opus对比Astra：条纹霸王龙</a></b><br>
 <sub>@⁠0xCodder · ▶ 1.9万 · ♥ 107</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-638881.md"><img src="../assets/covers/noclipepe-638881.webp" width="400" alt="5.6对比5.5：12段连锁反应"></a><br>
 <b><a href="../works/noclipepe-638881.md">5.6对比5.5：12段连锁反应</a></b><br>
 <sub>@⁠noclipepe · ▶ 1.6万 · ♥ 107</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-292123.md"><img src="../assets/covers/noclipepe-292123.webp" width="400" alt="Opus对比Astra：德罗宁跑车"></a><br>
 <b><a href="../works/noclipepe-292123.md">Opus对比Astra：德罗宁跑车</a></b><br>
-<sub>@⁠noclipepe · ▶ 1.6万 · ♥ 105</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/theaidesk-426274.md"><img src="../assets/covers/theaidesk-426274.webp" width="400" alt="5.5对比5.6：夕阳下的自由女神"></a><br>
-<b><a href="../works/theaidesk-426274.md">5.5对比5.6：夕阳下的自由女神</a></b><br>
-<sub>@⁠theaidesk_ · ▶ 9,804 · ♥ 104</sub>
+<sub>@⁠noclipepe · ▶ 1.6万 · ♥ 106</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/theaidesk-426274.md"><img src="../assets/covers/theaidesk-426274.webp" width="400" alt="5.5对比5.6：夕阳下的自由女神"></a><br>
+<b><a href="../works/theaidesk-426274.md">5.5对比5.6：夕阳下的自由女神</a></b><br>
+<sub>@⁠theaidesk_ · ▶ 9,832 · ♥ 104</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/rezait00-369324.md"><img src="../assets/covers/rezait00-369324.webp" width="400" alt="三模型对比：浮空岛上的中国"></a><br>
 <b><a href="../works/rezait00-369324.md">三模型对比：浮空岛上的中国</a></b><br>
 <sub>@⁠RezAIT00 · ▶ 1.2万 · ♥ 97</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-572431.md"><img src="../assets/covers/pr0mptcat-572431.webp" width="400" alt="5.6对比5.5：雪地摩托车队"></a><br>
 <b><a href="../works/pr0mptcat-572431.md">5.6对比5.5：雪地摩托车队</a></b><br>
 <sub>@⁠pr0mptcat · ▶ 1.1万 · ♥ 96</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-204886.md"><img src="../assets/covers/noclipepe-204886.webp" width="400" alt="Astra对比Opus：柠檬水上乐园"></a><br>
 <b><a href="../works/noclipepe-204886.md">Astra对比Opus：柠檬水上乐园</a></b><br>
 <sub>@⁠noclipepe · ▶ 1.4万 · ♥ 94</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/andreysuperior-445753.md"><img src="../assets/covers/andreysuperior-445753.webp" width="400" alt="Opus对比Fable：云上货运巨机"></a><br>
 <b><a href="../works/andreysuperior-445753.md">Opus对比Fable：云上货运巨机</a></b><br>
-<sub>@⁠andreysuperior · ▶ 5,770 · ♥ 93</sub>
+<sub>@⁠andreysuperior · ▶ 5,853 · ♥ 93</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-539864.md"><img src="../assets/covers/n1njacodex-539864.webp" width="400" alt="Astra对比Opus：海上发光巨蛋"></a><br>
+<b><a href="../works/n1njacodex-539864.md">Astra对比Opus：海上发光巨蛋</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 7,443 · ♥ 92</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/karanc-12-228916.md"><img src="../assets/covers/karanc-12-228916.webp" width="400" alt="Opus对比Neon：冬日雪山村落"></a><br>
 <b><a href="../works/karanc-12-228916.md">Opus对比Neon：冬日雪山村落</a></b><br>
-<sub>@⁠karanC_12 · ▶ 7,648 · ♥ 91</sub>
+<sub>@⁠karanC_12 · ▶ 7,661 · ♥ 91</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-539864.md"><img src="../assets/covers/n1njacodex-539864.webp" width="400" alt="Astra对比Opus：海上发光巨蛋"></a><br>
-<b><a href="../works/n1njacodex-539864.md">Astra对比Opus：海上发光巨蛋</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 7,010 · ♥ 91</sub>
+<a href="../works/zuvexxx-876007.md"><img src="../assets/covers/zuvexxx-876007.webp" width="400" alt="Astra对比Opus：蓝色R34"></a><br>
+<b><a href="../works/zuvexxx-876007.md">Astra对比Opus：蓝色R34</a></b><br>
+<sub>@⁠zuvexxx · ▶ 6,534 · ♥ 91</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/zuvexxx-876007.md"><img src="../assets/covers/zuvexxx-876007.webp" width="400" alt="Astra对比Opus：蓝色R34"></a><br>
-<b><a href="../works/zuvexxx-876007.md">Astra对比Opus：蓝色R34</a></b><br>
-<sub>@⁠zuvexxx · ▶ 6,391 · ♥ 91</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/vib3coded-632815.md"><img src="../assets/covers/vib3coded-632815.webp" width="400" alt="Astra对比Opus：发光太空站"></a><br>
 <b><a href="../works/vib3coded-632815.md">Astra对比Opus：发光太空站</a></b><br>
-<sub>@⁠vib3coded · ▶ 5,967 · ♥ 90</sub>
+<sub>@⁠vib3coded · ▶ 6,130 · ♥ 88</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-045563.md"><img src="../assets/covers/n1njacodex-045563.webp" width="400" alt="Opus对比Astra：角斗士头盔"></a><br>
+<b><a href="../works/n1njacodex-045563.md">Opus对比Astra：角斗士头盔</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 7,264 · ♥ 84</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-729182.md"><img src="../assets/covers/0xrhinox-729182.webp" width="400" alt="Astra对比Opus：拉一根拐杖糖"></a><br>
+<b><a href="../works/0xrhinox-729182.md">Astra对比Opus：拉一根拐杖糖</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 33.8万 · ♥ 83</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-351882.md"><img src="../assets/covers/andreysuperior-351882.webp" width="400" alt="Opus对比Gemini：红袍骑士"></a><br>
+<b><a href="../works/andreysuperior-351882.md">Opus对比Gemini：红袍骑士</a></b><br>
+<sub>@⁠andreysuperior · ▶ 6,183 · ♥ 83</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0xdeliriumm-851440.md"><img src="../assets/covers/0xdeliriumm-851440.webp" width="400" alt="Opus对比Astra：霓虹保时捷"></a><br>
 <b><a href="../works/0xdeliriumm-851440.md">Opus对比Astra：霓虹保时捷</a></b><br>
-<sub>@⁠0xDeliriumm · ▶ 9.5万 · ♥ 86</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/n1njacodex-045563.md"><img src="../assets/covers/n1njacodex-045563.webp" width="400" alt="Opus对比Astra：角斗士头盔"></a><br>
-<b><a href="../works/n1njacodex-045563.md">Opus对比Astra：角斗士头盔</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 7,236 · ♥ 85</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/andreysuperior-351882.md"><img src="../assets/covers/andreysuperior-351882.webp" width="400" alt="Opus对比Gemini：红袍骑士"></a><br>
-<b><a href="../works/andreysuperior-351882.md">Opus对比Gemini：红袍骑士</a></b><br>
-<sub>@⁠andreysuperior · ▶ 6,095 · ♥ 83</sub>
+<sub>@⁠0xDeliriumm · ▶ 10.1万 · ♥ 82</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-806111.md"><img src="../assets/covers/pr0mptcat-806111.webp" width="400" alt="Opus对比Astra：迷彩涂装赛车"></a><br>
 <b><a href="../works/pr0mptcat-806111.md">Opus对比Astra：迷彩涂装赛车</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 9,051 · ♥ 82</sub>
+<sub>@⁠pr0mptcat · ▶ 9,205 · ♥ 82</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/notjazii-602976.md"><img src="../assets/covers/notjazii-602976.webp" width="400" alt="5.5对比5.6：前端开发者作品集"></a><br>
 <b><a href="../works/notjazii-602976.md">5.5对比5.6：前端开发者作品集</a></b><br>
-<sub>@⁠notjazii · ▶ 4,868 · ♥ 81</sub>
+<sub>@⁠notjazii · ▶ 4,925 · ♥ 81</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-897105.md"><img src="../assets/covers/pr0mptcat-897105.webp" width="400" alt="MiniMax对比Opus：除雪车"></a><br>
 <b><a href="../works/pr0mptcat-897105.md">MiniMax对比Opus：除雪车</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 6,463 · ♥ 80</sub>
+<sub>@⁠pr0mptcat · ▶ 6,506 · ♥ 80</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/andreysuperior-765736.md"><img src="../assets/covers/andreysuperior-765736.webp" width="400" alt="Opus对比Fable：铠甲武士"></a><br>
 <b><a href="../works/andreysuperior-765736.md">Opus对比Fable：铠甲武士</a></b><br>
-<sub>@⁠andreysuperior · ▶ 6,210 · ♥ 80</sub>
+<sub>@⁠andreysuperior · ▶ 6,308 · ♥ 79</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/dav338876-427413.md"><img src="../assets/covers/dav338876-427413.webp" width="400" alt="5.5对比5.6：环形空间站战机"></a><br>
-<b><a href="../works/dav338876-427413.md">5.5对比5.6：环形空间站战机</a></b><br>
-<sub>@⁠Dav338876 · ▶ 1.5万 · ♥ 79</sub>
+<a href="../works/vib3coded-459270.md"><img src="../assets/covers/vib3coded-459270.webp" width="400" alt="Astra对比Opus：果冻岛别墅"></a><br>
+<b><a href="../works/vib3coded-459270.md">Astra对比Opus：果冻岛别墅</a></b><br>
+<sub>@⁠vib3coded · ▶ 3,664 · ♥ 78</sub>
 </td>
 </tr>
 <tr>
@@ -543,69 +591,81 @@
 <sub>@⁠pr0mptcat · ▶ 1.4万 · ♥ 77</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-051449.md"><img src="../assets/covers/n1njacodex-051449.webp" width="400" alt="Opus对比Astra：工地工人手办"></a><br>
-<b><a href="../works/n1njacodex-051449.md">Opus对比Astra：工地工人手办</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 1.6万 · ♥ 76</sub>
+<a href="../works/zuvexxx-886656.md"><img src="../assets/covers/zuvexxx-886656.webp" width="400" alt="Opus对比Astra：王者之剑"></a><br>
+<b><a href="../works/zuvexxx-886656.md">Opus对比Astra：王者之剑</a></b><br>
+<sub>@⁠zuvexxx · ▶ 1.2万 · ♥ 77</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/n1njacodex-051449.md"><img src="../assets/covers/n1njacodex-051449.webp" width="400" alt="Opus对比Astra：工地工人手办"></a><br>
+<b><a href="../works/n1njacodex-051449.md">Opus对比Astra：工地工人手办</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1.6万 · ♥ 76</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/iryhacodex-207497.md"><img src="../assets/covers/iryhacodex-207497.webp" width="400" alt="MiniMax对比Opus：碗中庭园"></a><br>
 <b><a href="../works/iryhacodex-207497.md">MiniMax对比Opus：碗中庭园</a></b><br>
-<sub>@⁠IryhaCodex · ▶ 5,205 · ♥ 76</sub>
+<sub>@⁠IryhaCodex · ▶ 5,346 · ♥ 76</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-087280.md"><img src="../assets/covers/0xrhinox-087280.webp" width="400" alt="Opus对比Neon：大卫雕像"></a><br>
 <b><a href="../works/0xrhinox-087280.md">Opus对比Neon：大卫雕像</a></b><br>
 <sub>@⁠0xRhinoX · ▶ 1.6万 · ♥ 75</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-938808.md"><img src="../assets/covers/pr0mptcat-938808.webp" width="400" alt="Opus对比Astra：沙漠越野车"></a><br>
 <b><a href="../works/pr0mptcat-938808.md">Opus对比Astra：沙漠越野车</a></b><br>
 <sub>@⁠pr0mptcat · ▶ 1.6万 · ♥ 75</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/zuvexxx-886656.md"><img src="../assets/covers/zuvexxx-886656.webp" width="400" alt="Opus对比Astra：王者之剑"></a><br>
-<b><a href="../works/zuvexxx-886656.md">Opus对比Astra：王者之剑</a></b><br>
-<sub>@⁠zuvexxx · ▶ 1.2万 · ♥ 75</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-862585.md"><img src="../assets/covers/pr0mptcat-862585.webp" width="400" alt="Opus对比MiniMax：樱花拉力"></a><br>
 <b><a href="../works/pr0mptcat-862585.md">Opus对比MiniMax：樱花拉力</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 4,867 · ♥ 74</sub>
+<sub>@⁠pr0mptcat · ▶ 5,131 · ♥ 74</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/kinderlayer-632959.md"><img src="../assets/covers/kinderlayer-632959.webp" width="400" alt="Opus对比Fable：国际象棋对弈"></a><br>
-<b><a href="../works/kinderlayer-632959.md">Opus对比Fable：国际象棋对弈</a></b><br>
-<sub>@⁠kinderlayer · ▶ 3,782 · ♥ 72</sub>
+<a href="../works/anikacodes-546975.md"><img src="../assets/covers/anikacodes-546975.webp" width="400" alt="Sonnet对比Opus：骑马的鹈鹕"></a><br>
+<b><a href="../works/anikacodes-546975.md">Sonnet对比Opus：骑马的鹈鹕</a></b><br>
+<sub>@⁠AnikaCodes · ▶ 3,441 · ♥ 74</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/kinderlayer-632959.md"><img src="../assets/covers/kinderlayer-632959.webp" width="400" alt="Opus对比Fable：国际象棋对弈"></a><br>
+<b><a href="../works/kinderlayer-632959.md">Opus对比Fable：国际象棋对弈</a></b><br>
+<sub>@⁠kinderlayer · ▶ 3,798 · ♥ 72</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/leviwoyun-890331.md"><img src="../assets/covers/leviwoyun-890331.webp" width="400" alt="三模型对比：《盗梦空间》陀螺"></a><br>
 <b><a href="../works/leviwoyun-890331.md">三模型对比：《盗梦空间》陀螺</a></b><br>
 <sub>@⁠Leviwoyun · ▶ 1.8万 · ♥ 70</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/iryhacodex-184906.md"><img src="../assets/covers/iryhacodex-184906.webp" width="400" alt="MiniMax对比Opus：海上帆船"></a><br>
 <b><a href="../works/iryhacodex-184906.md">MiniMax对比Opus：海上帆船</a></b><br>
-<sub>@⁠IryhaCodex · ▶ 5,484 · ♥ 68</sub>
+<sub>@⁠IryhaCodex · ▶ 5,524 · ♥ 68</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/vib3coded-941645.md"><img src="../assets/covers/vib3coded-941645.webp" width="400" alt="Opus对比Astra：自行榴弹炮"></a><br>
+<b><a href="../works/vib3coded-941645.md">Opus对比Astra：自行榴弹炮</a></b><br>
+<sub>@⁠vib3coded · ▶ 3,663 · ♥ 68</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/vib3coded-941645.md"><img src="../assets/covers/vib3coded-941645.webp" width="400" alt="Opus对比Astra：自行榴弹炮"></a><br>
-<b><a href="../works/vib3coded-941645.md">Opus对比Astra：自行榴弹炮</a></b><br>
-<sub>@⁠vib3coded · ▶ 3,577 · ♥ 68</sub>
+<a href="../works/shmopixbzn-611505.md"><img src="../assets/covers/shmopixbzn-611505.webp" width="400" alt="Astra对比Opus：橙色兰博基尼"></a><br>
+<b><a href="../works/shmopixbzn-611505.md">Astra对比Opus：橙色兰博基尼</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 6,508 · ♥ 65</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-922309.md"><img src="../assets/covers/pr0mptcat-922309.webp" width="400" alt="5.6对比5.5：低档位黄色漂移车"></a><br>
 <b><a href="../works/pr0mptcat-922309.md">5.6对比5.5：低档位黄色漂移车</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 4,204 · ♥ 65</sub>
+<sub>@⁠pr0mptcat · ▶ 4,220 · ♥ 65</sub>
 </td>
 </tr>
 <tr>
@@ -617,31 +677,19 @@
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-984621.md"><img src="../assets/covers/n1njacodex-984621.webp" width="400" alt="Astra对比Opus：多层圣诞蛋糕"></a><br>
 <b><a href="../works/n1njacodex-984621.md">Astra对比Opus：多层圣诞蛋糕</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 1.8万 · ♥ 64</sub>
+<sub>@⁠N1njaCodex · ▶ 1.9万 · ♥ 64</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-611505.md"><img src="../assets/covers/shmopixbzn-611505.webp" width="400" alt="Astra对比Opus：橙色兰博基尼"></a><br>
-<b><a href="../works/shmopixbzn-611505.md">Astra对比Opus：橙色兰博基尼</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 6,458 · ♥ 64</sub>
-</td>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-114372.md"><img src="../assets/covers/n1njacodex-114372.webp" width="400" alt="Astra对比Opus：铸青铜骑士"></a><br>
 <b><a href="../works/n1njacodex-114372.md">Astra对比Opus：铸青铜骑士</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 5,590 · ♥ 64</sub>
+<sub>@⁠N1njaCodex · ▶ 5,877 · ♥ 63</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/zuvexxx-938087.md"><img src="../assets/covers/zuvexxx-938087.webp" width="400" alt="MiniMax对比Opus：圣诞袜"></a><br>
 <b><a href="../works/zuvexxx-938087.md">MiniMax对比Opus：圣诞袜</a></b><br>
-<sub>@⁠zuvexxx · ▶ 1,990 · ♥ 63</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/n1njacodex-727913.md"><img src="../assets/covers/n1njacodex-727913.webp" width="400" alt="三方对比：橙色防化服"></a><br>
-<b><a href="../works/n1njacodex-727913.md">三方对比：橙色防化服</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 1万 · ♥ 62</sub>
+<sub>@⁠zuvexxx · ▶ 2,090 · ♥ 62</sub>
 </td>
 </tr>
 <tr>
@@ -651,16 +699,16 @@
 <sub>@⁠Super_Nius · ▶ 2.6万 · ♥ 61</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/vib3coded-873570.md"><img src="../assets/covers/vib3coded-873570.webp" width="400" alt="Opus对比Astra：复古潜水服"></a><br>
-<b><a href="../works/vib3coded-873570.md">Opus对比Astra：复古潜水服</a></b><br>
-<sub>@⁠vib3coded · ▶ 3,444 · ♥ 61</sub>
+<a href="../works/n1njacodex-727913.md"><img src="../assets/covers/n1njacodex-727913.webp" width="400" alt="三方对比：橙色防化服"></a><br>
+<b><a href="../works/n1njacodex-727913.md">三方对比：橙色防化服</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1万 · ♥ 61</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/bobaaa-ai-776756.md"><img src="../assets/covers/bobaaa-ai-776756.webp" width="400" alt="Opus对比Astra：背包宇航员"></a><br>
-<b><a href="../works/bobaaa-ai-776756.md">Opus对比Astra：背包宇航员</a></b><br>
-<sub>@⁠bobaaa_ai · ▶ 1,908 · ♥ 61</sub>
+<a href="../works/vib3coded-873570.md"><img src="../assets/covers/vib3coded-873570.webp" width="400" alt="Opus对比Astra：复古潜水服"></a><br>
+<b><a href="../works/vib3coded-873570.md">Opus对比Astra：复古潜水服</a></b><br>
+<sub>@⁠vib3coded · ▶ 3,535 · ♥ 61</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-769595.md"><img src="../assets/covers/0xorionvega-769595.webp" width="400" alt="Neon对比Opus：武士盔与面甲"></a><br>
@@ -672,163 +720,187 @@
 <td width="50%" valign="top">
 <a href="../works/noclipepe-167092.md"><img src="../assets/covers/noclipepe-167092.webp" width="400" alt="Opus对比Astra：搅拌机打草莓"></a><br>
 <b><a href="../works/noclipepe-167092.md">Opus对比Astra：搅拌机打草莓</a></b><br>
-<sub>@⁠noclipepe · ▶ 7,050 · ♥ 60</sub>
+<sub>@⁠noclipepe · ▶ 7,067 · ♥ 60</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/marlenuii-113861.md"><img src="../assets/covers/marlenuii-113861.webp" width="400" alt="Astra对比Opus：环形飞船绕地"></a><br>
 <b><a href="../works/marlenuii-113861.md">Astra对比Opus：环形飞船绕地</a></b><br>
-<sub>@⁠Marlenuii · ▶ 2,455 · ♥ 60</sub>
+<sub>@⁠Marlenuii · ▶ 2,467 · ♥ 60</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/bobaaa-ai-776756.md"><img src="../assets/covers/bobaaa-ai-776756.webp" width="400" alt="Opus对比Astra：背包宇航员"></a><br>
+<b><a href="../works/bobaaa-ai-776756.md">Opus对比Astra：背包宇航员</a></b><br>
+<sub>@⁠bobaaa_ai · ▶ 1,922 · ♥ 60</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-793356.md"><img src="../assets/covers/0xrhinox-793356.webp" width="400" alt="Opus对比Neon：古董金怀表"></a><br>
 <b><a href="../works/0xrhinox-793356.md">Opus对比Neon：古董金怀表</a></b><br>
 <sub>@⁠0xRhinoX · ▶ 1万 · ♥ 59</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-890827.md"><img src="../assets/covers/n1njacodex-890827.webp" width="400" alt="Astra对比Opus：冰雕天鹅之心"></a><br>
-<b><a href="../works/n1njacodex-890827.md">Astra对比Opus：冰雕天鹅之心</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 6,197 · ♥ 59</sub>
+<a href="../works/dorianxxbt-230880.md"><img src="../assets/covers/dorianxxbt-230880.webp" width="400" alt="Opus对比Astra：暗影水晶角色"></a><br>
+<b><a href="../works/dorianxxbt-230880.md">Opus对比Astra：暗影水晶角色</a></b><br>
+<sub>@⁠Dorianxxbt · ▶ 7,910 · ♥ 59</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-505163.md"><img src="../assets/covers/pr0mptcat-505163.webp" width="400" alt="Opus对比Astra：跑道直线加速"></a><br>
+<b><a href="../works/pr0mptcat-505163.md">Opus对比Astra：跑道直线加速</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 7,199 · ♥ 59</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/pr0mptcat-505163.md"><img src="../assets/covers/pr0mptcat-505163.webp" width="400" alt="Opus对比Astra：跑道直线加速"></a><br>
-<b><a href="../works/pr0mptcat-505163.md">Opus对比Astra：跑道直线加速</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 5,847 · ♥ 59</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/0xorionvega-580065.md"><img src="../assets/covers/0xorionvega-580065.webp" width="400" alt="Opus对比Astra：雕塑喷涂手办"></a><br>
 <b><a href="../works/0xorionvega-580065.md">Opus对比Astra：雕塑喷涂手办</a></b><br>
 <sub>@⁠0xOrionVega · ▶ 2.1万 · ♥ 58</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-310755.md"><img src="../assets/covers/0xrhinox-310755.webp" width="400" alt="Astra对比Opus：雪人水晶球"></a><br>
+<b><a href="../works/0xrhinox-310755.md">Astra对比Opus：雪人水晶球</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 9,537 · ♥ 58</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0chob-101932.md"><img src="../assets/covers/0chob-101932.webp" width="400" alt="Astra对比Opus：现炸甜甜圈"></a><br>
 <b><a href="../works/0chob-101932.md">Astra对比Opus：现炸甜甜圈</a></b><br>
-<sub>@⁠0chob · ▶ 8,923 · ♥ 58</sub>
+<sub>@⁠0chob · ▶ 8,956 · ♥ 58</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/dorianxxbt-230880.md"><img src="../assets/covers/dorianxxbt-230880.webp" width="400" alt="Opus对比Astra：暗影水晶角色"></a><br>
-<b><a href="../works/dorianxxbt-230880.md">Opus对比Astra：暗影水晶角色</a></b><br>
-<sub>@⁠Dorianxxbt · ▶ 6,788 · ♥ 58</sub>
+<a href="../works/n1njacodex-890827.md"><img src="../assets/covers/n1njacodex-890827.webp" width="400" alt="Astra对比Opus：冰雕天鹅之心"></a><br>
+<b><a href="../works/n1njacodex-890827.md">Astra对比Opus：冰雕天鹅之心</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 6,585 · ♥ 58</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/pr0mptcat-344740.md"><img src="../assets/covers/pr0mptcat-344740.webp" width="400" alt="Astra对比Opus：沙尘中的坦克"></a><br>
 <b><a href="../works/pr0mptcat-344740.md">Astra对比Opus：沙尘中的坦克</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 3,582 · ♥ 58</sub>
+<sub>@⁠pr0mptcat · ▶ 3,740 · ♥ 58</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/0xrhinox-310755.md"><img src="../assets/covers/0xrhinox-310755.webp" width="400" alt="Astra对比Opus：雪人水晶球"></a><br>
-<b><a href="../works/0xrhinox-310755.md">Astra对比Opus：雪人水晶球</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 9,084 · ♥ 57</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-300578.md"><img src="../assets/covers/0xrhinox-300578.webp" width="400" alt="Opus对比Astra：建造巴比伦"></a><br>
 <b><a href="../works/0xrhinox-300578.md">Opus对比Astra：建造巴比伦</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 4,851 · ♥ 57</sub>
+<sub>@⁠0xRhinoX · ▶ 4,934 · ♥ 57</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/iryhacodex-342138.md"><img src="../assets/covers/iryhacodex-342138.webp" width="400" alt="MiniMax对比Opus：桌上小屋"></a><br>
 <b><a href="../works/iryhacodex-342138.md">MiniMax对比Opus：桌上小屋</a></b><br>
-<sub>@⁠IryhaCodex · ▶ 3,060 · ♥ 57</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/ambassador-grim-275418.md"><img src="../assets/covers/ambassador-grim-275418.webp" width="400" alt="Opus对比双模型：雾夜钻井平台"></a><br>
-<b><a href="../works/ambassador-grim-275418.md">Opus对比双模型：雾夜钻井平台</a></b><br>
-<sub>@⁠ambassador_grim · ▶ 1,481 · ♥ 57</sub>
+<sub>@⁠IryhaCodex · ▶ 3,121 · ♥ 57</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/0xrhinox-956676.md"><img src="../assets/covers/0xrhinox-956676.webp" width="400" alt="Astra对比Opus：姜饼屋工地"></a><br>
-<b><a href="../works/0xrhinox-956676.md">Astra对比Opus：姜饼屋工地</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 6,384 · ♥ 55</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/pr0mptcat-243541.md"><img src="../assets/covers/pr0mptcat-243541.webp" width="400" alt="Opus对比Astra：夜间铺路车队"></a><br>
-<b><a href="../works/pr0mptcat-243541.md">Opus对比Astra：夜间铺路车队</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 4,855 · ♥ 55</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/vib3coded-459270.md"><img src="../assets/covers/vib3coded-459270.webp" width="400" alt="Astra对比Opus：果冻岛别墅"></a><br>
-<b><a href="../works/vib3coded-459270.md">Astra对比Opus：果冻岛别墅</a></b><br>
-<sub>@⁠vib3coded · ▶ 1,898 · ♥ 55</sub>
+<a href="../works/envoldev-050235.md"><img src="../assets/covers/envoldev-050235.webp" width="400" alt="四模型对比：翡翠巨浪"></a><br>
+<b><a href="../works/envoldev-050235.md">四模型对比：翡翠巨浪</a></b><br>
+<sub>@⁠EnvolDev · ▶ 1.3万 · ♥ 56</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-165227.md"><img src="../assets/covers/0xorionvega-165227.webp" width="400" alt="Astra对比Opus：红发女英雄"></a><br>
 <b><a href="../works/0xorionvega-165227.md">Astra对比Opus：红发女英雄</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 1.2万 · ♥ 54</sub>
+<sub>@⁠0xOrionVega · ▶ 1.2万 · ♥ 56</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/pr0mptcat-706296.md"><img src="../assets/covers/pr0mptcat-706296.webp" width="400" alt="Opus对比Astra：夜色麦田收割"></a><br>
-<b><a href="../works/pr0mptcat-706296.md">Opus对比Astra：夜色麦田收割</a></b><br>
-<sub>@⁠pr0mptcat · ▶ 7,823 · ♥ 54</sub>
+<a href="../works/pr0mptcat-561797.md"><img src="../assets/covers/pr0mptcat-561797.webp" width="400" alt="Astra对比Opus：飞进机箱"></a><br>
+<b><a href="../works/pr0mptcat-561797.md">Astra对比Opus：飞进机箱</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 2,299 · ♥ 56</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/0xrhinox-935395.md"><img src="../assets/covers/0xrhinox-935395.webp" width="400" alt="Opus对比Neon：复刻Win98"></a><br>
-<b><a href="../works/0xrhinox-935395.md">Opus对比Neon：复刻Win98</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 6,514 · ♥ 54</sub>
+<a href="../works/0xrhinox-956676.md"><img src="../assets/covers/0xrhinox-956676.webp" width="400" alt="Astra对比Opus：姜饼屋工地"></a><br>
+<b><a href="../works/0xrhinox-956676.md">Astra对比Opus：姜饼屋工地</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 6,511 · ♥ 55</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/0xorionvega-432578.md"><img src="../assets/covers/0xorionvega-432578.webp" width="400" alt="5.6对比5.5：夏日海边道口"></a><br>
-<b><a href="../works/0xorionvega-432578.md">5.6对比5.5：夏日海边道口</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 4,759 · ♥ 53</sub>
+<a href="../works/pr0mptcat-243541.md"><img src="../assets/covers/pr0mptcat-243541.webp" width="400" alt="Opus对比Astra：夜间铺路车队"></a><br>
+<b><a href="../works/pr0mptcat-243541.md">Opus对比Astra：夜间铺路车队</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 4,869 · ♥ 55</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/deepstarts-766919.md"><img src="../assets/covers/deepstarts-766919.webp" width="400" alt="Astra对比Opus：虎斑猫建模"></a><br>
 <b><a href="../works/deepstarts-766919.md">Astra对比Opus：虎斑猫建模</a></b><br>
-<sub>@⁠DeepStarts · ▶ 2,603 · ♥ 53</sub>
+<sub>@⁠DeepStarts · ▶ 3,173 · ♥ 55</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/pr0mptcat-706296.md"><img src="../assets/covers/pr0mptcat-706296.webp" width="400" alt="Opus对比Astra：夜色麦田收割"></a><br>
+<b><a href="../works/pr0mptcat-706296.md">Opus对比Astra：夜色麦田收割</a></b><br>
+<sub>@⁠pr0mptcat · ▶ 7,835 · ♥ 54</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xrhinox-935395.md"><img src="../assets/covers/0xrhinox-935395.webp" width="400" alt="Opus对比Neon：复刻Win98"></a><br>
+<b><a href="../works/0xrhinox-935395.md">Opus对比Neon：复刻Win98</a></b><br>
+<sub>@⁠0xRhinoX · ▶ 6,534 · ♥ 54</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-337961.md"><img src="../assets/covers/shmopixbzn-337961.webp" width="400" alt="Opus对比Astra：高斯泼溅雪屋"></a><br>
 <b><a href="../works/shmopixbzn-337961.md">Opus对比Astra：高斯泼溅雪屋</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 5,367 · ♥ 52</sub>
+<sub>@⁠shmopixbzn · ▶ 5,614 · ♥ 53</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xorionvega-432578.md"><img src="../assets/covers/0xorionvega-432578.webp" width="400" alt="5.6对比5.5：夏日海边道口"></a><br>
+<b><a href="../works/0xorionvega-432578.md">5.6对比5.5：夏日海边道口</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 4,772 · ♥ 53</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-716114.md"><img src="../assets/covers/shmopixbzn-716114.webp" width="400" alt="Opus对比Astra：粉彩月亮镰刀"></a><br>
+<b><a href="../works/shmopixbzn-716114.md">Opus对比Astra：粉彩月亮镰刀</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 7,427 · ♥ 52</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-436380.md"><img src="../assets/covers/noclipepe-436380.webp" width="400" alt="四模型对比：红热铁球烫冰块"></a><br>
 <b><a href="../works/noclipepe-436380.md">四模型对比：红热铁球烫冰块</a></b><br>
-<sub>@⁠noclipepe · ▶ 4,885 · ♥ 52</sub>
+<sub>@⁠noclipepe · ▶ 4,902 · ♥ 52</sub>
 </td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-540693.md"><img src="../assets/covers/n1njacodex-540693.webp" width="400" alt="5.5对比5.6：飞船穿过环形空间站"></a><br>
+<b><a href="../works/n1njacodex-540693.md">5.5对比5.6：飞船穿过环形空间站</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 1.4万 · ♥ 51</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-030669.md"><img src="../assets/covers/0xrhinox-030669.webp" width="400" alt="Astra对比Opus：车床旋转木马"></a><br>
 <b><a href="../works/0xrhinox-030669.md">Astra对比Opus：车床旋转木马</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 8,110 · ♥ 51</sub>
+<sub>@⁠0xRhinoX · ▶ 8,401 · ♥ 51</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/lumesssss-084683.md"><img src="../assets/covers/lumesssss-084683.webp" width="400" alt="Opus对比Astra：云海雪峰"></a><br>
 <b><a href="../works/lumesssss-084683.md">Opus对比Astra：云海雪峰</a></b><br>
-<sub>@⁠Lumesssss · ▶ 7,949 · ♥ 50</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/jamesmalsawm-175809.md"><img src="../assets/covers/jamesmalsawm-175809.webp" width="400" alt="Astra对比Opus：原木刻玩具兵"></a><br>
-<b><a href="../works/jamesmalsawm-175809.md">Astra对比Opus：原木刻玩具兵</a></b><br>
-<sub>@⁠JamesMalsawm · ▶ 7,157 · ♥ 50</sub>
+<sub>@⁠Lumesssss · ▶ 8,057 · ♥ 50</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/shmopixbzn-684670.md"><img src="../assets/covers/shmopixbzn-684670.webp" width="400" alt="Opus对比Astra：冰晶之刃"></a><br>
+<b><a href="../works/shmopixbzn-684670.md">Opus对比Astra：冰晶之刃</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 5,228 · ♥ 50</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/noclipepe-758528.md"><img src="../assets/covers/noclipepe-758528.webp" width="400" alt="Astra对比Opus：熔化圣诞冰块"></a><br>
 <b><a href="../works/noclipepe-758528.md">Astra对比Opus：熔化圣诞冰块</a></b><br>
-<sub>@⁠noclipepe · ▶ 3,889 · ♥ 50</sub>
+<sub>@⁠noclipepe · ▶ 3,989 · ♥ 50</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/lingo24-752141.md"><img src="../assets/covers/lingo24-752141.webp" width="400" alt="Opus对比Astra：骑车的鳄鱼"></a><br>
+<b><a href="../works/lingo24-752141.md">Opus对比Astra：骑车的鳄鱼</a></b><br>
+<sub>@⁠lingo24 · ▶ 3.3万 · ♥ 49</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/0xcodder-821340.md"><img src="../assets/covers/0xcodder-821340.webp" width="400" alt="Opus对比Astra：海绵宝宝"></a><br>
@@ -838,374 +910,302 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/shmopixbzn-684670.md"><img src="../assets/covers/shmopixbzn-684670.webp" width="400" alt="Opus对比Astra：冰晶之刃"></a><br>
-<b><a href="../works/shmopixbzn-684670.md">Opus对比Astra：冰晶之刃</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 5,053 · ♥ 49</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/lingo24-752141.md"><img src="../assets/covers/lingo24-752141.webp" width="400" alt="Opus对比Astra：骑车的鳄鱼"></a><br>
-<b><a href="../works/lingo24-752141.md">Opus对比Astra：骑车的鳄鱼</a></b><br>
-<sub>@⁠lingo24 · ▶ 3.3万 · ♥ 48</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/xiaosangawa-142054.md"><img src="../assets/covers/xiaosangawa-142054.webp" width="400" alt="Opus对比Astra：糖浆浇拐杖糖"></a><br>
-<b><a href="../works/xiaosangawa-142054.md">Opus对比Astra：糖浆浇拐杖糖</a></b><br>
-<sub>@⁠xiaosangawa · ▶ 1.1万 · ♥ 48</sub>
+<a href="../works/jamesmalsawm-175809.md"><img src="../assets/covers/jamesmalsawm-175809.webp" width="400" alt="Astra对比Opus：原木刻玩具兵"></a><br>
+<b><a href="../works/jamesmalsawm-175809.md">Astra对比Opus：原木刻玩具兵</a></b><br>
+<sub>@⁠JamesMalsawm · ▶ 7,267 · ♥ 49</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/notjazii-614109.md"><img src="../assets/covers/notjazii-614109.webp" width="400" alt="5.6对比5.5：暮色中扬帆的海盗船"></a><br>
 <b><a href="../works/notjazii-614109.md">5.6对比5.5：暮色中扬帆的海盗船</a></b><br>
-<sub>@⁠notjazii · ▶ 7,139 · ♥ 48</sub>
+<sub>@⁠notjazii · ▶ 7,158 · ♥ 48</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="../works/octoberry-824265.md"><img src="../assets/covers/octoberry-824265.webp" width="400" alt="5.6对比5.5：夕阳下的三桅帆船"></a><br>
-<b><a href="../works/octoberry-824265.md">5.6对比5.5：夕阳下的三桅帆船</a></b><br>
-<sub>@⁠Octoberry · ▶ 1,887 · ♥ 47</sub>
-</td>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-386259.md"><img src="../assets/covers/shmopixbzn-386259.webp" width="400" alt="Opus对比Astra：绿焰弯月刃"></a><br>
 <b><a href="../works/shmopixbzn-386259.md">Opus对比Astra：绿焰弯月刃</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 3,558 · ♥ 46</sub>
+<sub>@⁠shmopixbzn · ▶ 3,830 · ♥ 47</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/octoberry-824265.md"><img src="../assets/covers/octoberry-824265.webp" width="400" alt="5.6对比5.5：夕阳下的三桅帆船"></a><br>
+<b><a href="../works/octoberry-824265.md">5.6对比5.5：夕阳下的三桅帆船</a></b><br>
+<sub>@⁠Octoberry · ▶ 1,930 · ♥ 47</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-000955.md"><img src="../assets/covers/n1njacodex-000955.webp" width="400" alt="Astra对比Opus：椴木小人雕刻"></a><br>
+<b><a href="../works/n1njacodex-000955.md">Astra对比Opus：椴木小人雕刻</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 6,589 · ♥ 45</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-619715.md"><img src="../assets/covers/0xrhinox-619715.webp" width="400" alt="Astra对比Opus：糖霜姜饼屋"></a><br>
 <b><a href="../works/0xrhinox-619715.md">Astra对比Opus：糖霜姜饼屋</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 6,133 · ♥ 44</sub>
+<sub>@⁠0xRhinoX · ▶ 7,014 · ♥ 44</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-089094.md"><img src="../assets/covers/n1njacodex-089094.webp" width="400" alt="Opus对比Fable：百炮战列舰"></a><br>
 <b><a href="../works/n1njacodex-089094.md">Opus对比Fable：百炮战列舰</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 3,555 · ♥ 44</sub>
+<sub>@⁠N1njaCodex · ▶ 3,597 · ♥ 44</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/haruk9an-213144.md"><img src="../assets/covers/haruk9an-213144.webp" width="400" alt="Opus对比Fable：极光号飞空艇"></a><br>
 <b><a href="../works/haruk9an-213144.md">Opus对比Fable：极光号飞空艇</a></b><br>
-<sub>@⁠Haruk9an · ▶ 4,825 · ♥ 43</sub>
+<sub>@⁠Haruk9an · ▶ 4,961 · ♥ 43</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-904460.md"><img src="../assets/covers/shmopixbzn-904460.webp" width="400" alt="MiniMax对比Opus：锈机器人"></a><br>
 <b><a href="../works/shmopixbzn-904460.md">MiniMax对比Opus：锈机器人</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 2,286 · ♥ 41</sub>
+<sub>@⁠shmopixbzn · ▶ 2,320 · ♥ 42</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/insomnia-vip-710534.md"><img src="../assets/covers/insomnia-vip-710534.webp" width="400" alt="Opus对比Astra：旋转宇航服"></a><br>
 <b><a href="../works/insomnia-vip-710534.md">Opus对比Astra：旋转宇航服</a></b><br>
-<sub>@⁠insomnia_vip · ▶ 1,526 · ♥ 41</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/noclipepe-485147.md"><img src="../assets/covers/noclipepe-485147.webp" width="400" alt="Opus对比Astra：翻页立体书"></a><br>
-<b><a href="../works/noclipepe-485147.md">Opus对比Astra：翻页立体书</a></b><br>
-<sub>@⁠noclipepe · ▶ 3,209 · ♥ 40</sub>
+<sub>@⁠insomnia_vip · ▶ 1,539 · ♥ 41</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-485147.md"><img src="../assets/covers/noclipepe-485147.webp" width="400" alt="Opus对比Astra：翻页立体书"></a><br>
+<b><a href="../works/noclipepe-485147.md">Opus对比Astra：翻页立体书</a></b><br>
+<sub>@⁠noclipepe · ▶ 3,226 · ♥ 40</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/aimind-ai-767883.md"><img src="../assets/covers/aimind-ai-767883.webp" width="400" alt="Opus对比Astra：圣诞玩具工厂"></a><br>
 <b><a href="../works/aimind-ai-767883.md">Opus对比Astra：圣诞玩具工厂</a></b><br>
 <sub>@⁠AIMind_Ai · ▶ 1.2万 · ♥ 39</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/jamesmalsawm-377100.md"><img src="../assets/covers/jamesmalsawm-377100.webp" width="400" alt="Opus对比Neon：公元80年罗马"></a><br>
 <b><a href="../works/jamesmalsawm-377100.md">Opus对比Neon：公元80年罗马</a></b><br>
-<sub>@⁠JamesMalsawm · ▶ 3,094 · ♥ 39</sub>
+<sub>@⁠JamesMalsawm · ▶ 3,113 · ♥ 39</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/evgenia-vibes-819052.md"><img src="../assets/covers/evgenia-vibes-819052.webp" width="400" alt="5.5对比5.6：住着人的迷你星球"></a><br>
+<b><a href="../works/evgenia-vibes-819052.md">5.5对比5.6：住着人的迷你星球</a></b><br>
+<sub>@⁠evgenia_vibes · ▶ 1,151 · ♥ 39</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/semichenkko-783827.md"><img src="../assets/covers/semichenkko-783827.webp" width="400" alt="Opus对比Astra：粉帽猫娘"></a><br>
 <b><a href="../works/semichenkko-783827.md">Opus对比Astra：粉帽猫娘</a></b><br>
-<sub>@⁠semichenkko · ▶ 9,470 · ♥ 38</sub>
+<sub>@⁠semichenkko · ▶ 9,586 · ♥ 38</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/masamunecode-432752.md"><img src="../assets/covers/masamunecode-432752.webp" width="400" alt="Opus对比Neon：纳芙蒂蒂胸像"></a><br>
 <b><a href="../works/masamunecode-432752.md">Opus对比Neon：纳芙蒂蒂胸像</a></b><br>
-<sub>@⁠masamunecode · ▶ 6,693 · ♥ 38</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/n1njacodex-548496.md"><img src="../assets/covers/n1njacodex-548496.webp" width="400" alt="Astra对比Opus：冰雕城堡"></a><br>
-<b><a href="../works/n1njacodex-548496.md">Astra对比Opus：冰雕城堡</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 3,936 · ♥ 38</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-621531.md"><img src="../assets/covers/aimind-ai-621531.webp" width="400" alt="Opus对比Fable：枝头变色龙"></a><br>
-<b><a href="../works/aimind-ai-621531.md">Opus对比Fable：枝头变色龙</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 3,486 · ♥ 38</sub>
+<sub>@⁠masamunecode · ▶ 6,703 · ♥ 38</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-658439.md"><img src="../assets/covers/n1njacodex-658439.webp" width="400" alt="Astra对比Opus：凿刻木雕人偶"></a><br>
 <b><a href="../works/n1njacodex-658439.md">Astra对比Opus：凿刻木雕人偶</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 4,433 · ♥ 37</sub>
+<sub>@⁠N1njaCodex · ▶ 4,528 · ♥ 38</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-173588.md"><img src="../assets/covers/n1njacodex-173588.webp" width="400" alt="Opus对比Astra：极地探险家"></a><br>
-<b><a href="../works/n1njacodex-173588.md">Opus对比Astra：极地探险家</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2,236 · ♥ 37</sub>
+<a href="../works/aimind-ai-621531.md"><img src="../assets/covers/aimind-ai-621531.webp" width="400" alt="Opus对比Fable：枝头变色龙"></a><br>
+<b><a href="../works/aimind-ai-621531.md">Opus对比Fable：枝头变色龙</a></b><br>
+<sub>@⁠AIMind_Ai · ▶ 3,510 · ♥ 38</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-548496.md"><img src="../assets/covers/n1njacodex-548496.webp" width="400" alt="Astra对比Opus：冰雕城堡"></a><br>
+<b><a href="../works/n1njacodex-548496.md">Astra对比Opus：冰雕城堡</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 4,125 · ♥ 37</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/aimind-ai-729268.md"><img src="../assets/covers/aimind-ai-729268.webp" width="400" alt="5.6对比5.5：玻璃罐里的四季"></a><br>
 <b><a href="../works/aimind-ai-729268.md">5.6对比5.5：玻璃罐里的四季</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 1,984 · ♥ 37</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xorionvega-408827.md"><img src="../assets/covers/0xorionvega-408827.webp" width="400" alt="Astra对比Opus：建造比萨斜塔"></a><br>
-<b><a href="../works/0xorionvega-408827.md">Astra对比Opus：建造比萨斜塔</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 6,306 · ♥ 36</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/andreysuperior-677384.md"><img src="../assets/covers/andreysuperior-677384.webp" width="400" alt="Opus对比Fable：大耳小怪物"></a><br>
-<b><a href="../works/andreysuperior-677384.md">Opus对比Fable：大耳小怪物</a></b><br>
-<sub>@⁠andreysuperior · ▶ 3,435 · ♥ 36</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xcodder-289914.md"><img src="../assets/covers/0xcodder-289914.webp" width="400" alt="Opus对比Astra：大白建模"></a><br>
-<b><a href="../works/0xcodder-289914.md">Opus对比Astra：大白建模</a></b><br>
-<sub>@⁠0xCodder · ▶ 5,726 · ♥ 35</sub>
+<sub>@⁠AIMind_Ai · ▶ 2,002 · ♥ 37</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/aimind-ai-662646.md"><img src="../assets/covers/aimind-ai-662646.webp" width="400" alt="Opus对比Astra：坎卜斯手办"></a><br>
 <b><a href="../works/aimind-ai-662646.md">Opus对比Astra：坎卜斯手办</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 6,153 · ♥ 34</sub>
+<sub>@⁠AIMind_Ai · ▶ 6,483 · ♥ 36</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/noclipepe-705814.md"><img src="../assets/covers/noclipepe-705814.webp" width="400" alt="Opus对比Astra：防毒面具雕塑"></a><br>
-<b><a href="../works/noclipepe-705814.md">Opus对比Astra：防毒面具雕塑</a></b><br>
-<sub>@⁠noclipepe · ▶ 5,669 · ♥ 34</sub>
+<a href="../works/0xorionvega-408827.md"><img src="../assets/covers/0xorionvega-408827.webp" width="400" alt="Astra对比Opus：建造比萨斜塔"></a><br>
+<b><a href="../works/0xorionvega-408827.md">Astra对比Opus：建造比萨斜塔</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 6,408 · ♥ 36</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/andreysuperior-677384.md"><img src="../assets/covers/andreysuperior-677384.webp" width="400" alt="Opus对比Fable：大耳小怪物"></a><br>
+<b><a href="../works/andreysuperior-677384.md">Opus对比Fable：大耳小怪物</a></b><br>
+<sub>@⁠andreysuperior · ▶ 3,560 · ♥ 36</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/n1njacodex-173588.md"><img src="../assets/covers/n1njacodex-173588.webp" width="400" alt="Opus对比Astra：极地探险家"></a><br>
+<b><a href="../works/n1njacodex-173588.md">Opus对比Astra：极地探险家</a></b><br>
+<sub>@⁠N1njaCodex · ▶ 2,279 · ♥ 36</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/0xcodder-289914.md"><img src="../assets/covers/0xcodder-289914.webp" width="400" alt="Opus对比Astra：大白建模"></a><br>
+<b><a href="../works/0xcodder-289914.md">Opus对比Astra：大白建模</a></b><br>
+<sub>@⁠0xCodder · ▶ 5,751 · ♥ 35</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-093877.md"><img src="../assets/covers/0xrhinox-093877.webp" width="400" alt="Astra对比Opus：石中剑"></a><br>
 <b><a href="../works/0xrhinox-093877.md">Astra对比Opus：石中剑</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 3,994 · ♥ 34</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/iryhacodex-416305.md"><img src="../assets/covers/iryhacodex-416305.webp" width="400" alt="Astra对比Opus：蹲坐的猴子"></a><br>
-<b><a href="../works/iryhacodex-416305.md">Astra对比Opus：蹲坐的猴子</a></b><br>
-<sub>@⁠IryhaCodex · ▶ 4,668 · ♥ 33</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/srikanthvaluri-763443.md"><img src="../assets/covers/srikanthvaluri-763443.webp" width="400" alt="5.6对比5.5：空客H160直升机"></a><br>
-<b><a href="../works/srikanthvaluri-763443.md">5.6对比5.5：空客H160直升机</a></b><br>
-<sub>@⁠srikanthvaluri · ▶ 3,271 · ♥ 33</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0chob-317255.md"><img src="../assets/covers/0chob-317255.webp" width="400" alt="Astra对比Opus：冰雕驯鹿"></a><br>
-<b><a href="../works/0chob-317255.md">Astra对比Opus：冰雕驯鹿</a></b><br>
-<sub>@⁠0chob · ▶ 6,497 · ♥ 32</sub>
+<sub>@⁠0xRhinoX · ▶ 4,131 · ♥ 35</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-150558.md"><img src="../assets/covers/shmopixbzn-150558.webp" width="400" alt="Astra对比Opus：羊角恶魔头盔"></a><br>
 <b><a href="../works/shmopixbzn-150558.md">Astra对比Opus：羊角恶魔头盔</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 1,695 · ♥ 32</sub>
+<sub>@⁠shmopixbzn · ▶ 1,963 · ♥ 35</sub>
 </td>
+<td width="50%" valign="top">
+<a href="../works/0chob-317255.md"><img src="../assets/covers/0chob-317255.webp" width="400" alt="Astra对比Opus：冰雕驯鹿"></a><br>
+<b><a href="../works/0chob-317255.md">Astra对比Opus：冰雕驯鹿</a></b><br>
+<sub>@⁠0chob · ▶ 6,753 · ♥ 34</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/noclipepe-705814.md"><img src="../assets/covers/noclipepe-705814.webp" width="400" alt="Opus对比Astra：防毒面具雕塑"></a><br>
+<b><a href="../works/noclipepe-705814.md">Opus对比Astra：防毒面具雕塑</a></b><br>
+<sub>@⁠noclipepe · ▶ 5,710 · ♥ 34</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/iryhacodex-416305.md"><img src="../assets/covers/iryhacodex-416305.webp" width="400" alt="Astra对比Opus：蹲坐的猴子"></a><br>
+<b><a href="../works/iryhacodex-416305.md">Astra对比Opus：蹲坐的猴子</a></b><br>
+<sub>@⁠IryhaCodex · ▶ 4,839 · ♥ 33</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/srikanthvaluri-763443.md"><img src="../assets/covers/srikanthvaluri-763443.webp" width="400" alt="5.6对比5.5：空客H160直升机"></a><br>
+<b><a href="../works/srikanthvaluri-763443.md">5.6对比5.5：空客H160直升机</a></b><br>
+<sub>@⁠srikanthvaluri · ▶ 3,285 · ♥ 33</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/iryhacodex-908903.md"><img src="../assets/covers/iryhacodex-908903.webp" width="400" alt="Astra对比Opus：樱花浮空岛"></a><br>
+<b><a href="../works/iryhacodex-908903.md">Astra对比Opus：樱花浮空岛</a></b><br>
+<sub>@⁠IryhaCodex · ▶ 1,833 · ♥ 32</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/aimind-ai-664316.md"><img src="../assets/covers/aimind-ai-664316.webp" width="400" alt="Opus对比Fable：桦木雕驯鹿"></a><br>
 <b><a href="../works/aimind-ai-664316.md">Opus对比Fable：桦木雕驯鹿</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 3,020 · ♥ 31</sub>
+<sub>@⁠AIMind_Ai · ▶ 3,077 · ♥ 31</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/shmopixbzn-947239.md"><img src="../assets/covers/shmopixbzn-947239.webp" width="400" alt="Astra对比Opus：雨中拉面小巷"></a><br>
+<b><a href="../works/shmopixbzn-947239.md">Astra对比Opus：雨中拉面小巷</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 2,661 · ♥ 30</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0chob-320481.md"><img src="../assets/covers/0chob-320481.webp" width="400" alt="Astra对比Opus：建造斗兽场"></a><br>
 <b><a href="../works/0chob-320481.md">Astra对比Opus：建造斗兽场</a></b><br>
-<sub>@⁠0chob · ▶ 2,743 · ♥ 29</sub>
+<sub>@⁠0chob · ▶ 2,811 · ♥ 29</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-947239.md"><img src="../assets/covers/shmopixbzn-947239.webp" width="400" alt="Astra对比Opus：雨中拉面小巷"></a><br>
-<b><a href="../works/shmopixbzn-947239.md">Astra对比Opus：雨中拉面小巷</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 2,590 · ♥ 29</sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/noclipepe-809075.md"><img src="../assets/covers/noclipepe-809075.webp" width="400" alt="Sonnet对比Opus：珍珠贝壳"></a><br>
 <b><a href="../works/noclipepe-809075.md">Sonnet对比Opus：珍珠贝壳</a></b><br>
-<sub>@⁠noclipepe · ▶ 1,445 · ♥ 29</sub>
+<sub>@⁠noclipepe · ▶ 1,455 · ♥ 29</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/make-claude-448417.md"><img src="../assets/covers/make-claude-448417.webp" width="400" alt="5.6对比5.5：雨夜直升机快近3倍"></a><br>
 <b><a href="../works/make-claude-448417.md">5.6对比5.5：雨夜直升机快近3倍</a></b><br>
-<sub>@⁠make_claude · ▶ 6,263 · ♥ 28</sub>
+<sub>@⁠make_claude · ▶ 6,308 · ♥ 28</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-869203.md"><img src="../assets/covers/0xorionvega-869203.webp" width="400" alt="Astra对比Opus：灯饰圣诞雪橇"></a><br>
 <b><a href="../works/0xorionvega-869203.md">Astra对比Opus：灯饰圣诞雪橇</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 3,866 · ♥ 28</sub>
+<sub>@⁠0xOrionVega · ▶ 4,401 · ♥ 28</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-066278.md"><img src="../assets/covers/0xrhinox-066278.webp" width="400" alt="5.5对比5.6：黄昏路边便利店"></a><br>
 <b><a href="../works/0xrhinox-066278.md">5.5对比5.6：黄昏路边便利店</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 2,550 · ♥ 28</sub>
+<sub>@⁠0xRhinoX · ▶ 2,569 · ♥ 28</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-981843.md"><img src="../assets/covers/n1njacodex-981843.webp" width="400" alt="Opus对比Astra：乐高焊工"></a><br>
 <b><a href="../works/n1njacodex-981843.md">Opus对比Astra：乐高焊工</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2,214 · ♥ 28</sub>
+<sub>@⁠N1njaCodex · ▶ 2,254 · ♥ 28</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/0xrhinox-985820.md"><img src="../assets/covers/0xrhinox-985820.webp" width="400" alt="MiniMax对比Opus：糖果火车"></a><br>
 <b><a href="../works/0xrhinox-985820.md">MiniMax对比Opus：糖果火车</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 1,326 · ♥ 28</sub>
+<sub>@⁠0xRhinoX · ▶ 1,508 · ♥ 28</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/lateascent-357055.md"><img src="../assets/covers/lateascent-357055.webp" width="400" alt="三模型对比：乐高都城列车"></a><br>
 <b><a href="../works/lateascent-357055.md">三模型对比：乐高都城列车</a></b><br>
-<sub>@⁠lateascent · ▶ 489 · ♥ 28</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/haruk9an-649618.md"><img src="../assets/covers/haruk9an-649618.webp" width="400" alt="Fable对比Opus：雪夜木屋雪人"></a><br>
-<b><a href="../works/haruk9an-649618.md">Fable对比Opus：雪夜木屋雪人</a></b><br>
-<sub>@⁠Haruk9an · ▶ 3,362 · ♥ 27</sub>
+<sub>@⁠lateascent · ▶ 545 · ♥ 28</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/everygen-713882.md"><img src="../assets/covers/everygen-713882.webp" width="400" alt="5.5对比5.6：雨夜餐厅与出租车"></a><br>
-<b><a href="../works/everygen-713882.md">5.5对比5.6：雨夜餐厅与出租车</a></b><br>
-<sub>@⁠everygen · ▶ 2,656 · ♥ 27</sub>
+<a href="../works/haruk9an-649618.md"><img src="../assets/covers/haruk9an-649618.webp" width="400" alt="Fable对比Opus：雪夜木屋雪人"></a><br>
+<b><a href="../works/haruk9an-649618.md">Fable对比Opus：雪夜木屋雪人</a></b><br>
+<sub>@⁠Haruk9an · ▶ 3,676 · ♥ 27</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-422880.md"><img src="../assets/covers/shmopixbzn-422880.webp" width="400" alt="Fable对比Opus：挑战者3坦克"></a><br>
 <b><a href="../works/shmopixbzn-422880.md">Fable对比Opus：挑战者3坦克</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 3,769 · ♥ 26</sub>
+<sub>@⁠shmopixbzn · ▶ 3,802 · ♥ 26</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/0xorionvega-520669.md"><img src="../assets/covers/0xorionvega-520669.webp" width="400" alt="Astra对比Opus：帕特农神庙"></a><br>
-<b><a href="../works/0xorionvega-520669.md">Astra对比Opus：帕特农神庙</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 2,907 · ♥ 25</sub>
+<a href="../works/shmopixbzn-471504.md"><img src="../assets/covers/shmopixbzn-471504.webp" width="400" alt="MiniMax对比Opus：火星花园"></a><br>
+<b><a href="../works/shmopixbzn-471504.md">MiniMax对比Opus：火星花园</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 3,236 · ♥ 26</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/leo114119-317296.md"><img src="../assets/covers/leo114119-317296.webp" width="400" alt="Astra对比Opus：鹈鹕环岛骑行"></a><br>
-<b><a href="../works/leo114119-317296.md">Astra对比Opus：鹈鹕环岛骑行</a></b><br>
-<sub>@⁠leo114119 · ▶ 2,622 · ♥ 25</sub>
+<a href="../works/0xorionvega-520669.md"><img src="../assets/covers/0xorionvega-520669.webp" width="400" alt="Astra对比Opus：帕特农神庙"></a><br>
+<b><a href="../works/0xorionvega-520669.md">Astra对比Opus：帕特农神庙</a></b><br>
+<sub>@⁠0xOrionVega · ▶ 3,039 · ♥ 26</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-814564.md"><img src="../assets/covers/shmopixbzn-814564.webp" width="400" alt="Opus对比Astra：新月宝珠法杖"></a><br>
 <b><a href="../works/shmopixbzn-814564.md">Opus对比Astra：新月宝珠法杖</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 2,425 · ♥ 25</sub>
+<sub>@⁠shmopixbzn · ▶ 2,822 · ♥ 26</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/n1njacodex-000955.md"><img src="../assets/covers/n1njacodex-000955.webp" width="400" alt="Astra对比Opus：椴木小人雕刻"></a><br>
-<b><a href="../works/n1njacodex-000955.md">Astra对比Opus：椴木小人雕刻</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2,149 · ♥ 25</sub>
+<a href="../works/amsterflow-873577.md"><img src="../assets/covers/amsterflow-873577.webp" width="400" alt="Opus对比Astra：雪林红色跑车"></a><br>
+<b><a href="../works/amsterflow-873577.md">Opus对比Astra：雪林红色跑车</a></b><br>
+<sub>@⁠AmsterFlow · ▶ 967 · ♥ 26</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/leo114119-317296.md"><img src="../assets/covers/leo114119-317296.webp" width="400" alt="Astra对比Opus：鹈鹕环岛骑行"></a><br>
+<b><a href="../works/leo114119-317296.md">Astra对比Opus：鹈鹕环岛骑行</a></b><br>
+<sub>@⁠leo114119 · ▶ 2,704 · ♥ 25</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/shmopixbzn-309677.md"><img src="../assets/covers/shmopixbzn-309677.webp" width="400" alt="Fable对比Opus：龙镡武士刀"></a><br>
 <b><a href="../works/shmopixbzn-309677.md">Fable对比Opus：龙镡武士刀</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 1,700 · ♥ 25</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-471504.md"><img src="../assets/covers/shmopixbzn-471504.webp" width="400" alt="MiniMax对比Opus：火星花园"></a><br>
-<b><a href="../works/shmopixbzn-471504.md">MiniMax对比Opus：火星花园</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 3,176 · ♥ 24</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-716114.md"><img src="../assets/covers/shmopixbzn-716114.webp" width="400" alt="Opus对比Astra：粉彩月亮镰刀"></a><br>
-<b><a href="../works/shmopixbzn-716114.md">Opus对比Astra：粉彩月亮镰刀</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 2,185 · ♥ 24</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-636796.md"><img src="../assets/covers/aimind-ai-636796.webp" width="400" alt="三模型对比：羊毛织圣诞毛衣"></a><br>
-<b><a href="../works/aimind-ai-636796.md">三模型对比：羊毛织圣诞毛衣</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 1,782 · ♥ 24</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-518754.md"><img src="../assets/covers/aimind-ai-518754.webp" width="400" alt="Opus对比Astra：铜锅熬拐杖糖"></a><br>
-<b><a href="../works/aimind-ai-518754.md">Opus对比Astra：铜锅熬拐杖糖</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 1,673 · ♥ 24</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/semichenkko-579921.md"><img src="../assets/covers/semichenkko-579921.webp" width="400" alt="Opus对比Astra：尤达宝宝"></a><br>
-<b><a href="../works/semichenkko-579921.md">Opus对比Astra：尤达宝宝</a></b><br>
-<sub>@⁠semichenkko · ▶ 2,896 · ♥ 23</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/athensxbt-787857.md"><img src="../assets/covers/athensxbt-787857.webp" width="400" alt="Astra对比Opus：雪橇飞越城市"></a><br>
-<b><a href="../works/athensxbt-787857.md">Astra对比Opus：雪橇飞越城市</a></b><br>
-<sub>@⁠athensxbt · ▶ 2,735 · ♥ 23</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/0xrhinox-417810.md"><img src="../assets/covers/0xrhinox-417810.webp" width="400" alt="MiniMax对比Opus：圣诞蛋糕"></a><br>
-<b><a href="../works/0xrhinox-417810.md">MiniMax对比Opus：圣诞蛋糕</a></b><br>
-<sub>@⁠0xRhinoX · ▶ 1,709 · ♥ 23</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/aimind-ai-445495.md"><img src="../assets/covers/aimind-ai-445495.webp" width="400" alt="Opus对比Neon：粉色毛绒怪兽"></a><br>
-<b><a href="../works/aimind-ai-445495.md">Opus对比Neon：粉色毛绒怪兽</a></b><br>
-<sub>@⁠AIMind_Ai · ▶ 1,085 · ♥ 23</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-614406.md"><img src="../assets/covers/shmopixbzn-614406.webp" width="400" alt="Astra对比Opus：极光冰雪城堡"></a><br>
-<b><a href="../works/shmopixbzn-614406.md">Astra对比Opus：极光冰雪城堡</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 1,075 · ♥ 23</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/0xorionvega-840757.md"><img src="../assets/covers/0xorionvega-840757.webp" width="400" alt="Astra对比Opus：木马水晶球"></a><br>
-<b><a href="../works/0xorionvega-840757.md">Astra对比Opus：木马水晶球</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 3,983 · ♥ 22</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/noclipepe-459699.md"><img src="../assets/covers/noclipepe-459699.webp" width="400" alt="Opus对比Astra：自由女神变绿"></a><br>
-<b><a href="../works/noclipepe-459699.md">Opus对比Astra：自由女神变绿</a></b><br>
-<sub>@⁠noclipepe · ▶ 1,288 · ♥ 22</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/marlenuii-370744.md"><img src="../assets/covers/marlenuii-370744.webp" width="400" alt="Opus对比Astra：风化悬崖城堡"></a><br>
-<b><a href="../works/marlenuii-370744.md">Opus对比Astra：风化悬崖城堡</a></b><br>
-<sub>@⁠Marlenuii · ▶ 1,274 · ♥ 22</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/leo114119-165931.md"><img src="../assets/covers/leo114119-165931.webp" width="400" alt="MiniMax对比Opus：环形飞船"></a><br>
-<b><a href="../works/leo114119-165931.md">MiniMax对比Opus：环形飞船</a></b><br>
-<sub>@⁠leo114119 · ▶ 2,813 · ♥ 21</sub>
+<sub>@⁠shmopixbzn · ▶ 1,719 · ♥ 25</sub>
 </td>
 </tr>
 </table>

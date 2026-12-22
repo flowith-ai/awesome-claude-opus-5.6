@@ -3,14 +3,26 @@
 
 [← All categories](../README.md#categories) · [简体中文](ui.zh-CN.md)
 
-<sub>9 works · most liked first</sub>
+<sub>13 works · most liked first</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/fluxxrider-371372.md"><img src="../assets/covers/fluxxrider-371372.webp" width="400" alt="The Last Boring Slide: a plain deck that wakes up"></a><br>
+<b><a href="../works/fluxxrider-371372.md">The Last Boring Slide: a plain deck that wakes up</a></b><br>
+<sub>@⁠fluxxrider · ▶ 12.9M · ♥ 41.6K</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jayypatel18-234372.md"><img src="../assets/covers/jayypatel18-234372.webp" width="400" alt="We Taught Sand to Talk: 12 scenes, sand to AI chip"></a><br>
+<b><a href="../works/jayypatel18-234372.md">We Taught Sand to Talk: 12 scenes, sand to AI chip</a></b><br>
+<sub>@⁠jayypatel18 · ▶ 190K · ♥ 1K</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="../works/notjazii-703166.md"><img src="../assets/covers/notjazii-703166.webp" width="400" alt="Bold yellow slides on the intelligence explosion"></a><br>
 <b><a href="../works/notjazii-703166.md">Bold yellow slides on the intelligence explosion</a></b><br>
-<sub>@⁠notjazii · ▶ 63.7K · ♥ 654</sub>
+<sub>@⁠notjazii · ▶ 63.9K · ♥ 653</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/viktoroddy-324283.md"><img src="../assets/covers/viktoroddy-324283.webp" width="400" alt="Autumn tea site: ingredients fall as you scroll"></a><br>
@@ -22,7 +34,7 @@
 <td width="50%" valign="top">
 <a href="../works/starmexxx-206086.md"><img src="../assets/covers/starmexxx-206086.webp" width="400" alt="Inkling: Grammarly-style typo catcher in 57 min"></a><br>
 <b><a href="../works/starmexxx-206086.md">Inkling: Grammarly-style typo catcher in 57 min</a></b><br>
-<sub>@⁠starmexxx · ▶ 5.6K · ♥ 37</sub>
+<sub>@⁠starmexxx · ▶ 5.7K · ♥ 38</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/leopardracer-325629.md"><img src="../assets/covers/leopardracer-325629.webp" width="400" alt="Page that knows who you are, no cookies needed"></a><br>
@@ -34,24 +46,36 @@
 <td width="50%" valign="top">
 <a href="../works/x1kafadzhy-698380.md"><img src="../assets/covers/x1kafadzhy-698380.webp" width="400" alt="'NO DESIGNER.': slide video built with 12 skills"></a><br>
 <b><a href="../works/x1kafadzhy-698380.md">'NO DESIGNER.': slide video built with 12 skills</a></b><br>
-<sub>@⁠X1Kafadzhy · ▶ 1.5K · ♥ 25</sub>
+<sub>@⁠X1Kafadzhy · ▶ 1.6K · ♥ 25</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/efferdco-125936.md"><img src="../assets/covers/efferdco-125936.webp" width="400" alt="Dark web-analytics dashboard on shadcn/ui"></a><br>
 <b><a href="../works/efferdco-125936.md">Dark web-analytics dashboard on shadcn/ui</a></b><br>
-<sub>@⁠efferdco · ▶ 1.4K · ♥ 24</sub>
+<sub>@⁠efferdco · ▶ 1.5K · ♥ 24</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/explorax-216814.md"><img src="../assets/covers/explorax-216814.webp" width="400" alt="Toy shop where robots turn into trucks on scroll"></a><br>
 <b><a href="../works/explorax-216814.md">Toy shop where robots turn into trucks on scroll</a></b><br>
-<sub>@⁠exploraX_ · ▶ 2.5K · ♥ 22</sub>
+<sub>@⁠exploraX_ · ▶ 2.6K · ♥ 22</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/thegenioo-907979.md"><img src="../assets/covers/thegenioo-907979.webp" width="400" alt="'Hi, I'm Claude.': a homepage by its subject"></a><br>
 <b><a href="../works/thegenioo-907979.md">'Hi, I'm Claude.': a homepage by its subject</a></b><br>
 <sub>@⁠thegenioo · ▶ 1.1K · ♥ 10</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-515197.md"><img src="../assets/covers/andrewonxyz-515197.webp" width="400" alt="Aether OS: a full desktop in one web page"></a><br>
+<b><a href="../works/andrewonxyz-515197.md">Aether OS: a full desktop in one web page</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 138 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/eefecs-333670.md"><img src="../assets/covers/eefecs-333670.webp" width="400" alt="Finance landing page where coins roll as you scroll"></a><br>
+<b><a href="../works/eefecs-333670.md">Finance landing page where coins roll as you scroll</a></b><br>
+<sub>@⁠eefecs · ▶ 100 · ♥ 0</sub>
 </td>
 </tr>
 <tr>

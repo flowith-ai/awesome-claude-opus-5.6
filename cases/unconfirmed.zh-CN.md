@@ -3,38 +3,38 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](unconfirmed.md)
 
-这些帖子里，作者只写了「Opus Next」「routed Opus」，或者说不准是 5.6 还是 6。它们很可能是同一个模型，但作者没写明 Opus 5.6，所以单独放在这里，**不计入**主列表的 679 件。
+这些帖子里，作者只写了「Opus Next」「routed Opus」，或者说不准是 5.6 还是 6。它们很可能是同一个模型，但作者没写明 Opus 5.6，所以单独放在这里，**不计入**主列表的 722 件。
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/shneural-017291.md"><img src="../assets/covers/shneural-017291.webp" width="400" alt="彩绘玻璃鹈鹕：假模型发布片"></a><br>
 <b><a href="../works/shneural-017291.md">彩绘玻璃鹈鹕：假模型发布片</a></b><br>
-<sub>@⁠shneural · ▶ 71万 · ♥ 8,010</sub>
+<sub>@⁠shneural · ▶ 71.4万 · ♥ 8,029</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/synthwavedd-251240.md"><img src="../assets/covers/synthwavedd-251240.webp" width="400" alt="地下车库：一天做出的8分钟短片"></a><br>
 <b><a href="../works/synthwavedd-251240.md">地下车库：一天做出的8分钟短片</a></b><br>
-<sub>@⁠synthwavedd · ▶ 10.6万 · ♥ 2,106</sub>
+<sub>@⁠synthwavedd · ▶ 32万 · ♥ 2,665</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/jrpj2010-884140.md"><img src="../assets/covers/jrpj2010-884140.webp" width="400" alt="日文演示稿：下一版造出下一版"></a><br>
 <b><a href="../works/jrpj2010-884140.md">日文演示稿：下一版造出下一版</a></b><br>
-<sub>@⁠jrpj2010 · ▶ 40万 · ♥ 767</sub>
+<sub>@⁠jrpj2010 · ▶ 40万 · ♥ 765</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/chetaslua-382396.md"><img src="../assets/covers/chetaslua-382396.webp" width="400" alt="龙珠少年捧光，歌曲画面全是代码"></a><br>
 <b><a href="../works/chetaslua-382396.md">龙珠少年捧光，歌曲画面全是代码</a></b><br>
-<sub>@⁠chetaslua · ▶ 11.9万 · ♥ 692</sub>
+<sub>@⁠chetaslua · ▶ 11.9万 · ♥ 690</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/devteamdrew-550813.md"><img src="../assets/covers/devteamdrew-550813.webp" width="400" alt="瞳孔里藏着一颗星球的巨眼"></a><br>
 <b><a href="../works/devteamdrew-550813.md">瞳孔里藏着一颗星球的巨眼</a></b><br>
-<sub>@⁠devteamdrew · ▶ 2.4万 · ♥ 582</sub>
+<sub>@⁠devteamdrew · ▶ 2.4万 · ♥ 580</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/teortaxestex-076372.md"><img src="../assets/covers/teortaxestex-076372.webp" width="400" alt="铜色天空下钻探发光矿脉"></a><br>
@@ -46,7 +46,7 @@
 <td width="50%" valign="top">
 <a href="../works/diegogarey-jpg-122937.md"><img src="../assets/covers/diegogarey-jpg-122937.webp" width="400" alt="雪花屏开场的3D测试"></a><br>
 <b><a href="../works/diegogarey-jpg-122937.md">雪花屏开场的3D测试</a></b><br>
-<sub>@⁠DiegoGarey_jpg · ▶ 3.5万 · ♥ 452</sub>
+<sub>@⁠DiegoGarey_jpg · ▶ 3.5万 · ♥ 454</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/gosrum-136472.md"><img src="../assets/covers/gosrum-136472.webp" width="400" alt="Periapsis：引力弹弓闯关"></a><br>
@@ -58,7 +58,7 @@
 <td width="50%" valign="top">
 <a href="../works/shneural-242194.md"><img src="../assets/covers/shneural-242194.webp" width="400" alt="粉黄撞色的Claude展示片"></a><br>
 <b><a href="../works/shneural-242194.md">粉黄撞色的Claude展示片</a></b><br>
-<sub>@⁠shneural · ▶ 2.3万 · ♥ 436</sub>
+<sub>@⁠shneural · ▶ 2.4万 · ♥ 436</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/legit-api-111881.md"><img src="../assets/covers/legit-api-111881.webp" width="400" alt="巨龟背上的体素宝塔花园"></a><br>
@@ -70,12 +70,12 @@
 <td width="50%" valign="top">
 <a href="../works/ailker-247095.md"><img src="../assets/covers/ailker-247095.webp" width="400" alt="“有人必须坠落”：河边少年"></a><br>
 <b><a href="../works/ailker-247095.md">“有人必须坠落”：河边少年</a></b><br>
-<sub>@⁠ailker · ▶ 2,069 · ♥ 401</sub>
+<sub>@⁠ailker · ▶ 2,089 · ♥ 370</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/maxt3chno-038367.md"><img src="../assets/covers/maxt3chno-038367.webp" width="400" alt="两张照片做出可玩的绝命毒师房车"></a><br>
 <b><a href="../works/maxt3chno-038367.md">两张照片做出可玩的绝命毒师房车</a></b><br>
-<sub>@⁠maxt3chno · ▶ 1.6万 · ♥ 347</sub>
+<sub>@⁠maxt3chno · ▶ 1.7万 · ♥ 346</sub>
 </td>
 </tr>
 <tr>
@@ -99,7 +99,7 @@
 <td width="50%" valign="top">
 <a href="../works/gamemangaanime-757556.md"><img src="../assets/covers/gamemangaanime-757556.webp" width="400" alt="像素RPG：贤者和修女走林间小路"></a><br>
 <b><a href="../works/gamemangaanime-757556.md">像素RPG：贤者和修女走林间小路</a></b><br>
-<sub>@⁠gamemangaanime · ▶ 1.2万 · ♥ 185</sub>
+<sub>@⁠gamemangaanime · ▶ 1.2万 · ♥ 186</sub>
 </td>
 </tr>
 <tr>
@@ -123,134 +123,134 @@
 <td width="50%" valign="top">
 <a href="../works/lemomo-ai-155013.md"><img src="../assets/covers/lemomo-ai-155013.webp" width="400" alt="Claude自选题：黄铜书法机器"></a><br>
 <b><a href="../works/lemomo-ai-155013.md">Claude自选题：黄铜书法机器</a></b><br>
-<sub>@⁠lemomo_ai · ▶ 1.7万 · ♥ 126</sub>
+<sub>@⁠lemomo_ai · ▶ 1.8万 · ♥ 126</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/mr-salio-536658.md"><img src="../assets/covers/mr-salio-536658.webp" width="400" alt="白龙掠过雨中山峰，纯代码"></a><br>
 <b><a href="../works/mr-salio-536658.md">白龙掠过雨中山峰，纯代码</a></b><br>
-<sub>@⁠Mr_Salio · ▶ 4,030 · ♥ 113</sub>
+<sub>@⁠Mr_Salio · ▶ 4,038 · ♥ 113</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/legit-api-192895.md"><img src="../assets/covers/legit-api-192895.webp" width="400" alt="GTA 6恶搞：火烈鸟与粉色海湾"></a><br>
 <b><a href="../works/legit-api-192895.md">GTA 6恶搞：火烈鸟与粉色海湾</a></b><br>
-<sub>@⁠legit_api · ▶ 5,080 · ♥ 111</sub>
+<sub>@⁠legit_api · ▶ 5,108 · ♥ 111</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/teortaxestex-174288.md"><img src="../assets/covers/teortaxestex-174288.webp" width="400" alt="《两个世界》：青光水面上的黑色巨球"></a><br>
 <b><a href="../works/teortaxestex-174288.md">《两个世界》：青光水面上的黑色巨球</a></b><br>
-<sub>@⁠teortaxesTex · ▶ 1.6万 · ♥ 108</sub>
+<sub>@⁠teortaxesTex · ▶ 1.7万 · ♥ 109</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/haleeeemahh-573634.md"><img src="../assets/covers/haleeeemahh-573634.webp" width="400" alt="红岩峡谷河道上的悬浮赛车"></a><br>
 <b><a href="../works/haleeeemahh-573634.md">红岩峡谷河道上的悬浮赛车</a></b><br>
-<sub>@⁠Haleeeemahh · ▶ 4,135 · ♥ 107</sub>
+<sub>@⁠Haleeeemahh · ▶ 4,172 · ♥ 107</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/diegogarey-jpg-485119.md"><img src="../assets/covers/diegogarey-jpg-485119.webp" width="400" alt="京都地图上的红线侦探墙"></a><br>
 <b><a href="../works/diegogarey-jpg-485119.md">京都地图上的红线侦探墙</a></b><br>
-<sub>@⁠DiegoGarey_jpg · ▶ 6,087 · ♥ 105</sub>
+<sub>@⁠DiegoGarey_jpg · ▶ 6,120 · ♥ 105</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/scottstts-292544.md"><img src="../assets/covers/scottstts-292544.webp" width="400" alt="长着蕨类的旧科幻走廊"></a><br>
 <b><a href="../works/scottstts-292544.md">长着蕨类的旧科幻走廊</a></b><br>
-<sub>@⁠scottstts · ▶ 2,939 · ♥ 87</sub>
+<sub>@⁠scottstts · ▶ 2,957 · ♥ 87</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/mr-salio-150377.md"><img src="../assets/covers/mr-salio-150377.webp" width="400" alt="新版对5.5：金环上的小白龙"></a><br>
 <b><a href="../works/mr-salio-150377.md">新版对5.5：金环上的小白龙</a></b><br>
-<sub>@⁠Mr_Salio · ▶ 6,710 · ♥ 84</sub>
+<sub>@⁠Mr_Salio · ▶ 6,763 · ♥ 84</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/zaht3zuo-127098.md"><img src="../assets/covers/zaht3zuo-127098.webp" width="400" alt="镜面梯田上的独行人：中国"></a><br>
 <b><a href="../works/zaht3zuo-127098.md">镜面梯田上的独行人：中国</a></b><br>
-<sub>@⁠zahT3zuo · ▶ 1.7万 · ♥ 79</sub>
+<sub>@⁠zahT3zuo · ▶ 1.9万 · ♥ 82</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0xarvan-398880.md"><img src="../assets/covers/0xarvan-398880.webp" width="400" alt="云海之上的橙色滑翔伞"></a><br>
 <b><a href="../works/0xarvan-398880.md">云海之上的橙色滑翔伞</a></b><br>
-<sub>@⁠0xArvan · ▶ 4,064 · ♥ 70</sub>
+<sub>@⁠0xArvan · ▶ 4,101 · ♥ 67</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/omni1896837-509611.md"><img src="../assets/covers/omni1896837-509611.webp" width="400" alt="三行提示：深夜修理匠的工作台"></a><br>
 <b><a href="../works/omni1896837-509611.md">三行提示：深夜修理匠的工作台</a></b><br>
-<sub>@⁠omni1896837 · ▶ 2,992 · ♥ 59</sub>
+<sub>@⁠omni1896837 · ▶ 3,032 · ♥ 59</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/maxt3chno-654863.md"><img src="../assets/covers/maxt3chno-654863.webp" width="400" alt="Opus对Gemini：荆棘水晶心"></a><br>
 <b><a href="../works/maxt3chno-654863.md">Opus对Gemini：荆棘水晶心</a></b><br>
-<sub>@⁠maxt3chno · ▶ 5,947 · ♥ 53</sub>
+<sub>@⁠maxt3chno · ▶ 6,116 · ♥ 53</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/gavinpurcell-263324.md"><img src="../assets/covers/gavinpurcell-263324.webp" width="400" alt="方块小人穿越历代电子游戏"></a><br>
 <b><a href="../works/gavinpurcell-263324.md">方块小人穿越历代电子游戏</a></b><br>
-<sub>@⁠gavinpurcell · ▶ 3,544 · ♥ 49</sub>
+<sub>@⁠gavinpurcell · ▶ 3,558 · ♥ 49</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="../works/wholyv-226045.md"><img src="../assets/covers/wholyv-226045.webp" width="400" alt="人类演化：从丛林里的猿开始"></a><br>
-<b><a href="../works/wholyv-226045.md">人类演化：从丛林里的猿开始</a></b><br>
-<sub>@⁠wholyv · ▶ 4,033 · ♥ 48</sub>
-</td>
 <td width="50%" valign="top">
 <a href="../works/maxt3chno-839152.md"><img src="../assets/covers/maxt3chno-839152.webp" width="400" alt="能开的锈蚀疯狂麦克斯战车"></a><br>
 <b><a href="../works/maxt3chno-839152.md">能开的锈蚀疯狂麦克斯战车</a></b><br>
-<sub>@⁠maxt3chno · ▶ 2,746 · ♥ 48</sub>
+<sub>@⁠maxt3chno · ▶ 2,875 · ♥ 49</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/wholyv-226045.md"><img src="../assets/covers/wholyv-226045.webp" width="400" alt="人类演化：从丛林里的猿开始"></a><br>
+<b><a href="../works/wholyv-226045.md">人类演化：从丛林里的猿开始</a></b><br>
+<sub>@⁠wholyv · ▶ 4,039 · ♥ 48</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/itsmeajaykv-428281.md"><img src="../assets/covers/itsmeajaykv-428281.webp" width="400" alt="掌心玻璃球里的旋涡星系"></a><br>
-<b><a href="../works/itsmeajaykv-428281.md">掌心玻璃球里的旋涡星系</a></b><br>
-<sub>@⁠ItsmeAjayKV · ▶ 2,213 · ♥ 44</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/andreysuperior-231128.md"><img src="../assets/covers/andreysuperior-231128.webp" width="400" alt="四个模型同题做 3D 角色"></a><br>
 <b><a href="../works/andreysuperior-231128.md">四个模型同题做 3D 角色</a></b><br>
-<sub>@⁠andreysuperior · ▶ 3,719 · ♥ 43</sub>
+<sub>@⁠andreysuperior · ▶ 3,821 · ♥ 43</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/itsmeajaykv-428281.md"><img src="../assets/covers/itsmeajaykv-428281.webp" width="400" alt="掌心玻璃球里的旋涡星系"></a><br>
+<b><a href="../works/itsmeajaykv-428281.md">掌心玻璃球里的旋涡星系</a></b><br>
+<sub>@⁠ItsmeAjayKV · ▶ 2,217 · ♥ 43</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/nemumusitocha-191341.md"><img src="../assets/covers/nemumusitocha-191341.webp" width="400" alt="樱花环绕的白色日式城堡"></a><br>
 <b><a href="../works/nemumusitocha-191341.md">樱花环绕的白色日式城堡</a></b><br>
-<sub>@⁠nemumusitocha · ▶ 2,775 · ♥ 40</sub>
+<sub>@⁠nemumusitocha · ▶ 2,793 · ♥ 40</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/sadalbert10-351056.md"><img src="../assets/covers/sadalbert10-351056.webp" width="400" alt="雨夜霓虹街，Blender从零建模"></a><br>
 <b><a href="../works/sadalbert10-351056.md">雨夜霓虹街，Blender从零建模</a></b><br>
-<sub>@⁠SadAlbert10 · ▶ 1,681 · ♥ 40</sub>
+<sub>@⁠SadAlbert10 · ▶ 1,689 · ♥ 40</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/hakmgpt-923917.md"><img src="../assets/covers/hakmgpt-923917.webp" width="400" alt="鸟居红桥的体素宝塔浮岛"></a><br>
 <b><a href="../works/hakmgpt-923917.md">鸟居红桥的体素宝塔浮岛</a></b><br>
-<sub>@⁠hakmgpt · ▶ 1,491 · ♥ 36</sub>
+<sub>@⁠hakmgpt · ▶ 1,494 · ♥ 36</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/rileyralmuto-999555.md"><img src="../assets/covers/rileyralmuto-999555.webp" width="400" alt="蓝雾里的灯塔：The Loom"></a><br>
-<b><a href="../works/rileyralmuto-999555.md">蓝雾里的灯塔：The Loom</a></b><br>
-<sub>@⁠RileyRalmuto · ▶ 1,466 · ♥ 34</sub>
+<a href="../works/0xmurasame-743089.md"><img src="../assets/covers/0xmurasame-743089.webp" width="400" alt="Opus对Astra：雷雨夜火箭发射"></a><br>
+<b><a href="../works/0xmurasame-743089.md">Opus对Astra：雷雨夜火箭发射</a></b><br>
+<sub>@⁠0xmurasame · ▶ 2,404 · ♥ 33</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/0xmurasame-743089.md"><img src="../assets/covers/0xmurasame-743089.webp" width="400" alt="Opus对Astra：雷雨夜火箭发射"></a><br>
-<b><a href="../works/0xmurasame-743089.md">Opus对Astra：雷雨夜火箭发射</a></b><br>
-<sub>@⁠0xmurasame · ▶ 2,392 · ♥ 33</sub>
+<a href="../works/rileyralmuto-999555.md"><img src="../assets/covers/rileyralmuto-999555.webp" width="400" alt="蓝雾里的灯塔：The Loom"></a><br>
+<b><a href="../works/rileyralmuto-999555.md">蓝雾里的灯塔：The Loom</a></b><br>
+<sub>@⁠RileyRalmuto · ▶ 1,470 · ♥ 33</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/ainthropos-854824.md"><img src="../assets/covers/ainthropos-854824.webp" width="400" alt="《Nacre》：单文件游戏的彩窗殿堂"></a><br>
@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/diegogarey-jpg-790774.md"><img src="../assets/covers/diegogarey-jpg-790774.webp" width="400" alt="提线木偶投下怪兽的影子"></a><br>
-<b><a href="../works/diegogarey-jpg-790774.md">提线木偶投下怪兽的影子</a></b><br>
-<sub>@⁠DiegoGarey_jpg · ▶ 1,818 · ♥ 30</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/shmopixbzn-655402.md"><img src="../assets/covers/shmopixbzn-655402.webp" width="400" alt="Astra对Claude：黄昏老赛车"></a><br>
 <b><a href="../works/shmopixbzn-655402.md">Astra对Claude：黄昏老赛车</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 5,515 · ♥ 29</sub>
+<sub>@⁠shmopixbzn · ▶ 5,676 · ♥ 30</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/diegogarey-jpg-790774.md"><img src="../assets/covers/diegogarey-jpg-790774.webp" width="400" alt="提线木偶投下怪兽的影子"></a><br>
+<b><a href="../works/diegogarey-jpg-790774.md">提线木偶投下怪兽的影子</a></b><br>
+<sub>@⁠DiegoGarey_jpg · ▶ 1,846 · ♥ 30</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/n1njacodex-955562.md"><img src="../assets/covers/n1njacodex-955562.webp" width="400" alt="风暴海面上颠簸的西班牙大帆船"></a><br>
 <b><a href="../works/n1njacodex-955562.md">风暴海面上颠簸的西班牙大帆船</a></b><br>
-<sub>@⁠N1njaCodex · ▶ 2,283 · ♥ 29</sub>
+<sub>@⁠N1njaCodex · ▶ 2,306 · ♥ 29</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/lynnalice75401-096262.md"><img src="../assets/covers/lynnalice75401-096262.webp" width="400" alt="非官方概念片：金色山坡上的旅人"></a><br>
@@ -286,7 +286,7 @@
 <td width="50%" valign="top">
 <a href="../works/0xclodex-908117.md"><img src="../assets/covers/0xclodex-908117.webp" width="400" alt="Sonnet对Opus：雨夜高架车灯"></a><br>
 <b><a href="../works/0xclodex-908117.md">Sonnet对Opus：雨夜高架车灯</a></b><br>
-<sub>@⁠0xClodex · ▶ 2,820 · ♥ 26</sub>
+<sub>@⁠0xClodex · ▶ 2,912 · ♥ 26</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/gamemangaanime-482091.md"><img src="../assets/covers/gamemangaanime-482091.webp" width="400" alt="像素RPG：勇者和僧侣闯熔岩洞"></a><br>
@@ -298,55 +298,55 @@
 <td width="50%" valign="top">
 <a href="../works/gaoyipeng-626533.md"><img src="../assets/covers/gaoyipeng-626533.webp" width="400" alt="两只机械臂合力还原魔方"></a><br>
 <b><a href="../works/gaoyipeng-626533.md">两只机械臂合力还原魔方</a></b><br>
-<sub>@⁠GaoYipeng · ▶ 6,384 · ♥ 21</sub>
+<sub>@⁠GaoYipeng · ▶ 6,400 · ♥ 21</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/sai0xgen-398887.md"><img src="../assets/covers/sai0xgen-398887.webp" width="400" alt="舷窗前望向地球的白毛小家伙"></a><br>
 <b><a href="../works/sai0xgen-398887.md">舷窗前望向地球的白毛小家伙</a></b><br>
-<sub>@⁠sai0xgen · ▶ 1,549 · ♥ 20</sub>
+<sub>@⁠sai0xgen · ▶ 1,725 · ♥ 20</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0xorionvega-832860.md"><img src="../assets/covers/0xorionvega-832860.webp" width="400" alt="5.5对5.6：雨后黄昏的加油站"></a><br>
 <b><a href="../works/0xorionvega-832860.md">5.5对5.6：雨后黄昏的加油站</a></b><br>
-<sub>@⁠0xOrionVega · ▶ 8,310 · ♥ 19</sub>
+<sub>@⁠0xOrionVega · ▶ 8,314 · ♥ 19</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/rileyralmuto-056108.md"><img src="../assets/covers/rileyralmuto-056108.webp" width="400" alt="全代码电影剪辑台：暮色雪山"></a><br>
 <b><a href="../works/rileyralmuto-056108.md">全代码电影剪辑台：暮色雪山</a></b><br>
-<sub>@⁠RileyRalmuto · ▶ 1,591 · ♥ 19</sub>
+<sub>@⁠RileyRalmuto · ▶ 1,596 · ♥ 19</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/danielzambrini-513007.md"><img src="../assets/covers/danielzambrini-513007.webp" width="400" alt="两版 Opus：光剑火柴人对决"></a><br>
 <b><a href="../works/danielzambrini-513007.md">两版 Opus：光剑火柴人对决</a></b><br>
-<sub>@⁠DanielZambrini · ▶ 3,175 · ♥ 17</sub>
+<sub>@⁠DanielZambrini · ▶ 3,182 · ♥ 17</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/aapakari-051045.md"><img src="../assets/covers/aapakari-051045.webp" width="400" alt="神秘A/B测试里的SVG鹈鹕"></a><br>
 <b><a href="../works/aapakari-051045.md">神秘A/B测试里的SVG鹈鹕</a></b><br>
-<sub>@⁠aapakari · ▶ 788 · ♥ 16</sub>
+<sub>@⁠aapakari · ▶ 796 · ♥ 15</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/wholyv-760322.md"><img src="../assets/covers/wholyv-760322.webp" width="400" alt="卡通街头重演经典表情包"></a><br>
 <b><a href="../works/wholyv-760322.md">卡通街头重演经典表情包</a></b><br>
-<sub>@⁠wholyv · ▶ 1,296 · ♥ 14</sub>
+<sub>@⁠wholyv · ▶ 1,297 · ♥ 14</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/alexandrebobeda-613645.md"><img src="../assets/covers/alexandrebobeda-613645.webp" width="400" alt="Dark Deco：装饰风夜城红车"></a><br>
 <b><a href="../works/alexandrebobeda-613645.md">Dark Deco：装饰风夜城红车</a></b><br>
-<sub>@⁠alexandrebobeda · ▶ 640 · ♥ 13</sub>
+<sub>@⁠alexandrebobeda · ▶ 742 · ♥ 14</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/afguwkxi8oxkr7h-246609.md"><img src="../assets/covers/afguwkxi8oxkr7h-246609.webp" width="400" alt="随音乐卡点的分形星之涡"></a><br>
 <b><a href="../works/afguwkxi8oxkr7h-246609.md">随音乐卡点的分形星之涡</a></b><br>
-<sub>@⁠afguWKXi8oxKR7h · ▶ 1,104 · ♥ 12</sub>
+<sub>@⁠afguWKXi8oxKR7h · ▶ 1,119 · ♥ 12</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/qingzhoucloud-675568.md"><img src="../assets/covers/qingzhoucloud-675568.webp" width="400" alt="纯代码黑洞，30秒自动运镜"></a><br>
@@ -358,127 +358,127 @@
 <td width="50%" valign="top">
 <a href="../works/sadalbert10-800911.md"><img src="../assets/covers/sadalbert10-800911.webp" width="400" alt="49万笔代码画出的樱花少女"></a><br>
 <b><a href="../works/sadalbert10-800911.md">49万笔代码画出的樱花少女</a></b><br>
-<sub>@⁠SadAlbert10 · ▶ 1,434 · ♥ 11</sub>
+<sub>@⁠SadAlbert10 · ▶ 1,436 · ♥ 11</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/omedvibecodes-296312.md"><img src="../assets/covers/omedvibecodes-296312.webp" width="400" alt="黑洞科普网页：十七步坠入"></a><br>
 <b><a href="../works/omedvibecodes-296312.md">黑洞科普网页：十七步坠入</a></b><br>
-<sub>@⁠OmedVibeCodes · ▶ 810 · ♥ 11</sub>
+<sub>@⁠OmedVibeCodes · ▶ 816 · ♥ 11</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/gamemangaanime-617559.md"><img src="../assets/covers/gamemangaanime-617559.webp" width="400" alt="8分钟做出的像素RPG"></a><br>
 <b><a href="../works/gamemangaanime-617559.md">8分钟做出的像素RPG</a></b><br>
-<sub>@⁠gamemangaanime · ▶ 5,708 · ♥ 10</sub>
+<sub>@⁠gamemangaanime · ▶ 5,731 · ♥ 10</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/notjazii-288372.md"><img src="../assets/covers/notjazii-288372.webp" width="400" alt="通往风车的温馨草地小路"></a><br>
 <b><a href="../works/notjazii-288372.md">通往风车的温馨草地小路</a></b><br>
-<sub>@⁠notjazii · ▶ 1,625 · ♥ 10</sub>
+<sub>@⁠notjazii · ▶ 1,638 · ♥ 10</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/sadalbert10-799107.md"><img src="../assets/covers/sadalbert10-799107.webp" width="400" alt="纯代码做的保时捷911，带蓝图"></a><br>
 <b><a href="../works/sadalbert10-799107.md">纯代码做的保时捷911，带蓝图</a></b><br>
-<sub>@⁠SadAlbert10 · ▶ 1,136 · ♥ 8</sub>
+<sub>@⁠SadAlbert10 · ▶ 1,143 · ♥ 8</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/diegogarey-jpg-126395.md"><img src="../assets/covers/diegogarey-jpg-126395.webp" width="400" alt="暖光圣诞动画片头：Bookmas"></a><br>
 <b><a href="../works/diegogarey-jpg-126395.md">暖光圣诞动画片头：Bookmas</a></b><br>
-<sub>@⁠DiegoGarey_jpg · ▶ 501 · ♥ 8</sub>
+<sub>@⁠DiegoGarey_jpg · ▶ 504 · ♥ 8</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/qingzhoucloud-967233.md"><img src="../assets/covers/qingzhoucloud-967233.webp" width="400" alt="开屏孔雀骑单车"></a><br>
 <b><a href="../works/qingzhoucloud-967233.md">开屏孔雀骑单车</a></b><br>
-<sub>@⁠qingzhoucloud · ▶ 335 · ♥ 7</sub>
+<sub>@⁠qingzhoucloud · ▶ 339 · ♥ 7</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/toneskit-011030.md"><img src="../assets/covers/toneskit-011030.webp" width="400" alt="日食下的火柴人光剑对决"></a><br>
 <b><a href="../works/toneskit-011030.md">日食下的火柴人光剑对决</a></b><br>
-<sub>@⁠ToneSkit · ▶ 303 · ♥ 7</sub>
+<sub>@⁠ToneSkit · ▶ 312 · ♥ 7</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/godpapa-tech-564361.md"><img src="../assets/covers/godpapa-tech-564361.webp" width="400" alt="绿色玻璃罩里装着骷髅的机甲"></a><br>
 <b><a href="../works/godpapa-tech-564361.md">绿色玻璃罩里装着骷髅的机甲</a></b><br>
-<sub>@⁠Godpapa_tech · ▶ 337 · ♥ 6</sub>
+<sub>@⁠Godpapa_tech · ▶ 356 · ♥ 6</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/qingzhoucloud-236244.md"><img src="../assets/covers/qingzhoucloud-236244.webp" width="400" alt="草原夕阳下骑车的长颈鹿"></a><br>
 <b><a href="../works/qingzhoucloud-236244.md">草原夕阳下骑车的长颈鹿</a></b><br>
-<sub>@⁠qingzhoucloud · ▶ 598 · ♥ 5</sub>
+<sub>@⁠qingzhoucloud · ▶ 602 · ♥ 5</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/mikeluan123-069507.md"><img src="../assets/covers/mikeluan123-069507.webp" width="400" alt="地图实时由大模型生成的无限地牢"></a><br>
 <b><a href="../works/mikeluan123-069507.md">地图实时由大模型生成的无限地牢</a></b><br>
-<sub>@⁠mikeluan123 · ▶ 378 · ♥ 5</sub>
+<sub>@⁠mikeluan123 · ▶ 388 · ♥ 5</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/zrzpnu8mrfkb91d-941213.md"><img src="../assets/covers/zrzpnu8mrfkb91d-941213.webp" width="400" alt="旋向金色核心的粒子星系"></a><br>
 <b><a href="../works/zrzpnu8mrfkb91d-941213.md">旋向金色核心的粒子星系</a></b><br>
-<sub>@⁠ZRZPNu8MrFkB91D · ▶ 197 · ♥ 5</sub>
+<sub>@⁠ZRZPNu8MrFkB91D · ▶ 200 · ♥ 5</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/sadalbert10-449150.md"><img src="../assets/covers/sadalbert10-449150.webp" width="400" alt="Dario回应ASI：一句话剪的梗片"></a><br>
 <b><a href="../works/sadalbert10-449150.md">Dario回应ASI：一句话剪的梗片</a></b><br>
-<sub>@⁠SadAlbert10 · ▶ 766 · ♥ 4</sub>
+<sub>@⁠SadAlbert10 · ▶ 767 · ♥ 4</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/qingzhoucloud-267759.md"><img src="../assets/covers/qingzhoucloud-267759.webp" width="400" alt="开阔海面上的三桅海盗船"></a><br>
 <b><a href="../works/qingzhoucloud-267759.md">开阔海面上的三桅海盗船</a></b><br>
-<sub>@⁠qingzhoucloud · ▶ 665 · ♥ 4</sub>
+<sub>@⁠qingzhoucloud · ▶ 666 · ♥ 4</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/catsoup66-714630.md"><img src="../assets/covers/catsoup66-714630.webp" width="400" alt="纸偶定格动画《秘密花园》"></a><br>
 <b><a href="../works/catsoup66-714630.md">纸偶定格动画《秘密花园》</a></b><br>
-<sub>@⁠catsoup66 · ▶ 319 · ♥ 4</sub>
+<sub>@⁠catsoup66 · ▶ 325 · ♥ 4</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/misadev4-276731.md"><img src="../assets/covers/misadev4-276731.webp" width="400" alt="老电影倒计时片头：3"></a><br>
 <b><a href="../works/misadev4-276731.md">老电影倒计时片头：3</a></b><br>
-<sub>@⁠MisaDev4 · ▶ 213 · ♥ 4</sub>
+<sub>@⁠MisaDev4 · ▶ 226 · ♥ 4</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/simancrypto-795135.md"><img src="../assets/covers/simancrypto-795135.webp" width="400" alt="黄绿渐变上的BREAKING警报"></a><br>
 <b><a href="../works/simancrypto-795135.md">黄绿渐变上的BREAKING警报</a></b><br>
-<sub>@⁠SimanCrypto · ▶ 189 · ♥ 4</sub>
+<sub>@⁠SimanCrypto · ▶ 203 · ♥ 4</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/gamemangaanime-088102.md"><img src="../assets/covers/gamemangaanime-088102.webp" width="400" alt="《宵闇参り》：纯代码和风恐怖"></a><br>
 <b><a href="../works/gamemangaanime-088102.md">《宵闇参り》：纯代码和风恐怖</a></b><br>
-<sub>@⁠gamemangaanime · ▶ 770 · ♥ 3</sub>
+<sub>@⁠gamemangaanime · ▶ 777 · ♥ 3</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/coderrw11326-577003.md"><img src="../assets/covers/coderrw11326-577003.webp" width="400" alt="月窗前围红围巾的狐狸，SVG"></a><br>
 <b><a href="../works/coderrw11326-577003.md">月窗前围红围巾的狐狸，SVG</a></b><br>
-<sub>@⁠CoderRw11326 · ▶ 470 · ♥ 3</sub>
+<sub>@⁠CoderRw11326 · ▶ 480 · ♥ 3</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/mesmerlord-286037.md"><img src="../assets/covers/mesmerlord-286037.webp" width="400" alt="新版对Fable：“看见屏幕”宣传片"></a><br>
 <b><a href="../works/mesmerlord-286037.md">新版对Fable：“看见屏幕”宣传片</a></b><br>
-<sub>@⁠mesmerlord · ▶ 1,624 · ♥ 2</sub>
+<sub>@⁠mesmerlord · ▶ 1,635 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/linxule-630979.md"><img src="../assets/covers/linxule-630979.webp" width="400" alt="水墨竹林开场的代码舞狮《绣球》"></a><br>
 <b><a href="../works/linxule-630979.md">水墨竹林开场的代码舞狮《绣球》</a></b><br>
-<sub>@⁠LinXule · ▶ 363 · ♥ 2</sub>
+<sub>@⁠LinXule · ▶ 380 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/deepwhitman-459534.md"><img src="../assets/covers/deepwhitman-459534.webp" width="400" alt="火鸡逃命游戏：撑到日落"></a><br>
@@ -490,24 +490,24 @@
 <td width="50%" valign="top">
 <a href="../works/luvio8888-077812.md"><img src="../assets/covers/luvio8888-077812.webp" width="400" alt="像素风Claude防封工具宣传片"></a><br>
 <b><a href="../works/luvio8888-077812.md">像素风Claude防封工具宣传片</a></b><br>
-<sub>@⁠Luvio8888 · ▶ 179 · ♥ 2</sub>
+<sub>@⁠Luvio8888 · ▶ 183 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/lvimalaraj58120-003264.md"><img src="../assets/covers/lvimalaraj58120-003264.webp" width="400" alt="林间赛道上的红色超跑"></a><br>
-<b><a href="../works/lvimalaraj58120-003264.md">林间赛道上的红色超跑</a></b><br>
-<sub>@⁠LVimalaraj58120 · ▶ 149 · ♥ 2</sub>
+<a href="../works/jannispkz-503699.md"><img src="../assets/covers/jannispkz-503699.webp" width="400" alt="Pikzels广告：满屏夸张缩略图"></a><br>
+<b><a href="../works/jannispkz-503699.md">Pikzels广告：满屏夸张缩略图</a></b><br>
+<sub>@⁠jannispkz · ▶ 157 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/jannispkz-503699.md"><img src="../assets/covers/jannispkz-503699.webp" width="400" alt="Pikzels广告：满屏夸张缩略图"></a><br>
-<b><a href="../works/jannispkz-503699.md">Pikzels广告：满屏夸张缩略图</a></b><br>
-<sub>@⁠jannispkz · ▶ 136 · ♥ 2</sub>
+<a href="../works/lvimalaraj58120-003264.md"><img src="../assets/covers/lvimalaraj58120-003264.webp" width="400" alt="林间赛道上的红色超跑"></a><br>
+<b><a href="../works/lvimalaraj58120-003264.md">林间赛道上的红色超跑</a></b><br>
+<sub>@⁠LVimalaraj58120 · ▶ 153 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/jannispkz-781885.md"><img src="../assets/covers/jannispkz-781885.webp" width="400" alt="AI垃圾视频戏仿：她打开了冰箱……"></a><br>
 <b><a href="../works/jannispkz-781885.md">AI垃圾视频戏仿：她打开了冰箱……</a></b><br>
-<sub>@⁠jannispkz · ▶ 105 · ♥ 2</sub>
+<sub>@⁠jannispkz · ▶ 118 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
@@ -526,12 +526,12 @@
 <td width="50%" valign="top">
 <a href="../works/cayden970207-241338.md"><img src="../assets/covers/cayden970207-241338.webp" width="400" alt="点彩风格的山峰、楼阁与月亮"></a><br>
 <b><a href="../works/cayden970207-241338.md">点彩风格的山峰、楼阁与月亮</a></b><br>
-<sub>@⁠Cayden970207 · ▶ 472 · ♥ 1</sub>
+<sub>@⁠Cayden970207 · ▶ 601 · ♥ 1</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/catsoup66-536750.md"><img src="../assets/covers/catsoup66-536750.webp" width="400" alt="阳光下波光粼粼的代码大海"></a><br>
 <b><a href="../works/catsoup66-536750.md">阳光下波光粼粼的代码大海</a></b><br>
-<sub>@⁠catsoup66 · ▶ 272 · ♥ 1</sub>
+<sub>@⁠catsoup66 · ▶ 277 · ♥ 1</sub>
 </td>
 </tr>
 <tr>
@@ -541,45 +541,45 @@
 <sub>@⁠TheDigitalRep · ▶ 218 · ♥ 1</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/majr46703487779-815750.md"><img src="../assets/covers/majr46703487779-815750.webp" width="400" alt="凌晨一点空无一人的山手线：异常恐怖"></a><br>
-<b><a href="../works/majr46703487779-815750.md">凌晨一点空无一人的山手线：异常恐怖</a></b><br>
-<sub>@⁠Majr46703487779 · ▶ 157 · ♥ 1</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="../works/antonodelski-451290.md"><img src="../assets/covers/antonodelski-451290.webp" width="400" alt="Opus对Astra：沙漠蜥蜴追逐"></a><br>
 <b><a href="../works/antonodelski-451290.md">Opus对Astra：沙漠蜥蜴追逐</a></b><br>
-<sub>@⁠AntonOdelski · ▶ 112 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/hktom19991108-875678.md"><img src="../assets/covers/hktom19991108-875678.webp" width="400" alt="初音站在星光小径上的MV练习"></a><br>
-<b><a href="../works/hktom19991108-875678.md">初音站在星光小径上的MV练习</a></b><br>
-<sub>@⁠hktom19991108 · ▶ 90 · ♥ 1</sub>
+<sub>@⁠AntonOdelski · ▶ 162 · ♥ 1</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/majr46703487779-815750.md"><img src="../assets/covers/majr46703487779-815750.webp" width="400" alt="凌晨一点空无一人的山手线：异常恐怖"></a><br>
+<b><a href="../works/majr46703487779-815750.md">凌晨一点空无一人的山手线：异常恐怖</a></b><br>
+<sub>@⁠Majr46703487779 · ▶ 159 · ♥ 1</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/xulijian1994-612207.md"><img src="../assets/covers/xulijian1994-612207.webp" width="400" alt="为骑车鹈鹕造了整座3D小岛"></a><br>
 <b><a href="../works/xulijian1994-612207.md">为骑车鹈鹕造了整座3D小岛</a></b><br>
-<sub>@⁠xulijian1994 · ▶ 649 · ♥ 0</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/mesmerlord-267427.md"><img src="../assets/covers/mesmerlord-267427.webp" width="400" alt="新版对Fable：迷幻漩涡CODE"></a><br>
-<b><a href="../works/mesmerlord-267427.md">新版对Fable：迷幻漩涡CODE</a></b><br>
-<sub>@⁠mesmerlord · ▶ 183 · ♥ 0</sub>
+<sub>@⁠xulijian1994 · ▶ 651 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/mesmerlord-267427.md"><img src="../assets/covers/mesmerlord-267427.webp" width="400" alt="新版对Fable：迷幻漩涡CODE"></a><br>
+<b><a href="../works/mesmerlord-267427.md">新版对Fable：迷幻漩涡CODE</a></b><br>
+<sub>@⁠mesmerlord · ▶ 186 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/oryuuuuuuai-784729.md"><img src="../assets/covers/oryuuuuuuai-784729.webp" width="400" alt="人满为患的沙地竞技场：鸣人对佐助"></a><br>
 <b><a href="../works/oryuuuuuuai-784729.md">人满为患的沙地竞技场：鸣人对佐助</a></b><br>
-<sub>@⁠oryuuuuuuAI · ▶ 107 · ♥ 0</sub>
+<sub>@⁠oryuuuuuuAI · ▶ 109 · ♥ 0</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/thedigitalrep-194629.md"><img src="../assets/covers/thedigitalrep-194629.webp" width="400" alt="单个HTML里的阿波罗11号发射"></a><br>
 <b><a href="../works/thedigitalrep-194629.md">单个HTML里的阿波罗11号发射</a></b><br>
 <sub>@⁠TheDigitalRep · ▶ 101 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/hktom19991108-875678.md"><img src="../assets/covers/hktom19991108-875678.webp" width="400" alt="初音站在星光小径上的MV练习"></a><br>
+<b><a href="../works/hktom19991108-875678.md">初音站在星光小径上的MV练习</a></b><br>
+<sub>@⁠hktom19991108 · ▶ 94 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
@@ -591,27 +591,22 @@
 <td width="50%" valign="top">
 <a href="../works/bigweb-662716.md"><img src="../assets/covers/bigweb-662716.webp" width="400" alt="Claude对Astra：蒸汽朋克城"></a><br>
 <b><a href="../works/bigweb-662716.md">Claude对Astra：蒸汽朋克城</a></b><br>
-<sub>@⁠bigweb__ · ▶ 67 · ♥ 0</sub>
+<sub>@⁠bigweb__ · ▶ 75 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/xfroty-854061.md"><img src="../assets/covers/xfroty-854061.webp" width="400" alt="写实风SVG鹈鹕骑绿色单车"></a><br>
 <b><a href="../works/xfroty-854061.md">写实风SVG鹈鹕骑绿色单车</a></b><br>
-<sub>@⁠XFroty · ▶ 62 · ♥ 0</sub>
+<sub>@⁠XFroty · ▶ 64 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/decker502-386599.md"><img src="../assets/covers/decker502-386599.webp" width="400" alt="悬在锈蚀油井管口上的篮球"></a><br>
 <b><a href="../works/decker502-386599.md">悬在锈蚀油井管口上的篮球</a></b><br>
-<sub>@⁠decker502 · ▶ 32 · ♥ 0</sub>
+<sub>@⁠decker502 · ▶ 36 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="../works/doggi75050-948702.md"><img src="../assets/covers/doggi75050-948702.webp" width="400" alt="阳光街头：电车、果蔬摊与彩旗"></a><br>
-<b><a href="../works/doggi75050-948702.md">阳光街头：电车、果蔬摊与彩旗</a></b><br>
-<sub>@⁠doggi75050 · ▶ 7 · ♥ 0</sub>
-</td>
 <td width="50%" valign="top">
 <a href="../works/thebreakdownsi-887189.md"><img src="../assets/covers/thebreakdownsi-887189.webp" width="400" alt="骑着巨型白鸟穿过集市"></a><br>
 <b><a href="../works/thebreakdownsi-887189.md">骑着巨型白鸟穿过集市</a></b><br>

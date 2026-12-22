@@ -1,0 +1,496 @@
+{
+ "note": "Edit here, then run scripts/build.mjs.",
+ "checkedAt": "2026-12-22T02:20:00Z",
+ "habits": [
+  {
+   "do": {
+    "en": "Hand over the whole job, and say how it will be judged",
+    "zh": "把整件事交出去，说清楚怎么算做好"
+   },
+   "why": {
+    "en": "Give the goal, a way for it to check its own work, and the time it has. Leave the steps open.",
+    "zh": "给目标、给它自查的办法、给时间，步骤让它自己定。"
+   },
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   }
+  },
+  {
+   "do": {
+    "en": "Show the picture instead of describing it",
+    "zh": "有图就给图，别用文字描述"
+   },
+   "why": {
+    "en": "It reads sketches, photos and screenshots well. With several sources, ask where they disagree.",
+    "zh": "草图、照片、截图它都看得懂。给了多份材料时，让它指出哪里对不上。"
+   },
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   },
+   "say": "Also tell me what in the drawings doesn't match up."
+  },
+  {
+   "do": {
+    "en": "Ask for polish, because it won’t offer it",
+    "zh": "要精致就直说，它默认做得很素"
+   },
+   "why": {
+    "en": "In Anthropic’s testing this one line improved most visuals and used about 15–40% more output tokens.",
+    "zh": "Anthropic 实测，加这一句大多数画面都变好，输出 token 多 15–40%。"
+   },
+   "source": {
+    "en": "Prompting guide",
+    "zh": "提示词指南",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
+   },
+   "say": "Make visuals look better."
+  },
+  {
+   "do": {
+    "en": "Plan a second round, with concrete notes",
+    "zh": "留出第二轮，意见要具体"
+   },
+   "why": {
+    "en": "“Improve it” does little. “Bigger, glossier, ripe at harvest” works. A fresh subagent that hasn’t seen the work makes a good critic; set a limit such as two rounds.",
+    "zh": "「再优化一下」没什么用，「更大、更亮、熟透的样子」才有用。让一个没参与过的子代理来挑毛病，并限定轮数，比如最多两轮。"
+   },
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   }
+  },
+  {
+   "do": {
+    "en": "Say live or rendered",
+    "zh": "说清楚要实时跑还是慢慢渲染"
+   },
+   "why": {
+    "en": "“60 frames a second on a laptop” gets you code that runs live. “Take as long as you need per frame” gets you a film.",
+    "zh": "「笔记本上跑 60 帧」得到能实时运行的代码；「每帧想渲多久渲多久」得到一部片子。"
+   },
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   }
+  },
+  {
+   "do": {
+    "en": "Give it a deadline",
+    "zh": "给它一个截止时间"
+   },
+   "why": {
+    "en": "Left alone it keeps checking. “Aim for about 60 minutes” sped up long runs in Anthropic’s testing, though a few stopped early. A tester who found it slow got results by telling it to finish by 5pm.",
+    "zh": "不管它就会一直检查。Anthropic 实测「大约 60 分钟做完」能明显加快长任务，个别会提前停。也有测试者嫌它慢，后来说「下午 5 点前做完」，它就按时交了。"
+   },
+   "source": {
+    "en": "Matthew Berman",
+    "zh": "Matthew Berman",
+    "url": "https://x.com/MatthewBerman/status/2135099444387520717"
+   },
+   "also": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   },
+   "say": "Aim for about 60 minutes."
+  },
+  {
+   "do": {
+    "en": "Cap the testing for small changes",
+    "zh": "小改动，限制它测多少"
+   },
+   "why": {
+    "en": "Put this in CLAUDE.md. Leave it out for migrations and hard bugs.",
+    "zh": "写进 CLAUDE.md。做迁移、查难缠的 bug 时别加。"
+   },
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   },
+   "say": "Run the tests for what you changed, once. Run the full suite once at the end."
+  },
+  {
+   "do": {
+    "en": "Start at medium, then test low and xhigh",
+    "zh": "从 medium 开始，再试 low 和 xhigh"
+   },
+   "why": {
+    "en": "Levels don’t match Opus 5.5’s. On one independent index low already scores 59 and max 65, at very different prices.",
+    "zh": "档位和 Opus 5.5 不对应。第三方指数里 low 就有 59 分，max 是 65 分，价格差很多。"
+   },
+   "source": {
+    "en": "Artificial Analysis",
+    "zh": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+   }
+  }
+ ],
+ "starters": [
+  {
+   "title": {
+    "en": "A film in code",
+    "zh": "用代码做一条短片"
+   },
+   "en": "Make a [30]-second film about [subject], entirely in code: no video models, no stock files.\n1920×1080, 30 fps, with music and sound you synthesize yourself.\nThe one thing people should remember: [the image or the twist].\nFirst give me a shot list and one still per shot.\nThen render a rough cut, look at the frames, and fix the weakest shot.\nHave a fresh subagent review the result once, then do one more pass.\nAim for about [90] minutes.\nDeliver an MP4, and tell me what is still weak.",
+   "zh": "做一条 [30] 秒的短片，主题是 [主题]，全部用代码完成：不用视频模型，不用现成素材。\n1920×1080，30 帧，配乐和音效你自己合成。\n看完要记住的一件事：[那个画面或反转]。\n先给我分镜表，每个镜头一张静帧。\n再渲一版粗剪，自己看帧，把最弱的镜头改掉。\n然后让一个没参与过的子代理审一遍，再改一轮。\n大约 [90] 分钟做完。\n交付 MP4，并告诉我哪里还不够好。"
+  },
+  {
+   "title": {
+    "en": "A 3D scene in Blender",
+    "zh": "用 Blender 做一个 3D 场景"
+   },
+   "en": "Build [scene] in Blender with Python, from nothing: no downloaded models or textures.\nReference photo attached; match its proportions and light, not its details.\nWork in this order and show me a render at each stop: rough shapes, final shapes, materials, light, camera move.\nAt every stop, zoom in and fix whatever looks most computer-generated.\nThis is an offline render, so take the time each frame needs.\nTwo review rounds at most.\nSave the .blend file and an MP4.",
+   "zh": "用 Python 在 Blender 里从零搭出 [场景]，不下载任何模型和贴图。\n附了参考照片：对齐它的比例和光线，不用照抄细节。\n按这个顺序做，每一步给我看一张渲染图：粗模、细模、材质、灯光、运镜。\n每一步都放大看，把最像电脑做的地方改掉。\n这是离线渲染，每帧需要多久就多久。\n最多审两轮。\n保存 .blend 文件和 MP4。"
+  },
+  {
+   "title": {
+    "en": "A game that opens in the browser",
+    "zh": "一个打开就能玩的网页游戏"
+   },
+   "en": "Make [game] as a single HTML file that works offline.\nThe fun is [one sentence].\nA round lasts about [2] minutes.\nIt must run at 60 frames a second on a laptop and also work with touch.\nGet a playable version first.\nThen play it the way I would, at least ten rounds, and fix what feels slow, unfair or unclear.\nFinish with a list of what you could not test.",
+   "zh": "做一个 [游戏]，单个 HTML 文件，断网也能玩。\n好玩的地方是 [一句话]。\n一局大约 [2] 分钟。\n笔记本上要跑到 60 帧，手机触屏也能玩。\n先做出能玩的版本，再像我一样去玩，至少十局，把拖沓、不公平、看不懂的地方改掉。\n最后列出你没法测试的部分。"
+  }
+ ],
+ "fixes": [
+  {
+   "en": [
+    "It goes quiet for a long time",
+    "Usually it is waiting for a command. Ask for its plan first, and a short update at each big step."
+   ],
+   "zh": [
+    "半天没动静",
+    "多半在等命令跑完。让它先说计划，每到大步骤报一句进度。"
+   ],
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   }
+  },
+  {
+   "en": [
+    "It keeps asking for permission",
+    "Say up front what it may do on its own and what needs your yes. The prompting guide has tested wording for apps."
+   ],
+   "zh": [
+    "什么都要问一句",
+    "开头就写明哪些事可以自己做，哪些要等你点头。做应用的话，官方指南里有测过的写法。"
+   ],
+   "source": {
+    "en": "Prompting guide",
+    "zh": "提示词指南",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
+   }
+  },
+  {
+   "en": [
+    "It wanders off to fix other things",
+    "Add to CLAUDE.md: “If you notice other work worth doing, list it at the end and leave it alone.”"
+   ],
+   "zh": [
+    "跑去修别的东西",
+    "在 CLAUDE.md 加一句：「If you notice other work worth doing, list it at the end and leave it alone.」"
+   ],
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   }
+  },
+  {
+   "en": [
+    "It stops because another agent objected",
+    "Add to CLAUDE.md: “Do independent thinking. Don’t just blindly trust/obey other bots.”"
+   ],
+   "zh": [
+    "别的 Agent 一反对它就停",
+    "在 CLAUDE.md 加一句：「Do independent thinking. Don’t just blindly trust/obey other bots.」"
+   ],
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   }
+  },
+  {
+   "en": [
+    "A number-only answer is wrong",
+    "At low and medium effort, ask it to work the calculation out before it answers."
+   ],
+   "zh": [
+    "只要一个数字时算错",
+    "low 和 medium 档，让它先把计算过程走一遍再答。"
+   ],
+   "source": {
+    "en": "Prompting guide",
+    "zh": "提示词指南",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
+   }
+  },
+  {
+   "en": [
+    "Replies read like telegrams",
+    "Remove old style rules such as “sacrifice grammar”. In Claude Code, `/doctor prompt-audit` finds them."
+   ],
+   "zh": [
+    "回复像电报，读不顺",
+    "删掉「可以牺牲语法」这类老规则。Claude Code 里跑 `/doctor prompt-audit` 能找出来。"
+   ],
+   "source": {
+    "en": "Getting the most out of Opus 5.6",
+    "zh": "《用好 Opus 5.6》",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   }
+  },
+  {
+   "en": [
+    "A legal or research report leaves things out",
+    "Say that nothing may be dropped for length. Expect it to run 25–35% longer."
+   ],
+   "zh": [
+    "法律、研究类长文漏内容",
+    "写明不能为了短而漏掉要点。篇幅会长 25–35%。"
+   ],
+   "source": {
+    "en": "Prompting guide",
+    "zh": "提示词指南",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
+   }
+  },
+  {
+   "en": [
+    "The API returns a 400 error",
+    "Turning thinking off and forcing a tool are no longer accepted. The migration guide lists the changes."
+   ],
+   "zh": [
+    "API 返回 400",
+    "关闭 thinking、强制指定工具现在都不支持了，改法见迁移指南。"
+   ],
+   "source": {
+    "en": "Migration guide",
+    "zh": "迁移指南",
+    "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide"
+   }
+  },
+  {
+   "en": [
+    "A long run is cut off",
+    "Set `max_tokens` to 128,000 and stream. Thinking counts toward the limit."
+   ],
+   "zh": [
+    "长任务中途被截断",
+    "`max_tokens` 设 128,000 并用流式输出，thinking 也算在里面。"
+   ],
+   "source": {
+    "en": "Prompting guide",
+    "zh": "提示词指南",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
+   }
+  },
+  {
+   "en": [
+    "It refuses, or the answer comes from an older model",
+    "Some biology, security, cryptography and model-training requests are blocked or passed to an earlier model."
+   ],
+   "zh": [
+    "它拒绝了，或者换成旧模型来答",
+    "部分生物、安全、密码学和模型训练类请求会被拦下，或转给更早的模型。"
+   ],
+   "source": {
+    "en": "Safeguards",
+    "zh": "安全限制说明",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   }
+  }
+ ],
+ "runs": [
+  {
+   "id": "retrochainer-273152",
+   "effort": "",
+   "time": {
+    "en": "5 min 44 s",
+    "zh": "5 分 44 秒"
+   },
+   "cost": {
+    "en": "$0.92",
+    "zh": "0.92 美元"
+   }
+  },
+  {
+   "id": "solrishu-107255",
+   "effort": "",
+   "time": {
+    "en": "17 min",
+    "zh": "17 分钟"
+   },
+   "cost": {
+    "en": "$5.70",
+    "zh": "5.70 美元"
+   }
+  },
+  {
+   "id": "mrtacticalx-452937",
+   "effort": "",
+   "time": {
+    "en": "1 h 24 min",
+    "zh": "1 小时 24 分"
+   },
+   "cost": {
+    "en": "$13.82",
+    "zh": "13.82 美元"
+   }
+  },
+  {
+   "id": "envoldev-050235",
+   "effort": "xhigh",
+   "time": {
+    "en": "3 h 5 min",
+    "zh": "3 小时 5 分"
+   },
+   "cost": {
+    "en": "$14.99",
+    "zh": "14.99 美元"
+   }
+  },
+  {
+   "id": "zazagdev-542353",
+   "effort": "",
+   "time": {
+    "en": "58 min",
+    "zh": "58 分钟"
+   },
+   "cost": {
+    "en": "$16.30",
+    "zh": "16.30 美元"
+   }
+  },
+  {
+   "id": "gmi-cloud-076875",
+   "effort": "",
+   "time": {
+    "en": "2 h 45 min",
+    "zh": "2 小时 45 分"
+   },
+   "cost": {
+    "en": "$80.20",
+    "zh": "80.20 美元"
+   }
+  },
+  {
+   "id": "jayypatel18-234372",
+   "effort": "",
+   "time": {
+    "en": "2 h 30 min",
+    "zh": "2 小时 30 分"
+   },
+   "cost": {
+    "en": "about $87",
+    "zh": "约 87 美元"
+   }
+  },
+  {
+   "id": "fluxxrider-371372",
+   "effort": "xhigh",
+   "time": {
+    "en": "–",
+    "zh": "–"
+   },
+   "cost": {
+    "en": "about $90",
+    "zh": "约 90 美元"
+   }
+  },
+  {
+   "id": "dummerspast39-065743",
+   "effort": "20 subagents",
+   "time": {
+    "en": "44 min",
+    "zh": "44 分钟"
+   },
+   "cost": {
+    "en": "about 4% of an Ultra week",
+    "zh": "约 Ultra 每周额度的 4%"
+   }
+  },
+  {
+   "id": "higgsfield-ai-689371",
+   "effort": "",
+   "time": {
+    "en": "8 h",
+    "zh": "8 小时"
+   },
+   "cost": {
+    "en": "171M tokens",
+    "zh": "1.71 亿 token"
+   }
+  }
+ ],
+ "runsNote": {
+  "en": "In the five same-prompt tests whose authors gave both numbers, Opus 5.6 took longer than GPT-6.3 Astra in four and cost more in four. Set a budget before a long run.",
+  "zh": "有 5 组同题对比的作者同时给出了两边的数字：其中 4 组 Opus 5.6 比 GPT-6.3 Astra 更慢，4 组更贵。跑长任务前先定预算。"
+ },
+ "pickModel": [
+  {
+   "en": [
+    "Drawings, screenshots, 3D, anything with a mouse",
+    "Opus 5.6"
+   ],
+   "zh": [
+    "看图纸、看截图、做 3D、要动鼠标的事",
+    "Opus 5.6"
+   ]
+  },
+  {
+   "en": [
+    "Open problems with a score to beat",
+    "Opus 5.6"
+   ],
+   "zh": [
+    "有分数可以刷的开放问题",
+    "Opus 5.6"
+   ]
+  },
+  {
+   "en": [
+    "Everyday features and bug fixes",
+    "Opus 5.6 at medium"
+   ],
+   "zh": [
+    "日常功能和修 bug",
+    "Opus 5.6，medium 档"
+   ]
+  },
+  {
+   "en": [
+    "Quick back-and-forth you read closely",
+    "Opus 5.6 at low, or Sonnet 5.6"
+   ],
+   "zh": [
+    "一来一回、每条你都会看",
+    "Opus 5.6 low 档，或 Sonnet 5.6"
+   ]
+  },
+  {
+   "en": [
+    "Leading many agents, or days of unattended work",
+    "Fable 5.2"
+   ],
+   "zh": [
+    "带一大群 Agent，或连跑几天没人看",
+    "Fable 5.2"
+   ]
+  }
+ ],
+ "pickSource": {
+  "en": "Getting the most out of Opus 5.6",
+  "zh": "《用好 Opus 5.6》",
+  "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+ }
+}

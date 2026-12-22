@@ -10,36 +10,36 @@
 <td width="50%" valign="top">
 <a href="../works/semichenkko-920206.md"><img src="../assets/covers/semichenkko-920206.webp" width="400" alt="126 颗黏土球捏成的龇牙哥布林"></a><br>
 <b><a href="../works/semichenkko-920206.md">126 颗黏土球捏成的龇牙哥布林</a></b><br>
-<sub>@⁠semichenkko · ▶ 4.9万 · ♥ 289</sub>
+<sub>@⁠semichenkko · ▶ 4.9万 · ♥ 288</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/alpha404ai-711431.md"><img src="../assets/covers/alpha404ai-711431.webp" width="400" alt="统计套利面板：7 组价差全部回归"></a><br>
 <b><a href="../works/alpha404ai-711431.md">统计套利面板：7 组价差全部回归</a></b><br>
-<sub>@⁠alpha404ai · ▶ 1,168 · ♥ 37</sub>
+<sub>@⁠alpha404ai · ▶ 1,178 · ♥ 37</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/fluixoo-017584.md"><img src="../assets/covers/fluixoo-017584.webp" width="400" alt="自动剪短视频，赚了 $12,256"></a><br>
 <b><a href="../works/fluixoo-017584.md">自动剪短视频，赚了 $12,256</a></b><br>
-<sub>@⁠fluixoo · ▶ 1,147 · ♥ 33</sub>
+<sub>@⁠fluixoo · ▶ 1,177 · ♥ 33</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/ludoonchart-461493.md"><img src="../assets/covers/ludoonchart-461493.webp" width="400" alt="864 次回测，拆穿过拟合的假盈利"></a><br>
 <b><a href="../works/ludoonchart-461493.md">864 次回测，拆穿过拟合的假盈利</a></b><br>
-<sub>@⁠ludoonchart · ▶ 3,888 · ♥ 32</sub>
+<sub>@⁠ludoonchart · ▶ 3,914 · ♥ 32</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/fluixoo-468908.md"><img src="../assets/covers/fluixoo-468908.webp" width="400" alt="36 个智能体的加密交易图谱"></a><br>
 <b><a href="../works/fluixoo-468908.md">36 个智能体的加密交易图谱</a></b><br>
-<sub>@⁠fluixoo · ▶ 980 · ♥ 29</sub>
+<sub>@⁠fluixoo · ▶ 985 · ♥ 29</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/alpha404ai-906511.md"><img src="../assets/covers/alpha404ai-906511.webp" width="400" alt="绿色终端里的量化台：4 组全部回归"></a><br>
 <b><a href="../works/alpha404ai-906511.md">绿色终端里的量化台：4 组全部回归</a></b><br>
-<sub>@⁠alpha404ai · ▶ 241 · ♥ 0</sub>
+<sub>@⁠alpha404ai · ▶ 245 · ♥ 0</sub>
 </td>
 </tr>
 <tr>

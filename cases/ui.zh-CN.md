@@ -3,55 +3,79 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](ui.md)
 
-<sub>9 件 · 按点赞排序</sub>
+<sub>13 件 · 按点赞排序</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/fluxxrider-371372.md"><img src="../assets/covers/fluxxrider-371372.webp" width="400" alt="《最后一页无聊 PPT》：白板幻灯片突然活过来"></a><br>
+<b><a href="../works/fluxxrider-371372.md">《最后一页无聊 PPT》：白板幻灯片突然活过来</a></b><br>
+<sub>@⁠fluxxrider · ▶ 1292万 · ♥ 4.2万</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jayypatel18-234372.md"><img src="../assets/covers/jayypatel18-234372.webp" width="400" alt="《我们教会了沙子说话》：12 幕从沙粒到芯片"></a><br>
+<b><a href="../works/jayypatel18-234372.md">《我们教会了沙子说话》：12 幕从沙粒到芯片</a></b><br>
+<sub>@⁠jayypatel18 · ▶ 19万 · ♥ 1,003</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="../works/notjazii-703166.md"><img src="../assets/covers/notjazii-703166.webp" width="400" alt="明黄色幻灯片讲智能爆炸"></a><br>
 <b><a href="../works/notjazii-703166.md">明黄色幻灯片讲智能爆炸</a></b><br>
-<sub>@⁠notjazii · ▶ 6.4万 · ♥ 654</sub>
+<sub>@⁠notjazii · ▶ 6.4万 · ♥ 653</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/viktoroddy-324283.md"><img src="../assets/covers/viktoroddy-324283.webp" width="400" alt="秋日茶饮网站：滚动时配料落入茶中"></a><br>
 <b><a href="../works/viktoroddy-324283.md">秋日茶饮网站：滚动时配料落入茶中</a></b><br>
-<sub>@⁠viktoroddy · ▶ 8,587 · ♥ 175</sub>
+<sub>@⁠viktoroddy · ▶ 8,635 · ♥ 175</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/starmexxx-206086.md"><img src="../assets/covers/starmexxx-206086.webp" width="400" alt="紫色水滴纠错插件 Inkling"></a><br>
 <b><a href="../works/starmexxx-206086.md">紫色水滴纠错插件 Inkling</a></b><br>
-<sub>@⁠starmexxx · ▶ 5,648 · ♥ 37</sub>
+<sub>@⁠starmexxx · ▶ 5,693 · ♥ 38</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/leopardracer-325629.md"><img src="../assets/covers/leopardracer-325629.webp" width="400" alt="不用 cookie 也认得你的网页"></a><br>
 <b><a href="../works/leopardracer-325629.md">不用 cookie 也认得你的网页</a></b><br>
-<sub>@⁠leopardracer · ▶ 4,269 · ♥ 35</sub>
+<sub>@⁠leopardracer · ▶ 4,297 · ♥ 35</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/x1kafadzhy-698380.md"><img src="../assets/covers/x1kafadzhy-698380.webp" width="400" alt="无设计师：12 个技能做出的动态演示"></a><br>
 <b><a href="../works/x1kafadzhy-698380.md">无设计师：12 个技能做出的动态演示</a></b><br>
-<sub>@⁠X1Kafadzhy · ▶ 1,517 · ♥ 25</sub>
+<sub>@⁠X1Kafadzhy · ▶ 1,555 · ♥ 25</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/efferdco-125936.md"><img src="../assets/covers/efferdco-125936.webp" width="400" alt="一句提示做出的暗色数据分析面板"></a><br>
 <b><a href="../works/efferdco-125936.md">一句提示做出的暗色数据分析面板</a></b><br>
-<sub>@⁠efferdco · ▶ 1,409 · ♥ 24</sub>
+<sub>@⁠efferdco · ▶ 1,456 · ♥ 24</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/explorax-216814.md"><img src="../assets/covers/explorax-216814.webp" width="400" alt="变形金刚玩具店网站：滚动就变形"></a><br>
 <b><a href="../works/explorax-216814.md">变形金刚玩具店网站：滚动就变形</a></b><br>
-<sub>@⁠exploraX_ · ▶ 2,521 · ♥ 22</sub>
+<sub>@⁠exploraX_ · ▶ 2,585 · ♥ 22</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/thegenioo-907979.md"><img src="../assets/covers/thegenioo-907979.webp" width="400" alt="Claude 给自己写的个人主页"></a><br>
 <b><a href="../works/thegenioo-907979.md">Claude 给自己写的个人主页</a></b><br>
-<sub>@⁠thegenioo · ▶ 1,135 · ♥ 10</sub>
+<sub>@⁠thegenioo · ▶ 1,145 · ♥ 10</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/andrewonxyz-515197.md"><img src="../assets/covers/andrewonxyz-515197.webp" width="400" alt="Aether OS：一个网页里的完整桌面系统"></a><br>
+<b><a href="../works/andrewonxyz-515197.md">Aether OS：一个网页里的完整桌面系统</a></b><br>
+<sub>@⁠AndrewOnXYZ · ▶ 138 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/eefecs-333670.md"><img src="../assets/covers/eefecs-333670.webp" width="400" alt="理财落地页：硬币跟着滚动一路滚到底"></a><br>
+<b><a href="../works/eefecs-333670.md">理财落地页：硬币跟着滚动一路滚到底</a></b><br>
+<sub>@⁠eefecs · ▶ 100 · ♥ 0</sub>
 </td>
 </tr>
 <tr>

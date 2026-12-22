@@ -3,50 +3,86 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](games.md)
 
-<sub>29 件 · 按点赞排序</sub>
+<sub>37 件 · 按点赞排序</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/intheworldofai-284196.md"><img src="../assets/covers/intheworldofai-284196.webp" width="400" alt="单文件光追我的世界：繁花草地"></a><br>
-<b><a href="../works/intheworldofai-284196.md">单文件光追我的世界：繁花草地</a></b><br>
-<sub>@⁠intheworldofai · ▶ 2.6万 · ♥ 502</sub>
+<a href="../works/theo-366451.md"><img src="../assets/covers/theo-366451.webp" width="400" alt="《Slopwater》：能玩的黑水小镇"></a><br>
+<b><a href="../works/theo-366451.md">《Slopwater》：能玩的黑水小镇</a></b><br>
+<sub>@⁠theo · ▶ 24.1万 · ♥ 3,369</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/rezait00-924390.md"><img src="../assets/covers/rezait00-924390.webp" width="400" alt="雨夜机甲枪战，三小时写成的FPS"></a><br>
-<b><a href="../works/rezait00-924390.md">雨夜机甲枪战，三小时写成的FPS</a></b><br>
-<sub>@⁠RezAIT00 · ▶ 3.6万 · ♥ 424</sub>
+<a href="../works/higgsfield-ai-689371.md"><img src="../assets/covers/higgsfield-ai-689371.webp" width="400" alt="沙漠开放世界：779 个 NPC 的飞车战"></a><br>
+<b><a href="../works/higgsfield-ai-689371.md">沙漠开放世界：779 个 NPC 的飞车战</a></b><br>
+<sub>@⁠higgsfield_ai · ▶ 13.3万 · ♥ 2,109</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/felixrieseberg-211159.md"><img src="../assets/covers/felixrieseberg-211159.webp" width="400" alt="把德国老家做成开放世界"></a><br>
+<b><a href="../works/felixrieseberg-211159.md">把德国老家做成开放世界</a></b><br>
+<sub>@⁠felixrieseberg · ▶ 11.5万 · ♥ 2,015</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/maxleiter-628677.md"><img src="../assets/covers/maxleiter-628677.webp" width="400" alt="用身体控制的单板滑雪游戏"></a><br>
+<b><a href="../works/maxleiter-628677.md">用身体控制的单板滑雪游戏</a></b><br>
+<sub>@⁠maxleiter · ▶ 5.6万 · ♥ 770</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/dummerspast39-065743.md"><img src="../assets/covers/dummerspast39-065743.webp" width="400" alt="雨夜霓虹街射击，一个 42 MB 的网页"></a><br>
+<b><a href="../works/dummerspast39-065743.md">雨夜霓虹街射击，一个 42 MB 的网页</a></b><br>
+<sub>@⁠dummerspast39 · ▶ 6.2万 · ♥ 732</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/intheworldofai-284196.md"><img src="../assets/covers/intheworldofai-284196.webp" width="400" alt="单文件光追我的世界：繁花草地"></a><br>
+<b><a href="../works/intheworldofai-284196.md">单文件光追我的世界：繁花草地</a></b><br>
+<sub>@⁠intheworldofai · ▶ 2.6万 · ♥ 499</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/rezait00-924390.md"><img src="../assets/covers/rezait00-924390.webp" width="400" alt="雨夜机甲枪战，三小时写成的FPS"></a><br>
+<b><a href="../works/rezait00-924390.md">雨夜机甲枪战，三小时写成的FPS</a></b><br>
+<sub>@⁠RezAIT00 · ▶ 3.6万 · ♥ 425</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/octoberry-295031.md"><img src="../assets/covers/octoberry-295031.webp" width="400" alt="行星上空的战舰对决，一句提示的游戏"></a><br>
 <b><a href="../works/octoberry-295031.md">行星上空的战舰对决，一句提示的游戏</a></b><br>
-<sub>@⁠Octoberry · ▶ 2.1万 · ♥ 415</sub>
+<sub>@⁠Octoberry · ▶ 2.1万 · ♥ 418</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/rinaorc-430130.md"><img src="../assets/covers/rinaorc-430130.webp" width="400" alt="ZombieZ：持枪守卫方块城堡"></a><br>
 <b><a href="../works/rinaorc-430130.md">ZombieZ：持枪守卫方块城堡</a></b><br>
 <sub>@⁠Rinaorc · ▶ 2.7万 · ♥ 346</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/raredropstudio-576519.md"><img src="../assets/covers/raredropstudio-576519.webp" width="400" alt="Roblox 农场夜空：太阳和月亮一起烧"></a><br>
+<b><a href="../works/raredropstudio-576519.md">Roblox 农场夜空：太阳和月亮一起烧</a></b><br>
+<sub>@⁠raredropstudio · ▶ 2.1万 · ♥ 252</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/agim-asf-491955.md"><img src="../assets/covers/agim-asf-491955.webp" width="400" alt="Dead Load：码头拆楼游戏"></a><br>
 <b><a href="../works/agim-asf-491955.md">Dead Load：码头拆楼游戏</a></b><br>
-<sub>@⁠aGim_asf · ▶ 7,348 · ♥ 178</sub>
+<sub>@⁠aGim_asf · ▶ 7,369 · ♥ 177</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/haleeeemahh-683126.md"><img src="../assets/covers/haleeeemahh-683126.webp" width="400" alt="我的世界复刻：湖畔樱花山崖"></a><br>
 <b><a href="../works/haleeeemahh-683126.md">我的世界复刻：湖畔樱花山崖</a></b><br>
-<sub>@⁠Haleeeemahh · ▶ 4,824 · ♥ 153</sub>
+<sub>@⁠Haleeeemahh · ▶ 4,871 · ♥ 154</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/mr-salio-409109.md"><img src="../assets/covers/mr-salio-409109.webp" width="400" alt="塔防最终 Boss 振翅登场"></a><br>
 <b><a href="../works/mr-salio-409109.md">塔防最终 Boss 振翅登场</a></b><br>
-<sub>@⁠Mr_Salio · ▶ 6,797 · ♥ 138</sub>
+<sub>@⁠Mr_Salio · ▶ 6,818 · ♥ 138</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/leo114119-986016.md"><img src="../assets/covers/leo114119-986016.webp" width="400" alt="镜海邮路：车篮载着鹈鹕骑行"></a><br>
@@ -58,108 +94,120 @@
 <td width="50%" valign="top">
 <a href="../works/nolarth-243681.md"><img src="../assets/covers/nolarth-243681.webp" width="400" alt="无尽驾驶：夕阳下的博斯普鲁斯大桥"></a><br>
 <b><a href="../works/nolarth-243681.md">无尽驾驶：夕阳下的博斯普鲁斯大桥</a></b><br>
-<sub>@⁠nolarth · ▶ 1.4万 · ♥ 129</sub>
+<sub>@⁠nolarth · ▶ 1.5万 · ♥ 129</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/vib3coded-228928.md"><img src="../assets/covers/vib3coded-228928.webp" width="400" alt="反重力赛车大奖赛起跑线"></a><br>
-<b><a href="../works/vib3coded-228928.md">反重力赛车大奖赛起跑线</a></b><br>
-<sub>@⁠vib3coded · ▶ 6,241 · ♥ 116</sub>
+<a href="../works/forwardeditor-549796.md"><img src="../assets/covers/forwardeditor-549796.webp" width="400" alt="动物棋子真的会打架的国际象棋"></a><br>
+<b><a href="../works/forwardeditor-549796.md">动物棋子真的会打架的国际象棋</a></b><br>
+<sub>@⁠ForwardEditor · ▶ 1.1万 · ♥ 120</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/vib3coded-228928.md"><img src="../assets/covers/vib3coded-228928.webp" width="400" alt="反重力赛车大奖赛起跑线"></a><br>
+<b><a href="../works/vib3coded-228928.md">反重力赛车大奖赛起跑线</a></b><br>
+<sub>@⁠vib3coded · ▶ 6,372 · ♥ 116</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/andrewonxyz-617470.md"><img src="../assets/covers/andrewonxyz-617470.webp" width="400" alt="GTA 风开放世界：阳光老街"></a><br>
 <b><a href="../works/andrewonxyz-617470.md">GTA 风开放世界：阳光老街</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 8,361 · ♥ 89</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 8,846 · ♥ 92</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/genkifine-hero-568961.md"><img src="../assets/covers/genkifine-hero-568961.webp" width="400" alt="Amekiri：像素风大战粉色巨章鱼"></a><br>
 <b><a href="../works/genkifine-hero-568961.md">Amekiri：像素风大战粉色巨章鱼</a></b><br>
-<sub>@⁠genkifine_hero · ▶ 1.5万 · ♥ 85</sub>
+<sub>@⁠genkifine_hero · ▶ 1.5万 · ♥ 87</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/forwardeditor-891679.md"><img src="../assets/covers/forwardeditor-891679.webp" width="400" alt="给战棋 RPG 写新剧情，连过场都做了"></a><br>
+<b><a href="../works/forwardeditor-891679.md">给战棋 RPG 写新剧情，连过场都做了</a></b><br>
+<sub>@⁠ForwardEditor · ▶ 6,585 · ♥ 58</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/andrewonxyz-017747.md"><img src="../assets/covers/andrewonxyz-017747.webp" width="400" alt="可玩的 COD 僵尸模式：复古酒吧"></a><br>
 <b><a href="../works/andrewonxyz-017747.md">可玩的 COD 僵尸模式：复古酒吧</a></b><br>
-<sub>@⁠AndrewOnXYZ · ▶ 2,592 · ♥ 39</sub>
+<sub>@⁠AndrewOnXYZ · ▶ 2,773 · ♥ 40</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/masamunecode-217039.md"><img src="../assets/covers/masamunecode-217039.webp" width="400" alt="浏览器里开压雪车，夜间雪道推雪"></a><br>
 <b><a href="../works/masamunecode-217039.md">浏览器里开压雪车，夜间雪道推雪</a></b><br>
-<sub>@⁠masamunecode · ▶ 645 · ♥ 16</sub>
+<sub>@⁠masamunecode · ▶ 655 · ♥ 16</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/nazimadakli-889733.md"><img src="../assets/covers/nazimadakli-889733.webp" width="400" alt="蓝色外星生态：巨伞菌林与河岸"></a><br>
 <b><a href="../works/nazimadakli-889733.md">蓝色外星生态：巨伞菌林与河岸</a></b><br>
-<sub>@⁠nazimadakli · ▶ 821 · ♥ 12</sub>
+<sub>@⁠nazimadakli · ▶ 827 · ♥ 12</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/shashin-bhaskar-415515.md"><img src="../assets/covers/shashin-bhaskar-415515.webp" width="400" alt="黄仁勋小游戏：等距视角逛英伟达总部"></a><br>
 <b><a href="../works/shashin-bhaskar-415515.md">黄仁勋小游戏：等距视角逛英伟达总部</a></b><br>
-<sub>@⁠shashin_bhaskar · ▶ 337 · ♥ 10</sub>
+<sub>@⁠shashin_bhaskar · ▶ 340 · ♥ 10</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/sshayahmet-344775.md"><img src="../assets/covers/sshayahmet-344775.webp" width="400" alt="特斯拉中控视角：点个车位就自动停"></a><br>
 <b><a href="../works/sshayahmet-344775.md">特斯拉中控视角：点个车位就自动停</a></b><br>
-<sub>@⁠sshayahmet · ▶ 1,566 · ♥ 5</sub>
+<sub>@⁠sshayahmet · ▶ 1,574 · ♥ 5</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/mvqsiim-263869.md"><img src="../assets/covers/mvqsiim-263869.webp" width="400" alt="Roblox 拳击手在灰色场地扭打"></a><br>
-<b><a href="../works/mvqsiim-263869.md">Roblox 拳击手在灰色场地扭打</a></b><br>
-<sub>@⁠mvqsiim · ▶ 1,495 · ♥ 5</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/meoh-game-003512.md"><img src="../assets/covers/meoh-game-003512.webp" width="400" alt="擦开起雾的淋浴玻璃：网页互动小游戏"></a><br>
-<b><a href="../works/meoh-game-003512.md">擦开起雾的淋浴玻璃：网页互动小游戏</a></b><br>
-<sub>@⁠MeOH_GAME · ▶ 833 · ♥ 5</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/autoken0-745934.md"><img src="../assets/covers/autoken0-745934.webp" width="400" alt="高斯泼溅做出的 GTA6 风海滩情侣"></a><br>
-<b><a href="../works/autoken0-745934.md">高斯泼溅做出的 GTA6 风海滩情侣</a></b><br>
-<sub>@⁠AuToken0 · ▶ 172 · ♥ 2</sub>
+<a href="../works/adocomplete-246021.md"><img src="../assets/covers/adocomplete-246021.webp" width="400" alt="《Tallow》：你就是那根蜡烛的卡牌游戏"></a><br>
+<b><a href="../works/adocomplete-246021.md">《Tallow》：你就是那根蜡烛的卡牌游戏</a></b><br>
+<sub>@⁠adocomplete · ▶ 616 · ♥ 3</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/jannispkz-837029.md"><img src="../assets/covers/jannispkz-837029.webp" width="400" alt="浮空雪村地图：大战巨人 Boss"></a><br>
-<b><a href="../works/jannispkz-837029.md">浮空雪村地图：大战巨人 Boss</a></b><br>
-<sub>@⁠jannispkz · ▶ 340 · ♥ 1</sub>
+<a href="../works/photonstorm-254455.md"><img src="../assets/covers/photonstorm-254455.webp" width="400" alt="《Daylight Saving》：穿越时间的乒乓"></a><br>
+<b><a href="../works/photonstorm-254455.md">《Daylight Saving》：穿越时间的乒乓</a></b><br>
+<sub>@⁠photonstorm · ▶ 261 · ♥ 3</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/pikocosmicpanda-849889.md"><img src="../assets/covers/pikocosmicpanda-849889.webp" width="400" alt="Nila：印度神庙里的神话小游戏"></a><br>
 <b><a href="../works/pikocosmicpanda-849889.md">Nila：印度神庙里的神话小游戏</a></b><br>
-<sub>@⁠PikoCosmicPanda · ▶ 250 · ♥ 1</sub>
+<sub>@⁠PikoCosmicPanda · ▶ 268 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/autoken0-745934.md"><img src="../assets/covers/autoken0-745934.webp" width="400" alt="高斯泼溅做出的 GTA6 风海滩情侣"></a><br>
+<b><a href="../works/autoken0-745934.md">高斯泼溅做出的 GTA6 风海滩情侣</a></b><br>
+<sub>@⁠AuToken0 · ▶ 176 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/jannispkz-837029.md"><img src="../assets/covers/jannispkz-837029.webp" width="400" alt="浮空雪村地图：大战巨人 Boss"></a><br>
+<b><a href="../works/jannispkz-837029.md">浮空雪村地图：大战巨人 Boss</a></b><br>
+<sub>@⁠jannispkz · ▶ 379 · ♥ 1</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/robertiuoras-931644.md"><img src="../assets/covers/robertiuoras-931644.webp" width="400" alt="46.5 KB 的 3D 排球转播"></a><br>
+<b><a href="../works/robertiuoras-931644.md">46.5 KB 的 3D 排球转播</a></b><br>
+<sub>@⁠robertiuoras · ▶ 169 · ♥ 1</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/swelmchannel-508838.md"><img src="../assets/covers/swelmchannel-508838.webp" width="400" alt="ZEME：把整个地球变成驾驶游戏"></a><br>
 <b><a href="../works/swelmchannel-508838.md">ZEME：把整个地球变成驾驶游戏</a></b><br>
 <sub>@⁠SwelmChannel · ▶ 146 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/arya-006-241843.md"><img src="../assets/covers/arya-006-241843.webp" width="400" alt="黄金时刻沿棕榈公路飙超跑"></a><br>
-<b><a href="../works/arya-006-241843.md">黄金时刻沿棕榈公路飙超跑</a></b><br>
-<sub>@⁠Arya_006_ · ▶ 80 · ♥ 1</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/jarvis-uni-296687.md"><img src="../assets/covers/jarvis-uni-296687.webp" width="400" alt="守护发光核心的实验室射击游戏"></a><br>
 <b><a href="../works/jarvis-uni-296687.md">守护发光核心的实验室射击游戏</a></b><br>
-<sub>@⁠Jarvis_uni · ▶ 317 · ♥ 0</sub>
+<sub>@⁠Jarvis_uni · ▶ 320 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/starexgames2026-378598.md"><img src="../assets/covers/starexgames2026-378598.webp" width="400" alt="一次写出的完整 Rust 游戏"></a><br>
 <b><a href="../works/starexgames2026-378598.md">一次写出的完整 Rust 游戏</a></b><br>
-<sub>@⁠Starexgames2026 · ▶ 173 · ♥ 0</sub>
+<sub>@⁠Starexgames2026 · ▶ 180 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
@@ -178,7 +226,7 @@
 <td width="50%" valign="top">
 <a href="../works/ivanxai-526928.md"><img src="../assets/covers/ivanxai-526928.webp" width="400" alt="The Womb：单文件黑暗深坑游戏"></a><br>
 <b><a href="../works/ivanxai-526928.md">The Womb：单文件黑暗深坑游戏</a></b><br>
-<sub>@⁠ivanxAI · ▶ 54 · ♥ 0</sub>
+<sub>@⁠ivanxAI · ▶ 57 · ♥ 0</sub>
 </td>
 </tr>
 </table>

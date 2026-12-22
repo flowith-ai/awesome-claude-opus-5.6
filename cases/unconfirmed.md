@@ -3,50 +3,50 @@
 
 [← All categories](../README.md#categories) · [简体中文](unconfirmed.zh-CN.md)
 
-In these posts the author says only “Opus Next” or “routed Opus”, or isn’t sure whether it is 5.6 or 6. They may well be the same model, but the author did not name Opus 5.6, so they are kept here and **not counted** in the main list of 679.
+In these posts the author says only “Opus Next” or “routed Opus”, or isn’t sure whether it is 5.6 or 6. They may well be the same model, but the author did not name Opus 5.6, so they are kept here and **not counted** in the main list of 722.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/shneural-017291.md"><img src="../assets/covers/shneural-017291.webp" width="400" alt="Stained-glass pelican ad for a fake Claude model"></a><br>
 <b><a href="../works/shneural-017291.md">Stained-glass pelican ad for a fake Claude model</a></b><br>
-<sub>@⁠shneural · ▶ 710K · ♥ 8K</sub>
+<sub>@⁠shneural · ▶ 714K · ♥ 8K</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/synthwavedd-251240.md"><img src="../assets/covers/synthwavedd-251240.webp" width="400" alt="Dark parking garage in an 8-minute Blender film"></a><br>
 <b><a href="../works/synthwavedd-251240.md">Dark parking garage in an 8-minute Blender film</a></b><br>
-<sub>@⁠synthwavedd · ▶ 106K · ♥ 2.1K</sub>
+<sub>@⁠synthwavedd · ▶ 320K · ♥ 2.7K</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/jrpj2010-884140.md"><img src="../assets/covers/jrpj2010-884140.webp" width="400" alt="Japanese deck: the next version builds the next"></a><br>
 <b><a href="../works/jrpj2010-884140.md">Japanese deck: the next version builds the next</a></b><br>
-<sub>@⁠jrpj2010 · ▶ 400K · ♥ 767</sub>
+<sub>@⁠jrpj2010 · ▶ 400K · ♥ 765</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/chetaslua-382396.md"><img src="../assets/covers/chetaslua-382396.webp" width="400" alt="Dragon Ball kid cradling a light, all in code"></a><br>
 <b><a href="../works/chetaslua-382396.md">Dragon Ball kid cradling a light, all in code</a></b><br>
-<sub>@⁠chetaslua · ▶ 119K · ♥ 692</sub>
+<sub>@⁠chetaslua · ▶ 119K · ♥ 690</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/devteamdrew-550813.md"><img src="../assets/covers/devteamdrew-550813.webp" width="400" alt="Close-up eye with a planet in its pupil"></a><br>
 <b><a href="../works/devteamdrew-550813.md">Close-up eye with a planet in its pupil</a></b><br>
-<sub>@⁠devteamdrew · ▶ 23.5K · ♥ 582</sub>
+<sub>@⁠devteamdrew · ▶ 23.7K · ♥ 580</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/teortaxestex-076372.md"><img src="../assets/covers/teortaxestex-076372.webp" width="400" alt="Drill rig over glowing green veins, copper sky"></a><br>
 <b><a href="../works/teortaxestex-076372.md">Drill rig over glowing green veins, copper sky</a></b><br>
-<sub>@⁠teortaxesTex · ▶ 24K · ♥ 521</sub>
+<sub>@⁠teortaxesTex · ▶ 24.2K · ♥ 521</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/diegogarey-jpg-122937.md"><img src="../assets/covers/diegogarey-jpg-122937.webp" width="400" alt="Noisy TV-static opener to a 3D test reel"></a><br>
 <b><a href="../works/diegogarey-jpg-122937.md">Noisy TV-static opener to a 3D test reel</a></b><br>
-<sub>@⁠DiegoGarey_jpg · ▶ 34.9K · ♥ 452</sub>
+<sub>@⁠DiegoGarey_jpg · ▶ 35.2K · ♥ 454</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/gosrum-136472.md"><img src="../assets/covers/gosrum-136472.webp" width="400" alt="Periapsis: a hard orbital slingshot game"></a><br>
@@ -58,36 +58,36 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/shneural-242194.md"><img src="../assets/covers/shneural-242194.webp" width="400" alt="Stylish showreel: Claude type over a yellow sun"></a><br>
 <b><a href="../works/shneural-242194.md">Stylish showreel: Claude type over a yellow sun</a></b><br>
-<sub>@⁠shneural · ▶ 23.4K · ♥ 436</sub>
+<sub>@⁠shneural · ▶ 23.6K · ♥ 436</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/legit-api-111881.md"><img src="../assets/covers/legit-api-111881.webp" width="400" alt="Voxel pagoda garden on a giant sky turtle"></a><br>
 <b><a href="../works/legit-api-111881.md">Voxel pagoda garden on a giant sky turtle</a></b><br>
-<sub>@⁠legit_api · ▶ 47.6K · ♥ 428</sub>
+<sub>@⁠legit_api · ▶ 48K · ♥ 428</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/ailker-247095.md"><img src="../assets/covers/ailker-247095.webp" width="400" alt="Young man at a hazy riverbank, golden hour"></a><br>
 <b><a href="../works/ailker-247095.md">Young man at a hazy riverbank, golden hour</a></b><br>
-<sub>@⁠ailker · ▶ 2.1K · ♥ 401</sub>
+<sub>@⁠ailker · ▶ 2.1K · ♥ 370</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/maxt3chno-038367.md"><img src="../assets/covers/maxt3chno-038367.webp" width="400" alt="Playable Breaking Bad RV scene from two photos"></a><br>
 <b><a href="../works/maxt3chno-038367.md">Playable Breaking Bad RV scene from two photos</a></b><br>
-<sub>@⁠maxt3chno · ▶ 16.1K · ♥ 347</sub>
+<sub>@⁠maxt3chno · ▶ 16.5K · ♥ 346</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/spac89-751838.md"><img src="../assets/covers/spac89-751838.webp" width="400" alt="Shooting drones from a speedboat at sunset"></a><br>
 <b><a href="../works/spac89-751838.md">Shooting drones from a speedboat at sunset</a></b><br>
-<sub>@⁠SPAC89 · ▶ 13.1K · ♥ 292</sub>
+<sub>@⁠SPAC89 · ▶ 13.2K · ♥ 292</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/legit-api-929535.md"><img src="../assets/covers/legit-api-929535.webp" width="400" alt="Neon stickmen clash in a 30-second fight"></a><br>
 <b><a href="../works/legit-api-929535.md">Neon stickmen clash in a 30-second fight</a></b><br>
-<sub>@⁠legit_api · ▶ 22.6K · ♥ 264</sub>
+<sub>@⁠legit_api · ▶ 22.9K · ♥ 264</sub>
 </td>
 </tr>
 <tr>
@@ -99,31 +99,31 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/gamemangaanime-757556.md"><img src="../assets/covers/gamemangaanime-757556.webp" width="400" alt="Pixel RPG: sage and nun on a forest path"></a><br>
 <b><a href="../works/gamemangaanime-757556.md">Pixel RPG: sage and nun on a forest path</a></b><br>
-<sub>@⁠gamemangaanime · ▶ 12.3K · ♥ 185</sub>
+<sub>@⁠gamemangaanime · ▶ 12.4K · ♥ 186</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/maxt3chno-397703.md"><img src="../assets/covers/maxt3chno-397703.webp" width="400" alt="Spiked war hammer in Blender, three days apart"></a><br>
 <b><a href="../works/maxt3chno-397703.md">Spiked war hammer in Blender, three days apart</a></b><br>
-<sub>@⁠maxt3chno · ▶ 43.8K · ♥ 160</sub>
+<sub>@⁠maxt3chno · ▶ 43.9K · ♥ 160</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/legit-api-104034.md"><img src="../assets/covers/legit-api-104034.webp" width="400" alt="Stick-figure kung fu fight in a dojo with a gong"></a><br>
 <b><a href="../works/legit-api-104034.md">Stick-figure kung fu fight in a dojo with a gong</a></b><br>
-<sub>@⁠legit_api · ▶ 32K · ♥ 143</sub>
+<sub>@⁠legit_api · ▶ 32.2K · ♥ 143</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/vib3coded-862095.md"><img src="../assets/covers/vib3coded-862095.webp" width="400" alt="Atakebune fortress ship, torii in the water"></a><br>
 <b><a href="../works/vib3coded-862095.md">Atakebune fortress ship, torii in the water</a></b><br>
-<sub>@⁠vib3coded · ▶ 11.4K · ♥ 128</sub>
+<sub>@⁠vib3coded · ▶ 11.5K · ♥ 128</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/lemomo-ai-155013.md"><img src="../assets/covers/lemomo-ai-155013.webp" width="400" alt="Claude's own pick: a brass calligraphy machine"></a><br>
 <b><a href="../works/lemomo-ai-155013.md">Claude's own pick: a brass calligraphy machine</a></b><br>
-<sub>@⁠lemomo_ai · ▶ 17.4K · ♥ 126</sub>
+<sub>@⁠lemomo_ai · ▶ 17.5K · ♥ 126</sub>
 </td>
 </tr>
 <tr>
@@ -142,12 +142,12 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/teortaxestex-174288.md"><img src="../assets/covers/teortaxestex-174288.webp" width="400" alt="Two Worlds: dark orb over glowing teal water"></a><br>
 <b><a href="../works/teortaxestex-174288.md">Two Worlds: dark orb over glowing teal water</a></b><br>
-<sub>@⁠teortaxesTex · ▶ 16.4K · ♥ 108</sub>
+<sub>@⁠teortaxesTex · ▶ 17.4K · ♥ 109</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/haleeeemahh-573634.md"><img src="../assets/covers/haleeeemahh-573634.webp" width="400" alt="Hover racer skimming a red-rock canyon river"></a><br>
 <b><a href="../works/haleeeemahh-573634.md">Hover racer skimming a red-rock canyon river</a></b><br>
-<sub>@⁠Haleeeemahh · ▶ 4.1K · ♥ 107</sub>
+<sub>@⁠Haleeeemahh · ▶ 4.2K · ♥ 107</sub>
 </td>
 </tr>
 <tr>
@@ -159,26 +159,26 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/scottstts-292544.md"><img src="../assets/covers/scottstts-292544.webp" width="400" alt="Worn sci-fi corridor with a fern planter"></a><br>
 <b><a href="../works/scottstts-292544.md">Worn sci-fi corridor with a fern planter</a></b><br>
-<sub>@⁠scottstts · ▶ 2.9K · ♥ 87</sub>
+<sub>@⁠scottstts · ▶ 3K · ♥ 87</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/mr-salio-150377.md"><img src="../assets/covers/mr-salio-150377.webp" width="400" alt="Opus Next vs 5.5: baby dragon on a gold ring"></a><br>
 <b><a href="../works/mr-salio-150377.md">Opus Next vs 5.5: baby dragon on a gold ring</a></b><br>
-<sub>@⁠Mr_Salio · ▶ 6.7K · ♥ 84</sub>
+<sub>@⁠Mr_Salio · ▶ 6.8K · ♥ 84</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/zaht3zuo-127098.md"><img src="../assets/covers/zaht3zuo-127098.webp" width="400" alt="Lone walker on a mirror rice terrace: China"></a><br>
 <b><a href="../works/zaht3zuo-127098.md">Lone walker on a mirror rice terrace: China</a></b><br>
-<sub>@⁠zahT3zuo · ▶ 17.2K · ♥ 79</sub>
+<sub>@⁠zahT3zuo · ▶ 18.7K · ♥ 82</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/0xarvan-398880.md"><img src="../assets/covers/0xarvan-398880.webp" width="400" alt="Orange paraglider canopy above a sea of clouds"></a><br>
 <b><a href="../works/0xarvan-398880.md">Orange paraglider canopy above a sea of clouds</a></b><br>
-<sub>@⁠0xArvan · ▶ 4.1K · ♥ 70</sub>
+<sub>@⁠0xArvan · ▶ 4.1K · ♥ 67</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/omni1896837-509611.md"><img src="../assets/covers/omni1896837-509611.webp" width="400" alt="Tinkerer's desk with a tin bird, from 3 lines"></a><br>
@@ -190,36 +190,36 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/maxt3chno-654863.md"><img src="../assets/covers/maxt3chno-654863.webp" width="400" alt="Opus 5.5 vs Gemini 4 Neon: thorned crystal heart"></a><br>
 <b><a href="../works/maxt3chno-654863.md">Opus 5.5 vs Gemini 4 Neon: thorned crystal heart</a></b><br>
-<sub>@⁠maxt3chno · ▶ 5.9K · ♥ 53</sub>
+<sub>@⁠maxt3chno · ▶ 6.1K · ♥ 53</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/gavinpurcell-263324.md"><img src="../assets/covers/gavinpurcell-263324.webp" width="400" alt="Blocky hero tours every era of video games"></a><br>
 <b><a href="../works/gavinpurcell-263324.md">Blocky hero tours every era of video games</a></b><br>
-<sub>@⁠gavinpurcell · ▶ 3.5K · ♥ 49</sub>
+<sub>@⁠gavinpurcell · ▶ 3.6K · ♥ 49</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/maxt3chno-839152.md"><img src="../assets/covers/maxt3chno-839152.webp" width="400" alt="Rusted Mad Max battle truck you can drive"></a><br>
+<b><a href="../works/maxt3chno-839152.md">Rusted Mad Max battle truck you can drive</a></b><br>
+<sub>@⁠maxt3chno · ▶ 2.9K · ♥ 49</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/wholyv-226045.md"><img src="../assets/covers/wholyv-226045.webp" width="400" alt="Human evolution, from an ape in the jungle"></a><br>
 <b><a href="../works/wholyv-226045.md">Human evolution, from an ape in the jungle</a></b><br>
 <sub>@⁠wholyv · ▶ 4K · ♥ 48</sub>
 </td>
-<td width="50%" valign="top">
-<a href="../works/maxt3chno-839152.md"><img src="../assets/covers/maxt3chno-839152.webp" width="400" alt="Rusted Mad Max battle truck you can drive"></a><br>
-<b><a href="../works/maxt3chno-839152.md">Rusted Mad Max battle truck you can drive</a></b><br>
-<sub>@⁠maxt3chno · ▶ 2.7K · ♥ 48</sub>
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/itsmeajaykv-428281.md"><img src="../assets/covers/itsmeajaykv-428281.webp" width="400" alt="Glass marble holding a spiral galaxy"></a><br>
-<b><a href="../works/itsmeajaykv-428281.md">Glass marble holding a spiral galaxy</a></b><br>
-<sub>@⁠ItsmeAjayKV · ▶ 2.2K · ♥ 44</sub>
-</td>
-<td width="50%" valign="top">
 <a href="../works/andreysuperior-231128.md"><img src="../assets/covers/andreysuperior-231128.webp" width="400" alt="Four models, one 3D character, side by side"></a><br>
 <b><a href="../works/andreysuperior-231128.md">Four models, one 3D character, side by side</a></b><br>
-<sub>@⁠andreysuperior · ▶ 3.7K · ♥ 43</sub>
+<sub>@⁠andreysuperior · ▶ 3.8K · ♥ 43</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/itsmeajaykv-428281.md"><img src="../assets/covers/itsmeajaykv-428281.webp" width="400" alt="Glass marble holding a spiral galaxy"></a><br>
+<b><a href="../works/itsmeajaykv-428281.md">Glass marble holding a spiral galaxy</a></b><br>
+<sub>@⁠ItsmeAjayKV · ▶ 2.2K · ♥ 43</sub>
 </td>
 </tr>
 <tr>
@@ -241,33 +241,33 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <sub>@⁠hakmgpt · ▶ 1.5K · ♥ 36</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/rileyralmuto-999555.md"><img src="../assets/covers/rileyralmuto-999555.webp" width="400" alt="The Loom: a lighthouse in blue haze, all in code"></a><br>
-<b><a href="../works/rileyralmuto-999555.md">The Loom: a lighthouse in blue haze, all in code</a></b><br>
-<sub>@⁠RileyRalmuto · ▶ 1.5K · ♥ 34</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="../works/0xmurasame-743089.md"><img src="../assets/covers/0xmurasame-743089.webp" width="400" alt="Opus Next vs GPT-6.2 Astra: storm rocket launch"></a><br>
 <b><a href="../works/0xmurasame-743089.md">Opus Next vs GPT-6.2 Astra: storm rocket launch</a></b><br>
 <sub>@⁠0xmurasame · ▶ 2.4K · ♥ 33</sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/rileyralmuto-999555.md"><img src="../assets/covers/rileyralmuto-999555.webp" width="400" alt="The Loom: a lighthouse in blue haze, all in code"></a><br>
+<b><a href="../works/rileyralmuto-999555.md">The Loom: a lighthouse in blue haze, all in code</a></b><br>
+<sub>@⁠RileyRalmuto · ▶ 1.5K · ♥ 33</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/ainthropos-854824.md"><img src="../assets/covers/ainthropos-854824.webp" width="400" alt="Nacre: a stained-glass hall in a 700 KB game"></a><br>
 <b><a href="../works/ainthropos-854824.md">Nacre: a stained-glass hall in a 700 KB game</a></b><br>
-<sub>@⁠Ainthropos · ▶ 13.5K · ♥ 31</sub>
+<sub>@⁠Ainthropos · ▶ 13.6K · ♥ 31</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/shmopixbzn-655402.md"><img src="../assets/covers/shmopixbzn-655402.webp" width="400" alt="Astra 6.3 vs Claude 5.6: retro racer at dusk"></a><br>
+<b><a href="../works/shmopixbzn-655402.md">Astra 6.3 vs Claude 5.6: retro racer at dusk</a></b><br>
+<sub>@⁠shmopixbzn · ▶ 5.7K · ♥ 30</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/diegogarey-jpg-790774.md"><img src="../assets/covers/diegogarey-jpg-790774.webp" width="400" alt="Paper marionettes casting a monster's shadow"></a><br>
 <b><a href="../works/diegogarey-jpg-790774.md">Paper marionettes casting a monster's shadow</a></b><br>
 <sub>@⁠DiegoGarey_jpg · ▶ 1.8K · ♥ 30</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/shmopixbzn-655402.md"><img src="../assets/covers/shmopixbzn-655402.webp" width="400" alt="Astra 6.3 vs Claude 5.6: retro racer at dusk"></a><br>
-<b><a href="../works/shmopixbzn-655402.md">Astra 6.3 vs Claude 5.6: retro racer at dusk</a></b><br>
-<sub>@⁠shmopixbzn · ▶ 5.5K · ♥ 29</sub>
 </td>
 </tr>
 <tr>
@@ -286,12 +286,12 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/0xclodex-908117.md"><img src="../assets/covers/0xclodex-908117.webp" width="400" alt="Sonnet Next vs Opus Next: rainy night highway"></a><br>
 <b><a href="../works/0xclodex-908117.md">Sonnet Next vs Opus Next: rainy night highway</a></b><br>
-<sub>@⁠0xClodex · ▶ 2.8K · ♥ 26</sub>
+<sub>@⁠0xClodex · ▶ 2.9K · ♥ 26</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/gamemangaanime-482091.md"><img src="../assets/covers/gamemangaanime-482091.webp" width="400" alt="Pixel RPG: hero and priest cross a lava cave"></a><br>
 <b><a href="../works/gamemangaanime-482091.md">Pixel RPG: hero and priest cross a lava cave</a></b><br>
-<sub>@⁠gamemangaanime · ▶ 14.1K · ♥ 23</sub>
+<sub>@⁠gamemangaanime · ▶ 14.2K · ♥ 23</sub>
 </td>
 </tr>
 <tr>
@@ -303,7 +303,7 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/sai0xgen-398887.md"><img src="../assets/covers/sai0xgen-398887.webp" width="400" alt="White furry face at a porthole above Earth"></a><br>
 <b><a href="../works/sai0xgen-398887.md">White furry face at a porthole above Earth</a></b><br>
-<sub>@⁠sai0xgen · ▶ 1.5K · ♥ 20</sub>
+<sub>@⁠sai0xgen · ▶ 1.7K · ♥ 20</sub>
 </td>
 </tr>
 <tr>
@@ -327,7 +327,7 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/aapakari-051045.md"><img src="../assets/covers/aapakari-051045.webp" width="400" alt="SVG pelican code from a mystery A/B test"></a><br>
 <b><a href="../works/aapakari-051045.md">SVG pelican code from a mystery A/B test</a></b><br>
-<sub>@⁠aapakari · ▶ 788 · ♥ 16</sub>
+<sub>@⁠aapakari · ▶ 796 · ♥ 15</sub>
 </td>
 </tr>
 <tr>
@@ -339,7 +339,7 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/alexandrebobeda-613645.md"><img src="../assets/covers/alexandrebobeda-613645.webp" width="400" alt="Dark Deco: red car in an ink-noir art deco city"></a><br>
 <b><a href="../works/alexandrebobeda-613645.md">Dark Deco: red car in an ink-noir art deco city</a></b><br>
-<sub>@⁠alexandrebobeda · ▶ 640 · ♥ 13</sub>
+<sub>@⁠alexandrebobeda · ▶ 742 · ♥ 14</sub>
 </td>
 </tr>
 <tr>
@@ -363,7 +363,7 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/omedvibecodes-296312.md"><img src="../assets/covers/omedvibecodes-296312.webp" width="400" alt="Black Holes: a scrolling descent in 17 steps"></a><br>
 <b><a href="../works/omedvibecodes-296312.md">Black Holes: a scrolling descent in 17 steps</a></b><br>
-<sub>@⁠OmedVibeCodes · ▶ 810 · ♥ 11</sub>
+<sub>@⁠OmedVibeCodes · ▶ 816 · ♥ 11</sub>
 </td>
 </tr>
 <tr>
@@ -387,86 +387,86 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/diegogarey-jpg-126395.md"><img src="../assets/covers/diegogarey-jpg-126395.webp" width="400" alt="Aranza's Bookmas: a Christmas storybook title"></a><br>
 <b><a href="../works/diegogarey-jpg-126395.md">Aranza's Bookmas: a Christmas storybook title</a></b><br>
-<sub>@⁠DiegoGarey_jpg · ▶ 501 · ♥ 8</sub>
+<sub>@⁠DiegoGarey_jpg · ▶ 504 · ♥ 8</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/qingzhoucloud-967233.md"><img src="../assets/covers/qingzhoucloud-967233.webp" width="400" alt="Peacock with a fanned tail riding a bicycle"></a><br>
 <b><a href="../works/qingzhoucloud-967233.md">Peacock with a fanned tail riding a bicycle</a></b><br>
-<sub>@⁠qingzhoucloud · ▶ 335 · ♥ 7</sub>
+<sub>@⁠qingzhoucloud · ▶ 339 · ♥ 7</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/toneskit-011030.md"><img src="../assets/covers/toneskit-011030.webp" width="400" alt="Stickman Sith vs Jedi duel under an eclipse"></a><br>
 <b><a href="../works/toneskit-011030.md">Stickman Sith vs Jedi duel under an eclipse</a></b><br>
-<sub>@⁠ToneSkit · ▶ 303 · ♥ 7</sub>
+<sub>@⁠ToneSkit · ▶ 312 · ♥ 7</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/godpapa-tech-564361.md"><img src="../assets/covers/godpapa-tech-564361.webp" width="400" alt="Mech with a skull in a green glass dome"></a><br>
 <b><a href="../works/godpapa-tech-564361.md">Mech with a skull in a green glass dome</a></b><br>
-<sub>@⁠Godpapa_tech · ▶ 337 · ♥ 6</sub>
+<sub>@⁠Godpapa_tech · ▶ 356 · ♥ 6</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/qingzhoucloud-236244.md"><img src="../assets/covers/qingzhoucloud-236244.webp" width="400" alt="Giraffe in a scarf cycling at savanna sunset"></a><br>
 <b><a href="../works/qingzhoucloud-236244.md">Giraffe in a scarf cycling at savanna sunset</a></b><br>
-<sub>@⁠qingzhoucloud · ▶ 598 · ♥ 5</sub>
+<sub>@⁠qingzhoucloud · ▶ 602 · ♥ 5</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/mikeluan123-069507.md"><img src="../assets/covers/mikeluan123-069507.webp" width="400" alt="Endless dungeon whose map an LLM writes live"></a><br>
 <b><a href="../works/mikeluan123-069507.md">Endless dungeon whose map an LLM writes live</a></b><br>
-<sub>@⁠mikeluan123 · ▶ 378 · ♥ 5</sub>
+<sub>@⁠mikeluan123 · ▶ 388 · ♥ 5</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/zrzpnu8mrfkb91d-941213.md"><img src="../assets/covers/zrzpnu8mrfkb91d-941213.webp" width="400" alt="Particle galaxy swirling into a golden core"></a><br>
 <b><a href="../works/zrzpnu8mrfkb91d-941213.md">Particle galaxy swirling into a golden core</a></b><br>
-<sub>@⁠ZRZPNu8MrFkB91D · ▶ 197 · ♥ 5</sub>
+<sub>@⁠ZRZPNu8MrFkB91D · ▶ 200 · ♥ 5</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/sadalbert10-449150.md"><img src="../assets/covers/sadalbert10-449150.webp" width="400" alt="Dario reacts to an ASI claim: a meme edit"></a><br>
 <b><a href="../works/sadalbert10-449150.md">Dario reacts to an ASI claim: a meme edit</a></b><br>
-<sub>@⁠SadAlbert10 · ▶ 766 · ♥ 4</sub>
+<sub>@⁠SadAlbert10 · ▶ 767 · ♥ 4</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/qingzhoucloud-267759.md"><img src="../assets/covers/qingzhoucloud-267759.webp" width="400" alt="Three-masted pirate ship on open water"></a><br>
 <b><a href="../works/qingzhoucloud-267759.md">Three-masted pirate ship on open water</a></b><br>
-<sub>@⁠qingzhoucloud · ▶ 665 · ♥ 4</sub>
+<sub>@⁠qingzhoucloud · ▶ 666 · ♥ 4</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/catsoup66-714630.md"><img src="../assets/covers/catsoup66-714630.webp" width="400" alt="The Secret Garden as paper-puppet stop-motion"></a><br>
 <b><a href="../works/catsoup66-714630.md">The Secret Garden as paper-puppet stop-motion</a></b><br>
-<sub>@⁠catsoup66 · ▶ 319 · ♥ 4</sub>
+<sub>@⁠catsoup66 · ▶ 325 · ♥ 4</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/misadev4-276731.md"><img src="../assets/covers/misadev4-276731.webp" width="400" alt="Vintage film-leader countdown opens an animation"></a><br>
 <b><a href="../works/misadev4-276731.md">Vintage film-leader countdown opens an animation</a></b><br>
-<sub>@⁠MisaDev4 · ▶ 213 · ♥ 4</sub>
+<sub>@⁠MisaDev4 · ▶ 226 · ♥ 4</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/simancrypto-795135.md"><img src="../assets/covers/simancrypto-795135.webp" width="400" alt="'BREAKING' siren banner on a lime-pink gradient"></a><br>
 <b><a href="../works/simancrypto-795135.md">'BREAKING' siren banner on a lime-pink gradient</a></b><br>
-<sub>@⁠SimanCrypto · ▶ 189 · ♥ 4</sub>
+<sub>@⁠SimanCrypto · ▶ 203 · ♥ 4</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/gamemangaanime-088102.md"><img src="../assets/covers/gamemangaanime-088102.webp" width="400" alt="Japanese shrine horror, score and all in code"></a><br>
 <b><a href="../works/gamemangaanime-088102.md">Japanese shrine horror, score and all in code</a></b><br>
-<sub>@⁠gamemangaanime · ▶ 770 · ♥ 3</sub>
+<sub>@⁠gamemangaanime · ▶ 777 · ♥ 3</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/coderrw11326-577003.md"><img src="../assets/covers/coderrw11326-577003.webp" width="400" alt="Fox in a red scarf before a moonlit window, SVG"></a><br>
 <b><a href="../works/coderrw11326-577003.md">Fox in a red scarf before a moonlit window, SVG</a></b><br>
-<sub>@⁠CoderRw11326 · ▶ 470 · ♥ 3</sub>
+<sub>@⁠CoderRw11326 · ▶ 480 · ♥ 3</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/mesmerlord-286037.md"><img src="../assets/covers/mesmerlord-286037.webp" width="400" alt="Opus Next vs Fable 5.2: 'Sees the screen' promo"></a><br>
@@ -478,7 +478,7 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/linxule-630979.md"><img src="../assets/covers/linxule-630979.webp" width="400" alt="Ink-wash bamboo forest opens a code lion dance"></a><br>
 <b><a href="../works/linxule-630979.md">Ink-wash bamboo forest opens a code lion dance</a></b><br>
-<sub>@⁠LinXule · ▶ 363 · ♥ 2</sub>
+<sub>@⁠LinXule · ▶ 380 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/deepwhitman-459534.md"><img src="../assets/covers/deepwhitman-459534.webp" width="400" alt="Pardon Me: play a turkey dodging the farmer"></a><br>
@@ -490,24 +490,24 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/luvio8888-077812.md"><img src="../assets/covers/luvio8888-077812.webp" width="400" alt="Pixel-art promo for Claude Shield, a macOS tool"></a><br>
 <b><a href="../works/luvio8888-077812.md">Pixel-art promo for Claude Shield, a macOS tool</a></b><br>
-<sub>@⁠Luvio8888 · ▶ 179 · ♥ 2</sub>
+<sub>@⁠Luvio8888 · ▶ 183 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/lvimalaraj58120-003264.md"><img src="../assets/covers/lvimalaraj58120-003264.webp" width="400" alt="Cedar Coast: red supercar on a forest track"></a><br>
-<b><a href="../works/lvimalaraj58120-003264.md">Cedar Coast: red supercar on a forest track</a></b><br>
-<sub>@⁠LVimalaraj58120 · ▶ 149 · ♥ 2</sub>
+<a href="../works/jannispkz-503699.md"><img src="../assets/covers/jannispkz-503699.webp" width="400" alt="Pikzels ad: a wall of loud YouTube thumbnails"></a><br>
+<b><a href="../works/jannispkz-503699.md">Pikzels ad: a wall of loud YouTube thumbnails</a></b><br>
+<sub>@⁠jannispkz · ▶ 157 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../works/jannispkz-503699.md"><img src="../assets/covers/jannispkz-503699.webp" width="400" alt="Pikzels ad: a wall of loud YouTube thumbnails"></a><br>
-<b><a href="../works/jannispkz-503699.md">Pikzels ad: a wall of loud YouTube thumbnails</a></b><br>
-<sub>@⁠jannispkz · ▶ 136 · ♥ 2</sub>
+<a href="../works/lvimalaraj58120-003264.md"><img src="../assets/covers/lvimalaraj58120-003264.webp" width="400" alt="Cedar Coast: red supercar on a forest track"></a><br>
+<b><a href="../works/lvimalaraj58120-003264.md">Cedar Coast: red supercar on a forest track</a></b><br>
+<sub>@⁠LVimalaraj58120 · ▶ 153 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/jannispkz-781885.md"><img src="../assets/covers/jannispkz-781885.webp" width="400" alt="Slop parody: 'She opened the fridge… GONE WRONG'"></a><br>
 <b><a href="../works/jannispkz-781885.md">Slop parody: 'She opened the fridge… GONE WRONG'</a></b><br>
-<sub>@⁠jannispkz · ▶ 105 · ♥ 2</sub>
+<sub>@⁠jannispkz · ▶ 118 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
@@ -526,12 +526,12 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/cayden970207-241338.md"><img src="../assets/covers/cayden970207-241338.webp" width="400" alt="Stippled karst peak with a pagoda and moon"></a><br>
 <b><a href="../works/cayden970207-241338.md">Stippled karst peak with a pagoda and moon</a></b><br>
-<sub>@⁠Cayden970207 · ▶ 472 · ♥ 1</sub>
+<sub>@⁠Cayden970207 · ▶ 601 · ♥ 1</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/catsoup66-536750.md"><img src="../assets/covers/catsoup66-536750.webp" width="400" alt="Open ocean glittering under a high sun, in code"></a><br>
 <b><a href="../works/catsoup66-536750.md">Open ocean glittering under a high sun, in code</a></b><br>
-<sub>@⁠catsoup66 · ▶ 272 · ♥ 1</sub>
+<sub>@⁠catsoup66 · ▶ 277 · ♥ 1</sub>
 </td>
 </tr>
 <tr>
@@ -541,45 +541,45 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <sub>@⁠TheDigitalRep · ▶ 218 · ♥ 1</sub>
 </td>
 <td width="50%" valign="top">
-<a href="../works/majr46703487779-815750.md"><img src="../assets/covers/majr46703487779-815750.webp" width="400" alt="Empty Yamanote train at 1 a.m.: anomaly horror"></a><br>
-<b><a href="../works/majr46703487779-815750.md">Empty Yamanote train at 1 a.m.: anomaly horror</a></b><br>
-<sub>@⁠Majr46703487779 · ▶ 157 · ♥ 1</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="../works/antonodelski-451290.md"><img src="../assets/covers/antonodelski-451290.webp" width="400" alt="Opus Next vs GPT-6.3 Astra: desert lizard chase"></a><br>
 <b><a href="../works/antonodelski-451290.md">Opus Next vs GPT-6.3 Astra: desert lizard chase</a></b><br>
-<sub>@⁠AntonOdelski · ▶ 112 · ♥ 1</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/hktom19991108-875678.md"><img src="../assets/covers/hktom19991108-875678.webp" width="400" alt="Miku on a starry path in a fan music video"></a><br>
-<b><a href="../works/hktom19991108-875678.md">Miku on a starry path in a fan music video</a></b><br>
-<sub>@⁠hktom19991108 · ▶ 90 · ♥ 1</sub>
+<sub>@⁠AntonOdelski · ▶ 162 · ♥ 1</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/majr46703487779-815750.md"><img src="../assets/covers/majr46703487779-815750.webp" width="400" alt="Empty Yamanote train at 1 a.m.: anomaly horror"></a><br>
+<b><a href="../works/majr46703487779-815750.md">Empty Yamanote train at 1 a.m.: anomaly horror</a></b><br>
+<sub>@⁠Majr46703487779 · ▶ 159 · ♥ 1</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/xulijian1994-612207.md"><img src="../assets/covers/xulijian1994-612207.webp" width="400" alt="Dusk island road built for a cycling pelican"></a><br>
 <b><a href="../works/xulijian1994-612207.md">Dusk island road built for a cycling pelican</a></b><br>
-<sub>@⁠xulijian1994 · ▶ 649 · ♥ 0</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/mesmerlord-267427.md"><img src="../assets/covers/mesmerlord-267427.webp" width="400" alt="Opus Next vs Fable 5.2: 'CODE' in liquid swirls"></a><br>
-<b><a href="../works/mesmerlord-267427.md">Opus Next vs Fable 5.2: 'CODE' in liquid swirls</a></b><br>
-<sub>@⁠mesmerlord · ▶ 183 · ♥ 0</sub>
+<sub>@⁠xulijian1994 · ▶ 651 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/mesmerlord-267427.md"><img src="../assets/covers/mesmerlord-267427.webp" width="400" alt="Opus Next vs Fable 5.2: 'CODE' in liquid swirls"></a><br>
+<b><a href="../works/mesmerlord-267427.md">Opus Next vs Fable 5.2: 'CODE' in liquid swirls</a></b><br>
+<sub>@⁠mesmerlord · ▶ 186 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/oryuuuuuuai-784729.md"><img src="../assets/covers/oryuuuuuuai-784729.webp" width="400" alt="Packed sand arena awaiting a Naruto–Sasuke duel"></a><br>
 <b><a href="../works/oryuuuuuuai-784729.md">Packed sand arena awaiting a Naruto–Sasuke duel</a></b><br>
-<sub>@⁠oryuuuuuuAI · ▶ 107 · ♥ 0</sub>
+<sub>@⁠oryuuuuuuAI · ▶ 109 · ♥ 0</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/thedigitalrep-194629.md"><img src="../assets/covers/thedigitalrep-194629.webp" width="400" alt="Apollo 11's Saturn V on the pad, one HTML file"></a><br>
 <b><a href="../works/thedigitalrep-194629.md">Apollo 11's Saturn V on the pad, one HTML file</a></b><br>
 <sub>@⁠TheDigitalRep · ▶ 101 · ♥ 0</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/hktom19991108-875678.md"><img src="../assets/covers/hktom19991108-875678.webp" width="400" alt="Miku on a starry path in a fan music video"></a><br>
+<b><a href="../works/hktom19991108-875678.md">Miku on a starry path in a fan music video</a></b><br>
+<sub>@⁠hktom19991108 · ▶ 94 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
@@ -591,27 +591,22 @@ In these posts the author says only “Opus Next” or “routed Opus”, or isn
 <td width="50%" valign="top">
 <a href="../works/bigweb-662716.md"><img src="../assets/covers/bigweb-662716.webp" width="400" alt="Claude 5.6 vs Astra 6.3: steampunk airship city"></a><br>
 <b><a href="../works/bigweb-662716.md">Claude 5.6 vs Astra 6.3: steampunk airship city</a></b><br>
-<sub>@⁠bigweb__ · ▶ 67 · ♥ 0</sub>
+<sub>@⁠bigweb__ · ▶ 75 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/xfroty-854061.md"><img src="../assets/covers/xfroty-854061.webp" width="400" alt="Lifelike SVG pelican on a green bicycle"></a><br>
 <b><a href="../works/xfroty-854061.md">Lifelike SVG pelican on a green bicycle</a></b><br>
-<sub>@⁠XFroty · ▶ 62 · ♥ 0</sub>
+<sub>@⁠XFroty · ▶ 64 · ♥ 0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/decker502-386599.md"><img src="../assets/covers/decker502-386599.webp" width="400" alt="Basketball hovering over a rusty oil-field pipe"></a><br>
 <b><a href="../works/decker502-386599.md">Basketball hovering over a rusty oil-field pipe</a></b><br>
-<sub>@⁠decker502 · ▶ 32 · ♥ 0</sub>
+<sub>@⁠decker502 · ▶ 36 · ♥ 0</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="../works/doggi75050-948702.md"><img src="../assets/covers/doggi75050-948702.webp" width="400" alt="Tram, fruit stalls and bunting on a sunny street"></a><br>
-<b><a href="../works/doggi75050-948702.md">Tram, fruit stalls and bunting on a sunny street</a></b><br>
-<sub>@⁠doggi75050 · ▶ 7 · ♥ 0</sub>
-</td>
 <td width="50%" valign="top">
 <a href="../works/thebreakdownsi-887189.md"><img src="../assets/covers/thebreakdownsi-887189.webp" width="400" alt="Rider on a giant white bird crossing a market"></a><br>
 <b><a href="../works/thebreakdownsi-887189.md">Rider on a giant white bird crossing a market</a></b><br>

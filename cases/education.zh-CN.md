@@ -3,86 +3,103 @@
 
 [← 全部分类](../README.zh-CN.md#categories) · [English](education.md)
 
-<sub>13 件 · 按点赞排序</sub>
+<sub>16 件 · 按点赞排序</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/dummerspast39-824662.md"><img src="../assets/covers/dummerspast39-824662.webp" width="400" alt="60秒讲解：若P=BQP加密会怎样"></a><br>
 <b><a href="../works/dummerspast39-824662.md">60秒讲解：若P=BQP加密会怎样</a></b><br>
-<sub>@⁠dummerspast39 · ▶ 36.6万 · ♥ 2,583</sub>
+<sub>@⁠dummerspast39 · ▶ 36.7万 · ♥ 2,580</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/0xmovez-851003.md"><img src="../assets/covers/0xmovez-851003.webp" width="400" alt="浏览器里焊接接线的 3D 树莓派"></a><br>
 <b><a href="../works/0xmovez-851003.md">浏览器里焊接接线的 3D 树莓派</a></b><br>
-<sub>@⁠0xMovez · ▶ 11.8万 · ♥ 2,088</sub>
+<sub>@⁠0xMovez · ▶ 11.9万 · ♥ 2,095</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/emollick-699390.md"><img src="../assets/covers/emollick-699390.webp" width="400" alt="用黄铜齿轮和线绳做的语言模型"></a><br>
+<b><a href="../works/emollick-699390.md">用黄铜齿轮和线绳做的语言模型</a></b><br>
+<sub>@⁠emollick · ▶ 9万 · ♥ 1,119</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/lemomo-ai-921199.md"><img src="../assets/covers/lemomo-ai-921199.webp" width="400" alt="天上来信：一片雪花落下五千米"></a><br>
 <b><a href="../works/lemomo-ai-921199.md">天上来信：一片雪花落下五千米</a></b><br>
-<sub>@⁠lemomo_ai · ▶ 8,014 · ♥ 91</sub>
+<sub>@⁠lemomo_ai · ▶ 8,059 · ♥ 91</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/dummerspast39-444434.md"><img src="../assets/covers/dummerspast39-444434.webp" width="400" alt="abc 猜想：500 页证明之争"></a><br>
 <b><a href="../works/dummerspast39-444434.md">abc 猜想：500 页证明之争</a></b><br>
 <sub>@⁠dummerspast39 · ▶ 1万 · ♥ 77</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/explorax-891075.md"><img src="../assets/covers/explorax-891075.webp" width="400" alt="B-25 轰炸机引擎 3D 拆解讲解"></a><br>
 <b><a href="../works/explorax-891075.md">B-25 轰炸机引擎 3D 拆解讲解</a></b><br>
-<sub>@⁠exploraX_ · ▶ 3,959 · ♥ 61</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/shashin-bhaskar-898917.md"><img src="../assets/covers/shashin-bhaskar-898917.webp" width="400" alt="扁平插画讲黎曼猜想"></a><br>
-<b><a href="../works/shashin-bhaskar-898917.md">扁平插画讲黎曼猜想</a></b><br>
-<sub>@⁠shashin_bhaskar · ▶ 3,675 · ♥ 25</sub>
+<sub>@⁠exploraX_ · ▶ 4,026 · ♥ 62</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/shashin-bhaskar-898917.md"><img src="../assets/covers/shashin-bhaskar-898917.webp" width="400" alt="扁平插画讲黎曼猜想"></a><br>
+<b><a href="../works/shashin-bhaskar-898917.md">扁平插画讲黎曼猜想</a></b><br>
+<sub>@⁠shashin_bhaskar · ▶ 3,679 · ♥ 25</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/anstapnever-589023.md"><img src="../assets/covers/anstapnever-589023.webp" width="400" alt="地图动画：荷兰人用曼哈顿换肉豆蔻"></a><br>
 <b><a href="../works/anstapnever-589023.md">地图动画：荷兰人用曼哈顿换肉豆蔻</a></b><br>
-<sub>@⁠anstapnever · ▶ 1,696 · ♥ 22</sub>
+<sub>@⁠anstapnever · ▶ 1,736 · ♥ 22</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/dorianxxbt-010386.md"><img src="../assets/covers/dorianxxbt-010386.webp" width="400" alt="透视手枪击发模拟，零件一目了然"></a><br>
 <b><a href="../works/dorianxxbt-010386.md">透视手枪击发模拟，零件一目了然</a></b><br>
-<sub>@⁠Dorianxxbt · ▶ 1,086 · ♥ 9</sub>
+<sub>@⁠Dorianxxbt · ▶ 1,352 · ♥ 9</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/adocomplete-579811.md"><img src="../assets/covers/adocomplete-579811.webp" width="400" alt="点一下水滴，掉进显微镜下的池塘"></a><br>
+<b><a href="../works/adocomplete-579811.md">点一下水滴，掉进显微镜下的池塘</a></b><br>
+<sub>@⁠adocomplete · ▶ 319 · ♥ 3</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/thinkszyg-748656.md"><img src="../assets/covers/thinkszyg-748656.webp" width="400" alt="被禁运的 HBM，华为自己设计一颗"></a><br>
 <b><a href="../works/thinkszyg-748656.md">被禁运的 HBM，华为自己设计一颗</a></b><br>
-<sub>@⁠thinkszyg · ▶ 459 · ♥ 2</sub>
+<sub>@⁠thinkszyg · ▶ 463 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/thinkszyg-362401.md"><img src="../assets/covers/thinkszyg-362401.webp" width="400" alt="华为折叠屏藏了两块磁铁压平折痕"></a><br>
 <b><a href="../works/thinkszyg-362401.md">华为折叠屏藏了两块磁铁压平折痕</a></b><br>
-<sub>@⁠thinkszyg · ▶ 218 · ♥ 2</sub>
+<sub>@⁠thinkszyg · ▶ 222 · ♥ 2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="../works/adocomplete-976061.md"><img src="../assets/covers/adocomplete-976061.webp" width="400" alt="画个户型图，拍下手，听房间回声"></a><br>
+<b><a href="../works/adocomplete-976061.md">画个户型图，拍下手，听房间回声</a></b><br>
+<sub>@⁠adocomplete · ▶ 221 · ♥ 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="../works/adocomplete-747208.md"><img src="../assets/covers/adocomplete-747208.webp" width="400" alt="从掌机游戏一路放大到一个晶体管"></a><br>
+<b><a href="../works/adocomplete-747208.md">从掌机游戏一路放大到一个晶体管</a></b><br>
+<sub>@⁠adocomplete · ▶ 210 · ♥ 2</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/sadkay0k1-526367.md"><img src="../assets/covers/sadkay0k1-526367.webp" width="400" alt="P 与 NP 网站：暮色里的黄色船身"></a><br>
 <b><a href="../works/sadkay0k1-526367.md">P 与 NP 网站：暮色里的黄色船身</a></b><br>
-<sub>@⁠sadkay0k1 · ▶ 88 · ♥ 2</sub>
+<sub>@⁠sadkay0k1 · ▶ 98 · ♥ 2</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/thinkszyg-875024.md"><img src="../assets/covers/thinkszyg-875024.webp" width="400" alt="两根线哪根更慢？折叠芯片讲解"></a><br>
 <b><a href="../works/thinkszyg-875024.md">两根线哪根更慢？折叠芯片讲解</a></b><br>
-<sub>@⁠thinkszyg · ▶ 215 · ♥ 1</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="../works/guowseu-133452.md"><img src="../assets/covers/guowseu-133452.webp" width="400" alt="58 秒看懂四渡赤水"></a><br>
-<b><a href="../works/guowseu-133452.md">58 秒看懂四渡赤水</a></b><br>
-<sub>@⁠guowseu · ▶ 148 · ♥ 0</sub>
+<sub>@⁠thinkszyg · ▶ 219 · ♥ 1</sub>
 </td>
 </tr>
 </table>

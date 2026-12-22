@@ -3,26 +3,26 @@
 
 [← All categories](../README.md#categories) · [简体中文](visuals.zh-CN.md)
 
-<sub>15 works · most liked first</sub>
+<sub>16 works · most liked first</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/leviwoyun-443535.md"><img src="../assets/covers/leviwoyun-443535.webp" width="400" alt="Chinese ink painting where every stroke is code"></a><br>
 <b><a href="../works/leviwoyun-443535.md">Chinese ink painting where every stroke is code</a></b><br>
-<sub>@⁠Leviwoyun · ▶ 11.1K · ♥ 102</sub>
+<sub>@⁠Leviwoyun · ▶ 11.4K · ♥ 103</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/j4kcdq-944166.md"><img src="../assets/covers/j4kcdq-944166.webp" width="400" alt="Black hole wrapped in fiery fur, one HTML file"></a><br>
 <b><a href="../works/j4kcdq-944166.md">Black hole wrapped in fiery fur, one HTML file</a></b><br>
-<sub>@⁠j4kcdq · ▶ 3.7K · ♥ 50</sub>
+<sub>@⁠j4kcdq · ▶ 3.7K · ♥ 49</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/motion-viz-555158.md"><img src="../assets/covers/motion-viz-555158.webp" width="400" alt="Plush-toy dress run through a 1200 DPI scanner"></a><br>
 <b><a href="../works/motion-viz-555158.md">Plush-toy dress run through a 1200 DPI scanner</a></b><br>
-<sub>@⁠Motion_Viz · ▶ 2.8K · ♥ 46</sub>
+<sub>@⁠Motion_Viz · ▶ 2.8K · ♥ 47</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/aura-uniiiii-514894.md"><img src="../assets/covers/aura-uniiiii-514894.webp" width="400" alt="Pelican courier delivers through a rainstorm"></a><br>
@@ -34,63 +34,68 @@
 <td width="50%" valign="top">
 <a href="../works/rjasonha-478565.md"><img src="../assets/covers/rjasonha-478565.webp" width="400" alt="Interstellar-style black hole, swirling gold"></a><br>
 <b><a href="../works/rjasonha-478565.md">Interstellar-style black hole, swirling gold</a></b><br>
-<sub>@⁠RJasonHA · ▶ 1.2K · ♥ 23</sub>
+<sub>@⁠RJasonHA · ▶ 1.3K · ♥ 23</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/maindrovex-199528.md"><img src="../assets/covers/maindrovex-199528.webp" width="400" alt="Straw-hat warrior vs a green pixel dragon"></a><br>
 <b><a href="../works/maindrovex-199528.md">Straw-hat warrior vs a green pixel dragon</a></b><br>
-<sub>@⁠maindrovex · ▶ 1.9K · ♥ 15</sub>
+<sub>@⁠maindrovex · ▶ 2K · ♥ 15</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="../works/gkev1n-061883.md"><img src="../assets/covers/gkev1n-061883.webp" width="400" alt="Huffy cartoon cow races a passenger train"></a><br>
 <b><a href="../works/gkev1n-061883.md">Huffy cartoon cow races a passenger train</a></b><br>
-<sub>@⁠GKev1n · ▶ 12.7K · ♥ 14</sub>
+<sub>@⁠GKev1n · ▶ 12.8K · ♥ 14</sub>
 </td>
 <td width="50%" valign="top">
 <a href="../works/rjasonha-846689.md"><img src="../assets/covers/rjasonha-846689.webp" width="400" alt="Pelican rides a green bike past beach umbrellas"></a><br>
 <b><a href="../works/rjasonha-846689.md">Pelican rides a green bike past beach umbrellas</a></b><br>
-<sub>@⁠RJasonHA · ▶ 899 · ♥ 10</sub>
+<sub>@⁠RJasonHA · ▶ 901 · ♥ 10</sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="../works/jumperz-152856.md"><img src="../assets/covers/jumperz-152856.webp" width="400" alt="A logo film: keycaps, compasses and rippling paper"></a><br>
+<b><a href="../works/jumperz-152856.md">A logo film: keycaps, compasses and rippling paper</a></b><br>
+<sub>@⁠jumperz · ▶ 731 · ♥ 5</sub>
+</td>
 <td width="50%" valign="top">
 <a href="../works/ertanlabs-273389.md"><img src="../assets/covers/ertanlabs-273389.webp" width="400" alt="ASCII octopus drummer in 3D you can play"></a><br>
 <b><a href="../works/ertanlabs-273389.md">ASCII octopus drummer in 3D you can play</a></b><br>
-<sub>@⁠ertanlabs · ▶ 491 · ♥ 5</sub>
-</td>
-<td width="50%" valign="top">
-<a href="../works/athensxbt-013871.md"><img src="../assets/covers/athensxbt-013871.webp" width="400" alt="Mona Lisa rebuilt in 10,589 brushstrokes"></a><br>
-<b><a href="../works/athensxbt-013871.md">Mona Lisa rebuilt in 10,589 brushstrokes</a></b><br>
-<sub>@⁠athensxbt · ▶ 274 · ♥ 4</sub>
+<sub>@⁠ertanlabs · ▶ 551 · ♥ 5</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="../works/athensxbt-013871.md"><img src="../assets/covers/athensxbt-013871.webp" width="400" alt="Mona Lisa rebuilt in 10,589 brushstrokes"></a><br>
+<b><a href="../works/athensxbt-013871.md">Mona Lisa rebuilt in 10,589 brushstrokes</a></b><br>
+<sub>@⁠athensxbt · ▶ 308 · ♥ 4</sub>
+</td>
+<td width="50%" valign="top">
 <a href="../works/liliynz1-540077.md"><img src="../assets/covers/liliynz1-540077.webp" width="400" alt="Retro CRT oscilloscope you can tune in a browser"></a><br>
 <b><a href="../works/liliynz1-540077.md">Retro CRT oscilloscope you can tune in a browser</a></b><br>
-<sub>@⁠liliynz1 · ▶ 269 · ♥ 2</sub>
+<sub>@⁠liliynz1 · ▶ 270 · ♥ 2</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/laht90-915426.md"><img src="../assets/covers/laht90-915426.webp" width="400" alt="Backdraft: a fireball bursts past wooden doors"></a><br>
 <b><a href="../works/laht90-915426.md">Backdraft: a fireball bursts past wooden doors</a></b><br>
 <sub>@⁠laht90 · ▶ 93 · ♥ 1</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/smartfoxdev-793000.md"><img src="../assets/covers/smartfoxdev-793000.webp" width="400" alt="Glassy droplet mascot in pure Swift shaders"></a><br>
 <b><a href="../works/smartfoxdev-793000.md">Glassy droplet mascot in pure Swift shaders</a></b><br>
 <sub>@⁠SmartFoxDev · ▶ 147 · ♥ 0</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="../works/hadijafriai-642362.md"><img src="../assets/covers/hadijafriai-642362.webp" width="400" alt="Ant farm: orange ants build, white ants review"></a><br>
 <b><a href="../works/hadijafriai-642362.md">Ant farm: orange ants build, white ants review</a></b><br>
 <sub>@⁠HadijafriAI · ▶ 65 · ♥ 0</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="../works/giantboiis-830451.md"><img src="../assets/covers/giantboiis-830451.webp" width="400" alt="Pelican in a red cap cycling down a seaside pier"></a><br>
 <b><a href="../works/giantboiis-830451.md">Pelican in a red cap cycling down a seaside pier</a></b><br>
