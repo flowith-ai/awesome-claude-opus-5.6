@@ -85,6 +85,7 @@ const L = {
     makeTitle: '🧰 Make your own',
     makeShort: (u) => `Almost everything here is code: films rendered from code, Three.js and Blender scenes, browser games. On **[Flowith](${u.home})**, Claude Code runs on a Mac in the cloud of its own, with a terminal, a browser and Blender, and there is nothing to install. Give it a brief: it writes the code, renders the MP4 or the Blender scene, checks the result and puts it on your canvas.`,
     makeLinks: (u) => `**[▶ Open Claude Code on Flowith](${u.cc})** · **[Start a blank canvas](${u.start})** · **[Already use Claude Code? Add Flowith to it](${u.agent})**`,
+    universe: (u) => `Want to know what makes the best ones work? OpenUniverse goes through [what people make with Claude Opus 5.6](${u('claude-opus-5-6')}), [games made with Claude](${u('games-made-with-claude')}) and [videos made entirely in code](${u('videos-made-with-code')}).`,
     makeModel: `<sub>Opus 5.6 is not on Flowith, or anywhere, until Anthropic releases it. Claude Code on Flowith runs ${'{models}'} today (checked ${'{checked}'}).</sub>`,
     categories: '🗂 Browse by category',
     catHead: '| | Category | Works | Most liked |\n|:-:|:--|--:|:--|',
@@ -119,6 +120,7 @@ const L = {
     makeTitle: '🧰 自己做一个',
     makeShort: (u) => `这里几乎全是代码做的：代码渲染的短片、Three.js 和 Blender 场景、网页游戏。在 **[Flowith](${u.home})** 上，Claude Code 跑在一台它自己的云端 Mac 上，有终端、浏览器和 Blender，什么都不用装。给它一段需求：它写代码，渲染出 MP4 或 Blender 场景，自己检查，再把结果放到你的画布上。`,
     makeLinks: (u) => `**[▶ 在 Flowith 打开 Claude Code](${u.cc})** · **[新建空白画布](${u.start})** · **[已经在用 Claude Code？把 Flowith 加进去](${u.agent})**`,
+    universe: (u) => `想知道最好的那些好在哪？OpenUniverse 逐个讲：[大家用 Claude Opus 5.6 做了什么](${u('claude-opus-5-6')})、[Claude 做的游戏](${u('games-made-with-claude')})、[全部用代码做的视频](${u('videos-made-with-code')})。`,
     makeModel: `<sub>Anthropic 发布之前，Flowith 和其他地方都用不了 Opus 5.6。Flowith 上的 Claude Code 目前用的是 ${'{models}'}（${'{checked}'}查过）。</sub>`,
     categories: '🗂 按分类看',
     catHead: '| | 分类 | 件数 | 最热 |\n|:-:|:--|--:|:--|',
@@ -136,6 +138,8 @@ const L = {
 };
 
 const firstSeen = shown.map((p) => p.x.posted).sort()[0];
+// OpenUniverse picks the works worth learning from, says how each was made, and keeps their code, demos and scene files at hand.
+const universe = (lang, slug) => `https://oniverse.ai${lang === 'zh' ? '/zh' : ''}/collections/${slug}`;
 const flowith = (where) => ({ home: flowithUrl('/', where), cc: flowithUrl('/canvas/claude-code', `${where}-claude-code`), start: flowithUrl('/blank', `${where}-start`), agent: flowithUrl('/agent', `${where}-agent`) });
 const ccModels = (lang) => {
   const m = data.flowith?.claudeCodeModels || [];
@@ -240,6 +244,8 @@ ${categoryTable(lang)}
 ${t.makeShort(f)}
 
 ${t.makeLinks(f)}
+
+${t.universe((slug) => universe(lang, slug))}
 
 ${fillModel(t.makeModel, lang)}
 
@@ -436,6 +442,10 @@ Name the author and link the original post when you use a case. Videos are serve
 ## Categories
 
 ${used().map((c) => `- [${c.en}](${RAW}/${catFile(c, 'en')}): ${catList(c).length} works, category id \`${c.id}\``).join('\n')}
+
+## Optional
+
+- [What people make with Claude Opus 5.6](${universe('en', 'claude-opus-5-6')}.md): the best of them on OpenUniverse, what each does well and how it was made
 `;
 }
 

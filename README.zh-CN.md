@@ -505,6 +505,8 @@
 
 **[▶ 在 Flowith 打开 Claude Code](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=footer-claude-code)** · **[新建空白画布](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=footer-start)** · **[已经在用 Claude Code？把 Flowith 加进去](https://flowith.io/agent?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=footer-agent)**
 
+想知道最好的那些好在哪？OpenUniverse 逐个讲：[大家用 Claude Opus 5.6 做了什么](https://oniverse.ai/zh/collections/claude-opus-5-6)、[Claude 做的游戏](https://oniverse.ai/zh/collections/games-made-with-claude)、[全部用代码做的视频](https://oniverse.ai/zh/collections/videos-made-with-code)。
+
 <sub>Anthropic 发布之前，Flowith 和其他地方都用不了 Opus 5.6。Flowith 上的 Claude Code 目前用的是 Claude Fable 5.2、Claude Fable 5.1、Claude Opus 5.5、Claude Sonnet 5.5（12 月 13 日查过）。</sub>
 
 <a id="agents"></a>
