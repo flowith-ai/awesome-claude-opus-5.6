@@ -505,6 +505,8 @@ Almost everything here is code: films rendered from code, Three.js and Blender s
 
 **[▶ Open Claude Code on Flowith](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=footer-claude-code)** · **[Start a blank canvas](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=footer-start)** · **[Already use Claude Code? Add Flowith to it](https://flowith.io/agent?utm_source=github&utm_medium=awesome&utm_campaign=awesome-claude-opus-5-6&utm_content=footer-agent)**
 
+Want to know what makes the best ones work? OpenUniverse goes through [what people make with Claude Opus 5.6](https://oniverse.ai/collections/claude-opus-5-6), [games made with Claude](https://oniverse.ai/collections/games-made-with-claude) and [videos made entirely in code](https://oniverse.ai/collections/videos-made-with-code).
+
 <sub>Opus 5.6 is not on Flowith, or anywhere, until Anthropic releases it. Claude Code on Flowith runs Claude Fable 5.2, Claude Fable 5.1, Claude Opus 5.5 and Claude Sonnet 5.5 today (checked Dec 13).</sub>
 
 <a id="agents"></a>
